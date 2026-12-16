@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "womboo-jahrj",
+"merk": "Womboo",
+"domein": "womboo.nl",
+"lead_id": "2026-12-16-womboo.nl",
+"accent": "#A8CED0",
+"kop": "Vijf advertenties voor Womboo, klaar om te testen.",
+"kop_kort": "Vijf redenen om voor Womboo te kiezen.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Womboo, een babydrager die je aantrekt als een T-shirt, in 2017 bedacht, twee jaar ontwikkeld en nu in alle winkels van Babypark en Baby-Dump, met meer dan 48.000 tevreden klanten: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Womboo te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde buidelshirt van Womboo",
+"product": {"naam": "Womboo Buidelshirt", "tekst": "Hetzelfde buidelshirt van Womboo, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu acht advertenties van Womboo, met koppen als 'Makkelijkste babydrager vanaf dag 1', 'Klanten geven Womboo een 9,4/10 op Kiyoh' en 'Voor een relaxte badsessie met jouw baby'. Baby Natura zet een 9,3 uit meer dan 3000 reviews vooraan en Cuddie de draagdoek. Wat jullie hebben en zij niet: een shirt dat je gewoon aantrekt, een versie voor papa's en een plek in alle winkels van Babypark en Baby-Dump. Papa's en de stem van een kraamverzorgster zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N01", "titel": "Precies wat elke vader nodig heeft.", "invalshoek": "iemand zoals ik", "vraag": "Is dit ook iets voor mij als vader?", "waarom": "Bijna alle babydragers praten tegen moeders. Jullie hebben een Buidelshirt Man en een echte review van Dennis, die het shirt gebruikt als hij thuis werkt en zijn handen vrij wil hebben. Met jullie eigen foto van een vader met zijn baby in het shirt spreek je een groep aan die nu weinig wordt aangesproken."},
+{"fase": "TOF", "ref": "N05", "titel": "Gewoon aantrekken als een T-shirt.", "invalshoek": "zoekvraag → antwoord", "vraag": "Is er iets makkelijkers dan een draagdoek?", "waarom": "Veel ouders haken af bij het knopen van een draagdoek. Deze advertentie begint bij die zoekvraag en geeft meteen jullie antwoord: geen knopen of kliksysteem, baby erin en handen vrij, met jullie foto in de keuken."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo werkt het buidelshirt.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik je het eigenlijk?", "waarom": "Wie geïnteresseerd is, wil zien hoe het gaat. In drie stappen met jullie eigen foto's: aantrekken, baby in de buidel (vanaf dag 1 tot 9 kg) en voeden met de ingebouwde voedingstop. Babydrager, voedingsshirt en buidelshirt in één."},
+{"fase": "MOF", "ref": "N12", "titel": "Het eerste wat ik zeg.", "invalshoek": "bewijs", "vraag": "Raden mensen met verstand van baby's dit aan?", "waarom": "Jullie Kiyoh-score staat al in een advertentie. Dit is ander bewijs: de review van Jacky, kraamverzorgster, die het shirt als eerste noemt als het over veilig dragen van een newborn gaat, plus de 48.000 klanten en 22 winkels van Babypark en Baby-Dump."},
+{"fase": "BOF", "ref": "N17", "titel": "Past hij niet? Dan ruil je hem.", "invalshoek": "zekerheid", "vraag": "Wat als de maat niet goed is?", "waarom": "Bij een shirt is de maat de grootste twijfel. Ruilen binnen 3 maanden, gratis verzending in Nederland vanaf €79 en maatadvies via mail of WhatsApp: wat jullie al aanbieden, nu als laatste duwtje in één advertentie."}
+],
+"nieuwsbrieven": [
+{"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom bij Womboo, zo is het begonnen", "kop": "Welkom bij Womboo. Zo is het begonnen.", "tekst": "Een welkomstmail met jullie verhaal in vier stappen: het idee in 2017, de eerste shirts in 2019, de Buidelbadcape in 2022 en nu alle winkels van Babypark en Baby-Dump. Met het aanbod voor maatadvies, zodat twijfelaars contact opnemen.", "punten": ["Van idee tot winkel", "Maatadvies via mail of WhatsApp", "Ruilen binnen 3 maanden"]},
+{"ref": "RE02", "type": "Productspotlight", "onderwerp": "Uit bad tillen, zelf droog blijven", "kop": "Uit bad tillen, zelf droog blijven.", "tekst": "Een mail over de Buidelbadcape voor wie al een buidelshirt heeft: 100% bamboe, met capuchon en buidel, en ook een fijn kraamcadeau.", "punten": ["Handen vrij bij het badje", "100% bamboe, extra zacht", "Ook als kraamcadeau"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
