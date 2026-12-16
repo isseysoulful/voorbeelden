@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "bylum-u6p3q",
+ "merk": "BYLUM",
+ "domein": "bylum.nl",
+ "lead_id": "2026-12-17-bylum.nl",
+ "accent": "#1c1c1c",
+ "kop": "Vijf advertenties voor BYLUM, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor een ByLum te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team ByLum, wat me meteen opviel: jullie lamp lost een heel concreet probleem op. Steeds meer keukens hebben afzuiging naar beneden, en daardoor is er boven het kookeiland ineens plek voor een mooie lamp. Daar komt bij dat de stroom via de ophangdraden loopt, zodat er geen snoer in beeld is, en dat klanten in hun reviews schrijven hoe lastig het was om een lamp van die lengte te vinden. Dat zijn sterke redenen om voor ByLum te kiezen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde houten hanglamp boven het kookeiland",
+ "product": {
+  "naam": "Houten hanglampen in eiken, wengé en bamboe, 120 tot 240 cm",
+  "tekst": "Dezelfde houten hanglamp, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zes advertenties van jullie in Nederland, met als titel vooral 'BYLUM' of 'Ontdek ByLum'. Lunoya en Act Design Shop, die ook sfeerverlichting verkopen, draaien samen ruim zeventig actieve advertenties, en Luminaire signature heeft er tien met houten designlampen. Wat ik nog niet terugzag in jullie advertenties: de vraag welke lengte boven een kookeiland past, dimbaar licht voor koken en eten, de stroom via de ophangdraden, jullie klantreviews en gratis bezorging en retour.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Neem hem 40 cm korter dan je eiland.", "invalshoek": "zoekvraag → antwoord", "vraag": "Welke lamp past boven mijn kookeiland?", "waarom": "Wie een keuken verbouwt, zoekt letterlijk naar 'welke lamp boven kookeiland'. Jullie eigen vuistregel uit de veelgestelde vragen (40 cm korter dan het eiland, 180 of 210 cm bij een eiland van 220 tot 300 cm) geeft meteen antwoord, en de vijf lengtes laten zien dat er altijd een past."},
+  {"fase": "TOF", "ref": "N02", "titel": "Koken in helder licht. Eten in sfeerlicht.", "invalshoek": "het gevoel", "vraag": "Hoe voelt dit in mijn huis?", "waarom": "Jullie site beschrijft precies het moment dat mensen kennen: genoeg licht om te koken en daarna sfeerlicht aan tafel. Jullie foto van de gloeiende wengé-lamp maakt dat in één beeld voelbaar."},
+  {"fase": "MOF", "ref": "N14", "titel": "Geen snoer in beeld. Alleen hout.", "invalshoek": "kenmerken", "vraag": "Wat maakt deze lamp anders?", "waarom": "De stroom via de ophangdraden is uniek en zie je pas als iemand het je laat zien. Jullie detailfoto van de draad in het eikenhout, plus vier kenmerken van de site, beantwoordt de vraag waarom een ByLum zijn prijs waard is."},
+  {"fase": "MOF", "ref": "N12", "titel": "“Ik geniet er elke dag van.”", "invalshoek": "bewijs", "vraag": "Wat vinden anderen ervan?", "waarom": "Voor een lamp van rond de duizend euro wil iemand eerst horen wat anderen ervan vinden. Twee echte reviews van jullie homepage, met de foto die Maureen uit haar eigen keuken stuurde, doen dat beter dan elke productfoto."},
+  {"fase": "BOF", "ref": "N17", "titel": "Toch niet wat je zocht? Gratis retour.", "invalshoek": "zekerheid", "vraag": "Wat als hij toch niet past?", "waarom": "Wie bijna besluit, twijfelt over lengte en houtsoort. Gratis bezorging en retour, levering uit voorraad en samples voor €6,95 staan allemaal op jullie site; de advertentie zet ze op een rij voor dat laatste zetje."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Waarom ByLum er is", "kop": "Waarom ByLum er is: een lege plek boven het kookeiland.", "tekst": "Een mail met het ontstaan van het familiebedrijf in 2020: afzuiging naar beneden, ruimte boven het kookeiland, en een pure houten lamp zonder snoeren, handgemaakt in Nederland.", "punten": ["Familiebedrijf sinds 2020", "Handgemaakt in Nederland", "Hanneke en het team helpen bij de keuze"]},
+  {"ref": "RE03", "type": "Keuzehulp", "onderwerp": "Welke ByLum past bij jouw keuken?", "kop": "Welke ByLum past bij jouw keuken? Twee keuzes.", "tekst": "Een keuzehulp in twee stappen: de lengte (40 cm korter dan het eiland) en de houtsoort (eiken, wengé of bamboe), met samples voor wie nog twijfelt.", "punten": ["Lengte: 120 tot 240 cm", "Eiken, wengé of bamboe", "Samples voor €6,95"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
