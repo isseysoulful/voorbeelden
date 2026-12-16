@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "wiredesign-ehfz6",
+"merk": "WireDesign",
+"domein": "wiredesign.nl",
+"lead_id": "2026-12-16-wiredesign.nl",
+"accent": "#1878B9",
+"kop": "Vijf advertenties voor WireDesign, klaar om te testen.",
+"kop_kort": "Rust in de week, in vijf advertenties.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team WireDesign, een familiebedrijf dat begon met vogelkooien en sinds 2017 in Nijverdal planborden print, met 280 reviews die vooral over meedenken en snelle hulp gaan: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor WireDesign te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde planborden van WireDesign",
+"product": {"naam": "Gepersonaliseerde planborden van WireDesign", "tekst": "Dezelfde planborden, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu negentien advertenties van WireDesign in Nederland, bijna allemaal met dezelfde kop 'Binnen 1-2 werkdagen in huis'. Greenstory draait er ruim veertig, vooral kerstdeals met 30% korting en gezinspakketten, en Redopapers één voor zijn familieplanner. Wat jullie hebben en zij niet laten zien: dat je zelf ontwerpt, dat Aron elk ontwerp nakijkt voor het geprint wordt, en dat alles in Twente gemaakt wordt. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Drie agenda's, één groepsapp en tóch een dubbele afspraak?", "invalshoek": "probleem → oplossing", "vraag": "Lost dit ons gedoe met afspraken op?", "waarom": "Bijna elk gezin herkent het probleem, en jullie product is de oplossing die aan de muur hangt. Jullie eigen foto van een moeder en kind die samen op het bord schrijven laat meteen zien hoe het thuis werkt."},
+{"fase": "TOF", "ref": "N01", "titel": "Elk gezinslid een eigen kleur krijtstift.", "invalshoek": "iemand zoals ik", "vraag": "Werkt dit ook bij een gezin zoals het onze?", "waarom": "Een echte review van Marloes uit jullie 280 reviews, over hoe haar gezin de maandplanner gebruikt. Een andere ouder overtuigt beter dan wij zelf ooit kunnen."},
+{"fase": "MOF", "ref": "N06", "titel": "Jij ontwerpt. Wij printen in Twente.", "invalshoek": "de maker", "vraag": "Wie maakt mijn planbord, en wat als ik een fout maak?", "waarom": "Op jullie over-ons-pagina staat dat Aron elk ontwerp intekent en eerst contact opneemt bij een typfout. Dat haalt de grootste twijfel bij een gepersonaliseerd product weg, en weinig concurrenten kunnen het zeggen."},
+{"fase": "MOF", "ref": "N14", "titel": "Dit zit er standaard bij.", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies voor mijn geld?", "waarom": "Wie twijfelt, vergelijkt. Alles wat volgens jullie eigen productfoto standaard meekomt op een rij, met de maten en de prijs, en jullie foto van de magnetische weekplanner erboven."},
+{"fase": "BOF", "ref": "N17", "titel": "Weekplanner voor 1 tot 6 personen, €99,95.", "invalshoek": "zekerheid", "vraag": "Wat als het niet goed is?", "waarom": "Voor wie bijna bestelt: één product met prijs, plus wat jullie zelf beloven: een typfout wordt opgelost voor het printen, bij ontevredenheid zoeken jullie samen een oplossing, en afhalen in Nijverdal kan ook."}
+],
+"nieuwsbrieven": [
+{"ref": "RE02", "type": "Productspotlight", "onderwerp": "Een maandplanner met jullie eigen gezichten erop", "kop": "Een maandplanner met jullie eigen gezichten erop.", "tekst": "Eén product uitgelicht: de maandplanner met foto's. Met close-ups van de fotorondjes, de twee formaten met prijs en wat er standaard bij zit.", "punten": ["80x50 cm €99,95", "100x60 cm €119,95", "Krijtstift en bevestigingsmateriaal inbegrepen"]},
+{"ref": "RE04", "type": "Assortimentsmail", "onderwerp": "Welke planner past bij jullie?", "kop": "Welke planner past bij jullie?", "tekst": "Week-, maand-, jaar- en menuplanner op een rij, elk met één zin waar hij goed voor is en een vanaf-prijs. Zo kiest een klant sneller.", "punten": ["Weekplanner vanaf €89,95", "Jaarplanner vanaf €99,95", "Menuplanner vanaf €44,95"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
