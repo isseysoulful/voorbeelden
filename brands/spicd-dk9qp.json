@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "spicd-dk9qp",
+ "merk": "Spic'd",
+ "domein": "spicd.nl",
+ "lead_id": "308",
+ "accent": "#F7B829",
+ "kop": "Vijf advertenties voor Spic'd, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een fles van Spic'd op je aanrecht te zetten.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Spic'd, wat me op jullie site meteen opviel: één zin op de homepage zegt eigenlijk alles. Zet al die plastic flessen in de kast en laat alleen de mooie staan. Daarbij een fles die je blijft bijvullen, een bag-in-box waar je wel zes flessen uit tapt en grinders met het maalwerk bovenop. En de foto's van jullie flessen en molens op het aanrecht zijn sterk genoeg om advertenties omheen te bouwen. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde flessen en molens",
+ "product": {
+  "naam": "Hervulbare olijfolieflessen, refills en zout- en pepermolens, ontworpen in Amsterdam",
+  "tekst": "Dezelfde flessen en molens, vijf verschillende redenen om ervoor te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu 17 advertenties live in Nederland, vooral rond een cadeau ('Mooi om te geven'), 'Gebouwd om nooit te vervangen', stijl op je aanrecht en de smaak van de olijfolie. Marymill Amsterdam heeft tientallen advertenties voor zijn grinder live, met uitleg hoe hij werkt, en Topiká Olive Oil adverteert met een gratis cadeau. Een advertentie die laat zien hoe bijvullen met de bag-in-box werkt, of waarom jullie grinders niet kruimelen, heb ik van jullie nog niet gezien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Al die plastic flessen op je aanrecht?", "invalshoek": "probleem → oplossing", "vraag": "Waarom zou ik een andere fles willen?", "waarom": "Jullie homepage begint met precies dit beeld: onrust en rommel op het aanrecht. Als eerste advertentie herkent iedereen dat meteen, en de foto van jullie flessen en molens laat het antwoord zien."},
+  {"fase": "TOF", "ref": "N07", "titel": "Warm Clay, Night Shade of Mist Grey?", "invalshoek": "varianten", "vraag": "Past dit wel in mijn keuken?", "waarom": "Een designproduct koop je ook op kleur. Drie kleuren naast elkaar maken van kijken al een keuze, en die keuze is de eerste stap naar een bestelling."},
+  {"fase": "MOF", "ref": "N15", "titel": "Koop één keer. Refill voor altijd.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt dat bijvullen precies?", "waarom": "Refill is jullie sterkste punt, maar wie het niet kent weet niet hoe het gaat. Drie stappen, van fles tot tappen uit de bag-in-box met wel zes volle flessen, halen die twijfel weg."},
+  {"fase": "MOF", "ref": "N13", "titel": "Het maalwerk zit bovenop.", "invalshoek": "vergelijken", "vraag": "Wat is er anders aan deze molen?", "waarom": "Grinders zie je overal. Naast een gewone molen gezet valt het verschil meteen op: het maalwerk zit bovenop, dus geen kruimels op je aanrecht."},
+  {"fase": "BOF", "ref": "N17", "titel": "Een olijfolie waar je zeker van bent.", "invalshoek": "zekerheid", "vraag": "Is de olie het geld waard, en wanneer heb ik het?", "waarom": "Wie al heeft gekeken wil zekerheid. Goud bekroond, elke batch getest door het Olijfolie Instituut, gratis verzending vanaf €39 en morgen in huis: alles bij elkaar, met de prijs van de Duo erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom aan tafel. Tijd om te vertragen.", "kop": "Welkom aan tafel. Tijd om te vertragen.", "tekst": "Nieuwe inschrijvers krijgen meteen het verhaal achter Spic'd: dolce far niente, design uit Amsterdam en olie uit Córdoba, zodat de eerste bestelling niet alleen om de prijs gaat.", "punten": ["Het idee achter Spic'd in twee zinnen", "Drie redenen: ontwerp, refill en herkomst", "Een knop naar de collectie"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Drizzle of Sizzle: welke pak je wanneer?", "kop": "Drizzle of Sizzle: welke pak je wanneer?", "tekst": "Twee extra vierge olijfolies naast elkaar maakt kiezen lastig. Deze mail legt in één oogopslag uit welke voor de finishing touch is en welke om in te bakken, en verkoopt zo de Duo.", "punten": ["Drizzle: om te druppelen over salades en bruschetta", "Sizzle: om in te bakken", "Tip: allebei in de Drizzle & Sizzle Duo"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
