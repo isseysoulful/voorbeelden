@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "goat-mzjmj",
+ "merk": "Goat Organic Apparel",
+ "domein": "goatorganicapparel.com",
+ "lead_id": "2026-11-24-goatorganicapparel.com",
+ "accent": "#FFD902",
+ "kop": "Vijf advertenties voor Goat Organic Apparel, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor de Alex te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Abigail en Lavinia, jullie verhaal is precies wat veel mensen herkennen: een wit T-shirt zoeken dat biologisch, eerlijk en betaalbaar is, en het niet vinden. Daar komt de Alex uit, nu in zestien kleuren, unisex en vanaf €29,95. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Goat te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde Alex T-shirt",
+ "product": {
+  "naam": "Alex T-shirt van biologisch katoen",
+  "tekst": "Hetzelfde Alex T-shirt, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zeven advertenties van Goat sinds 2021. De laatste drie startten op 21 oktober, alle drie met 'All organic. All good.', en nu draait er geen enkele. Suitable heeft er nu 27 actief, met onder meer T-shirt-2-packs en -6-packs, en KHAIZEN honderden met 'Het ultieme T-shirt voor elke dag'. Wat jullie echt anders maakt, het verhaal van de tweeling, zestien kleuren in één unisex model en de 3 voor €75, zag ik in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Een wit T-shirt: biologisch, eerlijk én betaalbaar?", "invalshoek": "probleem → oplossing", "vraag": "Bestaat er een duurzaam basic shirt dat niet duur is?", "waarom": "Jullie ontstaansverhaal is precies het probleem van je klant: een wit T-shirt zoeken dat biologisch, eerlijk en betaalbaar is. Met jullie eigen foto van de Alex aan de waslijn en het antwoord eronder: Abigail en Lavinia maakten het zelf."},
+  {"fase": "TOF", "ref": "N12", "titel": "“Zo kan ik ook die van mijn man dragen.”", "invalshoek": "bewijs", "vraag": "Is het echt goed, en past het mij ook?", "waarom": "Een echte review van Vera van Lente van jullie productpagina, met de 4,8 van Google en jullie eigen foto's van hem en haar in dezelfde Alex. Bewijs en unisex in één beeld, voor mensen die jullie nog niet kennen."},
+  {"fase": "MOF", "ref": "N07", "titel": "Eén T-shirt. Zestien kleuren.", "invalshoek": "varianten", "vraag": "Welke kleur kies ik?", "waarom": "Alle zestien kleuren van de Alex naast elkaar, met jullie eigen productfoto's. Voor wie al geïnteresseerd is maakt het de keuze leuk in plaats van lastig, en het laat in één oogopslag zien hoe breed het ene model is."},
+  {"fase": "MOF", "ref": "N14", "titel": "De Alex, van dichtbij.", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies voor €29,95?", "waarom": "Jullie close-up van de kraag met het Goat-label en de feiten van de productpagina: biologisch katoen (GOTS/OCS), 180 g/m², recht unisex model in S t/m XL, eerlijk gemaakt en snel in huis. Voor wie twijfelt of de prijs het waard is."},
+  {"fase": "BOF", "ref": "N18", "titel": "3 voor €75.", "invalshoek": "een goede deal", "vraag": "Waarom nu bestellen?", "waarom": "Jullie bestaande deal (3 T-shirts voor €75 in elke kleurcombinatie) als laatste duwtje, met drie echte kleuren uit de shop. Voor mensen die al op de site waren en nog geen bestelling plaatsten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Hoi, wij zijn Abigail en Lavinia", "kop": "Hoi, wij zijn Abigail en Lavinia.", "tekst": "De eerste mail voor nieuwe inschrijvers: de tweeling vertelt waarom Goat bestaat, met jullie motto, drie favoriete kleuren en een link naar alle kleuren. Nu zag ik op de site nog geen aanmeldformulier, dus die mail kan meteen het begin van een welkomstreeks zijn.", "punten": ["Waarom Goat bestaat", "Het motto van de tweeling", "Drie favorieten"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Drie nieuwe kleuren in de shop", "kop": "Drie nieuwe kleuren in de shop", "tekst": "Een korte mail over Brick, Mocha en Red Brown, de nieuwe kleuren op jullie site, met de 3 voor €75 als tip onderaan. Zo heeft elke nieuwe kleur een eigen moment in de inbox.", "punten": ["Brick", "Mocha", "Red Brown"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
