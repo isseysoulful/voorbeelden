@@ -24,7 +24,7 @@
   {"fase": "BOF", "ref": "N16", "titel": "Gifts for every kind of cyclist.", "invalshoek": "seizoen/cadeau", "vraag": "Wat geef ik een fietsster cadeau?", "waarom": "Jullie Gift Guide met drie makkelijke cadeaus en echte prijzen: fietssokken €20, merino nekwarmer €30, merino muts €40, plus gratis verzending in Nederland boven €100. Het laatste duwtje in december."}
  ],
  "nieuwsbrieven": [
-  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welcome to IRIS. I'm Iris.", "kop": "Welcome to IRIS. I'm Iris.", "tekst": "De eerste mail na het aanmelden, in de stem van Iris: haar tijd als profrenster, het ontwerp in Eindhoven en de nieuwe Confidence Collection. Nu heeft het aanmeldveld onderaan de site geen welkomstmail of voordeel.", "punten": ["Het verhaal van Iris", "Confidence Collection", "Gratis verzending boven €100"]},
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welcome to IRIS. I'm Iris.", "kop": "Welcome to IRIS. I'm Iris.", "tekst": "De eerste mail na het aanmelden, in de stem van Iris: haar tijd als profrenster, het ontwerp in Eindhoven en de nieuwe Confidence Collection. Het aanmeldveld onderaan jullie site belooft nu nog geen voordeel.", "punten": ["Het verhaal van Iris", "Confidence Collection", "Gratis verzending boven €100"]},
   {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Find your size in three steps", "kop": "Find your size in three steps.", "tekst": "Een korte maatgids uit jullie eigen fit-pagina: meten, bij winterkleding een maat groter bij twijfel, en mailen voor persoonlijk advies. Scheelt retouren en twijfel.", "punten": ["Meten in drie stappen", "Winter: maat groter", "Persoonlijk maatadvies"]}
  ],
  "ai_sfeer": false,
