@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "studioapril-mkgqp",
+"merk": "Studio April",
+"domein": "studioapril.nl",
+"lead_id": "2026-12-16-studioapril.nl",
+"accent": "#FF1D77",
+"kop": "Vijf advertenties voor Studio April, klaar om te testen.",
+"kop_kort": "Vijf redenen om voor Studio April te kiezen.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Studio April, een grafisch vormgever die in 2021 haar baan bij een reclamebureau opzegde om alles in haar eigen ontwerpen te steken, pyjama's en truien met de naam van je kind erop, en een 9,6 uit 687 beoordelingen: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Studio April te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde producten met naam van Studio April",
+"product": {"naam": "Pyjama's, truien en cadeaus met naam", "tekst": "Dezelfde producten van Studio April, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij Studio April nu zeven advertenties, vooral productadvertenties als 'Pyjama met naam' en 'Mama sweater', en eerder deze maand 'Kersttrui met naam' en 'Gepersonaliseerde kerstsok'. Kletskouz draait er op dit moment vier met kersttruien en een prijs, Tilleys.nl twee met een muts en een familiepyjama met naam. Wat jullie hebben en zij niet: Ellen, die alles zelf ontwerpt, echte foto's van kinderen in jullie pyjama's en een 9,6 uit 687 beoordelingen op WebwinkelKeur. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N01", "titel": "Voor het kind dat elke brandweerauto aanwijst.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mijn kind?", "waarom": "Ouders herkennen hun eigen kind meteen in deze kop. Jullie foto van een jongen in de brandweerpyjama bij een brandkraan stopt de scroll, en de regel eronder legt uit wat hem bijzonder maakt: 100% katoen, met de naam op de broek."},
+{"fase": "TOF", "ref": "N04", "titel": "Nooit meer ruzie over wiens kersttrui het is.", "invalshoek": "humor", "vraag": "Waarom een trui met naam?", "waarom": "Een knipoog die elke ouder met meer kinderen kent. Twee kersttruien met kerstboom naast elkaar, Daan en Emma, maken in één beeld duidelijk wat jullie doen: de naam staat er gewoon op."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo wordt de pyjama van hem.", "invalshoek": "hoe het werkt", "vraag": "Hoe bestel ik er een met naam?", "waarom": "Wie twijfelt, wil weten hoe het werkt en wanneer het er is. Drie stappen met jullie eigen flatlay van de politiepyjama: kies je pyjama, typ de naam, en hij wordt met de hand gemaakt en binnen 7 werkdagen verstuurd."},
+{"fase": "MOF", "ref": "N12", "titel": "9,6 uit 687 beoordelingen.", "invalshoek": "bewijs", "vraag": "Zijn andere mensen er blij mee?", "waarom": "Jullie 9,6 op WebwinkelKeur is sterk bewijs, en het staat nu alleen op de site. Met een echte klantreactie over de zachte sweaters met naam en jullie foto van een lachende jongen in de politiepyjama wordt het een advertentie."},
+{"fase": "BOF", "ref": "N16", "titel": "Ingepakt en wel bij jou thuis.", "invalshoek": "seizoen/cadeau", "vraag": "Is het makkelijk als cadeau?", "waarom": "Voor wie al op de site was en een cadeau zoekt: jullie cadeauverpakking voor €1, gratis verzending vanaf €100 en afhalen in Lisse. Met jullie eigen foto van het ingepakte cadeau is er een duidelijke reden om nu te bestellen."}
+],
+"nieuwsbrieven": [
+{"ref": "RE07", "type": "De maker aan het woord", "onderwerp": "Hoi, ik ben Ellen van Studio April", "kop": "Welkom bij Studio April.", "tekst": "Een welkomstmail waarin Ellen vertelt hoe Studio April in 2014 naast haar baan als grafisch vormgever begon en hoe ze er in 2021 al haar tijd in stak, met haar uitnodiging om een persoonlijke wens te sturen.", "punten": ["Ellen en het begin in 2014", "Alles met zorg met de hand gemaakt", "Een persoonlijke wens is welkom"]},
+{"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Drie kerstcadeaus met naam, onder de €25", "kop": "Drie cadeaus die niemand anders onder de boom heeft.", "tekst": "Een cadeaugids voor december met de kersttrui met kerstboom, de politiepyjama en de plexi kerstbal met de naam van je huisdier, plus de cadeauverpakking en gratis verzending vanaf €100.", "punten": ["Drie cadeaus onder de €25", "Elk cadeau met een naam", "Inpakken voor €1"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
