@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "golfrebels-j9puu",
+ "merk": "GolfRebels",
+ "domein": "golfrebels.com",
+ "lead_id": "2026-12-03-golfrebels.com",
+ "accent": "#303943",
+ "kop": "Vijf advertenties voor GolfRebels, klaar om te testen.",
+ "kop_kort": "Vijf redenen om in GolfRebels de baan op te gaan.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team GolfRebels, wat me op jullie site meteen opviel: golfkleding die net zo goed in het clubhuis werkt als op de baan, een vaste Essentials-collectie in plaats van elk seizoen iets nieuws, en de High Performance polo in zes kleuren. Plus dealers door het hele land en een eigen showroom. Dat zijn sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie",
+ "product": {
+  "naam": "Golf- en lifestylekleding van GolfRebels",
+  "tekst": "Dezelfde collectie, vijf verschillende redenen om bij GolfRebels te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen actieve advertenties van GolfRebels; de laatste startte op 4 november, een 'Mega sale'. Druids heeft er nu meer dan honderd actief, Out-of-Bounds acht. Wat ik nog niet zag: losse producten met hun eigen verhaal, zoals de Anne Tour Jack voor slecht weer, de Ralph-broek en de polo in zes kleuren, en jullie service met dealers en showroom. Daar heb ik deze vijf op gebouwd.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Golfkleding voor wie niet van standaard houdt",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is er golfkleding die er niet uitziet als elke andere golfpolo?",
+   "waarom": "Jullie zeggen het zelf: 'Bij GolfRebels houden we niet van standaard.' Die golfer die zich wil onderscheiden, spreek je met jullie eigen foto's van spelers die plezier hebben op de baan het snelst aan."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Wat trek je aan als het weer niet meewerkt?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat trek ik aan als het koud en nat is op de baan?",
+   "waarom": "In de winter is dit de vraag die elke golfer heeft. De Anne Tour Jack is lichtgewicht, ademend en waterafstotend, dus het antwoord staat al op jullie productpagina."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "De Ralph Tour Pant in vier punten",
+   "invalshoek": "kenmerken-checklist",
+   "vraag": "Waarom zou ik €109 betalen voor een golfbroek?",
+   "waarom": "Wie twijfelt, wil weten wat de broek doet. De vier punten van jullie eigen productpagina (elastisch, vochtregulerend, wind- en waterafstotend, licht) beantwoorden die vraag in één blik."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Eén polo, zes kleuren",
+   "invalshoek": "varianten",
+   "vraag": "Welke kleur past bij mij, en is er genoeg keus?",
+   "waarom": "De High Performance polo is er in zes kleuren, van maat S tot XXXL. Alle kleuren naast elkaar laat zien hoeveel keus er is en nodigt uit om er meer dan één te kiezen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Bestel zonder gedoe",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet past, en hoe snel heb ik het?",
+   "waarom": "Gratis verzending vanaf €100, 2 tot 5 werkdagen levertijd, 14 dagen bedenktijd en passen bij een dealer of in de showroom: dat haalt de laatste drempel weg voor wie al bijna besteld heeft."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij de GolfRebels",
+   "kop": "Welkom bij de GolfRebels",
+   "tekst": "Wie zich nu inschrijft, krijgt nog geen welkomstmail. Deze mail vertelt meteen het verhaal sinds 2020, waar jullie voor staan en laat twee favorieten uit de collectie zien.",
+   "punten": [
+    "Het verhaal: golfkleding hoeft niet saai te zijn",
+    "Duurzaam, comfortabel en veelzijdig",
+    "Twee favorieten, plus dealers en showroom"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Vergelijking",
+   "onderwerp": "Hoodie of 1/4 zip? Zo kies je jouw winterlaag",
+   "kop": "Hoodie of 1/4 zip? Zo kies je jouw winterlaag",
+   "tekst": "The Heritage Hoodie en de Fairway Knit lijken op elkaar. Deze mail zet ze naast elkaar, zodat de lezer in één keer ziet welke pasvorm bij hem of haar past.",
+   "punten": [
+    "Heritage Hoodie: oversized, €89",
+    "Fairway Knit 1/4 Zip: licht getailleerd, €85",
+    "Allebei: geborstelde binnenvoering en tijgerprint"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
