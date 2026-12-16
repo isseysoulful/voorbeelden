@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "botanical-8f8j8",
+"merk": "Botanical Beauty",
+"domein": "botanicalbeauty.nl",
+"lead_id": "2026-12-16-botanicalbeauty.nl",
+"accent": "#008671",
+"kop": "Vijf advertenties voor Botanical Beauty, klaar om te testen.",
+"kop_kort": "Vijf redenen om voor Botanical Beauty te kiezen.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Botanical Beauty, huidverzorging van een familielandgoed in de Betuwe, gemaakt met alleen ingrediënten die je ook kunt eten, en een oprichter die er de advocatuur voor opgaf: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Botanical Beauty te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde huidverzorging van Botanical Beauty",
+"product": {"naam": "Natuurzuivere en biologische huidverzorging", "tekst": "Dezelfde huidverzorging van Botanical Beauty, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij Botanical Beauty nu drie advertenties, met koppen als 'Vraag onze gratis samples aan', 'Ontdek Botanical Beauty' en 'Welke verzorging past bij jou?', en eerder 'Geen synthetische toevoegingen'. Chi Natural Life draait er op dit moment zo'n 45, met hun tea tree olie, cadeaus en 'Al 100.000 keer gekozen' vooraan. Wat jullie hebben en zij niet: Catharine en het landgoed in Deil, de regel 'wat je niet kunt eten, smeer je niet op je huid' en meer dan 330 positieve beoordelingen via Kiyoh. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Kun je het niet eten, smeer het dan ook niet op je huid.", "invalshoek": "het gevoel", "vraag": "Weet ik eigenlijk wat ik op mijn huid smeer?", "waarom": "Jullie eigen motto is de sterkste opener die er is. Met jullie foto van een gezichtsmasker dat wordt aangebracht stopt het de scroll, en de regel eronder legt meteen uit wat Botanical Beauty anders maakt: 100% natuurzuiver én biologisch."},
+{"fase": "TOF", "ref": "N06", "titel": "In 2009 ruilde ze de advocatuur in voor een kruidentuin.", "invalshoek": "de maker", "vraag": "Wie zit er achter dit merk?", "waarom": "Mensen kopen graag van iemand. Catharine gaf haar carrière in de advocatuur op en begon Botanical Beauty op het familielandgoed in Deil. Dat verhaal staat op jullie over-ons-pagina, maar nog niet in jullie advertenties."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat erin zit, kun je gewoon uitspreken.", "invalshoek": "transparantie", "vraag": "Wat zit er precies in?", "waarom": "Wie twijfelt over natuurlijke huidverzorging, wil weten wat er wel en niet in zit. De advertentie zet het op een rij zoals jullie het zelf vertellen: lavendel, eucalyptus, argan en calendula, biologisch, zonder microplastics en in glas en karton."},
+{"fase": "MOF", "ref": "N12", "titel": "330+ positieve beoordelingen via Kiyoh.", "invalshoek": "bewijs", "vraag": "Zijn andere mensen er blij mee?", "waarom": "Meer dan 330 positieve beoordelingen en een groot aantal beautysalons dat jullie producten gebruikt: dat is bewijs dat je in één beeld kunt laten zien, met een echte klantreactie over jullie persoonlijke advies."},
+{"fase": "BOF", "ref": "N16", "titel": "Bestel vanaf €150 en krijg een Multi Use Oil 30 ml cadeau.", "invalshoek": "deal", "vraag": "Waarom nu bestellen?", "waarom": "Voor wie al op de site was: jullie Gifting Season-actie, een gratis Multi Use Oil 30 ml in de giftverpakking vanaf €150 en een toilettas vanaf €239, geldig t/m 31 december. Een duidelijke reden om nu te bestellen, met jullie eigen packshot."}
+],
+"nieuwsbrieven": [
+{"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Welkom op het landgoed", "kop": "Welkom op het landgoed.", "tekst": "Een welkomstmail met het verhaal van Catharine en landgoed Noordenhoek: de kruidentuin, de ingrediënten en het ambachtelijke maken, met als volgende stap gratis samples aanvragen.", "punten": ["Catharine en het landgoed", "De kruiden uit de tuin", "Gratis samples als eerste stap"]},
+{"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Cadeaus van het landgoed, onder de €35", "kop": "Cadeaus van het landgoed.", "tekst": "Een cadeaugids voor december met drie cadeaus onder de €35, de Gua Sha, het Winter Glow badzout en de Morning Bliss geurkaars, plus jullie Gifting Season-actie.", "punten": ["Drie cadeaus onder de €35", "Limited editions voor de winter", "Gratis Multi Use Oil vanaf €150"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
