@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "vrolijkevriendin-fj2bu",
+ "merk": "Vrolijke Vriendin",
+ "domein": "vrolijkevriendin.nl",
+ "lead_id": "2026-12-03-vrolijkevriendin.nl",
+ "accent": "#40176D",
+ "kop": "Vijf advertenties voor Vrolijke Vriendin, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor jullie schorten te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Elise en Jolanda, een schort met een badstof zak waar je je handen aan afveegt, een naam die je in de kleur van de band laat borduren en ovenwanten die tot 250 °C beschermen: jullie producten hebben stuk voor stuk een duidelijke reden om ze te kopen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Vrolijke Vriendin te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde vrolijke keukentextiel",
+ "product": {
+  "naam": "Comfy en vrolijk schort, ovenwanten en de kerstdeal",
+  "tekst": "Hetzelfde vrolijke keukentextiel, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zo'n 72 advertenties van Vrolijke Vriendin, vooral rond Black Friday en het Sip & Paint-event; nu draait er één, en de meeste hebben geen kop. Ondertussen draaien Chouette by Jet (zo'n 51 actieve advertenties, met koppen als 'Dit schort wil je niet meer uit!') en Pivvy (zo'n 30, met 'Hun naam erop, onder de boom') precies in jullie hoek: schorten en gepersonaliseerde cadeaus. Jullie hebben allebei: een schort met badstof zak en een naam die je laat borduren. Dat zag ik nog nergens in jullie eigen advertenties terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Gesmeerd? No worries.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik een ander schort willen?", "waarom": "Jullie eigen toon ('Gesmeerd? No worries!') verkoopt het gevoel van ontspannen koken. De zachte badstof zak waar je je handen aan afveegt maakt het concreet, met jullie eigen kerstfoto aan tafel."},
+  {"fase": "TOF", "ref": "N07", "titel": "Kies haar kleur. Zet haar naam erop.", "invalshoek": "varianten", "vraag": "Is dit een leuk cadeau voor iemand die graag kookt?", "waarom": "De gekleurde banden en de naam die je in dezelfde kleur op de zak laat borduren maken van een schort een persoonlijk cadeau. Precies wat mensen in december zoeken; Pivvy adverteert er volop op, jullie nog niet."},
+  {"fase": "MOF", "ref": "N14", "titel": "Ovenwanten die je echt beschermen.", "invalshoek": "kenmerken", "vraag": "Zijn deze ovenwanten beter dan die van de supermarkt?", "waarom": "Vier feiten van jullie eigen productpagina: tot 250 °C, een luchtkussen tussen twee lagen katoen, gemaakt in Duitsland voor professionals en wasbaar op 30 °C. Wie twijfelt ziet in één oogopslag waarom de set €39,50 kost."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waarom ons katoen niet wit is.", "invalshoek": "transparantie", "vraag": "Waar is het van gemaakt en hoe?", "waarom": "Ongebleekt katoen, EcoVadis-leveranciers en ateliers in Nederland, Duitsland en Turkije: het staat op jullie over-ons-pagina, maar nog in geen advertentie. Voor de bewuste koper is dat een reden om voor jullie te kiezen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kerstdeal: schort + pannenlappen.", "invalshoek": "seizoen/cadeau", "vraag": "Is er een voordelige manier om te bestellen?", "waarom": "Voor wie al op de site was: het schort met pannenlappen samen voor €57,95 (de pannenlappen los zijn €14,95), gratis verzending boven €49 en achteraf betalen met Klarna. Een duidelijke reden om nu te bestellen, net voor kerst."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom in de club!", "kop": "Hey Vrolijke Vriendin, welkom in de club!", "tekst": "De eerste mail voor nieuwe inschrijvers: Elise en Jolanda stellen zich voor, vertellen waarom alles van ongebleekt katoen is en laten drie items zien om mee te beginnen. Nu krijg je na de 'Join the club'-inschrijving nog niets.", "punten": ["Wie er achter Vrolijke Vriendin zitten", "Waarom ongebleekt katoen", "Drie items om mee te beginnen"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeau voor elke vriendin in de keuken", "kop": "Een cadeau voor elke vriendin in de keuken.", "tekst": "Een korte cadeaugids voor december: het schort met naam, de ovenwanten en de kerstdeal, elk voor een ander type ontvanger, met de levertijd van gepersonaliseerde schorten erbij.", "punten": ["Voor de kookliefhebber", "Voor de thuisbakker", "Voor wie alles wil"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
