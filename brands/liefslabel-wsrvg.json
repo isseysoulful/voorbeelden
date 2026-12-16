@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "liefslabel-wsrvg",
+ "merk": "LiefsLabel",
+ "domein": "liefslabel.nl",
+ "lead_id": "2026-12-16-liefslabel.nl",
+ "accent": "#CC071D",
+ "kop": "Vijf advertenties voor LiefsLabel, klaar om te testen.",
+ "kop_kort": "Vijf redenen om iets liefs te laten maken.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team LiefsLabel, wat me bij jullie meteen opviel: het begon in 2015 met één bloemenslinger aan de keukentafel, en nu brandt een heel LiefsTeam in Alphen namen in echt oude houten kisten, met spoed binnen 1-2 dagen. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor LiefsLabel te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde cadeaus met naam",
+ "product": {
+  "naam": "Persoonlijke cadeaus en houten kisten met naam van LiefsLabel",
+  "tekst": "Dezelfde cadeaus van LiefsLabel, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu dertien advertenties van jullie in Nederland, vooral productcarrousels met kerstkisten en kerstpakketten en een paar over de Kerstpizza. Bijzondere Bedankjes draait er twee, Label ZeeV vier. Wat ik nog niet terugzag in jullie advertenties: hoe LiefsLabel aan de keukentafel begon, jullie 253 Google-reviews, de spoedservice van 1-2 dagen, en de geboortekist die van de babykamer meegaat naar de tienerkamer.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Het begon met één bloemenslinger aan de keukentafel.", "invalshoek": "het verhaal van de maker", "vraag": "Wie zit hierachter?", "waarom": "Op jullie Over ons-pagina staat hoe het begon: de Maandagavond Pinterestavond in 2015, het eerste product een bloemenslinger, en nu een LiefsTeam in Alphen. Mensen kopen een persoonlijk cadeau liever bij een persoon dan bij een webshop, en dat verhaal zit nog niet in jullie advertenties."},
+  {"fase": "TOF", "ref": "N02", "titel": "Op de babykamer. En later op de tienerkamer.", "invalshoek": "het gevoel", "vraag": "Waarom een kist met naam als kraamcadeau?", "waarom": "Jullie eigen foto van Fenne en Tibbe op hun kist, en jullie eigen productzin: leuk voor de babykamer, maar nog steeds op de tienerkamer. De advertentie verkoopt geen kist, maar een cadeau dat blijft."},
+  {"fase": "MOF", "ref": "N12", "titel": "Een prachtige grote borrelplank met tekst.", "invalshoek": "bewijs", "vraag": "Wordt het echt mooi?", "waarom": "Een echte Google-review van Kim van Gelder over de borrelplank voor een gouden huwelijk, met de 253 reviews eronder. Voor wie jullie al zag en twijfelt of een gepersonaliseerd cadeau goed uitpakt."},
+  {"fase": "MOF", "ref": "N10", "titel": "Spoedje? Binnen 1-2 dagen gemaakt.", "invalshoek": "service", "vraag": "Is het op tijd klaar?", "waarom": "Het grootste bezwaar bij iets op maat is de levertijd. Jullie spoedservice staat bovenaan de site, samen met feestelijk inpakken, een handgeschreven kaartje en een cadeausticker met naam. Dat hoort in een advertentie."},
+  {"fase": "BOF", "ref": "N18", "titel": "Een kerstkist met hun eigen naam erop.", "invalshoek": "seizoen en zekerheid", "vraag": "Wat kost het en komt het op tijd?", "waarom": "Voor wie bijna besluit: de kerstkist met naam vanaf €29,95, zelf te vullen of feestelijk ingepakt, met jullie eigen zin 'dan ligt hij op tijd onder de kerstboom'."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Welkomstmail", "onderwerp": "Welkom! Zo begon het, op een maandagavond", "kop": "Welkom! Zo begon het, op een maandagavond.", "tekst": "Een welkomstmail voor nieuwe inschrijvers op de LiefsPost, met Brenda's eigen verhaal van de keukentafel tot het LiefsLab, en wat je van LiefsLabel kunt verwachten.", "punten": ["Begonnen in 2015 aan de keukentafel", "Samen met dagbestedingen en zorgkwekerijen", "Feestelijk ingepakt met handgeschreven kaartje"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeau met een naam erop, voor elk moment", "kop": "Een cadeau met een naam erop, voor elk moment.", "tekst": "Vier cadeaus uit de webshop per moment, van kraamcadeau tot kerst, met de spoedservice erbij voor wie laat is.", "punten": ["Geboortekist met naam € 29,95", "Liefdesplank met jullie tekening € 27,50", "XL borrelplank teakhout € 37,50", "Kerstkist met eigen naam € 29,95"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
