@@ -1,0 +1,29 @@
+{
+  "v": 8,
+  "slug": "vansas-tv285",
+  "merk": "Familiebrouwerij van Sas",
+  "domein": "familiebrouwerijvansas.nl",
+  "lead_id": "2026-12-16-familiebrouwerijvansas.nl",
+  "accent": "#8B1A1A",
+  "kop": "Vijf advertenties voor Familiebrouwerij van Sas, klaar om te testen.",
+  "kop_kort": "Vijf redenen om bier van Van Sas te proeven.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie webshop.",
+  "noot": "Hoi team Van Sas, een vader en zoon die in een weckpan begonnen, elk bier naar een band vernoemen en er een luistertip bij geven: dat is een verhaal waar je zo advertenties omheen bouwt. Daarbij een tripel met chilipeper en een blond bier met verse gember. Ik heb er vijf advertenties en twee nieuwsbrieven van gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde bieren van Van Sas",
+  "product": {"naam": "Speciaalbieren en bierpakketten van Familiebrouwerij van Sas", "tekst": "Dezelfde bieren, vijf verschillende redenen om ze te bestellen. Elke reden wordt een eigen advertentie."},
+  "fan": [1, 4, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu vijf advertenties van jullie, vooral rond cadeaus en 'Schenk 'm nog eens in'. Uiltje draait er op dit moment ongeveer 56, met bierpakketten, kerst en winacties. Wat jullie hebben en nog weinig in advertenties zetten: jullie verhaal als vader en zoon, de muziek achter elk bier, de bijzondere ingrediënten zoals verse gember en chilipeper, en de Proeverij voor 2 met glazen en gratis verzending. Alcoholadvertenties alleen naar 18+, met de NIX18-regel erbij.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N06", "titel": "Begonnen in een weckpan.", "invalshoek": "de makers", "vraag": "Wie zit hierachter?", "waarom": "Mensen kopen speciaalbier graag van mensen. Jullie foto van Johan en Willem in de brouwerij, met het begin in een oude weckpan, maakt van een flesje bier een familieverhaal dat je in één blik snapt."},
+    {"fase": "TOF", "ref": "N04", "titel": "Red Hot Chili Peppers. Maar dan in je glas.", "invalshoek": "humor", "vraag": "Waarom zou ik dit bier eens proberen?", "waarom": "Een tripel met echte chilipeper, bedacht na een concert op Rock Werchter: dat is opvallend genoeg om iemand te laten stoppen met scrollen. De bandnaam doet de rest, met jullie eigen foto van glas en fles."},
+    {"fase": "MOF", "ref": "N07", "titel": "Welke plaat zet jij op?", "invalshoek": "varianten", "vraag": "Welk bier past bij mij?", "waarom": "Wie jullie al eens zag, wil weten wat er te kiezen is. Vier flessen naast elkaar met in één regel de smaak: Green Day IPA, Blondie met gember, de chilitripel en Queen met mout, karamel en drop, vanaf € 2,95."},
+    {"fase": "MOF", "ref": "N09", "titel": "Gebrouwen met verse gember.", "invalshoek": "transparantie", "vraag": "Wat maakt dit bier anders?", "waarom": "Jullie foto laat zien wat erin gaat: gember, hop en mout naast het glas. Dat maakt Blondie concreet en geloofwaardig, met de luistertip 'One Way or Another' als knipoog."},
+    {"fase": "BOF", "ref": "N18", "titel": "Proeverij voor 2. Glazen erbij.", "invalshoek": "een goede deal", "vraag": "Waarom nu bestellen?", "waarom": "Voor wie al op de site was: tien bieren en twee van Sas glazen voor € 41,50, gratis verzonden. Eén duidelijk aanbod, ook als cadeau, met de knop er direct onder."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met een oude weckpan", "kop": "Het begon met een oude weckpan", "tekst": "Johan en Willem vertellen hoe ze thuis in de keuken begonnen, wie wat doet in de brouwerij en waarom elk bier een LP en een luistertip heeft.", "punten": ["Vader en zoon", "Sinds 2020 op de markt", "Elk bier een band"]},
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Vier cadeaus waar muziek in zit", "kop": "Vier cadeaus waar muziek in zit", "tekst": "De Proeverij voor 2, het 12-pack, Alles Blond! en het mixpack naast elkaar, met prijs en wat erin zit, zodat de keuze voor een cadeau snel gemaakt is.", "punten": ["Proeverij voor 2 € 41,50", "12-Pack € 37,50", "Alles Blond! gratis verzonden"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
