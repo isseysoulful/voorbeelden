@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "littleriots-hxqhb",
+ "merk": "Little Riots",
+ "domein": "littleriots.com",
+ "lead_id": "2026-12-02-littleriots.com",
+ "accent": "#1E2D54",
+ "kop": "Vijf advertenties voor Little Riots, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor slofjes te kiezen die blijven zitten.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: jullie slofjes zijn bedacht door jonge ouders die het perfecte slofje niet konden vinden, en de Stepper in zwart staat op een 4,8 uit 117 beoordelingen. Daar komen gratis verzending, voor 18:00 besteld is dezelfde dag verzonden en 90 dagen kosteloos retour bij. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde slofjes",
+ "product": {
+  "naam": "Fleece Original en Fleece Stepper babyslofjes",
+  "tekst": "Dezelfde slofjes, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben in de Meta-advertentiebibliotheek een flinke reeks advertenties gedraaid, de nieuwste van 8 december, maar op dit moment staat er niets live. Ondertussen heeft Jolines er nu vier live met babyslofjes, waaronder 'Koude vloer, warme voetjes', en Edda Creations adverteert slofjes als kerstcadeau. Juist nu, in de koude maanden en rond de feestdagen, is er ruimte voor jullie sterkste punten: slofjes die niet afzakken, een antislip zool en jullie beoordelingen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Eindelijk slofjes die gewoon blijven zitten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Blijven deze wel aan, of lig ik straks weer slofjes te zoeken?",
+   "waarom": "Elke ouder kent het: slofjes die steeds van kleine voetjes glijden. Jullie site zegt het zelf, 'babyslofjes die niet afzakken'. Met jullie foto van een peuter op de grond voelt dat meteen herkenbaar."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Bedacht door ouders die het perfecte slofje niet konden vinden.",
+   "invalshoek": "de makers",
+   "vraag": "Wie zit hierachter, en snappen ze wat ouders nodig hebben?",
+   "waarom": "Jullie over-pagina vertelt het mooi: jonge ouders bundelden hun ervaringen met de feedback van andere ouders. Dat verhaal maakt van een slofje een merk waar je op vertrouwt, en het citaat komt letterlijk van jullie site."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welk slofje past nu bij jouw kleintje?",
+   "invalshoek": "vergelijken",
+   "vraag": "Original of Stepper, welke heb ik nodig?",
+   "waarom": "Twee modellen voor verschillende leeftijden kunnen twijfel geven. Naast elkaar, met leeftijd, verschil en prijs, kiest iemand in een paar seconden het goede slofje."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "4,8 uit 117 beoordelingen.",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn andere ouders er echt blij mee?",
+   "waarom": "De Fleece Stepper in zwart staat op jullie site op 4,8 uit 117 beoordelingen. Met de foto van de antislip zool erbij zie je meteen waarom ouders hem goed beoordelen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Voor 18:00 besteld, vandaag verzonden.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als de maat niet past, en hoe snel heb ik ze?",
+   "waarom": "Jullie bieden al alles wat een twijfelaar over de streep trekt: gratis verzending, dezelfde dag verzonden, 90 dagen kosteloos retour en Webwinkelkeur. In één beeld gezet is dat het laatste zetje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Little Riots!",
+   "kop": "Welkom bij Little Riots!",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers: het verhaal van de ouders achter Little Riots en meteen de vraag welk slofje past, Original of Stepper.",
+   "punten": [
+    "Het verhaal achter de slofjes",
+    "Original of Stepper, per leeftijd",
+    "Knop naar de juiste maat"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een kraamcadeau dat elke dag aan gaat",
+   "kop": "Een kraamcadeau dat elke dag aan gaat.",
+   "tekst": "Een cadeaumail voor de feestdagen en kraambezoek: vier slofjes met leeftijd en prijs, de beoordelingen van de Stepper en de zekerheid van 90 dagen ruilen.",
+   "punten": [
+    "Vier kleuren met leeftijd en prijs",
+    "4,8 uit 117 beoordelingen",
+    "Voor 18:00 besteld, vandaag verzonden"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
