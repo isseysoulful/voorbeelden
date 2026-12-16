@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "wallofprints-e6bc7",
+ "merk": "Wallofprints",
+ "domein": "wallofprints.com",
+ "lead_id": "2026-12-02-wallofprints.com",
+ "accent": "#2E3F79",
+ "kop": "Vijf advertenties voor Wallofprints, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een eigen trui aan de muur te hangen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Jelle, wat als hobby begon is nu een webshop waar iedereen zijn eigen naam en rugnummer aan de muur hangt, en jullie printen pas als de bestelling binnen is. Ik heb vijf advertenties en twee nieuwsbrieven gemaakt rond jullie wielertruien, elk vanuit een andere reden om voor Wallofprints te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde posters",
+ "product": {
+  "naam": "Gepersonaliseerde wielerposters",
+  "tekst": "Dezelfde posters, vijf verschillende redenen om voor Wallofprints te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen van Wallofprints nu drie advertenties, allemaal catalogusadvertenties met clubposters (Amsterdam en de Eredivisie). Op 'voetbalposter met naam' adverteert verder vooral KickPrints, en op 'poster wielrennen' vond ik nog niemand. Jullie wielertruien met eigen naam en rugnummer, het verhaal van Jelle en het printen op bestelling zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Voor wie zondag om acht uur al op de fiets zit.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen foto van de groene trui aan de muur, met een racefiets ernaast. De wielrenner herkent zichzelf meteen, en het cadeauzoekende familielid herkent de wielrenner thuis."},
+  {"fase": "TOF", "ref": "N05", "titel": "Een cadeau voor een wielrenner die alles al heeft?", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat geef ik iemand die al alles heeft?", "waarom": "Begint met de vraag die mensen rond verjaardagen en feestdagen echt stellen, en geeft als antwoord iets wat hij nog niet heeft: zijn eigen naam op de bolletjestrui."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke trui heeft hij verdiend?", "invalshoek": "varianten", "vraag": "Welke kies ik?", "waarom": "De vier truien naast elkaar, met de titel die erbij hoort. Kiezen wordt een spelletje: is hij de klimmer, de sprinter of de kampioen van de groep?"},
+  {"fase": "MOF", "ref": "N09", "titel": "Pas geprint als jij bestelt.", "invalshoek": "transparantie", "vraag": "Hoe wordt hij gemaakt en hoe ziet hij eruit?", "waarom": "Uit jullie eigen over-ons-pagina: jullie printen pas als de bestelling binnen is, zonder voorraad en verspilling. Met de ingelijste gele trui en de materialen erbij voor wie al twijfelt tussen poster en lijst."},
+  {"fase": "BOF", "ref": "N17", "titel": "Over 2 à 3 werkdagen aan de muur.", "invalshoek": "zekerheid", "vraag": "Is hij er op tijd en wat kost het?", "waarom": "De regenboogtrui met de wintersaleprijs van €16,99, de levertijd van 2 à 3 werkdagen en de belofte om vóór 11.00 bestellingen dezelfde dag te proberen te versturen. Voor wie bijna besluit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom! Ik ben Jelle.", "kop": "Welkom! Ik ben Jelle.", "tekst": "De eerste mail na inschrijving: Jelle vertelt kort hoe Wallofprints als hobby begon en hoe je in drie stappen je eigen poster maakt.", "punten": ["Het verhaal van Jelle", "Zo maak je je poster in drie stappen", "Geprint op bestelling"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Welke trui past bij jouw wielrenner?", "kop": "Welke trui past bij jouw wielrenner?", "tekst": "Een kleine cadeaugids langs de vier wielertruien, elk met het soort renner dat erbij past, de prijs en de levertijd.", "punten": ["Vier truien, vier soorten renners", "Met eigen naam en rugnummer", "Vanaf €16,99"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
