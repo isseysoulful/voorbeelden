@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "cupofcookies-jkbkv",
+ "merk": "Cup of Cookies",
+ "domein": "cupofcookies.nl",
+ "lead_id": "2026-11-25-cupofcookies.nl",
+ "accent": "#C80064",
+ "kop": "Vijf advertenties voor Cup of Cookies, klaar om te testen.",
+ "kop_kort": "Vijf redenen om bij Ellen te bestellen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Ellen, uitstekers die je zelf ontwerpt en print, een kersttrein van koekjes op echte rails en een pagina waar klanten hun eigen tekening als uitsteker bestellen: dat zie je bij weinig koekjeswinkels. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Cup of Cookies te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde uitstekers",
+ "product": {
+  "naam": "Zelf ontworpen en 3D-geprinte uitstekers",
+  "tekst": "Dezelfde uitstekers, vijf verschillende redenen om voor Cup of Cookies te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik één advertentie van Cup of Cookies, voor de workshop kersttrein op 13 december, en die draait nu niet meer. Op 'koekjes versieren' adverteren nu vooral grotere bakwinkels: Baktotaal met acht advertenties ('Ontdek ons aanbod!') en De leukste taartenshop met drie ('Shop benodigdheden'). Allemaal over het assortiment. Wat jullie anders maakt, de uitstekers die je zelf ontwerpt en print en de eigen-uitstekerpagina, zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Deze uitstekers heb ik zelf ontworpen.", "invalshoek": "de maker", "vraag": "Wie zit er achter deze winkel?", "waarom": "Ellen zelf, met de koekkrans van jullie homepage. Dat je de uitstekers zelf ontwerpt en print, staat letterlijk op de site. Mensen kopen liever van een maker dan van een groothandel."},
+  {"fase": "TOF", "ref": "N02", "titel": "Een trein die over echte rails rijdt. En die je daarna opeet.", "invalshoek": "het gevoel", "vraag": "Wat kan ik hier eigenlijk mee maken?", "waarom": "Jullie eigen foto van de kersttrein op de speelgoedrails, met een kind ernaast. Het laat het resultaat zien in plaats van het gereedschap, en de 3D trein uitsteker set komt pas daarna."},
+  {"fase": "MOF", "ref": "N14", "titel": "Strakke randen, ook bij dik deeg.", "invalshoek": "kenmerken", "vraag": "Waarom deze uitsteker en niet een goedkope?", "waarom": "De drie details uit 'Over onze uitstekers' op jullie site: hoge rand, dunne snijrand, dik handvat. Met de wulk-koekjes als bewijs dat de vorm strak blijft."},
+  {"fase": "MOF", "ref": "N15", "titel": "Jouw tekening, als uitsteker.", "invalshoek": "hoe het werkt", "vraag": "Kan ik ook een eigen vorm laten maken?", "waarom": "De pagina 'Print je eigen uitsteker' in drie stappen, zoals jullie het in de FAQ uitleggen. Iets wat een grote bakwinkel niet heeft, dus een sterke reden om bij jullie te bestellen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Ellen denkt met je mee.", "invalshoek": "zekerheid", "vraag": "Kan ik hier met een gerust hart bestellen?", "waarom": "Een echte review van jullie homepage, met de drie beloftes van de site eronder: gratis verzending vanaf €75, verzonden binnen 1-3 werkdagen en persoonlijk advies. Voor wie al twijfelt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom! Zo begin je met koekjes versieren", "kop": "Welkom bij Cup of Cookies!", "tekst": "De eerste mail na inschrijving: Ellen stelt zich voor, zoals op de over-ons-pagina, en geeft de drie beginstappen van jullie homepage. Nu staat er in de footer alleen een inschrijfregel.", "punten": ["Hoi, ik ben Ellen", "Beginnen in drie stappen", "Stuur gerust een berichtje"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Waarom mijn uitstekers anders zijn", "kop": "Uitstekers die prettig werken, vorm na vorm", "tekst": "Een mail over jullie eigen uitstekers: de vier details uit 'Over onze uitstekers', foto's van de wulk en de kersttrein, en de pagina waar je je eigen tekening laat printen.", "punten": ["Vier details die je merkt", "Eigen ontwerpen, 3D-geprint", "Jouw tekening als uitsteker"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
