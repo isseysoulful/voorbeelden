@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "raahi-fjjb3",
+ "merk": "Raahi Living",
+ "domein": "raahiliving.com",
+ "lead_id": "2026-12-16-raahiliving.com",
+ "accent": "#a3202e",
+ "kop": "Vijf advertenties voor Raahi Living, klaar om te testen.",
+ "kop_kort": "Handbedrukt tafellinnen, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Raahi Living, placemats met op elke kant een andere blokprint, alles met de hand gestempeld in werkplaatsen in Jaipur en Sanganer, ontworpen door Anika in Amsterdam, en tafels die jullie zelf zo mooi dekken: jullie hebben meer verhalen in huis dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Raahi Living te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde tafellinnen",
+ "product": {
+  "naam": "Placemats, servetten en tafelkleden",
+  "tekst": "Dezelfde collectie, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu één advertentie, een productcarrousel met de Mala-placemats, het Bethany Bloom-tafelkleed en de Rosie Pink-placemats, en eerder ook 'Set the Christmas table'. Wie in Nederland advertenties over kleurrijk tafellinnen ziet, krijgt vooral Casa Rolio te zien, met 24 advertenties tegelijk ('Dinner, but make it colourful.', 'Art for your table'). Wat jullie hebben en ik niet terugzag in jullie advertenties: hoe een print met de hand wordt gestempeld, dat jullie placemats aan twee kanten een andere print hebben, het verhaal van Anika en de naam Raahi, en jullie eigen gedekte tafels.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Voor wie de tafel al dekt voordat de gasten er zijn.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Wie graag mensen ontvangt, herkent zichzelf in een tafel die al klaarstaat. Jullie eigen foto van de Arie-placemats met kaarsen en hortensia's laat dat zien zonder dat er iets bij hoeft."},
+  {"fase": "TOF", "ref": "N07", "titel": "Vier tafels, vier prints. Welke is de jouwe?", "invalshoek": "varianten", "vraag": "Welke print past bij mijn tafel?", "waarom": "Jullie kracht is de keuze in prints. Vier van jullie eigen gedekte tafels naast elkaar (Yasmine, Noelle, Lucia en Lavender Bloom) nodigen uit om te kiezen in plaats van alleen te kijken."},
+  {"fase": "MOF", "ref": "N14", "titel": "Twee kanten. Twee prints. Eén placemat.", "invalshoek": "kenmerken", "vraag": "Wat maakt deze placemat anders?", "waarom": "Dat de Arie-set op elke kant een andere blokprint heeft, staat in jullie productbeschrijving maar zie je niet in één oogopslag. Beide kanten naast elkaar, met wat er in de set zit en de prijs, maakt het concreet."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo komt een Raahi-print op katoen.", "invalshoek": "transparantie", "vraag": "Is het echt met de hand gedrukt?", "waarom": "Handwerk verklaart de prijs en de kleine verschillen. De vier stappen van jullie pagina over hand block printing (snijden, kleuren, stempelen, laag op laag) laten zien wat er in elk stuk zit."},
+  {"fase": "BOF", "ref": "N18", "titel": "15% korting op 2+ tafellinnen in dezelfde print.", "invalshoek": "een goede deal", "vraag": "Waarom nu bestellen?", "waarom": "Voor wie bijna bestelt, telt het zetje. Jullie eigen kerstactie, de gratis kerstverpakking, gratis verzending vanaf 75 euro en de besteldatum voor NL zetten alles op één kaart."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Raahi betekent reiziger", "kop": "Raahi betekent reiziger.", "tekst": "Het verhaal van Anika: van Glasgow via New York en San Francisco naar Amsterdam, en de werkplaatsen in Jaipur waar elke print met de hand wordt gestempeld.", "punten": ["Ontworpen in Amsterdam", "Met de hand bedrukt in Jaipur en Sanganer", "Kleine oplages, 100% katoen"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Een placemat met twee gezichten", "kop": "Een placemat met twee gezichten.", "tekst": "De omkeerbare placemats uitgelicht: de Arie-set, met Yasmine en Noelle als alternatief en de kerstkorting op dezelfde print.", "punten": ["Arie-set € 42", "Yasmine € 40, Noelle € 42", "15% korting op 2+ in dezelfde print"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
