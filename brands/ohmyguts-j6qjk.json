@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "ohmyguts-j6qjk",
+  "merk": "Oh My Guts",
+  "domein": "ohmyguts.nl",
+  "lead_id": "2026-12-16-ohmyguts.nl",
+  "accent": "#05343B",
+  "kop": "Vijf advertenties voor Oh My Guts, klaar om te testen.",
+  "kop_kort": "Vijf redenen om vanavond niet te koken.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Oh My Guts, maaltijden die jullie eigen chefs koken, een wekelijks wisselend menu, voor 12:00 besteld en morgen in huis, en een 4,6 uit 209 reviews: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Oh My Guts te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde maaltijden van Oh My Guts",
+  "product": {
+    "naam": "Oh My Guts",
+    "tekst": "Dezelfde kant-en-klare maaltijden, vijf verschillende redenen om ze te bestellen of cadeau te doen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 2, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu acht advertenties van Oh My Guts, bijna allemaal over afvallen zonder koken of kcal tellen en 'Start 2027 gezond' met € 40 korting. Fitmeals by XXL Nutrition en Smart Meals, die ook kant-en-klare maaltijden verkopen, draaien er samen ruim 70, met koppen als 'Skip koken en een uur in de keuken staan' en 'Vul je vriezer'. Wat jullie hebben en nog niet in jullie advertenties zetten: de avond dat je geen zin hebt om te koken, de kraambox als cadeau, hoe jullie experts en chefs het menu maken, jullie reviews en dat het geen abonnement is.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N03", "titel": "18:30 en geen zin om te koken?", "invalshoek": "probleem → oplossing", "vraag": "Wat eet ik vanavond?", "waarom": "Iedereen kent dat moment na een lange dag. Deze advertentie begint bij dat probleem en geeft meteen het antwoord: een maaltijd uit de vriezer, gekookt door jullie chefs, warm in de magnetron, oven of airfryer. Met de foto van de vrouw met een stapel bakjes bij de koelkast."},
+    {"fase": "TOF", "ref": "N04", "titel": "Kraamvisite? Laat die knuffel maar thuis.", "invalshoek": "humor", "vraag": "Wat neem ik mee op kraamvisite?", "waarom": "Een knipoog die blijft hangen, want iedereen heeft wel eens een knuffel meegenomen. Jullie kraambox is een cadeau dat echt gebruikt wordt. Met jullie eigen foto van een moeder met baby en de Ultieme kraambox, vanaf € 59,95."},
+    {"fase": "MOF", "ref": "N15", "titel": "Van onze keuken naar jouw vriezer.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt het precies?", "waarom": "Wie twijfelt, wil weten wat hij krijgt. In drie stappen met jullie eigen foto's: experts plannen het menu, chefs koken wekelijks wisselend, jij bewaart het tot 3 maanden in de vriezer."},
+    {"fase": "MOF", "ref": "N12", "titel": "4,6 uit 209 reviews.", "invalshoek": "bewijs", "vraag": "Is het echt lekker?", "waarom": "Smaak is de grootste twijfel bij kant-en-klaar eten. Een echte review van jullie site ('hele verschillende maaltijden en ze waren allemaal erg lekker, goed gekruid en smaakvol') naast de butter chicken, met jullie score van 4,6 uit 209 reviews."},
+    {"fase": "BOF", "ref": "N18", "titel": "€ 40 korting op je plan voor 2027.", "invalshoek": "een goede deal", "vraag": "Waarom nu bestellen?", "waarom": "Voor mensen die al op de site waren: jullie Early Bird van € 40 korting tot en met 31 december, met de geruststelling dat het geen abonnement is en voor 12:00 besteld morgen in huis is."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Het kraamcadeau dat wél op gaat", "kop": "Het kraamcadeau dat wél op gaat.", "tekst": "Voor iedereen die op kraamvisite gaat: de drie kraamboxen naast elkaar, van Basis (6 maaltijden, € 59,95) tot Deluxe (€ 129,95), en de kraambox-cadeaukaart voor wie nog niet weet wanneer de baby komt.", "punten": ["Kant-en-klaar in de vriezer", "Drie boxen naast elkaar", "Cadeaukaart van € 25"]},
+    {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welk plan past bij jou?", "kop": "Welk plan past bij jou?", "tekst": "Voor nieuwe inschrijvers die nog twijfelen: Gezond afvallen, Gut Reset en Leefstijl naast elkaar, met de duur van 1 tot 12 weken, tot 15% korting en geen abonnement. Eindigt bij de keuzehulp.", "punten": ["Drie plannen, één overzicht", "Van 1 tot 12 weken", "Geen abonnement"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
