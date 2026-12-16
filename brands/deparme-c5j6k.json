@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "deparme-c5j6k",
+ "merk": "De Parme Design",
+ "domein": "deparmedesign.com",
+ "lead_id": "2026-11-24-deparmedesign.com",
+ "accent": "#053535",
+ "kop": "Vijf advertenties voor De Parme Design, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor De Parme Design te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: elk sieraad wordt door prinses Margarita zelf ontworpen, van de eerste schets tot de zetting, en het verhaal begint bij een pony, Pocco, in de bossen rond Paleis Soestdijk. Daarnaast de bladeren van eik en beuk, met de hand gemaakt in 18k goud, en een atelier op maat. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sieraden",
+ "product": {
+  "naam": "Fine jewellery in 18k goud, geïnspireerd door de natuur",
+  "tekst": "Dezelfde sieraden, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: sinds november heeft De Parme Design vijf advertenties op Meta gedraaid via de pagina van prinses Margarita, allemaal rond de kerstcadeaugids; er staat er nu één live. Bibi van der Velden, ook een Nederlands fine-jewelleryhuis, heeft er zes tegelijk actief, met charms als cadeau en een rij stukken met prijs. Een vaste reeks rond het verhaal van de ontwerper, het atelier op maat en de Babyleaf-oorknopjes als eerste aankoop zou daar mooi naast passen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N09", "titel": "Elk sieraad begint als een schets.", "invalshoek": "de maker", "vraag": "Wie zit er achter dit merk?", "waarom": "Wie De Parme Design nog niet kent, wil weten waarom deze sieraden anders zijn. Prinses Margarita aan tafel met haar schetsboek laat in één beeld zien dat elk stuk door de ontwerper zelf bedacht is."},
+  {"fase": "TOF", "ref": "N02", "titel": "Bladeren die fonkelen.", "invalshoek": "laten zien", "vraag": "Hoe ziet het eruit als je het draagt?", "waarom": "Jullie eigen zin uit de cadeaugids, met de Beech Nuances-armband in het hoge gras. Geen uitleg nodig: het beeld vertelt dat de natuur de inspiratie is."},
+  {"fase": "MOF", "ref": "N14", "titel": "Gemaakt om door te geven.", "invalshoek": "kenmerken-checklist", "vraag": "Waarom is het dit bedrag waard?", "waarom": "Bij sieraden van deze prijs wil iemand zeker weten wat hij koopt. Handgemaakt in 18k goud, voornamelijk gerecycled, ontworpen door de prinses zelf en gemaakt voor een leven lang: vier feiten van jullie site in één rustig overzicht."},
+  {"fase": "MOF", "ref": "N15", "titel": "Een sieraad dat alleen van u is.", "invalshoek": "hoe het werkt", "vraag": "Kan ik ook iets eigens laten maken?", "waarom": "Het atelier op maat is bijzonder, maar staat nu diep in het menu. In drie stappen, van privéafspraak tot zetting, wordt het een duidelijke uitnodiging voor wie een verlovingsring of jubileumcadeau zoekt."},
+  {"fase": "BOF", "ref": "N13", "titel": "Uw eerste blaadje.", "invalshoek": "instapstuk met prijs", "vraag": "Waar begin ik, zonder meteen duizenden euro's uit te geven?", "waarom": "De Babyleaf-oorknopjes van € 450 en € 550 zijn de laagste drempel in de collectie, met gratis verzending. Rond kerst een logisch eerste cadeau, en daarna een reden om terug te komen voor het tweede."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het bos waar elk blad begon", "kop": "Het bos waar elk blad begon.", "tekst": "Ik zag in de footer een aanmelding voor de nieuwsbrief, maar nog geen welkomstreeks. Deze mail vertelt het verhaal van prinses Margarita, prins Bernhard en pony Pocco, als eerste kennismaking.", "punten": ["Het verhaal achter de Oak- en Beech-collecties", "Een citaat van prinses Margarita zelf", "Doorklik naar het hele verhaal"]},
+  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Eik of beuk: welk blad past bij u?", "kop": "Eik of beuk: welk blad past bij u?", "tekst": "Twee collecties, allebei 18k goud met diamant. Deze mail zet ze naast elkaar, zodat iemand die een cadeau zoekt makkelijker kiest.", "punten": ["Oak: het gedurfde silhouet van het eikenblad", "Beech: de fijne nerven van het beukenblad", "Babyleaf als instap, per stuk vanaf € 450"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
