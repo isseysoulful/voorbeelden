@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "comfeur-rttd4",
+ "merk": "Comfeur",
+ "domein": "comfeur.nl",
+ "lead_id": "2026-12-17-comfeur.nl",
+ "accent": "#271466",
+ "kop": "Vijf advertenties voor Comfeur, klaar om te testen.",
+ "kop_kort": "Een warm bed, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Maurice en Dion, jullie begonnen in 2022 omdat er voor lange mensen bijna geen elektrische deken was die echt over de hele lengte verwarmde. Dat verhaal, de 190 cm, de 4,7 op Trustpilot en de 30 nachten proefslapen: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Comfeur te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 14 advertenties, met titels als 'De kachel kan uit', 'Nooit meer een ijskoud bed', 'Kruik, kachel of onderdeken?' en 'Het warmste kerstcadeau'. Wie naar wollen dekbedden zoekt, ziet vooral Terschellinger Wolweelde (bijna twintig advertenties tegelijk) en Weids Wonen & Slapen. Wat jullie hebben en ik niet terugzag in de titels van jullie advertenties: jullie eigen verhaal over de te korte dekens, de 4,7 uit 90 reviews op Trustpilot en de 10.000+ tevreden slapers.",
+ "product_zin": "Dezelfde Comfeur",
+ "product": {
+  "naam": "Elektrische dekens en dekbedden",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Lang? Dan steken je voeten altijd net buiten de warmte.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit voor mij?",
+   "waarom": "Wie lang is, herkent dit meteen. Jullie eigen foto met de 190 cm op het bed laat in één beeld zien dat deze deken wel tot de voeten komt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "We vonden geen elektrische deken die lang genoeg was.",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom bestaat dit merk?",
+   "waarom": "Tussen alle dekens die op elkaar lijken valt een eerlijk verhaal op. Waarom Maurice en Dion begonnen, staat al op jullie site en maakt van een product een merk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo stap je in een voorverwarmd bed.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt zo'n deken eigenlijk?",
+   "waarom": "Wie twijfelt over een elektrische deken, wil weten hoe makkelijk het is. Drie stappen met de 9 warmtestanden en de timer van jullie productpagina nemen die twijfel weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "4,7 op Trustpilot. 10.000+ tevreden slapers.",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik dit merk vertrouwen?",
+   "waarom": "Een onbekend merk heeft bewijs nodig. Jullie Trustpilot-score en een echte review over de lengte van de deken zeggen meer dan elke belofte."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Probeer hem 30 nachten.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het tegenvalt?",
+   "waarom": "Wie bijna bestelt, wil weten dat het geen risico is. 30 nachten proefslapen, 2 jaar garantie en morgen in huis halen de laatste drempel weg, met een echte prijs erbij."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Waarom wij Comfeur zijn begonnen",
+   "kop": "Twee broers, een obsessie voor comfort.",
+   "tekst": "Een welkomstmail met het verhaal van Maurice en Dion: waarom ze begonnen, hoe ze testten en wat ze hun eigen ouders zouden geven.",
+   "punten": ["30 nachten proefslapen", "2 jaar garantie", "Vóór 17:00 besteld, morgen in huis"]
+  },
+  {
+   "ref": "RE03",
+   "type": "Keuzehulp",
+   "onderwerp": "Wol of dons: wat past bij jou?",
+   "kop": "Wol of dons: wat past bij jou?",
+   "tekst": "Jullie eigen vergelijking van de homepage als nieuwsbrief, met de wollen en donzen dekbedden naast elkaar en een knop naar de keuzehulp.",
+   "punten": ["Wol: warm in de winter, luchtig in de zomer", "Dons: ultralicht en zacht", "4-seizoenen vanaf € 99"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
