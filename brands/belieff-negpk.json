@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "belieff-negpk",
+ "merk": "Belieff",
+ "domein": "belieff.com",
+ "lead_id": "2026-11-23-belieff.com",
+ "accent": "#D63A2F",
+ "kop": "Vijf advertenties voor Belieff, klaar om te testen.",
+ "kop_kort": "Vijf redenen om warm naar buiten te gaan.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: Belieff begon in een koude dug-out, toen Rick op zijn 17e een oplossing zocht voor ijskoude voeten en handen langs het veld. Nu vertrouwen alle Eredivisieclubs en meer dan 120 zorgwinkels op jullie dekens. Dat verhaal, plus vier dekens met elk een andere onderkant, zijn sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde warme dekens",
+ "product": {
+  "naam": "Rolstoel- en scootmobieldekens, verwarmde dekens en de warme rolstoel cape",
+  "tekst": "Dezelfde warme dekens, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu 13 advertenties live in de Meta-advertentiebibliotheek, vooral combi-deals en de verwarmde producten. Op 'verwarmde deken' adverteren in Nederland vooral algemene merken, zoals Van Hoorn Home met minstens 18 actieve advertenties, veel over een cadeau voor oma. Op 'rolstoeldeken' en 'scootmobiel deken' zie ik verder niemand. Het verhaal van de dug-out en de keuze tussen jullie vier dekens heb ik nog niet in jullie advertenties gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Koude voeten in je rolstoel? Die zijn verleden tijd.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Hoe houd ik mijn voeten warm als ik lang buiten in mijn rolstoel zit?",
+   "waarom": "Koude voeten is het probleem dat iedereen in een rolstoel herkent. Jullie eigen herfstfoto met de verwarmde deken en drie harde feiten (3 warmtezones, tot 7 uur draadloos, voetenzak met zijrits) geven meteen het antwoord."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-founder",
+   "titel": "In de dug-out kreeg ik het steenkoud.",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit hierachter, en waarom zou ik dit merk vertrouwen?",
+   "waarom": "Ricks verhaal staat op jullie over-ons-pagina: op zijn 17e begonnen, langs het veld, eerste pilot bij Cambuur. Een merk met zo'n begin voelt meteen echt, en jullie draaien het nu nog niet in je advertenties."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welke rolstoeldeken past bij jou?",
+   "invalshoek": "vergelijken",
+   "vraag": "Open, flex, voetenzak of gesloten: wat is het verschil?",
+   "waarom": "Jullie FAQ legt het verschil tussen de vier dekens heel goed uit, maar dat zie je pas als je zoekt. In één beeld met prijs naast elkaar kiest iemand die twijfelt veel sneller."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Bekend uit de dug-out van de Eredivisie.",
+   "invalshoek": "bewijs",
+   "vraag": "Is dit echt goed, of gewoon een deken?",
+   "waarom": "Alle Eredivisieclubs, 120+ zorgwinkels en 400+ positieve reviews: dat bewijs staat al op jullie homepage. Samen bij een scootmobielfoto haalt het de twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Warm naar buiten, zonder gedoe.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet bevalt, en hoe snel heb ik het?",
+   "waarom": "Gratis verzending in Nederland, binnen 24 uur verzonden, 5 jaar garantie en 14 dagen bedenktijd. Met de warme rolstoel cape vanaf 89,95 euro erbij is dat het laatste zetje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE03",
+   "type": "Vergelijking",
+   "onderwerp": "Welke deken past bij jou?",
+   "kop": "Welke deken past bij jou?",
+   "tekst": "Een keuzemail met de vier rolstoeldekens naast elkaar: wat het verschil is, wat ze kosten en hoe je de maat kiest op lichaamslengte.",
+   "punten": ["Open, flex, voetenzak of gesloten", "Maat kiezen op lichaamslengte", "Gratis verzending en 5 jaar garantie"]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Het begon met koude voeten in de dug-out",
+   "kop": "Het begon met koude voeten in de dug-out.",
+   "tekst": "Een welkomstmail met het verhaal van Rick: van een idee langs het veld in 2011 tot dekens in meer dan 120 zorgwinkels en bij alle Eredivisieclubs.",
+   "punten": ["Het verhaal achter Belieff", "Van dug-out naar rolstoel", "Volgende mail: welke deken past bij jou"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
