@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "leukigheidjes-952mk",
+ "merk": "Leukigheidjes",
+ "domein": "leukigheidjes.nl",
+ "lead_id": "2026-12-16-leukigheidjes.nl",
+ "accent": "#B3837F",
+ "kop": "Vijf advertenties voor Leukigheidjes, klaar om te testen.",
+ "kop_kort": "Wensbuisjes én invulboeken, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Leukigheidjes, linnen invulboeken voor zwangerschap, eerste jaar en opa en oma, wensbuisjes waar maar één postzegel op hoeft, kaarten die Marina zelf ontwerpt en ruim 60 verkooppunten in Nederland en België: jullie hebben meer verhalen in huis dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Leukigheidjes te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Leukigheidjes",
+ "product": {
+  "naam": "Invulboeken, wensbuisjes en kaarten",
+  "tekst": "Dezelfde collectie, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu negentien advertenties, bijna allemaal over de kerst-wensbuisjes ('4 buisjes voor 13,95', 'Kerstbuisjes') en een paar over het zwangerschapsboek. Wie in Nederland advertenties over invulboeken ziet, krijgt vooral Bookstory te zien, met tientallen advertenties tegelijk vol persoonlijke verhalen ('Ik ben 83. Niemand vraagt meer naar vroeger.'), en daarnaast Maison Mémoire. Wat jullie hebben en ik niet terugzag in jullie advertenties: dat Marina alles zelf ontwerpt, hoe een eerste jaar invulboek er vanbinnen uitziet, jullie 455 reviews en het opa en oma invulboek.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Negen maanden en een eerste jaar die je nooit meer terugkrijgt.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik dit nu al opschrijven?",
+   "waarom": "Wie zwanger is of net een kindje heeft, voelt hoe snel alles gaat. Jullie eigen foto van de twee linnen boeken op elkaar maakt dat gevoel tastbaar, zonder dat er een korting nodig is om op te vallen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Bedacht en ontworpen door Marina.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Tussen alle massaproducten valt een echte maker op. Jullie over-ons vertelt dat Marina als grafisch vormgeefster alles ontwerpt; met de Merry Little Shops-kaarten erbij zie je meteen haar hand."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Een kaartje kan iedereen. Dit is een wens in een buisje.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe verstuur ik zo'n buisje?",
+   "waarom": "Wie de buisjes al eens zag, vraagt zich af hoe het werkt. Drie stappen van jullie productpagina, met de één postzegel als verrassing, halen die vraag weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Kijk even mee in het eerste jaar invulboek.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat staat er eigenlijk in zo'n boek?",
+   "waarom": "Een invulboek koop je pas als je weet wat erin staat. De opengeslagen pagina en drie punten uit jullie beschrijving (wist-je-datjes, mijlpalen, fotoruimte) laten dat zien."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "Mooie boeken met heeeeeel veeel inhoud.",
+   "invalshoek": "bewijs",
+   "vraag": "Is het de prijs waard?",
+   "waarom": "Voor wie bijna bestelt, telt wat anderen zeggen. Een echte review van jullie site, de 455 reviews en gratis verzending vanaf 40 euro geven het laatste zetje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Voor elk moment een Leukigheidje",
+   "kop": "Voor elk moment een Leukigheidje.",
+   "tekst": "Een cadeaugids per moment: kraamvisite, opa en oma, iets door de brievenbus en iets voor jezelf, elk met prijs.",
+   "punten": ["Kraambezoekboek € 10,95", "Opa en oma invulboek € 26,95", "Gratis verzending vanaf € 40"]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Hoe Leukigheidjes begon",
+   "kop": "Begonnen op brainstormavonden, nu bij ruim 60 winkels.",
+   "tekst": "Het verhaal van Marina en Anita: van brainstormavonden naar ruim 60 verkooppunten in Nederland en België.",
+   "punten": ["Marina ontwerpt, Anita regelt", "Zes jaar Leukigheidjes", "Ruim 60 verkooppunten in NL en BE"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
