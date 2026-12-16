@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "lennertson-hknk8",
+ "merk": "Lennertson",
+ "domein": "lennertson.com",
+ "lead_id": "2026-12-16-lennertson.com",
+ "accent": "#155777",
+ "kop": "Vijf advertenties voor Lennertson, klaar om te testen.",
+ "kop_kort": "Rugged refined, in vijf advertenties.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen beelden en productinformatie.",
+ "noot": "Hoi team Lennertson, twee vrienden uit de Limburgse mijnstreek die Goodyear welt-schoenen laten maken in meer dan 100 stappen, met een leest die ze jarenlang verfijnden met een meesterlaarzenmaker in Northampton: dat verhaal verdient meer dan één advertentie. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Lennertson te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgemaakte schoenen",
+ "product": {
+  "naam": "The Rider, Brawler, Chieftain en Tutor",
+  "tekst": "Dezelfde handgemaakte Goodyear welt-schoenen, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland negen advertenties, allemaal gestart in juli 2025, met titels als 'Écht ambachtelijke schoenen', 'Authentic Craftsmanship' en de Brawler en Chieftain in Truffle. Wie in Nederland ads ziet over goodyear welted schoenen, krijgt sinds begin december onder meer Myrqvist en MORJAS te zien, elk met minstens zes nieuwe advertenties, en Barker Shoes. Wat jullie hebben en ik niet terugzag in jullie advertentietitels: het verhaal van de mijnstreek, de leest uit Northampton, gratis omruilen bij een andere maat en het feit dat je ze kunt laten verzolen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Hoe langer je ze draagt, hoe mooier ze worden.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik € 370 aan schoenen uitgeven?",
+   "waarom": "Jullie olie-gelooide leder met pull-up-effect krijgt in de plooien lichtere tinten en een eigen patina. Dat is precies het gevoel dat iemand koopt bij een schoen van deze prijs: hij wordt beter in plaats van slechter. Met jullie close-up van de Chieftain in Oiled Walnut."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Zonen van mijnwerkers. Nu maken we schoenen.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit er achter dit merk?",
+   "waarom": "Jullie verhaal staat op 'Ons verhaal' maar nog niet in jullie advertenties: Robin en Robin, vrienden sinds de middelbare school, opgegroeid in de Limburgse mijnstreek. Een merk met gezichten en een herkomst valt op tussen de buitenlandse schoenmerken die nu adverteren."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Meer dan 100 stappen voor één paar.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Wat maakt deze schoen beter dan een gewone?",
+   "waarom": "Wie twijfelt, wil snappen waar het geld in zit. Drie stappen van jullie eigen pagina over het maakproces: de leest uit Northampton, de 150 jaar oude Goodyear welt-methode in een familiefabriek en dat je ze kunt laten verzolen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welk paar past bij jou?",
+   "invalshoek": "vergelijken",
+   "vraag": "Welk model moet ik kiezen?",
+   "waarom": "Vier modellen naast elkaar met type en prijs: Rider (chelsea boot, € 370), Brawler (derby, € 330), Chieftain (veterboot, € 370) en Tutor (loafer, € 339). Zo kiest iemand die al geïnteresseerd is sneller, in plaats van eindeloos te scrollen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Andere maat nodig? Omruilen is gratis.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als de maat niet goed is?",
+   "waarom": "Bij schoenen online is de maat de grootste twijfel. Jullie ruilen gratis om, verzenden gratis vanaf € 150 en leveren in 1 tot 7 werkdagen, en wie wil kan ze passen in de flagshipstore in Gent. Dat neemt het laatste bezwaar weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Welkom bij Lennertson: zo begon het in de mijnstreek",
+   "kop": "Welkom bij Lennertson. Zo begon het, in de mijnstreek.",
+   "tekst": "Een welkomstmail met het verhaal van Robin en Robin uit de Limburgse mijnstreek, wat 'rugged refined' betekent en wat je mag verwachten: Goodyear welt, handgemaakt in Europa, gratis omruilen en passen in Gent.",
+   "punten": ["Zonen van mijnwerkers", "Gemaakt om te verzolen", "Gratis omruilen en passen in Gent"]
+  },
+  {
+   "ref": "RE02",
+   "type": "How-to",
+   "onderwerp": "Zo blijven je leren schoenen jaren mooi",
+   "kop": "Zo blijven je leren schoenen jaren mooi.",
+   "tekst": "Een verzorgingsmail na de aankoop: borstelen met paardenhaar, cederhouten schoenspanners en voeden met Burgol-crème, met de Care Set vanaf € 25 als vervolgaankoop.",
+   "punten": ["Borstel na het dragen", "Schoenspanners erin", "Voeden met crème"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
