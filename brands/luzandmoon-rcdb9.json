@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "luzandmoon-rcdb9",
+ "merk": "Luz and Moon",
+ "domein": "luzandmoon.nl",
+ "lead_id": "2026-12-02-luzandmoon.nl",
+ "accent": "#C8967E",
+ "kop": "Vijf advertenties voor Luz and Moon, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Ilse's prints te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: alle prints tekent Ilse zelf, met linosnede, verf en digitaal, en dezelfde print komt terug op het behang, het hoeslaken en het warmtemaantje. Daar komt een 4,9 gemiddeld uit 95 reviews bij, en in december 15% korting op het eigen behang. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde eigen prints",
+ "product": {
+  "naam": "Behang op maat en babytextiel in eigen prints",
+  "tekst": "Dezelfde eigen prints, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie advertenties die nu op Meta lopen zijn alle vier een behangprint met de titel '<print> Behang, op maat gemaakt'. Creative Lab Amsterdam heeft er op dit moment acht live over kinderbehang, met een droomkamer en 'zie de kleuren eerst thuis', en Patterns & Paper twee met een babykamer en een welkomstkorting. Wat jullie echt anders maakt laten de ads nog niet zien: dat Ilse elke print zelf tekent, dat je de hele kamer in één print kunt doen, en jullie 4,9 uit 95 reviews.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Elke print op deze muur tekende Ilse zelf.",
+   "invalshoek": "de maker",
+   "vraag": "Wat maakt dit behang anders dan wat ik overal zie?",
+   "waarom": "Op jullie over-pagina staat het mooi: Ilse ontwerpt alle prints zelf, met linosnede, verf en digitaal tekenen, en je vindt ze nergens anders. Dat is precies wat een ouder die een babykamer inricht wil horen, nog voordat het over prijs gaat."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N10",
+   "titel": "Het behang, het hoeslaken en het maantje. In dezelfde print.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Kan ik de hele kamer op elkaar laten aansluiten?",
+   "waarom": "Jullie bieden iets wat grote behangmerken niet hebben: de muur in dezelfde print als het hoeslaken en het warmtemaantje. Drie foto's naast elkaar laten dat in één blik zien."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Behang op maat, zo werkt het.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is behang op maat niet ingewikkeld?",
+   "waarom": "Behang op maat klinkt als gedoe. Drie stappen van jullie eigen site (maten opgeven, patroon wordt uitgemeten, eerst een staal) halen die drempel weg, met het FSC-vliesbehang als extra zekerheid."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "4,9 gemiddeld, uit 95 reviews.",
+   "invalshoek": "bewijs",
+   "vraag": "Is de kwaliteit wel goed?",
+   "waarom": "Een echte review van jullie site ('Het behang is echt prachtig en van hele goede kwaliteit! Ik ben fan!') met jullie score van 4,9 uit 95 reviews. Bij een product voor de kinderkamer wil iemand eerst weten dat anderen er blij mee zijn."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "15% korting op ons eigen behang. Alleen in december.",
+   "invalshoek": "een goede deal",
+   "vraag": "Waarom zou ik nu bestellen?",
+   "waarom": "De decemberactie staat al op jullie site: €27,20 in plaats van €32,00 per m². Voor iemand die al aan het twijfelen is, geeft een duidelijke deadline net het laatste zetje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom! Ik ben Ilse",
+   "kop": "Welkom! Ik ben Ilse.",
+   "tekst": "Een welkomstmail in Ilse's eigen woorden: wie ze is, hoe ze haar prints maakt en dat je antwoord krijgt van haar en niet van een chatbot.",
+   "punten": [
+    "Het verhaal achter Luz and Moon",
+    "Hoe de prints ontstaan",
+    "Knop naar de eigen prints"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Productspotlight",
+   "onderwerp": "Eén print, de hele kamer",
+   "kop": "Eén print, de hele kamer.",
+   "tekst": "Een mail rond de Sol-print: behang, wieg hoeslaken, warmtemaantje en XL swaddle naast elkaar, met prijzen, zodat inschrijvers zien hoe alles bij elkaar past.",
+   "punten": [
+    "Vier producten in dezelfde print",
+    "Prijs per product en de decemberkorting op behang",
+    "Textiel binnen 2 werkdagen verzonden"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
