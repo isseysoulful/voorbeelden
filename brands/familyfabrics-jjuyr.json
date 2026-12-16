@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "familyfabrics-jjuyr",
+ "merk": "Family Fabrics",
+ "domein": "family-fabrics.com",
+ "lead_id": "2026-11-12-family-fabrics.com",
+ "accent": "#AE9681",
+ "kop": "Vijf advertenties voor Family Fabrics, klaar om te testen.",
+ "kop_kort": "Vijf redenen om je stof bij Family Fabrics te laten printen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Family Fabrics, wat me op jullie site meteen opviel: jullie printen alles zelf in Joure, op een eigen Reggiani, al vanaf 1 meter. En thuisnaaisters betalen dezelfde prijzen als merken, met tot 35% korting als alle meters samen tellen. Dat zijn sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde stoffen",
+ "product": {
+  "naam": "Stof met eigen ontwerp, geprint in Joure",
+  "tekst": "Dezelfde stoffen, vijf verschillende redenen om bij Family Fabrics te printen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu vijf actieve advertenties van Family Fabrics, deels in het Nederlands en deels in het Engels, met titels als 'Stof die niet iedereen heeft' en 'Stof geprint in Nederland'. Die titels komen steeds terug. Wat ik nog niet zag: jullie staffelkorting waarbij alle meters samen tellen, hoe makkelijk het printen gaat met de bestandscheck, en welke stof bij welk project past. Daar heb ik deze vijf op gebouwd.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Jouw ontwerp op stof. Vanaf 1 meter.",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Kan ik mijn eigen ontwerp op stof laten printen, ook als ik maar een beetje nodig heb?",
+   "waarom": "Veel thuisnaaisters en kleine merken denken dat je voor eigen stof grote aantallen moet afnemen. Vanaf 1 meter, in 15 stoffen, beantwoordt die twijfel meteen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Waarom we in 2021 onze eigen printer kochten",
+   "invalshoek": "het verhaal erachter",
+   "vraag": "Wie printen dit eigenlijk, en waarom zou ik daar bestellen?",
+   "waarom": "Een eigen Reggiani in Joure is iets wat de meeste stoffenwinkels niet hebben. Het korte verhaal van 2019 tot nu maakt de kwaliteit en de korte levertijd geloofwaardig."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welke stof past bij jouw project?",
+   "invalshoek": "keuzehulp",
+   "vraag": "Welke stof moet ik kiezen voor babykleding, een sweater of een tafelkleed?",
+   "waarom": "Met 15 kwaliteiten is de keuze de grootste drempel. Drie stoffen met gewicht en toepassing, plus het stofstaal als veilige eerste stap, nemen die drempel weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt jouw print op stof",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is het niet ingewikkeld om een bestand aan te leveren?",
+   "waarom": "Wie nog nooit stof heeft laten printen, is bang dat het bestand niet goed is. Drie stappen met de bestandscheck in het midden laten zien dat jullie meekijken."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Alle meters tellen samen",
+   "invalshoek": "aanbod",
+   "vraag": "Wordt het niet duur als ik meerdere ontwerpen wil?",
+   "waarom": "De staffel tot 35% korting, waarbij je ontwerpen mag combineren, is een echt voordeel dat nu nergens in de advertenties staat. Met de 4,4 uit 93 Google-reviews erbij geeft het het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Family Fabrics, hier is je 10%",
+   "kop": "Welkom bij Family Fabrics",
+   "tekst": "Nieuwe inschrijvers krijgen nu 10% korting op hun eerste bestelling. Deze welkomstmail geeft de code, vertelt in twee zinnen wie jullie zijn en laat meteen een paar ontwerpen zien.",
+   "punten": [
+    "Wie jullie zijn: klein team, eigen printer in Joure",
+    "De 10% welkomstkorting",
+    "Drie ontwerpen uit de collectie"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Uitleg",
+   "onderwerp": "Tegel of paneel? Zo maak je je ontwerp klaar voor stof",
+   "kop": "Tegel of paneel? Zo maak je je ontwerp klaar voor stof",
+   "tekst": "De uitleg op jullie printpagina is goud waard voor wie twijfelt. Deze mail zet de twee manieren om te ontwerpen naast elkaar en eindigt bij de upload.",
+   "punten": [
+    "Naadloze tegel: wanneer en hoe",
+    "Paneel op 150 cm breed",
+    "Tip over DPI en de bestandscheck"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
