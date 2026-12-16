@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "goldenbbq-r3yfv",
+ "merk": "Golden BBQ",
+ "domein": "goldenbbq.nl",
+ "lead_id": "2026-12-16-goldenbbq.nl",
+ "accent": "#C79D56",
+ "kop": "Vijf advertenties voor Golden BBQ, klaar om te testen.",
+ "kop_kort": "Zeven rubs, vijf redenen om te bestellen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Golden BBQ, zeven eigen rubs, ontwikkeld door echte pitmasters, een bekroonde saté-mix en een 9,6 uit 245 reviews: daar zit veel meer in dan één cadeaupakket-advertentie. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Golden BBQ te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zeven rubs",
+ "product": {
+  "naam": "BBQ rubs, strooibussen en cadeaupakketten",
+  "tekst": "Dezelfde zeven rubs, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland twaalf advertenties, en vrijwel allemaal over het cadeaupakket ('BBQ Cadeaupakket', 'Geef zeven BBQ-smaken cadeau', 'Voor wie de grilltang nooit afgeeft'). Wie in Nederland advertenties over BBQ-rubs ziet, krijgt onder meer 53 ads van Van Beekum Specerijen te zien (van winter-BBQ tot kortingscodes) en vier van Braai BBQ (4 rubs + 2 sauzen). Wat jullie hebben en ik niet terugzag in jullie advertenties: de rubs zelf op de BBQ, de pitmasters achter de recepturen, hoe makkelijk het is (gram per kilo, intrekken, klaar), jullie 9,6 uit 245 reviews en het proefpakket van € 17,99 als instap.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Saté die op is voordat de pindasaus op tafel staat.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wordt mijn BBQ hier echt lekkerder van?",
+   "waarom": "Wie nog nooit van Golden BBQ hoorde, koopt geen rub maar een avond waarop alles op gaat. Jullie eigen foto van saté op de grill laat dat zien zonder uitleg, met de smaakmakers van Golden Sate (droge ketjap, knoflook, koriander en sereh) eronder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Ontwikkeld door echte pitmasters. Jij hoeft er geen te zijn.",
+   "invalshoek": "de makers",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Op jullie site staat het al: de smaakmakers zijn ontwikkeld door echte pitmasters, zodat je zonder veel moeite de beste BBQ-gerechten op tafel zet. Dat haalt de drempel weg voor de thuisbarbecueër die geen uren wil experimenteren. Met jullie eigen foto van Golden Jerk-kip."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo maak je de lekkerste burger van de avond.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is het niet ingewikkeld?",
+   "waarom": "Drie stappen uit jullie eigen bereidingsadvies: 60 gram Golden Burger per kilo gehakt, een uur rusten, en dan de BBQ, pan of airfryer op. Wie al twijfelt, ziet hiermee dat het simpel is en dat de rub ook buiten het BBQ-seizoen werkt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "“Ik vind dat ze de beste saté mix hebben.”",
+   "invalshoek": "bewijs",
+   "vraag": "Is het echt zo lekker?",
+   "waarom": "Een echte review van Erik Groenendijk van jullie homepage, met de score die WebwinkelKeur laat zien: 9,6 uit 245 reviews. Voor wie al op de site heeft gekeken, haalt dat de laatste twijfel over smaak en service weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Alle zeven rubs proeven voor € 17,99.",
+   "invalshoek": "de instap",
+   "vraag": "Hoe begin ik zonder meteen veel uit te geven?",
+   "waarom": "Het proefpakket is de makkelijkste eerste bestelling: alle zeven rubs voor € 17,99, met de bekroonde Golden Sate erin. Samen met gratis verzending vanaf € 45 en levering binnen twee werkdagen is dit de advertentie voor wie al bijna besteld heeft."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welke rub past bij welk stuk vlees?",
+   "kop": "Welke rub past bij welk stuk vlees?",
+   "tekst": "Een korte keuzehulp: saté, spareribs, kip of burgers, met per stuk vlees de juiste rub en hoeveel gram per kilo. Eindigt met het proefpakket voor wie alle zeven wil proberen.",
+   "punten": [
+    "Golden Sate: 65 gram per kilo",
+    "Golden Ribs voor spareribs en pulled pork",
+    "Golden Burger: 60 gram per kilo gehakt"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een cadeau voor wie altijd bij de BBQ staat",
+   "kop": "Een cadeau voor wie altijd bij de BBQ staat.",
+   "tekst": "Drie cadeaus naast elkaar, van het proefpakket tot de Favourites Box, zodat de lezer in één oogopslag kiest wat bij het budget past.",
+   "punten": [
+    "Proefpakket · € 17,99",
+    "Pitmaster Box · € 34,95",
+    "Favourites Box · € 45,95, gratis verzending"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
