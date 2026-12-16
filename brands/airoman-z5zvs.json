@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "airoman-z5zvs",
+ "merk": "Airoman",
+ "domein": "airoman.cc",
+ "lead_id": "2026-12-16-airoman.cc",
+ "accent": "#121212",
+ "kop": "Vijf advertenties voor Airoman, klaar om te testen.",
+ "kop_kort": "Vijf redenen om op Airo te rijden.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Airoman, wat me meteen opviel: jullie eigen renners rijden de Cape Epic, The Traka en de UCI Gravel World Series, en de stof van de Airo Evo is in tests tot 6 watt sneller dan een geweven sok. Dat is een verhaal dat wielrenners willen horen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Airoman te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde aero sokken en overschoenen",
+ "product": {
+  "naam": "Airo 'Evo' Aero Sokken, Airo Aero Overschoenen en GOAT Merino Fietssokken",
+  "tekst": "Dezelfde aero sokken en overschoenen, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu vijf advertenties van jullie in Nederland, allemaal onder dezelfde kop 'Premium Aero Cycling Gear'. KALAS draait er zeven, met vooral productnamen en maten, en Grimpeur.nl drie rond 'gesoigneerd door de heuvels'. Wat ik nog niet terugzag in jullie advertenties: wat 6 watt betekent, de renners die jullie spullen dragen, jullie 4,6 uit 5 van klanten, de winterlijn met merino en 'voor 16:00 besteld, vandaag verzonden'.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Ride like the pro's.", "invalshoek": "product in gebruik", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen racefoto met de witte aero sokken laat in één beeld zien waar Airo voor staat: snel rijden, er strak uitzien. 'Getest en gedragen door de profs' staat op jullie homepage, de advertentie maakt er de opening van."},
+  {"fase": "TOF", "ref": "N03", "titel": "Koude tenen na een uur?", "invalshoek": "probleem → oplossing", "vraag": "Heb ik hier iets aan?", "waarom": "In december denkt elke wielrenner aan koude voeten. De GOAT Merino fietssok is verdikt bij de tenen en heeft een terry mesh voetbed, zo staat het in jullie producttekst. Een herkenbaar probleem trekt nieuwe mensen binnen."},
+  {"fase": "MOF", "ref": "N05", "titel": "Wat doen aero sokken eigenlijk?", "invalshoek": "zoekvraag → antwoord", "vraag": "Waarom zou ik aero sokken kopen?", "waarom": "Veel renners vragen zich af of aero sokken echt iets doen. Jullie hebben het antwoord al op de site: de stof van de Evo is in tests tot 6 watt sneller dan een geweven sok, met weggewerkte naden en zonder siliconen rand."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,6/5 van andere wielrenners.", "invalshoek": "bewijs", "vraag": "Wat zeggen anderen?", "waarom": "Twee echte reviews van jullie homepage, over hoe makkelijk de aero sokken aangaan en hoe netjes alles verpakt was, met jullie 4,6 uit 5. Wie twijfelt over €30 voor een paar sokken, wil eerst horen wat anderen ervan vinden."},
+  {"fase": "BOF", "ref": "N17", "titel": "Voor 16:00 besteld, vandaag verzonden.", "invalshoek": "zekerheid", "vraag": "Heb ik ze op tijd voor mijn rit?", "waarom": "Voor wie bijna besluit: voor 16:00 besteld is dezelfde dag verzonden, gratis verzending vanaf €50 in Nederland en België en 30 dagen om te retourneren. Alles staat op jullie site, de advertentie zet het op een rij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom bij de Airoman Cycling Club", "kop": "Welkom bij de Airoman Cycling Club.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: wie jullie zijn, de verhalen van jullie renners uit The Traka en de UCI Gravel World Series, en de drie zekerheden van de webshop.", "punten": ["Getest en gedragen door de profs", "Verhalen van jullie renners", "Voor 16:00 besteld, dezelfde dag verzonden"]},
+  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Welke aero sok past bij jou?", "kop": "Welke aero sok past bij jou?", "tekst": "Een keuzehulp die de Airo Signature, Evo en Lightweight aero sokken naast elkaar zet, met prijs en kenmerken, plus de tip om ze te combineren met de aero overschoenen.", "punten": ["Signature €19,99", "Evo €29,99, tot 6 watt sneller", "Lightweight €29,99"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
