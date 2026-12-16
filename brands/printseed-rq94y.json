@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "printseed-rq94y",
+ "merk": "Printseed",
+ "domein": "printseed.be",
+ "lead_id": "2026-12-16-printseed.be",
+ "accent": "#B56B1C",
+ "kop": "Vijf advertenties voor Printseed, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een naam te laten printen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Printseed, wat me bij jullie meteen opviel: alles wordt in jullie eigen atelier in Ninove ontworpen, als prototype getest, geprint en met de hand afgewerkt. En jullie hebben veel meer dan sleutelhangers: kerstboomhangers die ook cadeaulabel zijn, Fleximals en lijnfiguren met naam voor elke sportfan. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Printseed te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde producten met naam",
+ "product": {
+  "naam": "3D-geprinte cadeaus met naam van Printseed",
+  "tekst": "Dezelfde producten van Printseed, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu twee advertenties van jullie in Nederland, allebei voor de sleutelhanger met naam ('één voor elk kind'), en in november een catalogusadvertentie voor de kersthangers. Naamlampen.nl draait er negen rond sleutelhangers met naam en skylines, Vormello drie (naam op je sleutelbos voor €9,95). Wat ik nog niet terugzag in jullie advertenties: jullie eigen atelier in Ninove waar alles ontworpen, getest en afgewerkt wordt, hoe makkelijk bestellen met een naam gaat, en de lijnfiguren met naam voor €29,99, het cadeau met de hoogste orderwaarde.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Ontworpen, getest en geprint in ons eigen atelier.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Op jullie homepage staat hoe elk product ontstaat: schets, CAD en prototype, print, en afwerking met de hand. Dat verhaal maakt jullie anders dan de vele shops die sleutelhangers met naam doorverkopen, en het staat nog niet in jullie advertenties."},
+  {"fase": "TOF", "ref": "N02", "titel": "Zijn naam in de boom. Elk jaar opnieuw.", "invalshoek": "het gevoel", "vraag": "Waarom een hanger met naam?", "waarom": "Jullie eigen productfoto met Noah in de kerstboom. De advertentie verkoopt geen plastic, maar het moment: eerst cadeaulabel op het pakje, daarna elk jaar terug in de boom, zoals jullie productbeschrijving het zegt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo wordt een naam een sleutelhanger.", "invalshoek": "hoe het werkt", "vraag": "Is dat niet ingewikkeld om te bestellen?", "waarom": "Voor wie jullie al zag maar twijfelt: in drie stappen, van model kiezen tot verzonden binnen 3 dagen. Dat haalt de drempel weg bij iets dat op maat gemaakt wordt."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke sport? Welke naam?", "invalshoek": "varianten", "vraag": "Hebben jullie ook iets voor mijn sporter?", "waarom": "Jullie lijnfiguren (ballerina, tennisser, voetballer, gymnaste, loper) met naam van de sporter of de club. Met €29,99 is dit het cadeau met de hoogste orderwaarde in de shop, en het zit nog niet in jullie advertenties."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeautje met naam, vanaf €3,15.", "invalshoek": "een goede deal", "vraag": "Wat kost het?", "waarom": "Voor wie bijna besluit: de laagste prijs in beeld en de gratis verzending naar België vanaf €25 erbij. Zo wordt één sleutelhanger snel drie, één voor elk kind."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van schets tot pakket, alles onder één dak", "kop": "Van schets tot pakket, alles onder één dak.", "tekst": "Een welkomstmail voor nieuwe inschrijvers met jullie eigen werkwijze uit het atelier in Ninove: ontwerp, print en afwerking. Belooft wat jullie inschrijfblok al belooft: elke maand nieuwe ontwerpen.", "punten": ["Atelier in Ninove, sinds 2019", "Ontwerp, print en afwerking zelf", "Elke maand nieuwe ontwerpen"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Cadeaus met naam, voor elk budget", "kop": "Cadeaus met naam, voor elk budget.", "tekst": "Vier cadeaus met naam uit het assortiment, van een kleine attentie tot een blijvertje voor op de kast, met de gratis verzending naar België erbij.", "punten": ["Sleutelhanger met naam vanaf € 3,15", "Kerstboomhanger met naam € 8,45", "Glas naamlabels € 9,95", "Lijnfiguur met naam € 29,99"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
