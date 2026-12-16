@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "houseofposters-xpsay",
+ "merk": "House of Posters",
+ "domein": "houseofposters.nl",
+ "lead_id": "2026-12-16-houseofposters.nl",
+ "accent": "#2C533F",
+ "kop": "Vijf advertenties voor House of Posters, klaar om te testen.",
+ "kop_kort": "Vijf redenen om bij Randy te bestellen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Randy, een webshop die in de coronatijd als hobby begon en nu een 9,7 haalt uit 496 reviews, met elk ontwerp in acht materialen en een eigen pagina met maatadvies: daar zit veel meer verhaal in dan je nu in de advertenties ziet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om bij House of Posters te kopen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde wanddecoratie",
+ "product": {
+  "naam": "Wanddecoratie in acht materialen",
+  "tekst": "Dezelfde wanddecoratie, vijf verschillende redenen om voor House of Posters te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu 14 advertenties van House of Posters, bijna allemaal een woonstijl of een eigen foto ('Japandi boven de bank', 'Jouw eigen foto op canvas', het gratis woonmagazine). Seemly draait er 14 en Wallz 34, vooral met korting en vanafprijzen. Wat jullie echt anders maakt, Randy die persoonlijk meedenkt, de 9,7 uit 496 reviews en de hulp bij het kiezen van maat en materiaal, zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Al maanden die lege muur boven de bank?", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Begint bij het moment dat iedereen kent: een kale muur boven de bank. Jullie eigen foto van de Schotse Hooglander boven een cognac bank laat meteen zien hoe het kan, met de vanafprijs erbij."},
+  {"fase": "TOF", "ref": "N09", "titel": "Begonnen als hobby in de coronatijd.", "invalshoek": "wie het maakt", "vraag": "Wie zit er achter deze webshop?", "waarom": "Randy's eigen woorden van de over-ons-pagina, met Magnolia na Regen boven de bank. Mensen kopen liever van iemand met een gezicht dan van een anonieme posterwinkel, en 'gemaakt bij drukkerijen in Nederland' geeft vertrouwen."},
+  {"fase": "MOF", "ref": "N13", "titel": "Eén ontwerp. Acht materialen.", "invalshoek": "keuzehulp", "vraag": "Welk materiaal past bij mij?", "waarom": "Magnolia na Regen in vier uitvoeringen, met de vanafprijzen van alle acht materialen uit de webshop: van papier voor €39 tot hout voor €279. Dat maakt de keuze overzichtelijk voor wie al aan het kijken is."},
+  {"fase": "MOF", "ref": "N05", "titel": "Welke maat past boven jouw bank?", "invalshoek": "de vraag beantwoorden", "vraag": "Welk formaat moet ik nemen?", "waarom": "Jullie eigen maatfoto's: dezelfde bank van 220 cm met vier formaten canvas. Het beantwoordt de vraag die mensen laat twijfelen voor ze bestellen, en wijst naar het maatadvies van Randy."},
+  {"fase": "BOF", "ref": "N17", "titel": "9,7 uit 496 reviews.", "invalshoek": "zekerheid", "vraag": "Kan ik hier met een gerust hart bestellen?", "waarom": "De score van WebwinkelKeur van jullie homepage, met de drie beloftes van de site: altijd gratis verzonden, 30 dagen retour en persoonlijk advies. Voor wie al twijfelt en een laatste zetje nodig heeft."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Hoi, ik ben Randy", "kop": "Hoi, ik ben Randy.", "tekst": "De eerste mail na inschrijving: Randy stelt zich voor met de tekst van de over-ons-pagina, laat drie bestsellers zien en nodigt uit om een berichtje te sturen bij twijfel over maat of materiaal.", "punten": ["Hoe het begon", "Drie favorieten", "Stuur gerust een berichtje"]},
+  {"ref": "RE02", "type": "How-to", "onderwerp": "Welk formaat past bij jouw muur?", "kop": "Welk formaat past bij jouw muur?", "tekst": "Een mail met de drie stappen van jullie maatadvies-pagina: meet je plek, kies twee derde tot drie kwart van de meubelbreedte en plak het formaat af. Met de maatfoto's boven de bank.", "punten": ["Meet je plek", "Kies de verhouding", "Plak het formaat af"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
