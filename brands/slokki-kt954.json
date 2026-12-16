@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "slokki-kt954",
+ "merk": "Slokki",
+ "domein": "slokki.com",
+ "lead_id": "2026-12-03-slokki.com",
+ "accent": "#f6af00",
+ "kop": "Vijf advertenties voor Slokki, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een Slokki mee te nemen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Tom en Corlinde, skistokken met 200 ml drank per stok is zo'n product waar mensen op de piste meteen naar vragen. Jullie reviews laten dat ook zien: de eerste dag lachen ze je uit, de tweede dag willen ze weten wat erin zit. Precies in het skiseizoen heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde skistokken",
+ "product": {
+  "naam": "Slokki skistokken met drank, 2 × 200 ml",
+  "tekst": "Dezelfde skistokken, vijf verschillende redenen om voor Slokki te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zeven advertenties van Slokki. Zes daarvan zijn in januari gestart, allemaal met dezelfde boodschap '400 ml drank skistokken', en sinds 11 december draait er één cadeau-advertentie. Op 'skistokken' zag ik in Nederland verder vooral sportwinkels en skiverhuur adverteren, niemand met drank in de stok. De reacties van jullie klanten en hoe het vullen werkt, zag ik nog niet terug in een advertentie.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "De beste borrel drink je bovenop de berg.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik drank in mijn skistok willen?", "waarom": "Jullie eigen foto op de piste, met het moment waar het om draait: even stoppen en proosten met uitzicht. Dat gevoel verkoopt de stok eerder dan de specificaties."},
+  {"fase": "TOF", "ref": "N04", "titel": "Zit daar nou drank in?", "invalshoek": "humor", "vraag": "Wat is dit eigenlijk voor ding?", "waarom": "De vraag die elke Slokki-eigenaar op de piste krijgt, als chatgesprek. Herkenbaar, een beetje grappig, en het antwoord (200 ml per stok) staat er meteen bij."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werkt een Slokki.", "invalshoek": "hoe het werkt", "vraag": "Hoe vul je zo'n stok, en ski je er wel gewoon mee?", "waarom": "Vullen met het trechtertje, skiën op 7075-aluminium, proosten: drie stappen uit jullie eigen site. Wie twijfelt of het een gadget is, ziet dat het ook gewoon goede skistokken zijn."},
+  {"fase": "MOF", "ref": "N12", "titel": "De eerste dag lachte iedereen me uit.", "invalshoek": "bewijs", "vraag": "Vinden anderen het echt leuk, of is het een grap?", "waarom": "Leons review van jullie site, met meer dan 20.000 tevreden skiërs en 4,5 uit 82 reviews erbij. Een echte klant die precies de twijfel van de kijker beschrijft."},
+  {"fase": "BOF", "ref": "N17", "titel": "Nog voor je vertrek in huis.", "invalshoek": "zekerheid", "vraag": "Is het er op tijd, en wat kost het?", "waarom": "Voor wie al bijna gaat: €59,95 per set, gratis verzending naar NL, BE, DE en FR, in 1 à 2 dagen geleverd en achteraf betalen met Klarna. Allemaal van jullie eigen site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Hoe het werkt", "onderwerp": "Zo vul je je Slokki", "kop": "Zo vul je je Slokki", "tekst": "Een mail voor nieuwe kopers en twijfelaars: vullen, skiën, proosten en daarna even omspoelen, met een tip uit jullie eigen reviews (schnaps in de ene stok, amaretto in de andere).", "punten": ["Drie stappen met het trechtertje", "Een tip van een klant", "Schoonmaken na afloop"]},
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Een idee uit een wintersportvakantie", "kop": "Een idee uit een wintersportvakantie", "tekst": "Het verhaal van het jonge stel achter Slokki, zoals het op jullie Over ons-pagina staat, met foto's van de piste en de Vaderdag-review van Daniel. Werkt als tweede mail na inschrijving.", "punten": ["Hoe het idee op wintersport ontstond", "Drie foto's van de piste", "Een review als afsluiter"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
