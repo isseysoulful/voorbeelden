@@ -1,0 +1,48 @@
+{
+ "v": 8,
+ "slug": "esther-k7v3m",
+ "merk": "Esther Bennink",
+ "domein": "estherbennink.nl",
+ "lead_id": "2026-12-16-estherbennink.nl",
+ "accent": "#C98512",
+ "kop": "Vijf advertenties voor Esther Bennink, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een avond cosy te maken met Esther Bennink.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Esther, wat me op je site meteen opviel: elke illustratie schilder je zelf met verf en een kwast, en je AI-beleid zegt dat ook heel duidelijk. Daarbij de Seizoenenlamp uit Alkmaar, waar je per seizoen een andere plaat in schuift, en kaarten die op FSC-papier in Nederland gedrukt worden. Dat zijn precies de verhalen die in een advertentie het verschil maken. Dus heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met je eigen foto's en zonder AI-beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgeschilderde cosy wereld",
+ "product": {
+  "naam": "Handgeschilderde kaarten, puzzels, boekjes en de Seizoenenlamp",
+  "tekst": "Dezelfde handgeschilderde cosy wereld, vijf verschillende redenen om ervoor te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu 6 advertenties live in Nederland, waarvan drie voor de cosy nieuwsbrief club, plus een productcarrousel, 'Maak van december een cosy maand' en 'Het perfecte kerstcadeau'. De Seizoenstafel heeft 2 advertenties live voor seizoenenlampen en wisselplaten. Een advertentie die laat zien dat alles met de hand geschilderd is, of in drie stappen hoe de Seizoenenlamp werkt, zag ik er nog niet tussen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Even niets hoeven. Alleen jij, thee en dit lampje.", "invalshoek": "het gevoel",
+   "vraag": "Hoe maak ik van een donkere avond iets fijns?",
+   "waarom": "De foto van de oplichtende Seizoenenlamp naast de plant vertelt in één beeld wat cosy betekent. Wie nog niet zoekt, stopt bij dat warme licht, en de zin maakt er een moment voor jezelf van."},
+  {"fase": "TOF", "ref": "N06", "titel": "Met de hand geschilderd. Niet gegenereerd.", "invalshoek": "de maker",
+   "vraag": "Is dit niet gewoon zo'n plaatje van internet?",
+   "waarom": "Nu overal AI-plaatjes opduiken, is 'met verf en een kwast' een echte reden om te kiezen. Je eigen AI-beleid zegt het al; deze advertentie zet het vooraan, met een illustratie uit de puzzel cosy moment."},
+  {"fase": "MOF", "ref": "N15", "titel": "Elk seizoen een nieuwe plaat.", "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt die Seizoenenlamp eigenlijk?",
+   "waarom": "Wie de lamp ziet, wil weten wat je ermee doet. Drie stappen met de foto van een hand die een plaat inschuift: lamp kiezen, plaat erin, wisselen per seizoen. Zo wordt de losse plaat van €7,95 meteen een reden om terug te komen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Gemaakt in Nederland, tot het papier aan toe.", "invalshoek": "transparantie",
+   "vraag": "Waarom zou ik hier kopen en niet bij een grote keten?",
+   "waarom": "Kaarten op 350 grams FSC-papier en gedrukt in Nederland, puzzels geproduceerd in Nederland, lampen uit Alkmaar. Vier korte feiten van je eigen productpagina's die laten zien waar het geld naartoe gaat."},
+  {"fase": "BOF", "ref": "N12", "titel": "\"Ik ben gek op mijn toverlamp!\"", "invalshoek": "bewijs",
+   "vraag": "Is die lamp het geld waard?",
+   "waarom": "Wie al twijfelt over de Seizoenenlamp, leest liever een klant dan een verkooptekst. De quote van je homepage plus de prijs, gratis verzending vanaf €80 en verzending binnen 1 tot 3 dagen geven het laatste duwtje."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom in mijn cosy wereld",
+   "kop": "Welkom in mijn cosy wereld.",
+   "tekst": "Je advertenties brengen nieuwe inschrijvers voor de cosy nieuwsbrief club binnen. Deze eerste mail vertelt meteen wie de maker is en waarom alles met de hand geschilderd is, zodat de eerste bestelling over meer gaat dan een kaartje.",
+   "punten": ["Wie Esther is en hoe het begon", "Alles met verf en een kwast", "Wat ze in de volgende mails krijgen"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cosy cadeau voor elk budget",
+   "kop": "Een cosy cadeau voor elk budget.",
+   "tekst": "Een cadeaugids met vier ideeën per prijsklasse, van een losse kaart van €1,80 tot het kaartenlampje. Zo vindt iedereen iets, en tikt een mandje sneller de €80 voor gratis verzending aan.",
+   "punten": ["Tot €5: een losse kaart", "Tot €20: Cosy UP winter", "Tot €30: een puzzel van 1000 stukjes", "Het kaartenlampje om lang van te genieten"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
