@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "brandt-6desy",
+ "merk": "Brandt kaarsen",
+ "domein": "brandtkaarsen.nl",
+ "lead_id": "2026-10-28-brandtkaarsen.nl",
+ "accent": "#2B2420",
+ "kop": "Vijf advertenties voor Brandt kaarsen, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een Brandt aan te steken.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Brandt, jullie hebben iets wat weinig kaarsenmerken hebben: Giselle die het vak in Sunset Park in New York leerde en sinds 2016 alles in kleine hoeveelheden in Utrecht giet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Brandt te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kaarsen",
+ "product": {
+  "naam": "Handgemaakte kaarsen van Brandt",
+  "tekst": "Dezelfde kaarsen, vijf verschillende redenen om er een te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen actieve advertenties van jullie in Nederland; jullie laatste advertentie (voor de workshops) liep tot begin oktober. Andere kaarsenmerken adverteren nu wel, zoals Smells 'n Burns met gratis verzending, Ombré Luna Candles en ElenVelle. Jullie verhaal van Giselle, de limited edition Mirre & Mos en de Apotheek cadeauset zag ik nog niet terug in advertenties, terwijl december juist de maand is waarin mensen kaarsen cadeau geven.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "We hebben er maar 50 gemaakt.", "invalshoek": "nieuw/lancering", "vraag": "Wat is er nieuw?", "waarom": "Jullie nieuwe limited edition Mirre & Mos: maar 50 stuks, met het nummer handgeschreven op het doosje. Schaarste en een nieuwtje trekken de aandacht van mensen die jullie nog niet kennen. Met jullie eigen productfoto."},
+  {"fase": "TOF", "ref": "N05", "titel": "Waarom sojawas?", "invalshoek": "zoekvraag → antwoord", "vraag": "Is een sojakaars echt beter?", "waarom": "Beantwoordt de vraag die mensen zich stellen als ze een duurzamere kaars zoeken, met wat jullie zelf op de site zeggen: plantaardig, vegan en 30% tot 45% langere brandtijd dan paraffine. Met jullie sfeerfoto van de grote geurkaars met drie lonten."},
+  {"fase": "MOF", "ref": "N09", "titel": "Elke kaars gaat meer dan tien keer door onze handen.", "invalshoek": "wie het maakt", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Voor wie jullie al kent en twijfelt: het verhaal van Giselle, die het vak in Sunset Park in New York leerde en sinds 2016 in kleine hoeveelheden in Utrecht giet. Dat verklaart de prijs en geeft vertrouwen."},
+  {"fase": "MOF", "ref": "N13", "titel": "Welke Brandt past bij jou?", "invalshoek": "vergelijken", "vraag": "Welke collectie moet ik kiezen?", "waarom": "Drie collecties naast elkaar, Nomad, Apotheek en Hout, met was, verpakking, inspiratie, branduren en prijs van jullie site. Zo kiest iemand sneller in plaats van af te haken."},
+  {"fase": "BOF", "ref": "N16", "titel": "Het complete kaarscadeau.", "invalshoek": "seizoen/cadeau", "vraag": "Wat geef ik cadeau?", "waarom": "Jullie Apotheek cadeauset van €55: kaars, sample kaars, 6 theelichtjes en een handgemaakte onderzetter, bijna 70 branduren, mooi ingepakt met een persoonlijk kaartje. In december is dit de advertentie die verkoopt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van Sunset Park naar Utrecht", "kop": "Van Sunset Park naar Utrecht.", "tekst": "Een mail in de stem van Giselle: waar ze het vak leerde, waarom alles in kleine hoeveelheden gegoten wordt en waar de geuren vandaan komen. Eindigt met de samplesets als eerste stap. Jullie Brandtbrief bestaat al; dit is een vaste mail voor nieuwe inschrijvers.", "punten": ["Het verhaal van Giselle", "Meer dan tien keer door onze handen", "Begin met een sampleset"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een kaars cadeau, voor elk budget", "kop": "Een kaars cadeau, voor elk budget.", "tekst": "Vier cadeaus van €15 tot €55, van theelichtjes tot de Apotheek cadeauset, met de belofte dat jullie het mooi inpakken. Precies wat mensen in december zoeken.", "punten": ["Theelichtjes € 15", "Sampleset van 4 € 27", "Apotheek cadeauset € 55"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
