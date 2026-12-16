@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "ditismijnkunst-sjd2a",
+ "merk": "Dit is mijn kunst",
+ "domein": "ditismijnkunst.nl",
+ "lead_id": "2026-12-16-ditismijnkunst.nl",
+ "accent": "#E84F35",
+ "kop": "Vijf advertenties voor Dit is mijn kunst, klaar om te testen.",
+ "kop_kort": "Alkmaar aan de muur, in vijf advertenties.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen beelden en productinformatie.",
+ "noot": "Hoi team Dit is mijn kunst, de Waag, de Grote Kerk en het Wildemanshofje, lijn voor lijn getekend door Frank Kuin en te koop van ansichtkaart tot fine art print op Hahnemühle Hemp: dat is een herkenbaar verhaal voor iedereen met een band met Alkmaar. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Dit is mijn kunst te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Alkmaarse gevels",
+ "product": {
+  "naam": "Gevels van Alkmaar",
+  "tekst": "Dezelfde Alkmaarse gevels van Frank Kuin, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie nu één advertentie, met de verjaardagskalender en de nieuwjaarskaarten. Bij 'stadsposter' vond ik geen actieve advertenties en bij 'Alkmaar poster' alleen Wallofprints, met wanddecoratie van voetbalclubs. Er is dus nog weinig concurrentie voor wie Alkmaar aan de muur wil. Wat jullie hebben en ik nog niet terugzag in jullie advertenties: Franks gedetailleerde tekeningen zelf, het museumpapier van Hahnemühle, de set van twaalf kaarten voor € 22,95 en de winkels in Alkmaar waar jullie kaarten liggen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Echte Alkmaarders hangen de Waag gewoon thuis.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie schrijven het zelf bij de nieuwjaarskaarten: 'Je bent een echte Alkmaarder als …'. Die trots op de stad is de snelste haak voor iemand die jullie nog niet kent, met de ingelijste Waag van Frank Kuin als beeld."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "Elke maand een ander monument.",
+   "invalshoek": "nieuw",
+   "vraag": "Wat is er nieuw?",
+   "waarom": "De 2027 kalender met twaalf Alkmaarse gevels is nieuw en past precies in deze weken, als mensen een kalender of kerstcadeau zoeken. Jullie eigen foto's van de cover en de maanden laten meteen zien wat je krijgt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Geen poster. Een fine art print.",
+   "invalshoek": "kenmerken",
+   "vraag": "Waarom kost een print € 34,95?",
+   "waarom": "Wie twijfelt tussen een goedkope poster en jullie print, ziet hier wat het verschil maakt: Hahnemühle Hemp museumpapier van 290 gram, 60% hennepvezel, 1 cm witrand om makkelijk in te lijsten, alles uit jullie eigen productinformatie."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Dezelfde Waag, drie manieren.",
+   "invalshoek": "vergelijken",
+   "vraag": "Welke past bij mij of bij mijn budget?",
+   "waarom": "Jullie hebben dezelfde tekening als ansichtkaart, als lijntekening wit op zwart en als fine art print. Naast elkaar met prijs kiest iemand sneller, van € 2,45 tot een print voor boven de bank."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Alle 12 gevels voor € 22,95.",
+   "invalshoek": "een goede deal",
+   "vraag": "Waarom nu bestellen?",
+   "waarom": "Voor wie bijna koopt: de complete set van twaalf ansichtkaarten kost € 22,95, los zou dat € 29,40 zijn. Met jullie belofte dat ansichtkaarten binnen een werkdag verstuurd worden erbij."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Welkom! Zo is Dit is mijn kunst ontstaan",
+   "kop": "Welkom! Zo is Dit is mijn kunst ontstaan.",
+   "tekst": "Een welkomstmail met het verhaal van Studio Hekwerk uit Alkmaar, dat de site bouwde om de illustraties van Frank Kuin en Ingeborg Fehrmann (VanBor) te verkopen. Met de collectie Gevels van Alkmaar en de fine art prints, en de uitnodiging aan andere makers om mee te doen.",
+   "punten": ["Wie er achter zit", "De collectie Gevels van Alkmaar", "Maak jij ook mooie dingen?"]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een stukje Alkmaar cadeau doen",
+   "kop": "Een stukje Alkmaar cadeau doen.",
+   "tekst": "Een cadeaugids voor de feestdagen: van een ansichtkaart van € 2,45 en de nieuwjaarskaarten tot de 2027 kalender en een fine art print, met de snelle verzending en gratis verzending vanaf € 125.",
+   "punten": ["Kaartje van € 2,45", "Nieuwjaarskaarten en kalender", "Gratis verzending vanaf € 125"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
