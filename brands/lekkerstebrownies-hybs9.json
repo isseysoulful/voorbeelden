@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "lekkerstebrownies-hybs9",
+ "merk": "De Lekkerste Brownies",
+ "domein": "delekkerstebrownies.nl",
+ "lead_id": "2026-11-25-delekkerstebrownies.nl",
+ "accent": "#532F52",
+ "kop": "Vijf advertenties voor De Lekkerste Brownies, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een doosje van Kelly te sturen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Kelly, op je over-ons-pagina staat het mooiste zinnetje van de hele site: een brownie kun je overal krijgen, dit is een gebaar. Met dat verhaal, van de Denneweg naar de brievenbus, een 9,7 uit 179 reviews en alles zelf gebakken, is er genoeg om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met je eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde brownies",
+ "product": {
+  "naam": "Brownies per post, handgemaakt door Kelly",
+  "tekst": "Dezelfde brownies, vijf verschillende redenen om een doosje te sturen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu vier advertenties van jou, vooral rond cadeaumomenten, zoals 'Een verjaardagscadeau dat op de mat valt'. Brownies.nl heeft er op dit moment 24 tegelijk live, met kerstkorting en persoonlijke boxen. Een advertentie over jou als bakker, of over hoe makkelijk het versturen gaat, heb ik er nu niet tussen gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Jij kunt er niet bij zijn. Je brownies wel.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Hoe laat ik iemand ver weg weten dat ik aan haar denk?",
+   "waarom": "Je over-ons-pagina noemt precies de koper: wie iets wil sturen naar een moeder die niet naast de deur woont. Die herkent zichzelf meteen, nog voordat ze aan brownies denkt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Een brownie kun je overal krijgen. Dit is een gebaar.",
+   "invalshoek": "wie het maakt",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Jouw eigen zin en je foto met een doosje, in de vorm van een notitie. Een cadeau van een persoon voelt anders dan een cadeau van een webshop, en dat verhaal staat nu alleen op de over-ons-pagina."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt het bij hen op de mat",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt dat, versturen met een kaartje?",
+   "waarom": "Wie twijfelt, wil weten of het gedoe is. Drie stappen, met de verzendtijd van voor 14.00 uur en de brievenbus erbij, laten zien dat het juist makkelijk is."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Echt een brownie, geen cake",
+   "invalshoek": "kenmerken-checklist",
+   "vraag": "Waarom deze brownies en niet die uit de supermarkt?",
+   "waarom": "Pure chocolade, roomboter, geen pakjes of zakjes en vijf smaken: dat staat allemaal op je site, maar verspreid. In één beeld wordt het het antwoord op de vraag waarom het iets meer kost."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "9,7 uit 179 reviews",
+   "invalshoek": "bewijs",
+   "vraag": "Komt het wel goed aan?",
+   "waarom": "Wie al bijna besteld heeft, wil zekerheid. Je WebwinkelKeur-score met de prijs van een doosje van acht geeft het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom! Ik ben Kelly",
+   "kop": "Welkom! Ik ben Kelly, en ik bak alles zelf.",
+   "tekst": "Ik zag op de site geen pop-up of nieuwsbriefveld bij de producten. Dit is de eerste mail die nieuwe inschrijvers dan kunnen krijgen: wie er achter de brownies zit en wat ze kunnen verwachten.",
+   "punten": [
+    "Van 2011 en de Denneweg naar je eigen bakkerij",
+    "Geen pakjes, jouw kaartje, door de brievenbus",
+    "Een knop naar het eerste doosje"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welke smaak past bij wie?",
+   "kop": "Welke smaak past bij wie?",
+   "tekst": "Vijf vaste smaken is een mooie keuze, maar ook een vraag. Deze mail zet ze naast elkaar, met voor elke smaak voor wie hij is.",
+   "punten": [
+    "Klassiek, pecan met caramel, Oreo, walnoot en vegan",
+    "Per smaak een foto en één zin",
+    "Tip: de Favorietenbox met een mix"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
