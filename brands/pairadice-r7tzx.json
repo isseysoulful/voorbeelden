@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "pairadice-r7tzx",
+"merk": "PAIR A DICE",
+"domein": "pairadice.nl",
+"lead_id": "2026-12-16-pairadice.nl",
+"accent": "#AB8C52",
+"kop": "Vijf advertenties voor PAIR A DICE, klaar om te testen.",
+"kop_kort": "Vijf redenen om voor PAIR A DICE te kiezen.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team PAIR A DICE, sieraden ontworpen door een stylist die bekend werd om dat ene onverwachte detail, met de Bean als signature en tien winkels in Nederland, België, Curaçao en Spanje: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor PAIR A DICE te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde Bean-sieraden van PAIR A DICE",
+"product": {"naam": "Bean-armbanden en -kettingen", "tekst": "Dezelfde sieraden van PAIR A DICE, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu 15 advertenties van PAIR A DICE, met Engelse koppen als 'One Bandana, Three Ways', 'More Armcandy, Please' en 'Tis The Season To Sparkle', en eerder 'Up To 40% Off'. A Beautiful Story draait er 17, vooral met productnamen en 'Gratis cadeau bij bestellingen vanaf €60'; Amber Glow Jewellery draait er 4, met productreeksen uit de catalogus. Wat jullie hebben en zij niet: Famke als stylist achter elk ontwerp en tien winkels die jullie verkopen. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N01", "titel": "“Waar heb je dat vandaan?”", "invalshoek": "het verhaal van de maker", "vraag": "Wie zit hierachter?", "waarom": "Jullie over-ons-pagina vertelt het zelf: Famke was stylist voor tijdschriften en tv en werd bekend om dat ene detail waar mensen naar vroegen. Dat verhaal maakt van een armband een keuze van iemand met smaak, nog voordat het over prijs gaat."},
+{"fase": "TOF", "ref": "N07", "titel": "Draag er één. Draag er drie.", "invalshoek": "varianten", "vraag": "Is er een kleur die bij mij past?", "waarom": "De Original Bean Bracelet bestaat in 9 kleuren en begint bij €29. Zes kleuren naast elkaar laten in één beeld zien hoeveel keuze er is en nodigen uit om er meer dan één te nemen, precies wat jullie productpagina zegt: 'Wear one. Wear three.'"},
+{"fase": "MOF", "ref": "N05", "titel": "Pair a Dice ligt in 10 winkels.", "invalshoek": "de vraag beantwoorden", "vraag": "Kan ik het eerst in het echt zien?", "waarom": "Bij sieraden wil je weten hoe het eruitziet en voelt. Jullie stockists-pagina noemt tien winkels in Domburg, Den Haag, Amsterdam, Antwerpen en verder. Dat beantwoordt de twijfel en laat meteen zien dat winkels jullie gekozen hebben."},
+{"fase": "MOF", "ref": "N14", "titel": "Wat je om je pols draagt.", "invalshoek": "kenmerken op een rij", "vraag": "Wat krijg ik precies voor €59?", "waarom": "De Bean Icon Bracelet is meer dan een kraal aan een koord. De advertentie zet uit jullie eigen productinformatie op een rij waar hij van gemaakt is: glanzend acryl, natuurstenen kralen, verguld messing en licht om te dragen."},
+{"fase": "BOF", "ref": "N18", "titel": "Spel haar naam.", "invalshoek": "seizoen · cadeau", "vraag": "Wat geef ik haar deze maand?", "waarom": "Voor wie al rondkeek: de Spell it necklace (€49) met letterblokjes van €19 is een persoonlijk cadeau onder de €50, met gratis verzending vanaf €100. Precies het zetje dat in december werkt."}
+],
+"nieuwsbrieven": [
+{"ref": "RE02", "type": "Productspotlight", "onderwerp": "Eén bandana, al je looks", "kop": "Eén bandana, al je looks.", "tekst": "Een spotlight op de nieuwe Bean Bandana (limited edition, €45): als ketting, om je pols of aan je tas. Met jullie eigen foto's en de details van de productpagina.", "punten": ["Limited edition", "Drie manieren om te dragen", "Signature Bean van 39 mm"]},
+{"ref": "RE03", "type": "Kleine gids", "onderwerp": "Zo stapel je je armbanden", "kop": "Zo stapel je je armbanden.", "tekst": "Een korte stackgids in drie stappen: begin met een statement, clash met kleur, eindig met letters. Handig voor nieuwe inschrijvers en het verhoogt de orderwaarde.", "punten": ["Begin met één statement", "Clash met kleur", "Maak het persoonlijk"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
