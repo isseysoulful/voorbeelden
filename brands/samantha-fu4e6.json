@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "samantha-fu4e6",
+"merk": "Made by Samantha",
+"domein": "madebysamantha.nl",
+"lead_id": "2026-12-16-madebysamantha.nl",
+"accent": "#855A27",
+"kop": "Vijf advertenties voor Made by Samantha, klaar om te testen.",
+"kop_kort": "Vijf redenen om voor Made by Samantha te kiezen.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Made by Samantha, handgemaakte geboortepakjes, alle newborn kleding in maat 50/56 zodat ouders niet hoeven te gokken, en een 9,9 uit meer dan 500 beoordelingen: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Made by Samantha te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde geboortepakjes van Made by Samantha",
+"product": {"naam": "Geboortepakjes van Made by Samantha", "tekst": "Dezelfde handgemaakte geboortepakjes, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu acht advertenties van Made by Samantha, vooral productcarrousels met koppen als 'De liefste newborn setjes' en 'De schattigste babykleding'. Little One Clothing draait er ruim dertig, met veel kortingscodes, en Little Lolaby en Elsía elk zeven. Wat jullie hebben en zij niet in hun advertenties zetten: Samantha zelf, die alles maakt, en een 9,9 uit meer dan 500 beoordelingen. Dat verhaal, het overslagshirtje en het kraamcadeau zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Het allereerste pakje dat je kindje draagt.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik hier een bijzonder pakje voor kiezen?", "waarom": "Jullie eigen gids zegt het al: het geboortepakje is het pakje waarin je samen naar huis gaat en dat je op elke geboortefoto terugziet. Deze advertentie begint bij dat gevoel, met jullie foto van het boxpakje Rib mini beer, en noemt pas daarna dat Samantha het maakt."},
+{"fase": "TOF", "ref": "N07", "titel": "Welk geboortepakje wordt het?", "invalshoek": "varianten", "vraag": "Welke stijlen zijn er?", "waarom": "Aanstaande ouders scrollen graag door opties. Vier bestsellers naast elkaar, met naam en prijs, maken van kijken een keuze: mini beer, flower bomb, panter of hartjes. Zo voelt de advertentie als bladeren in jullie collectie."},
+{"fase": "MOF", "ref": "N09", "titel": "Geen fabriek. Gewoon Samantha.", "invalshoek": "wie het maakt", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Wie twijfelt, wil weten bij wie ze kopen. Jullie hebben een eerlijk antwoord: Samantha maakt alles zelf in Maurik en je krijgt altijd persoonlijk antwoord. Met haar eigen woorden van de site en de 9,9 uit 500+ beoordelingen."},
+{"fase": "MOF", "ref": "N14", "titel": "Niets over het hoofdje trekken.", "invalshoek": "kenmerken", "vraag": "Is dit handig voor een newborn?", "waarom": "Het overslagshirtje lost een echt probleem op: je hoeft niets over het hoofdje te trekken. Drie kenmerken op een rij (sluiting aan de zijkant, maat 50/56, te combineren als set) en de review van Sandy, die het handig vindt met aan- en uitkleden."},
+{"fase": "BOF", "ref": "N16", "titel": "Een cadeau dat ze écht aantrekken.", "invalshoek": "seizoen/cadeau", "vraag": "Is dit een goed kraamcadeau?", "waarom": "Een groot deel van de kopers zijn vriendinnen en familie op zoek naar een kraamcadeau. De newborn set broekje + mutsje van €28,95 is daar precies goed voor, met gratis verzending vanaf €100 en een cadeaubon als je de maat niet weet."}
+],
+"nieuwsbrieven": [
+{"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Fijn dat je er bent, ik ben Samantha", "kop": "Fijn dat je er bent. Ik ben Samantha.", "tekst": "Een welkomstmail in Samantha's eigen woorden: alles zelf gemaakt, zachte stoffen en altijd persoonlijk antwoord. Zo voelt de eerste mail na de inschrijving als een berichtje van de maker, niet van een webshop.", "punten": ["Met de hand gemaakt", "9,9 uit 500+ beoordelingen", "Gratis verzending vanaf €100"]},
+{"ref": "RE03", "type": "Kleine gids", "onderwerp": "Maat 50 of maat 56? Zo kies je", "kop": "Maat 50 of maat 56? Zo kies je.", "tekst": "De vraag die jullie het vaakst krijgen, als korte gids met de maattabel uit jullie eigen artikel. Daarna het antwoord dat alleen Made by Samantha geeft: alle newborn kleding in maat 50/56.", "punten": ["Maattabel voor de eerste maanden", "Waarom 50/56", "Twee bestsellers erbij"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
