@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "azur-acjpp",
+ "merk": "Azur Natural Bodycare",
+ "domein": "azurnaturalbodycare.nl",
+ "lead_id": "2026-12-16-azurnaturalbodycare.nl",
+ "accent": "#af9272",
+ "kop": "Vijf advertenties voor Azur Natural Bodycare, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Azur te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Azur, natuurlijke zeep die met de hand gesneden wordt in Groningen, met foto's die zo mooi zijn als die van jullie: daar wil je meer mee doen dan alleen kerstacties. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Azur te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde body bars",
+ "product": {
+  "naam": "Natuurlijke body bars, handgemaakt in Groningen",
+  "tekst": "Dezelfde body bars, vijf verschillende redenen om voor Azur te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu achttien actieve advertenties van Azur in Nederland. Bijna allemaal draaien ze om kerst en cadeaus: giftsets, 'bestel vóór 18 december', een kraamcadeau en 10% korting bij inschrijving. Op 'handgemaakte zeep' zag ik verder maar een paar kleine makers adverteren, zoals Het Twentse Zeepatelier met twee advertenties. Wat jullie zepen anders maakt (wat erin zit, de Excellence Award voor Wild Flower, jullie 4,9 op Trustpilot) zag ik nog nauwelijks terug in een advertentie.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Wat zit er eigenlijk in je douchegel?", "invalshoek": "de vraag", "vraag": "Waarom zou ik zeep gebruiken in plaats van douchegel?", "waarom": "Een vraag waar iedereen even over nadenkt, met het antwoord er direct bij: de ingrediënten van Wild Flower, letterlijk van jullie productpagina. Geen fles, geen plastic."},
+  {"fase": "TOF", "ref": "N09", "titel": "Het begon met de lavendelvelden van de Côte d'Azur.", "invalshoek": "het verhaal", "vraag": "Wie zit er achter dit merk?", "waarom": "Het verhaal van Eline en de naam Azur, zoals het op jullie site staat, met jullie foto aan zee. Mensen kopen eerder van een maker die ze kennen."},
+  {"fase": "MOF", "ref": "N12", "titel": "Je eigen spa thuis, zo'n gevoel is het.", "invalshoek": "bewijs", "vraag": "Is het echt zo fijn als het eruitziet?", "waarom": "Een echte Trustpilot-review van jullie homepage, jullie trustscore van 4,9 en de Excellence Award van Wild Flower. Bewijs van anderen voor wie nog twijfelt."},
+  {"fase": "MOF", "ref": "N14", "titel": "Zacht voor je huid. Zacht voor de aarde.", "invalshoek": "waarden", "vraag": "Is het echt natuurlijk, en hoe wordt het gemaakt?", "waarom": "Jullie eigen belofte in één zin, met drie feiten van de site eronder: 100% natuurlijk, gecertificeerd vegan en cruelty-free, met de hand gesneden in Groningen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kun je niet kiezen? Probeer er vier.", "invalshoek": "drempel omlaag", "vraag": "Welke geur moet ik nemen?", "waarom": "De Sample Set van €19,95 haalt de laatste twijfel weg: vier halve bestsellers in één box. Een makkelijke eerste bestelling, en ook een cadeau."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Tips", "onderwerp": "Zo gaat je body bar het langst mee", "kop": "Zo gaat je body bar het langst mee", "tekst": "Een mail voor nieuwe klanten na hun eerste bestelling: drie gewoontes om meer uit een body bar te halen, met de zeephouder, het zeepzakje en het reisblikje uit jullie eigen shop.", "punten": ["Goed laten drogen", "Een zeepzakje voor meer schuim", "Op reis in een blikje"]},
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Geïnspireerd door de Côte d'Azur", "kop": "Geïnspireerd door de Côte d'Azur", "tekst": "Het verhaal van Eline en de eerste zepen, zoals het op jullie site staat, met drie sfeerfoto's en een Trustpilot-review. Werkt als tweede mail na inschrijving.", "punten": ["Hoe Azur begon", "Handgemaakt in Groningen", "Een review als afsluiter"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
