@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "snoezig-umyu4",
+ "merk": "Studio Snoezig",
+ "domein": "studiosnoezig.nl",
+ "lead_id": "2026-12-16-studiosnoezig.nl",
+ "accent": "#CB997E",
+ "kop": "Vijf advertenties voor Studio Snoezig, klaar om te testen.",
+ "kop_kort": "Vijf redenen om met een tegeltje te zeggen wat je voelt.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Studio Snoezig, twee mensen die vanuit hun eigen werkplek tegeltjes ontwerpen, elke line art met de hand tekenen zonder filter of AI, en inmiddels in winkels liggen en een 4,9 uit 88 beoordelingen hebben: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Studio Snoezig te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tegeltjes van Studio Snoezig",
+ "product": {
+  "naam": "Tegeltjes en line art",
+  "tekst": "Dezelfde tegeltjes van Studio Snoezig, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij Studio Snoezig nu twaalf advertenties, bijna allemaal over teksttegeltjes ('Dit jaar zeg je het wel', 'Regel het voor het hele team', 'Hoe meer je kiest, hoe voordeliger'). Vanzeven.nl draait er vijf ('Meer dan 100 tegeltjes met tekst'), Label2X acht, vooral productoverzichten. Wat jullie hebben en zij niet: line art die met de hand wordt getekend van iemands eigen foto, zonder filter of AI. Die zag ik nog niet terug in jullie advertenties, terwijl Anniek schrijft dat haar vriendin de foto meteen herkende.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Wat geef je iemand die alles al heeft?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat geef ik iemand die alles al heeft?",
+   "waarom": "De vraag waar elke cadeaukoper mee zit, met meteen het antwoord: hun eigen mooiste foto als line art op een tegel van 15 × 15 cm. Jullie eigen foto van de tegel op het houten standaardje doet de rest."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Een kaartje ligt na een week in de la.",
+   "invalshoek": "humor",
+   "vraag": "Waarom geen kaartje?",
+   "waarom": "Een knipoog die iedereen herkent: een kaartje verdwijnt, een tegeltje blijft staan. Met jullie flatlay van vier teksttegeltjes en de prijs vanaf € 11,95, zodat het meteen laagdrempelig voelt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Van jouw foto naar line art, in drie stappen.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt dat met mijn foto?",
+   "waarom": "Wie twijfelt of het met zijn foto lukt, ziet het hele proces van jullie productpagina: foto uploaden (maximaal vier personen), met de hand digitaal getekend zonder filter of AI, permanent in de tegel en binnen 5 werkdagen verzonden."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Ze herkenden de foto meteen.",
+   "invalshoek": "bewijs",
+   "vraag": "Lijkt het echt?",
+   "waarom": "De grootste twijfel bij line art is of je het herkent. De echte beoordeling van Anniek, die het als kraamcadeau gaf, beantwoordt precies die vraag, met de 4,9 uit 88 beoordelingen eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Mix & match je tegeltjes.",
+   "invalshoek": "een goede deal",
+   "vraag": "Is het voordeliger als ik er meer neem?",
+   "waarom": "Voor wie al keek: jullie Mix & Match-actie in één oogopslag, 2 voor € 22,95, 3 voor € 33,95, 4 voor € 43,95 en vanaf 5 € 10,69 per stuk, met de uitzonderingen klein erbij."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een tegeltje voor elk moment",
+   "kop": "Een tegeltje voor elk moment.",
+   "tekst": "Een cadeaugids per gelegenheid: opa en oma, een collega, kraamvisite en een geboorte, elk met jullie eigen foto en prijs, en de tegel met eigen tekst als uitweg.",
+   "punten": [
+    "Voor opa en oma, vanaf € 11,95",
+    "Voor een collega, met gratis mini-ezeltje vanaf 4",
+    "Kraamcadeau en geboortebloem"
+   ]
+  },
+  {
+   "ref": "RE07",
+   "type": "De maker aan het woord",
+   "onderwerp": "Hoi, ik ben Tessa!",
+   "kop": "Hoi, ik ben Tessa!",
+   "tekst": "Een welkomstmail in Tessa's eigen woorden van de homepage: samen met Damian, vanuit hun eigen werkplek, line art met de hand getekend, met de 10% korting op de eerste bestelling die jullie al geven.",
+   "punten": [
+    "Tessa en Damian stellen zich voor",
+    "Met de hand getekend, geen filter of AI",
+    "10% korting op de eerste bestelling"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
