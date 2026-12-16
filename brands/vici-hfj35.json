@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "vici-hfj35",
+ "merk": "Vici",
+ "domein": "vici.bike",
+ "lead_id": "2026-12-16-vici.bike",
+ "accent": "#5EC537",
+ "kop": "Vijf advertenties voor Vici, klaar om te testen.",
+ "kop_kort": "Vijf redenen om met Vici te leren fietsen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Vici, wat me meteen opviel: Vici begon aan een keukentafel, met Mark die zag dat zijn dochtertje Puck van tweeënhalf al drie kinderfietsjes had. Eén fiets die in drie stappen meegroeit, van stappen naar trappen zonder zijwieltjes, en nu de Vici Ride met een Red Dot Award erbij. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Vici te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde meegroeifiets",
+ "product": {
+  "naam": "De 3-in-1 meegroeifiets (Vici Grow) en de Vici Ride",
+  "tekst": "Dezelfde meegroeifiets van Vici, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 3],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu twaalf advertenties van jullie in Nederland, sinds begin december vooral rond buiten zijn en avontuur ('Gemaakt voor avontuur', 'Samen naar buiten', 'Zelf vooruit') en de Red Dot Award. Miles Kids draait er acht, vooral met prijs en korting, Royo Loopfietsen drie. Wat ik nog niet terugzag in jullie advertenties: het verhaal van Mark aan de keukentafel, de drie stappen van één fiets, leren fietsen zonder zijwieltjes, wat ouders en bewegingswetenschapper Joris Hoeboer erover zeggen, en jullie belofte van voor 22.00 besteld, morgen thuis.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Mijn dochter was tweeënhalf en had al drie fietsjes.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Op jullie founderspagina vertelt Mark hoe Vici ontstond: Puck van tweeënhalf had al drie fietsjes. Dat herkent elke ouder meteen, en het legt in één zin uit waarom een meegroeifiets slim is. Jullie ontwerpschetsen maken het af."},
+  {"fase": "TOF", "ref": "N03", "titel": "Zijwieltjes? Die sla je over.", "invalshoek": "probleem → oplossing", "vraag": "Hoe leert mijn kind fietsen?", "waarom": "Veel ouders denken bij leren fietsen nog aan zijwieltjes. Jullie site zegt het duidelijk: eerst balanceren, dan de trappers erop, op dezelfde fiets. Die belofte staat nog niet in jullie advertenties."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eén fiets. Drie stappen.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt dat meegroeien?", "waarom": "Wie Vici al eens zag, wil snappen hoe het zit. Jullie eigen fasebeelden met de leeftijden erbij laten in één blik zien dat het één fiets is voor 1,5 tot 5 jaar."},
+  {"fase": "MOF", "ref": "N12", "titel": "Ouders en experts over Vici.", "invalshoek": "bewijs", "vraag": "Werkt het echt?", "waarom": "Een echte Google-review van een ouder wiens dochter na de overstap meteen zelf wegfietste, naast de quote van bewegingswetenschapper Joris Hoeboer van jullie site. Bij een fiets van een paar honderd euro wil je dat eerst horen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Voor 22.00 besteld, morgen thuis.", "invalshoek": "zekerheid", "vraag": "Wat kost het en hoe snel heb ik hem?", "waarom": "Voor wie bijna besluit: de meegroeifiets voor €299, gratis verzending, 30 dagen retour, trappers en tools in de doos en achteraf betalen. Alles staat al op jullie site, de advertentie zet het op een rij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Let's grOw! Fijn dat je erbij bent", "kop": "Let's grOw! Fijn dat je erbij bent.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: het verhaal van Mark aan de keukentafel, en in drie beelden hoe één Vici meegroeit van loopfiets naar trapfiets.", "punten": ["Hoe Vici ontstond", "Drie stappen, één fiets", "Voor 22.00 besteld, morgen thuis"]},
+  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Grow of Ride: welke Vici past bij jouw kind?", "kop": "Grow of Ride: welke Vici past bij jouw kind?", "tekst": "Een vergelijkingsmail die ouders helpt kiezen tussen de 3-in-1 meegroeifiets en de nieuwe Vici Ride, op leeftijd, wielmaat en prijs.", "punten": ["Vici Grow € 299, 1 t/m 5 jaar", "Vici Ride € 449, 4 tot 6 jaar", "Red Dot Design Award 2026"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
