@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "harold-g7p7d",
+ "merk": "Harold Speelhuisjes",
+ "domein": "haroldspeelhuisjes.nl",
+ "lead_id": "2026-11-24-haroldspeelhuisjes.nl",
+ "accent": "#b0642c",
+ "kop": "Vijf advertenties voor Harold Speelhuisjes, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor een Harold-huisje te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Harold en Jop, ik las op jullie site hoe het begon: een speelhuisje voor de eigen kinderen, in de schuur na het werk, en daarna één op Marktplaats. Met dat verhaal, de voor-en-na van een leeg grasveld en een team dat alles in één dag plaatst, is er genoeg om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde speelhuisjes",
+ "product": {
+  "naam": "Houten speelhuisjes op maat, handgemaakt in Schaijk",
+  "tekst": "Dezelfde speelhuisjes, vijf verschillende redenen om voor Harold te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zestien advertenties van jullie, de nieuwste gestart op 4 december, en op dit moment draait er geen enkele. Op de zoekterm 'houten speelhuisje' draaien nu vooral aanbieders van kant-en-klare huisjes, zoals Welles Speeltoestellen met drie advertenties. Een advertentie over jullie eigen verhaal of over plaatsen in één dag heb ik daar niet tussen gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een leeg grasveld, een dag later dit",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe zou onze tuin eruitzien met zo'n huisje?",
+   "waarom": "Wie scrolt, zoekt nog niet naar een speelhuisje. Jullie eigen voor-en-na van dezelfde tuin laat in één beeld zien wat er verandert, zonder dat er iets uitgelegd hoeft te worden."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Begonnen voor de eigen kinderen",
+   "invalshoek": "wie het maakt",
+   "vraag": "Wie bouwt dit eigenlijk?",
+   "waarom": "Een speelhuisje van ruim drieduizend euro koop je niet van een naam die je niet kent. Harold en Jop in hun eigen huisje, met Harolds zin van de over-ons-pagina, maakt van een onbekend merk twee mensen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Geen bouwpakket",
+   "invalshoek": "vergelijken",
+   "vraag": "Waarom niet gewoon een bouwpakket?",
+   "waarom": "Wie gaat vergelijken, ziet ook huisjes van een paar honderd euro. Naast elkaar gezet wordt duidelijk wat het verschil is: jullie plaatsen het zelf, passen het aan de tuin aan en laten een speelklare tuin achter."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo staat het in jullie tuin",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat, van offerte tot plaatsing?",
+   "waarom": "Maatwerk en montage klinken als gedoe. Vier stappen, van model kiezen tot plaatsen in één dag, laten zien dat het juist makkelijk is, met een foto van jullie eigen team aan het werk."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "5,0 op Google, 500+ huisjes",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik ze vertrouwen met zo'n bedrag?",
+   "waarom": "Wie al twijfelt, wil vooral zekerheid. Een 5,0 op Google en meer dan 500 geplaatste huisjes, met de prijs van De Eik erbij, geven het laatste duwtje richting de offerte."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Het begon in de schuur, na het werk",
+   "kop": "Het begon in de schuur, na het werk",
+   "tekst": "Het verhaal van Harold en Jop staat nu op de over-ons-pagina, waar weinig mensen komen. Deze mail brengt het naar de inbox van iedereen die de keuzegids downloadde: de schuur, Marktplaats, 2015 en de hal in Schaijk.",
+   "punten": [
+    "Harolds eigen woorden als opening",
+    "Tijdlijn: toen, 2015, nu",
+    "Foto's van de begintijd en een knop naar de modellen"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welk speelhuisje past in jullie tuin?",
+   "kop": "Welk speelhuisje past in jullie tuin?",
+   "tekst": "Het grondvlak is de vraag die mensen het langst laat twijfelen. Deze mail zet drie modellen naast elkaar, van compact tot ruim, en eindigt bij de keuzegids en een tuinschets.",
+   "punten": [
+    "De Berk, De Eik en De Kastanje met maat en prijs",
+    "Tip over glijbaan en schommel",
+    "Knop naar de gratis keuzegids"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
