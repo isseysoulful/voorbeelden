@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "bolletoet-q6jqc",
+ "merk": "BolleToet",
+ "domein": "bolletoet.nl",
+ "lead_id": "2026-12-17-bolletoet.nl",
+ "accent": "#c08570",
+ "kop": "Vijf advertenties voor BolleToet, klaar om te testen.",
+ "kop_kort": "Met de hand gegraveerd, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team BolleToet, wat in 2014 begon aan de keukentafel is nu een eigen werkplaats in Hollandscheveld waar jullie met z'n vieren elke naam zelf graveren, zonder fabriek of tussenschakels. Met een 9,8 op Kiyoh en foto's die zo warm zijn als jullie kistjes: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor BolleToet te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu twee advertenties: een kerstcarrousel met de kerstzak, de wijnkist en de kerstballen met naam, en een advertentie voor de kinderpetten. Wie naar een gepersonaliseerd kraamcadeau zoekt, ziet vooral Kraam-cadeau.nl (zo'n 75 advertenties tegelijk) en Milody. Wat jullie hebben en ik niet terugzag in jullie advertenties: het verhaal van de keukentafel en de eigen werkplaats, dat jullie elke naam zelf graveren, de 9,8 op Kiyoh en de herinneringskisten.",
+ "product_zin": "Dezelfde BolleToet",
+ "product": {
+  "naam": "Gepersonaliseerde houten cadeaus",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Geen fabriek. Elke naam graveren we zelf.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Persoonlijke cadeaus zie je overal, maar dat jullie elke naam zelf graveren in Hollandscheveld maakt het verschil. Het keukentafelverhaal staat al op jullie site en maakt van een product een merk."},
+  {"fase": "TOF", "ref": "N02", "titel": "Het eerste echofotootje verdient een eigen plekje.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit willen?", "waarom": "Een herinneringskistje koop je om het gevoel, niet om het hout. Jullie eigen foto met de echo en de zwangerschapstest laat dat moment zien voordat er een woord tekst nodig is."},
+  {"fase": "MOF", "ref": "N15", "titel": "Jouw naam, in drie stappen.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt personaliseren?", "waarom": "Wie twijfelt, vraagt zich af of personaliseren ingewikkeld is of lang duurt. Drie stappen, met de keuze uit lettertypes en verzending binnen 1 tot 2 werkdagen, nemen dat weg."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,8 gemiddeld op Kiyoh.", "invalshoek": "bewijs", "vraag": "Kan ik dit merk vertrouwen?", "waarom": "Een cadeau met naam kun je niet ruilen, dus wil je zeker weten dat het goed wordt. Jullie Kiyoh-score en sinds 2014 zeggen meer dan elke belofte."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kerst van hout, voor op tafel.", "invalshoek": "seizoen/cadeau", "vraag": "Is dit iets voor nu?", "waarom": "Wie al weet wat BolleToet is, heeft nu een reden nodig om te bestellen. De kersttafel met echte prijzen en gratis verzending vanaf € 50 geeft die reden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Het begon aan onze keukentafel", "kop": "Het begon aan onze keukentafel.", "tekst": "Een welkomstmail in jullie eigen woorden: vier vrouwen uit Hollandscheveld, de hobby die een werkplaats werd en waarom jullie alles zelf graveren.", "punten": ["9,8 gemiddeld op Kiyoh", "Binnen 1 tot 2 werkdagen verzonden", "Gratis verzending vanaf € 50"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeau met naam, voor elk moment", "kop": "Een cadeau met naam, voor elk moment.", "tekst": "Jullie 'shop per moment' als nieuwsbrief: zwangerschap, geboorte en kerst, elk met één cadeau en een echte prijs.", "punten": ["Kistje 'Baby on the way' vanaf € 12,99", "Herinneringskist XL € 49,99", "Serveerbordje kerst € 12,95"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
