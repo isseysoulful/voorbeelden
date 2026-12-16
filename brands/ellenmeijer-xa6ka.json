@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "ellenmeijer-xa6ka",
+"merk": "Ellen Meijer",
+"domein": "ellen-meijer.nl",
+"lead_id": "2026-10-29-ellen-meijer.nl",
+"accent": "#E5B200",
+"kop": "Vijf advertenties voor Ellen Meijer, klaar om te testen.",
+"kop_kort": "Vijf redenen om voor Ellen Meijer te kiezen.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Ellen Meijer, sieraden die met de hand in een atelier in Hilversum worden gemaakt en inmiddels in meer dan 80 winkels liggen, met een 9,4 op Kiyoh: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Ellen Meijer te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde oorbellen van Ellen Meijer",
+"product": {"naam": "Handgemaakte oorbellen met edelsteen en gouddraad", "tekst": "Dezelfde oorbellen van Ellen Meijer, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien de advertenties van Ellen Meijer vooral met de productnaam als kop, zoals 'Grote gouden strik oorbellen met strass', en eerder seizoensreeksen als 'Voorjaar' en 'Valentijn'. Le Rêve Amsterdam zet op dit moment 'Twee keer gekozen door British Vogue' en gratis oorknopjes vooraan, en sieraden by e draait 'Jouw feestlook verdient deze oorbellen'. Wat jullie hebben en zij niet: een eigen atelier in Hilversum, meer dan 80 winkels die jullie verkopen en een 9,4 uit 287 beoordelingen. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Elk paar oorbellen maken we zelf.", "invalshoek": "de maker", "vraag": "Wie maakt deze sieraden eigenlijk?", "waarom": "Jullie over-ons-pagina zegt het: alle oorbellen en kettingen worden met de hand gemaakt in het atelier in Hilversum. Met jullie eigen foto van een rek vol oorbellen laat je dat zien, voordat het over prijs of product gaat."},
+{"fase": "TOF", "ref": "N07", "titel": "Eén bloem van gouddraad. Vijf kleuren.", "invalshoek": "varianten", "vraag": "Is er een kleur die bij mij past?", "waarom": "De oorbellen met een bloem van kant gouddraad en een druppel resin bestaan in groen, paars, rood, bruin en gemêleerd, allemaal €34,95. Vijf kleuren naast elkaar laten de keuze zien en nodigen uit om je eigen kleur te kiezen."},
+{"fase": "MOF", "ref": "N12", "titel": "9,4 uit 10.", "invalshoek": "bewijs", "vraag": "Kan ik deze winkel vertrouwen?", "waarom": "Wie twijfelt, zoekt bewijs. Jullie 9,4 uit 287 beoordelingen op Kiyoh en de meer dan 80 winkels in binnen- en buitenland die jullie sieraden verkopen, beantwoorden dat in één beeld."},
+{"fase": "MOF", "ref": "N14", "titel": "Waar je naar kijkt.", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies voor €37,50?", "waarom": "Bij sieraden wil je weten waar het van gemaakt is. De advertentie zet de onderdelen van één paar op een rij: een tussenstuk van bloemen in 24K goldplated, een druppel onyx, met de hand gemaakt in Hilversum, €37,50."},
+{"fase": "BOF", "ref": "N17", "titel": "Verzonden in een luxe doosje.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt, en komt het mooi aan?", "waarom": "Voor wie al op de site was: gratis verzending boven €50, een luxe doosje, 14 dagen zichttermijn en niet goed, geld terug. Precies wat jullie zelf bovenaan de site zetten, nu als laatste duwtje in één advertentie."}
+],
+"nieuwsbrieven": [
+{"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Uit ons atelier in Hilversum", "kop": "Uit ons atelier in Hilversum.", "tekst": "Een welkomstmail met het verhaal van Ellen: sieraden die met de hand gemaakt worden in Hilversum, stenen van over de hele wereld, meer dan 80 winkels en een showroom waar je langs kunt komen. Ik zag op de site nog geen aanmelding voor een nieuwsbrief; dit is een goede eerste mail als die er komt.", "punten": ["Ellen en het atelier", "Edelsteen, parel en schelp", "De showroom in Hilversum"]},
+{"ref": "RE03", "type": "Gids", "onderwerp": "Welke steen hoort bij jouw sterrenbeeld?", "kop": "Welke steen hoort bij jouw sterrenbeeld?", "tekst": "Jullie hebben al een pagina met sterrenbeelden en edelstenen. Als nieuwsbrief wordt dat een gids om zelf te lezen of door te sturen, met een paar dat erbij past.", "punten": ["Steen per sterrenbeeld", "Handig als cadeauhulp", "Met een passend paar oorbellen"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
