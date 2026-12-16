@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "goaeditions-t5h22",
+ "merk": "Goa Editions",
+ "domein": "goaeditions.com",
+ "lead_id": "2026-11-24-goaeditions.com",
+ "accent": "#582C19",
+ "kop": "Vijf advertenties voor Goa Editions, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een meubel van Goa Editions te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Goa Editions, wat me op jullie site meteen opviel: Cas ontwerpt elk meubel zelf en een familiewerkplaats in India maakt het, in kleine oplage, van mangohout met een tweede leven. En jullie bezorgen en monteren zelf, binnen 3 weken. Dat zijn sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde meubels",
+ "product": {
+  "naam": "Zelf ontworpen meubels van mangohout",
+  "tekst": "Dezelfde meubels, vijf verschillende redenen om bij Goa Editions te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu drie actieve advertenties van Goa Editions, vooral productadvertenties met de namen van de meubels erbij (Tv meubel Anjuna, Dressoir Candolim, Dressoir Anjuna). Huis van Mango heeft er acht actief, CaveTown tientallen. Wat ik nog niet zag: het verhaal van Cas en de werkplaats in India, het mangohout met een tweede leven, jullie 250+ reviews en dat jullie zelf bezorgen en monteren. Daar heb ik deze vijf op gebouwd.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Van een reis door India naar jouw woonkamer",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt deze meubels eigenlijk, en waarom zijn ze anders dan in een gewone meubelzaak?",
+   "waarom": "Het verhaal van Cas, die na een reis door India zijn eigen ontwerpen laat maken door een familiewerkplaats, maakt van een dressoir een merk met een gezicht. Dat onderscheidt jullie van de grote mangohout-winkels."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een meubel dat je niet bij de buren ziet staan",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe vind ik een meubel dat niet iedereen al heeft?",
+   "waarom": "Wie een tv-meubel van een paar honderd euro koopt, wil iets bijzonders. De gelimiteerde oplage en designs die alleen bij jullie te koop zijn, spreken precies dat gevoel aan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Hout met een tweede leven",
+   "invalshoek": "transparantie",
+   "vraag": "Is mangohout wel duurzaam, en waar komt het vandaan?",
+   "waarom": "Jullie gebruiken hout van mangobomen die geen vruchten meer geven. Dat is een concreet antwoord op de twijfel over duurzaamheid, en laat de nerf zien die elk meubel anders maakt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "5/5 op Google, uit meer dan 250 reviews",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik een webshop die ik niet ken vertrouwen met een aankoop van honderden euro's?",
+   "waarom": "Bij een meubel van €600 tot €900 is vertrouwen de grootste drempel. De 5/5 uit 250+ Google-reviews en het atelier waar je op afspraak kunt kijken, nemen die weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Wij bezorgen. Wij monteren.",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe krijg ik zo'n groot meubel in huis, en wat als het tegenvalt?",
+   "waarom": "Bezorging binnen 3 weken op de juiste plek, montage door jullie eigen team en geld terug als het niet is wat je verwachtte: dat staat op de productpagina, maar nog niet in een advertentie."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Goa Editions, dit is ons verhaal",
+   "kop": "Welkom bij Goa Editions",
+   "tekst": "Jullie hebben al een inschrijfblok voor nieuwe meubels en pre-orders. Deze welkomstmail vertelt nieuwe inschrijvers meteen wie Cas is, waar de meubels gemaakt worden en wat ze als inschrijver krijgen.",
+   "punten": [
+    "Het verhaal van Cas en de werkplaats in India",
+    "Zelf ontworpen, mangohout met een tweede leven, zelf bezorgd",
+    "Als eerste nieuwe meubels en pre-orders zien"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Vergelijking",
+   "onderwerp": "Houten blad of travertin? Zo kies je jouw dressoir",
+   "kop": "Houten blad of travertin? Zo kies je jouw dressoir",
+   "tekst": "Wie twijfelt tussen twee dressoirs, koopt vaak geen van beide. Deze mail zet Dressoir Paula en Dressoir Tirlot naast elkaar en nodigt uit om ze in het atelier te komen bekijken.",
+   "punten": [
+    "Paula: mangohouten blad, €795",
+    "Tirlot: travertin blad, vanaf €845",
+    "Op afspraak bekijken in Heeswijk-Dinther"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
