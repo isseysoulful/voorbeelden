@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "nouvellevie-qhfup",
+ "merk": "Nouvelle Vie Baby",
+ "domein": "nouvelleviebaby.nl",
+ "lead_id": "2026-11-26-nouvelleviebaby.nl",
+ "accent": "#B97836",
+ "kop": "Vijf advertenties voor Nouvelle Vie Baby, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor handgemaakt te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: Nouvelle Vie begon met Zoë. Daniëlle bedacht de kleding, Minke wist hoe ze het moest maken, en nog steeds gaat alles door jullie eigen handen in Westerbork. Daarbij kun je de naam van een kindje laten borduren, en jullie foto's in de rieten wieg zijn prachtig. Dat zijn sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgemaakte babykleding",
+ "product": {
+  "naam": "Handgemaakte boxpakjes, outfits en speendoekjes met naam",
+  "tekst": "Dezelfde handgemaakte babykleding, vijf verschillende redenen om ervoor te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu 4 advertenties live in de Meta-advertentiebibliotheek, vooral boxpakjes en de babykamer. Op 'handgemaakte babykleding' adverteert in Nederland ook Little One Clothing, en op kraamcadeaus met een geborduurde naam zie ik onder meer Little Mack en Krijgnaamketting (die laatste met minstens 7 actieve advertenties). Het verhaal van Daniëlle en Minke en het borduren van de naam heb ik nog niet in jullie advertenties gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Daniëlle bedenkt het. Minke maakt het.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk, en waarom is het anders dan in de winkel?",
+   "waarom": "Moeder en dochter die alles zelf ontwerpen en maken: dat staat op jullie over-ons-pagina, maar nog niet in jullie advertenties. Bij babykleding koop je net zo goed het verhaal als het pakje."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Voor de mooiste eerste momenten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe wil ik dat die eerste weken eruitzien?",
+   "waarom": "Jullie eigen foto van een slapende baby in de rieten wieg en jullie eigen zin 'gemaakt om te koesteren en door te geven'. Geen korting, alleen het gevoel, voor mensen die jullie nog niet kennen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Met de naam van je kindje erop.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Kan ik er de naam op laten zetten, en hoe gaat dat?",
+   "waarom": "Borduren met naam is jullie sterkste cadeau-argument, maar het zit nu verstopt in een collectie. In drie stappen met de foto van 'Pip' en jullie lettertypes snapt iedereen het meteen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Boxpakje rib teddyberen.",
+   "invalshoek": "kenmerken",
+   "vraag": "Is het zacht genoeg, en van welke stof is het?",
+   "waarom": "94% katoen, 6% lycra, rekbaar en ademend: precies wat een ouder wil weten. Naast de foto van het pakje haalt een korte lijst met de prijs de twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Het kraamcadeau dat ze gaan bewaren.",
+   "invalshoek": "seizoen/cadeau",
+   "vraag": "Wat geef ik op kraambezoek, en komt het op tijd?",
+   "waarom": "Een complete outfit, inpakken als cadeautje, gratis verzending vanaf 75 euro en binnen 1-2 werkdagen verzonden. Alles wat iemand nodig heeft om nu te bestellen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Nouvelle Vie",
+   "kop": "Welkom bij Nouvelle Vie.",
+   "tekst": "De eerste mail na het aanmelden: het verhaal van Zoë, Daniëlle en Minke, en de beloofde 10% korting op de eerste bestelling.",
+   "punten": ["Het verhaal achter de naam", "Alles door eigen handen", "10% korting op je eerste bestelling"]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Op kraambezoek? Drie cadeaus die ze bewaren",
+   "kop": "Op kraambezoek? Drie cadeaus die ze bewaren.",
+   "tekst": "Een kleine cadeaugids met een speendoekje met naam, een boxpakje en een complete outfit, met prijs en inpakservice.",
+   "punten": ["Speendoekje met naam", "Boxpakje lieve beertjes", "Outfit maantjes"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
