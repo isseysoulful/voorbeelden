@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "goodhair-39mhp",
+ "merk": "Good Hair NL",
+ "domein": "good-hair.nl",
+ "lead_id": "2026-11-25-good-hair.nl",
+ "accent": "#8BB4A4",
+ "kop": "Vijf advertenties voor Good Hair NL, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Good Hair NL te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Raïsa, wat me op jullie site meteen opviel: natuurlijke haarverzorging speciaal voor krultype 3 en 4, met een hair quiz, samples om eerst te proberen en zelfs een krullenworkshop voor ouders en kinderen. En die ene zin op de over-ons-pagina: wij kennen jou, want wij zijn jou. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde producten",
+ "product": {
+  "naam": "Natuurlijke haarverzorging voor wavy, curly en coily haar",
+  "tekst": "Dezelfde producten, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: sinds december 2025 heeft Good Hair NL zo'n 24 advertenties op Meta gedraaid, de laatste gestart op 21 oktober; op dit moment staat er geen enkele live. Curly Secret, ook een krullenmerk, heeft er nu ruim 80 tegelijk actief, vooral rond reviews, vegan en korting. Een advertentie over de hair quiz, over de samples of over wie er achter het merk zit heb ik bij jullie nog niet gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Wij kennen jou, want wij zijn jou.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit merk wel voor mijn haar?",
+   "waarom": "Wie krullen of kroeshaar heeft, zoekt een merk dat haar haar echt snapt. De zin van jullie over-ons-pagina, met een foto van twee vrouwen met krullen, zegt in één keer: dit is voor jou."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Welke producten heeft mijn haar nou nodig?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Welke producten passen bij mijn haar?",
+   "waarom": "Dat is precies de vraag waar veel mensen op vastlopen. Jullie hair quiz geeft het antwoord, maar staat nu alleen op de site. Als advertentie wordt de quiz de eerste stap naar een bestelling."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Drie keer yes.",
+   "invalshoek": "kenmerken-checklist",
+   "vraag": "Wat zit er eigenlijk in?",
+   "waarom": "Natuurlijk, cruelty free en recyclebaar: drie dingen die jullie al op de homepage zeggen. In een rustige checklist geven ze vertrouwen aan wie het merk net heeft ontdekt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Je krullenroutine in drie stappen.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Waar begin ik?",
+   "waarom": "Een routine klinkt al snel ingewikkeld. De Curly Starter Set in drie stappen, shampoo, leave-in en borstel, laat zien dat beginnen juist simpel is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Zes producten in proefformaat, voor € 9,95.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet bij mijn haar past?",
+   "waarom": "Bij haarproducten is de twijfel vaak: werkt het voor mij? De samples van 6 x 15 ml halen dat risico weg, en zijn een makkelijke eerste bestelling."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Good Hair NL, zo begin je",
+   "kop": "Welkom in de community. Wij kennen jou, want wij zijn jou.",
+   "tekst": "Ik zag op de site nog geen pop-up voor nieuwe bezoekers. Deze mail vertelt het verhaal van Raïsa en wijst de weg in drie stappen.",
+   "punten": [
+    "Het verhaal achter Good Hair NL",
+    "Natural, cruelty free en recycle in één oogopslag",
+    "Quiz, samples en de Curly Starter Set als startpunt"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Vergelijking",
+   "onderwerp": "Curls of Fro's: welke leave-in past bij jou?",
+   "kop": "Curls of Fro's: welke leave-in past bij jouw haar?",
+   "tekst": "Jullie leave-in bestaat in twee varianten. Deze mail zet ze naast elkaar, zodat klanten zonder twijfel de juiste kiezen.",
+   "punten": [
+    "Curls voor type 2B t/m 3B",
+    "Fro's voor type 3C t/m 4C",
+    "Twijfel? Samples of de hair quiz"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
