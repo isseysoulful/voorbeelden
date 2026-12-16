@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "bedrukjeblokje-dqf5y",
+ "merk": "Bedrukjeblokje",
+ "domein": "bedrukjeblokje.nl",
+ "lead_id": "2026-11-27-bedrukjeblokje.nl",
+ "accent": "#F06400",
+ "kop": "Vijf advertenties voor Bedrukjeblokje, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een steentje persoonlijk te maken.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: jullie begonnen in 2020 met straatnaambordjes via Facebookgroepen, en nu printen jullie alles zelf op een eigen flatbedprinter, met inkt die speelgoedveilig is. Daar komen ontwerpen in 1 minuut en gratis verzending vanaf 50 euro bij. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde steentjes",
+ "product": {
+  "naam": "Gepersonaliseerde bouwsteentjes, borden, harten en fotopuzzels",
+  "tekst": "Dezelfde steentjes, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu twee advertenties live in de Meta-advertentiebibliotheek, de nieuwste van 14 december, en eerder dit jaar liepen er reeksen in februari, augustus en oktober. Op zoektermen als 'gepersonaliseerde bouwstenen' en 'lego bedrukken' adverteert in Nederland nu verder niemand. Die ruimte is van jullie, zeker rond de feestdagen: een cadeau dat niemand anders heeft, ontworpen in een minuut.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Zoek je een cadeau dat niemand anders heeft?",
+   "invalshoek": "de vraag",
+   "vraag": "Wat geef ik iemand die alles al heeft?",
+   "waarom": "Iedereen zoekt rond de feestdagen naar een cadeau dat persoonlijk is. Jullie fotopuzzel met eigen foto is daar het antwoord op, en jullie eigen sfeerfoto laat meteen zien hoe het eruitziet."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Begonnen met straatnaambordjes in Facebookgroepen.",
+   "invalshoek": "de makers",
+   "vraag": "Wie zit hierachter, en is dit echt goed gemaakt?",
+   "waarom": "Jullie over-pagina vertelt het verhaal van Kees en George en de eigen flatbedprinter. Met het plaatsnaambord van Barendrecht erbij voelt het meteen echt en lokaal."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Zo ontwerp je het in 1 minuut.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is dat ontwerpen niet ingewikkeld?",
+   "waarom": "Jullie beloven 'ontwerp in 1 minuut'. In drie stappen laten zien hoe dat gaat haalt de drempel weg voor iemand die nog nooit iets heeft laten bedrukken."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke maak jij persoonlijk?",
+   "invalshoek": "kiezen uit varianten",
+   "vraag": "Wat kan ik allemaal laten maken, en wat kost het?",
+   "waarom": "Jullie assortiment is groot. Vier populaire producten naast elkaar met prijs maken kiezen makkelijk: van een straatnaambord van 5,95 euro tot een fotopuzzel van 39 euro."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Gratis verzending vanaf 50 euro.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat kost verzenden, en hoe snel heb ik het?",
+   "waarom": "Gratis verzending vanaf 50 euro, levering in 2 tot 5 werkdagen en speelgoedveilige inkt staan al op jullie site. In één beeld bij elkaar is dat het laatste zetje voor iemand die twijfelt."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Van Facebookgroep tot eigen printer",
+   "kop": "Van Facebookgroep tot eigen printer.",
+   "tekst": "Een welkomstmail met het verhaal van Kees en George: begonnen met straatnaambordjes, nu een eigen printer, en meteen drie dingen om zelf te ontwerpen.",
+   "punten": ["Het verhaal achter Bedrukjeblokje", "Speelgoedveilige eco-solvent inkt", "Drie ontwerpen om mee te beginnen"]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Vier cadeaus die je nergens anders vindt",
+   "kop": "Vier cadeaus die je nergens anders vindt.",
+   "tekst": "Een cadeaumail voor de feestdagen: vier persoonlijke cadeaus met prijs, van straatnaambord tot fotopuzzel, en gratis verzending vanaf 50 euro.",
+   "punten": ["Vier cadeaus met prijs", "In 1 minuut ontworpen", "Gratis verzending vanaf 50 euro"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
