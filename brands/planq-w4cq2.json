@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "planq-w4cq2",
+  "merk": "PLANQ",
+  "domein": "planq.nl",
+  "lead_id": "2026-12-16-planq.nl",
+  "accent": "#582C19",
+  "kop": "Vijf advertenties voor PLANQ, klaar om te testen.",
+  "kop_kort": "Vijf redenen voor een stoel met een verleden.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team PLANQ, meubels van oude uniformen en denim, een tafel uit een gymvloer van veertig jaar en een merk dat per ongeluk begon als afstudeerproject: dat zijn verhalen die je op Instagram niet vaak ziet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor PLANQ te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde PLANQ-meubels",
+  "product": {
+    "naam": "PLANQ",
+    "tekst": "Dezelfde circulaire meubels van Rezign en hergebruikt hout, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu zeven advertenties van PLANQ, vooral over BAKKIE en koffiedik, 'Nederlands gemaakt, bewust ontworpen' en een advertentie voor architecten. ecoBirdy, ook meubels van gerecycled materiaal, draait er zeven met kerstaanbiedingen. Wat jullie hebben en nog niet in jullie advertenties zetten: hoe Planq per ongeluk begon, de Gymfloor-tafel uit een oude gymvloer, de zes Rezign-kleuren en de proefdoos van € 5.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N06", "titel": "Planq is eigenlijk per ongeluk ontstaan.", "invalshoek": "de makers", "vraag": "Wie zit hierachter?", "waarom": "Mensen kopen eerder van makers dan van een merk. Jullie eigen openingszin van de over-ons-pagina, met jullie eigen foto in een berg oude kleding: in één beeld zie je waar het om draait."},
+    {"fase": "TOF", "ref": "N04", "titel": "Hier werd 40 jaar gegymd. Nu eet je eraan.", "invalshoek": "humor", "vraag": "Waarom zou ik stoppen met scrollen?", "waarom": "Een gymvloer met lijnen en al als eettafel is een verrassing die mensen doorsturen. Een knipoog in de kop, de echte panelen eronder, en meteen de tafel zelf."},
+    {"fase": "MOF", "ref": "N07", "titel": "Zes kleuren. Elk met een eigen verleden.", "invalshoek": "varianten", "vraag": "Welke past bij mijn interieur?", "waarom": "Wie geïnteresseerd is, wil kiezen. Alle zes Rezign-kleuren naast elkaar, van Army tot Vlas, met jullie eigen zin dat geen twee stoelen hetzelfde zijn."},
+    {"fase": "MOF", "ref": "N15", "titel": "Van oude kleding naar een stoel in vier stappen.", "invalshoek": "hoe het werkt", "vraag": "Hoe kan een stoel nou van kleding zijn?", "waarom": "Twijfel over kwaliteit neem je weg door te laten zien hoe het gemaakt wordt: inzamelen, versnipperen, persen met een biobased bindmiddel, en meubels maken in Nederland. Met FSC en de EPD van Rezign als bewijs."},
+    {"fase": "BOF", "ref": "N17", "titel": "Eerst voelen, dan kiezen.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of de kleur goed is?", "waarom": "Voor mensen die al op de site waren: een meubel van een paar honderd euro bestel je niet op een schermkleur. De proefdoos met alle zes kleuren voor € 5 maakt de eerste stap heel klein."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon per ongeluk (ja, echt waar)", "kop": "Het begon per ongeluk. Ja, echt waar.", "tekst": "Voor nieuwe inschrijvers: van afstudeerproject tot meubelmerk, hoe oude uniformen, werkkleding en denim Rezign-fineer worden, en dat vrijwel alles in Nederland gemaakt wordt.", "punten": ["Begonnen als afstudeerproject", "Van textielafval tot meubel", "Vrijwel alles gemaakt in Nederland"]},
+    {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke Rezign-kleur past bij jou?", "kop": "Welke Rezign-kleur past bij jou?", "tekst": "Een korte keuzehulp langs de zes Rezign-kleuren, elk met waar hij mooi staat, en de proefdoos van € 5 voor wie nog twijfelt.", "punten": ["Zes kleuren naast elkaar", "Per kleur een interieurtip", "Proefdoos met alle kleuren voor € 5"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
