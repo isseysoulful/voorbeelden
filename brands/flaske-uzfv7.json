@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "flaske-uzfv7",
+ "merk": "FLASKE",
+ "domein": "flaske.com",
+ "lead_id": "2026-12-16-flaske.com",
+ "accent": "#D63A2F",
+ "kop": "Vijf advertenties voor FLASKE, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor FLASKE te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team FLASKE, een backpacker wiens waterflesje in de Andes bevriest en die op de stranden van Zuid-Amerika het plastic ziet liggen, en daar een B Corp van maakt die al ruim 63 miljoen plastic flessen heeft bespaard: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor FLASKE te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde flessen en bekers van FLASKE",
+ "product": {
+  "naam": "Drinkflessen en koffiebekers",
+  "tekst": "Dezelfde producten van FLASKE, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij FLASKE nu vijftien advertenties, vooral rond 2+1 gratis, een cadeau met naam en relatiegeschenken voor teams. Dopper draait er op dit moment zo'n achtentwintig, met hun travel mug, hun impactrapport en 'Made for life, not just for Christmas'. Wat jullie hebben en ik nog niet terugzag in jullie advertenties: het verhaal van Ruben in de Andes, wat 24 uur ijskoud in het echt betekent, en het bewijs van 63 miljoen bespaarde flessen en jullie B Corp-certificaat.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Plastic flesje lauw. Jouw FLASKE nog ijskoud.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Waarom zou ik een andere fles nemen?",
+   "waarom": "Iedereen kent lauw, plakkerig water uit een plastic flesje. Met jullie eigen padelfoto laat de advertentie zien wat 24 uur ijskoud en 12 uur warm oplevert, zonder dat iemand jullie al hoeft te kennen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Het begon met een bevroren flesje in de Andes.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit hierachter?",
+   "waarom": "Op jullie site vertelt Ruben hoe zijn waterflesje in de bergen bevroor en hoe hij op de stranden het plastic zag. Dat verhaal maakt FLASKE anders dan een fles uit een schap, en het staat nu nog niet in jullie advertenties."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Eén fles. Jaren mee.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat krijg ik voor € 39?",
+   "waarom": "Wie twijfelt over de Signature Bottle ziet hier in één oogopslag wat hij kan: 24 uur koud, lekvrij met één klik, vaatwasserbestendig, BPA-vrij en 2 jaar garantie. Alles uit jullie eigen productpagina."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "63.006.060 plastic flessen bespaard.",
+   "invalshoek": "bewijs",
+   "vraag": "Maakt het echt verschil?",
+   "waarom": "Het getal op jullie site en het B Corp-certificaat zijn sterk bewijs voor iemand die jullie nog niet kent. Samen met de foto van de padelgroep wordt het een beweging om bij te horen, niet alleen een fles."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Vóór 21 december besteld, op tijd onder de boom.",
+   "invalshoek": "zekerheid",
+   "vraag": "Is het op tijd binnen voor Kerst?",
+   "waarom": "Voor wie al wil kopen haalt deze de laatste twijfel weg: de kerstdeadline, 2+1 gratis, bezorging in 1 à 2 werkdagen, gratis verzending vanaf € 50, 30 dagen retour en 2 jaar garantie. Alles wat jullie site nu al belooft."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Hoe een bevroren waterflesje FLASKE begon",
+   "kop": "Hoe een bevroren waterflesje FLASKE begon.",
+   "tekst": "Het verhaal van Ruben: als backpacker in Zuid-Amerika, het plastic op de stranden, het bevroren flesje in de Andes en het hete water in Peru. Met daaronder de 63 miljoen bespaarde flessen, het B Corp-certificaat en de Plastic Soup Foundation.",
+   "punten": ["Het begin als backpacker", "63 miljoen flessen bespaard", "B Corp en Plastic Soup Foundation"]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een cadeau met hun naam erop",
+   "kop": "Een cadeau met hun naam erop.",
+   "tekst": "Een korte cadeaugids voor de feestdagen: Signature Bottle, Coffee Cup, de His / Hers-bundel en de Kids Bottles, met gravering, 2+1 gratis en de kerstdeadline van 21 december.",
+   "punten": ["Vier cadeaus met prijs", "Gravering met naam", "Vóór 21 december besteld"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
