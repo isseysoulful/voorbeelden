@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "droomhout-4mgcd",
+ "merk": "DroomHout",
+ "domein": "droomhout.nl",
+ "lead_id": "2026-12-02-droomhout.nl",
+ "accent": "#D8B48A",
+ "kop": "Vijf advertenties voor DroomHout, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een tafel bij DroomHout te laten maken.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Jacques, wat me op jullie site meteen opviel: van stam tot tafel in één gebouw, met de showroom naast de fabriek, en dat sinds 2008. Daar komen de mooiste tafels uit, zoals Annemarie van 200 tot 360 cm, en jullie klanten geven een 4,8 op Google. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde meubels",
+ "product": {
+  "naam": "Massief houten meubels op maat, gemaakt in Utrecht",
+  "tekst": "Dezelfde meubels, vijf verschillende redenen om bij DroomHout te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait nu één advertentie van DroomHout, over gratis interieuradvies in de design studio. Mister Tafel, dat ook tafels op maat maakt, heeft er op dit moment ruim vijftig tegelijk live: over de 3D-configurator, kleurstalen, maatwerk en hun showroom. Jullie hebben al die dingen ook, plus een eigen fabriek, maar in jullie advertenties zie ik ze nog niet terug.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Een eettafel van 3 meter? Die maken we gewoon voor je.",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Kan ik een tafel laten maken die precies in mijn ruimte past?",
+   "waarom": "Wie een grote tafel zoekt, vindt in de winkel zelden de juiste maat. Eettafel Annemarie van 200 tot 360 cm beantwoordt die zoekvraag in één beeld."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Van stam tot tafel, in één gebouw.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk, en waar?",
+   "waarom": "Een eigen fabriek in Utrecht is iets wat de meeste meubelwinkels niet hebben. Een foto uit de werkplaats laat zien dat het echt vakwerk is, en maakt de prijs logischer."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Kies je kleur met je handen.",
+   "invalshoek": "varianten",
+   "vraag": "Welke houtkleur past bij mijn interieur?",
+   "waarom": "Bij een meubel van duizenden euro's is twijfel over de kleur de grootste rem. De zes basiskleuren naast elkaar, met het stalenpakket en de showroom als volgende stap, nemen die twijfel weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt jouw tafel op maat tot stand",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat maatwerk in de praktijk?",
+   "waarom": "Maatwerk klinkt ingewikkeld. Drie stappen, van de 3D-configurator via gratis advies in de showroom tot gratis bezorging, laten zien dat het juist makkelijk is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "4,8 op Google, 9,5 bij WebwinkelKeur",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik ze vertrouwen met zo'n grote aankoop?",
+   "waarom": "Wie al bijna een bezoek plant, wil zekerheid. De scores en een echte review over uitvoering tot op de millimeter geven het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Vader, zoon en een oude werkplaats in Utrecht",
+   "kop": "Vader en zoon, een oude werkplaats en heel veel hout",
+   "tekst": "Nieuwe Dream Club-leden krijgen nu 5% korting, maar nog niet het verhaal achter de fabriek. Deze mail vertelt het in een korte tijdlijn, van de overname in 2008 tot de showroom naast de fabriek.",
+   "punten": [
+    "Pierre en Jacques Mentrop beginnen in 2008",
+    "Erkend leerbedrijf sinds 2009",
+    "Een uitnodiging om de fabriek te komen zien"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welke houtkleur past bij jouw interieur?",
+   "kop": "Welke houtkleur past bij jouw interieur?",
+   "tekst": "Op een scherm is het verschil tussen eiken en noten lastig te zien. Deze mail zet de zes basiskleuren naast elkaar en eindigt bij het stalenpakket of een bezoek aan de showroom.",
+   "punten": [
+    "Zes basiskleuren met een korte tip per kleur",
+    "Het stalenpakket om thuis te voelen",
+    "Gratis interieuradvies in de showroom"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
