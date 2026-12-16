@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "cocktailzak-qkqbs",
+ "merk": "Cocktailzak",
+ "domein": "cocktailzak.nl",
+ "lead_id": "2026-12-16-cocktailzak.nl",
+ "accent": "#E83545",
+ "kop": "Vijf advertenties voor Cocktailzak, klaar om te testen.",
+ "kop_kort": "Vijf redenen om de bar in huis te halen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie webshop.",
+ "noot": "Wat me in jullie webshop meteen opviel: verse cocktails met spirits van Lucas Bols, in een zak met tapkraantje, 8 weken houdbaar en vanaf €3,60 per glas. En met een 4,7 uit 188 reviews zijn jullie klanten er duidelijk blij mee. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde cocktailzak",
+ "product": {
+  "naam": "Verse cocktails en mocktails in een tapzak, 10, 16 of 25 glazen",
+  "tekst": "Dezelfde cocktailzak, vijf verschillende redenen om hem te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: jullie hebben nu acht advertenties live in de Meta-advertentiebibliotheek, vooral rond oud en nieuw, kerst en de prijs per cocktail. De Kuyper Cocktails heeft er tegelijk minstens negen actief. Wat jullie hebben en zij niet: vers bereid, met een tapkraantje en een romige schuimlaag in tien seconden. Daar kun je een vaste reeks omheen bouwen: eerst het gevoel van de bar thuis, dan laten zien hoe het werkt en wat klanten zeggen, en de prijs per cocktail als laatste zetje. Alcoholadvertenties alleen naar 18+, met de NIX18-regel erbij.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Vrijdag, 18:00. De bar is open.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik cocktails in huis halen?",
+   "waarom": "Een verse Pornstar Martini aan je eigen tafel is een gevoel, geen product. Die vrijdagavond laten zien trekt mensen die nog nooit aan een cocktailzak hebben gedacht."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Jij hoort óók op het feest. Niet achter de bar.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Moet ik dan de hele avond cocktails staan shaken?",
+   "waarom": "Jullie zetten op de site zelf de acht flessen en het plakkerige aanrecht tegenover één zak. Wie een feestje geeft, herkent dat probleem meteen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo werkt een Cocktailzak.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe krijg ik die schuimlaag zonder bar?",
+   "waarom": "Tap, schud, geniet: drie stappen van jullie eigen site. Wie twijfelt of het echt zo makkelijk is, ziet het hier in één blik."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "4,7 uit 188 reviews.",
+   "invalshoek": "bewijs",
+   "vraag": "Smaakt het echt als in een bar?",
+   "waarom": "Jullie klanten zeggen het zelf: geen verschil met cocktails van een bar. Echte reviews van jullie site nemen de twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "€3,60 per cocktail.",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat kost het, vergeleken met de bar?",
+   "waarom": "De 4 liter-zak kost €89,95 voor 25 glazen, gratis bezorgd. Naast de zo'n €13 in de bar is dat het laatste zetje voor wie al nieuwsgierig is."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE02",
+   "type": "Productspotlight",
+   "onderwerp": "Nieuw in de tap: Pornstar Martini Witte Chocolade",
+   "kop": "Nieuw in de tap: Pornstar Martini Witte Chocolade",
+   "tekst": "Een mail over jullie nieuwste smaak: wat hem anders maakt, twee formaten met prijs en de bezorgbelofte.",
+   "punten": [
+    "De nieuwe smaak in één beeld",
+    "10 en 25 cocktails met prijs",
+    "Voor 15:00 besteld, vandaag verzonden"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Hoeveel cocktails heb je nodig?",
+   "kop": "Hoeveel cocktails heb je nodig?",
+   "tekst": "Een kleine feestgids met jullie eigen vuistregel: 3 cocktails per gast, en welke zak bij hoeveel gasten past.",
+   "punten": [
+    "Reken op 3 cocktails per gast",
+    "Drie zakken naast elkaar met prijs",
+    "Tip: mix met 0.0%"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
