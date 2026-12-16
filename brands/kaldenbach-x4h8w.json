@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "kaldenbach-x4h8w",
+ "merk": "Kaldenbach Meubels",
+ "domein": "kaldenbach-meubels.nl",
+ "lead_id": "2026-12-02-kaldenbach-meubels.nl",
+ "accent": "#EA8F0E",
+ "kop": "Vijf advertenties voor Kaldenbach Meubels, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor jullie staal te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Tom, van timmerman in de werkplaats van je schoonouders naar een eigen productiehal met spuitruimte in Zwaag, poedercoaten in iedere RAL-kleur en drie eigen bakwagens: daar zit veel meer verhaal in dan je nu in de advertenties ziet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Kaldenbach Meubels te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde stalen onderstel",
+ "product": {
+  "naam": "Stalen poten en onderstellen",
+  "tekst": "Hetzelfde stalen onderstel, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 41 advertenties van Kaldenbach Meubels sinds oktober 2024, de nieuwste gestart eind oktober, en nu draait er geen enkele. Ze sturen vooral naar de homepage ('Stalen onderstellen - Industriële look') of naar de voorraad. FlexTable draait er nu zo'n 18 rond één tafelonderstel, TIPTOE 4 en Hal18 Wijnjewoude 3 met 'De beste tafelpoten voor jouw tafel'. Wat jullie echt anders maakt, de eigen werkplaats in Zwaag, iedere RAL-kleur en langskomen om voorbeelden te zien, zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Elke poot komt uit onze eigen werkplaats.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Jullie eigen foto van het lassen in de hal, met Toms verhaal van de over-ons-pagina. Bij staal dat jaren onder je tafel staat wil je weten dat het echt vakwerk is, en een vonkende werkplaats zegt meer dan 'industriële look'."},
+  {"fase": "TOF", "ref": "N05", "titel": "Welk onderstel onder een ovaal blad?", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat past onder mijn tafelblad?", "waarom": "Begint met de vraag die mensen intikken als ze een blad hebben en een onderstel zoeken. Jullie hebben er al een aparte categorie voor; de advertentie geeft meteen het antwoord, met jullie eigen foto van een ovale tafel."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zwart is de standaard. Niet de enige keus.", "invalshoek": "hoe het werkt", "vraag": "Kan het ook in mijn kleur of maat?", "waarom": "Vorm kiezen, kleur kiezen (poedercoaten in iedere RAL-kleur) of maatwerk aanvragen: precies wat jullie site belooft, met twee echte onderstellen die niet zwart zijn. Voor wie al rondkijkt en denkt dat het alleen zwart kan."},
+  {"fase": "MOF", "ref": "N13", "titel": "X, U of Matrix?", "invalshoek": "vergelijken", "vraag": "Welke vorm past bij mijn tafel?", "waarom": "Drie van jullie populairste vormen naast elkaar, met in één zin wat ze met een tafel doen. Bij tientallen vormen poten en onderstellen helpt een eerste keuze meer dan nog een advertentie met het hele assortiment."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst zien? Kom langs in Zwaag.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst in het echt zien?", "waarom": "Een onderstel van een paar honderd euro koop je liever niet blind. Jullie werkplaats staat vol voorbeelden, bezorgt met eigen bakwagens en laat je ter plekke pinnen: dat is de zekerheid voor wie al twijfelt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Hoi, ik ben Tom", "kop": "Hoi, ik ben Tom.", "tekst": "De eerste mail voor nieuwe inschrijvers: Tom stelt zich voor met het verhaal van de over-ons-pagina, laat drie favorieten zien en nodigt uit voor maatwerk of een bezoek aan de werkplaats.", "punten": ["Van timmerman naar staal", "Drie favorieten", "Maatwerk of langskomen"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welk onderstel past onder jouw blad?", "kop": "Welk onderstel past onder jouw blad?", "tekst": "Een korte gids per bladvorm (rechthoekig, ovaal, rond of vierkant), net als de categorieën op jullie site. Waardevol voor de lezer en een natuurlijke brug naar de juiste producten.", "punten": ["Rechthoekig blad", "Ovaal blad", "Rond of vierkant"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
