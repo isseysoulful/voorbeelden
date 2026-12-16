@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "huisjes-28mwh",
+  "merk": "Hollandse Huisjes",
+  "domein": "hollandse-huisjes.nl",
+  "lead_id": "2026-12-16-hollandse-huisjes.nl",
+  "accent": "#CC0000",
+  "kop": "Vijf advertenties voor Hollandse Huisjes, klaar om te testen.",
+  "kop_kort": "Vijf redenen om jouw stad cadeau te doen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Hollandse Huisjes, eigen tekeningen van Nederlandse gebouwen en stadskaarten, gemaakt in Haarlem en verkocht bij Teylers, de Euromast en de Vuurtoren van Texel: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Hollandse Huisjes te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde Hollandse Huisjes",
+  "product": {
+    "naam": "Hollandse Huisjes",
+    "tekst": "Dezelfde getekende steden en gebouwen, vijf verschillende redenen om ze te kopen of cadeau te doen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van Hollandse Huisjes: de poster Lekker Hollands, een algemene advertentie en een productcarrousel. Makemefamous en Dropgigant, die ook Nederlandse cadeaus verkopen, draaien er samen ruim 90, met koppen als 'Een cadeau dat blijft' en 'Hij dacht: weer sokken'. Wat jullie hebben en nog niet in jullie advertenties zetten: het gevoel van 'mijn stad', het cadeau voor wie verhuist, Renske die alles zelf tekent, het verschil met een standaard souvenir en jullie actie 3 halen, 2 betalen.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N01", "titel": "Jouw stad. Tot op de gracht getekend.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Mensen kopen een plattegrond omdat het hún stad is. Deze advertentie spreekt iedereen aan die zijn hart in Haarlem, Utrecht of Maastricht heeft liggen, met de kleurrijke plattegrond van Haarlem groot in beeld en de prijs vanaf € 12,50."},
+    {"fase": "TOF", "ref": "N05", "titel": "Ze verhuizen. Hun stad gaat mee.", "invalshoek": "zoekvraag", "vraag": "Wat geef ik iemand die gaat verhuizen?", "waarom": "Veel mensen zoeken een afscheidscadeau. Deze advertentie begint bij die vraag en laat jullie bamboe serveerplanken zien: de plattegrond van hun oude stad, van Alkmaar tot Maastricht, voor € 35."},
+    {"fase": "MOF", "ref": "N09", "titel": "Alle 26 woorden. Zelf bedacht.", "invalshoek": "wie het maakt", "vraag": "Wie maakt dit?", "waarom": "Achter Hollandse Huisjes zit Renske, die de huisjes zelf tekent. Haar eigen zin over de ABC-poster ('het begint al bij het bedenken van alle 26 woorden') maakt het persoonlijk. Met haar portret en de poster Lekker Hollands."},
+    {"fase": "MOF", "ref": "N13", "titel": "Niet zomaar een souvenir.", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een souvenir?", "waarom": "Wie twijfelt, vergelijkt met wat overal te koop is. Naast elkaar: een standaard souvenir tegenover een eigen tekening van jouw stad, eigen ontwerp en gemaakt in Nederland, van bamboe en papier met keurmerk. Met de borrelplank van de Bavo."},
+    {"fase": "BOF", "ref": "N16", "titel": "3 halen, 2 betalen.", "invalshoek": "deal", "vraag": "Waarom nu bestellen?", "waarom": "Voor mensen die al op de site waren: jullie actie 3 halen, 2 betalen op posters en kaarten, plus gratis bezorging vanaf € 50 en een cadeau bij elke bestelling. Drie posters naast elkaar laten zien hoe makkelijk je er drie kiest."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Nog een cadeau nodig? Vier ideeën onder de € 25", "kop": "Nog een cadeau nodig? Vier ideeën onder de € 25.", "tekst": "Voor buren, collega's en vrienden die net verhuisd zijn: de gepersonaliseerde kerst-borrelplank, onderzetters van kurk, een bamboe sleutelhanger en de ABC-poster Lekker Hollands, met gratis bezorging vanaf € 50.", "punten": ["Allemaal onder de € 25", "Met de plattegrond van hun stad", "Bij elke bestelling een cadeau"]},
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Welk gebouw is extra speciaal voor jou?", "kop": "Welk gebouw is extra speciaal voor jou?", "tekst": "Renske stelt zich voor: iedereen heeft een gebouw of stad die speciaal is, en die plekken tekent zij. Samen met haar collega's maakt ze er posters, planken en sleutelhangers van, lokaal en van bamboe en papier met keurmerk.", "punten": ["Zelf getekend in Haarlem", "Lokaal gemaakt", "Steeds nieuwe steden"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
