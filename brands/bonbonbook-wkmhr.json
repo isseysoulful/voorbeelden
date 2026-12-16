@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "bonbonbook-wkmhr",
+ "merk": "Bonbonbook",
+ "domein": "bonbonbook.nl",
+ "lead_id": "2026-11-17-bonbonbook.nl",
+ "accent": "#69030F",
+ "kop": "Vijf advertenties voor Bonbonbook, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een boek vol bonbons te geven.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Bonbonbook, wat me op jullie site meteen opviel: bonbons in een boek met World's Most Delicious Book op de kaft, elke dag met de hand gemaakt, en je kiest zelf welke smaken erin komen. Dat is een cadeau dat zichzelf uitlegt, en jullie foto's van handen die een boek openslaan laten het precies zien. Dus heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bonbons",
+ "product": {
+  "naam": "Handgemaakte bonbons in een boek",
+  "tekst": "Dezelfde bonbons, vijf verschillende redenen om voor Bonbonbook te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 42 advertenties van Bonbonbook, de laatste gestart op 14 december, maar op dit moment draait er geen. Puccini Bomboni heeft er nu vier live in Nederland, allemaal over cadeau geven. Jullie persquotes van Elle Eten, Culy en FavorFlav en de stap waarin je zelf je smaken kiest, zag ik in de advertentietitels niet terug.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Sommige verhalen lees je. Andere proef je.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat is een Bonbonbook eigenlijk?",
+   "waarom": "Jullie eigen zin van de homepage, op de foto van een hand die het oranje boek openslaat. In één beeld zie je dat het een boek is, en dat er bonbons in zitten."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Voor wie alles al heeft. Behalve dit boek.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Wat geef ik iemand die alles al heeft?",
+   "waarom": "Iedereen kent die ene persoon voor wie je nooit een cadeau weet. Het roze en blauwe boek op tafel met 30 bonbons voor €55 is daar meteen het antwoord op."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo stel je jouw boek samen.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Kan ik zelf kiezen wat erin zit?",
+   "waarom": "Dat je zelf je smaakcategorieën kiest uit 18 smaken, staat nu alleen op de smakenpagina. In drie stappen weet iemand die twijfelt precies wat hij krijgt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Wat de pers schrijft.",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn ze echt zo lekker als ze eruitzien?",
+   "waarom": "Culy en FavorFlav zeggen het beter dan jullie zelf kunnen: Mats Smit levert aan toprestaurants. Die quotes staan nu onderaan de homepage, waar weinig mensen komen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Nog op tijd voor kerst.",
+   "invalshoek": "zekerheid · deadline",
+   "vraag": "Komt het nog op tijd voor kerst?",
+   "waarom": "Jullie melding dat dit de laatste week is en dat jullie tot en met 18 december open zijn, met het kerstpakket van €45 en gratis verzending vanaf €75. Voor wie al keek en nu moet beslissen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Sla de eerste bladzijde maar open",
+   "kop": "Welkom bij Bonbonbook. Sla de eerste bladzijde maar open.",
+   "tekst": "Ik zag geen aanmeldformulier of welkomstmail op de site. Deze eerste mail vertelt het verhaal van Smit's Delicious sinds 2016 en waarom de bonbons in een boek zitten.",
+   "punten": [
+    "Jullie foto van het paarse boek met 18 bonbons",
+    "Handgemaakt, 18 smaken en Valrhona op een rij",
+    "Een knop naar de smaken"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Vergelijkingsmail",
+   "onderwerp": "12, 18 of 30 bonbons: welk boek past bij jou?",
+   "kop": "12, 18 of 30 bonbons: welk boek past bij jou?",
+   "tekst": "Wie twijfelt tussen de formaten, krijgt ze hier naast elkaar met prijs en foto. Handig voor een cadeau-mail rond feestdagen.",
+   "punten": [
+    "Drie boeken naast elkaar: €25, €35 en €55",
+    "Gratis verzending vanaf €75 als duwtje",
+    "Een knop naar de collectie"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
