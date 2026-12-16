@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "geertsbest-s7zth",
+ "merk": "Geerts Best",
+ "domein": "geertsbest.nl",
+ "lead_id": "2026-12-16-geertsbest.nl",
+ "accent": "#0E4220",
+ "kop": "Vijf advertenties voor Geerts Best, klaar om te testen.",
+ "kop_kort": "Van het land in Zuidwolde, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Geert, je teelt het koolzaad en de veldbonen zelf, perst de olie met stroom van je eigen windmolen, maalt de bonen tot meel en fusilli, en je trekkers rijden op je eigen koolzaadolie. Daar zitten meer verhalen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Geerts Best te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Geerts Best",
+ "product": {
+  "naam": "Pasta, koolzaadolie en melen",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu twee advertenties: '100% glutenvrij, 100% smaak' en een advertentie die naar 'Koop online' stuurt. Wie in Nederland glutenvrije advertenties ziet, krijgt vooral Schär te zien (drie advertenties tegelijk) en grote ketens als Ekoplaza. Wat jullie hebben en ik niet terugzag in jullie advertenties: Geert zelf op het land, de windmolen en de trekkers op koolzaadolie, het Erkend Streekproduct en NPO BinnensteBuiten, en dat de fusilli van 100% veldbonen is.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Ik teel de veldbonen. Ik maal ze. En ik maak er pasta van.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Tussen alle supermarktmerken valt een echte teler op. Jullie eigen foto van Geert tussen de veldbonen vertelt in één beeld dat dit rechtstreeks van het land komt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Je proeft het koolzaadveld.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik andere olie proberen?",
+   "waarom": "Het fles-tegen-het-gele-veld-beeld van jullie site doet het werk. Drie woorden van jullie productpagina (koud geperst, mild, omega 3 + 6) maken het concreet zonder korting."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Dezelfde fusilli. Een heel ander verhaal.",
+   "invalshoek": "vergelijken",
+   "vraag": "Wat is het verschil met gewone pasta?",
+   "waarom": "Wie twijfelt tussen glutenvrije pasta's, vergelijkt. Naast gewone tarwepasta zie je meteen wat jullie fusilli anders maakt, met alleen de punten die jullie zelf op de site noemen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Klein bedrijf uit Drenthe. Groot verhaal.",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik dit merk vertrouwen?",
+   "waarom": "Een onbekend merk heeft bewijs nodig. Erkend Streekproduct, NPO BinnensteBuiten en het glutenvrij-certificaat staan al op jullie site en geven vertrouwen zonder dat je het zelf hoeft te zeggen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Rechtstreeks van het land in je keukenkast.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat kost het en hoe snel heb ik het?",
+   "waarom": "Wie bijna bestelt, wil prijzen zien. Drie echte prijzen uit de webshop en gratis verzending vanaf 40 euro halen de laatste drempel weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Waarom mijn trekkers op koolzaadolie rijden",
+   "kop": "Waarom mijn trekkers op koolzaadolie rijden.",
+   "tekst": "Geerts verhaal in een welkomstmail: koolzaad, de windmolen bij de oliepers en wat Best in het Drents betekent.",
+   "punten": ["Koud geperste olie en mayonaise", "Veldbonen tot meel en pasta", "Gecertificeerd glutenvrij"]
+  },
+  {
+   "ref": "RE03",
+   "type": "Recept",
+   "onderwerp": "Pastasalade met burrata, tomaatjes en venkel",
+   "kop": "Pastasalade met burrata, tomaatjes en venkel.",
+   "tekst": "Een recept van jullie site als nieuwsbrief, met de fusilli van 100% veldbonen als hoofdrol en een directe bestelknop.",
+   "punten": ["Recept van geertsbest.nl", "Pasta Fusilli 250 g € 3,50", "Gratis verzending vanaf € 40"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
