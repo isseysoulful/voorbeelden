@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "sallyjane-3gtfh",
+ "merk": "Sally Jane",
+ "domein": "sallyjanebridal.com",
+ "lead_id": "2026-10-29-sallyjanebridal.com",
+ "accent": "#47704C",
+ "kop": "Vijf advertenties voor Sally Jane, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Sally Jane te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Sally Jane, jullie hebben iets wat weinig sieradenmerken hebben: een ontwerpster die sinds 2008 zelf bruiden opmaakt en precies weet wat er op de trouwdag in het haar moet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en echte reviews, elk vanuit een andere reden om voor Sally Jane te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde haaraccessoires",
+ "product": {
+  "naam": "Haaraccessoires en sieraden van Sally Jane",
+  "tekst": "Dezelfde haaraccessoires en sieraden, vijf verschillende redenen om iets te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu drie actieve advertenties van jullie in Nederland, alle drie voor de Zodiac-armbanden met 'Your Sign, Your Story'. Op sterrenbeeld-armbanden adverteren ook andere merken, zoals Maxxim Paris met 'Welk sterrenbeeld ben jij?' en Odile jewels met een gouden zodiac-armband. Bij bruidsaccessoires zag ik Wild at Heart Bridal adverteren. Jullie haaraccessoires voor bruiden, het verhaal van Sally-Jane als hair & make-up artist en jullie 4,8 op Trustpilot zag ik nog niet terug in jullie advertenties.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2008 maak ik bruiden mooi. Nu ontwerp ik ook hun haaraccessoires.", "invalshoek": "de maker", "vraag": "Wie zit hierachter?", "waarom": "Sally-Jane werkt sinds 2008 als hair & make-up artist en ontwerpt sinds 2020 haaraccessoires voor bruiden: dat staat op jullie homepage en geeft vertrouwen. Met jullie eigen foto van Sally-Jane aan het werk op het strand. Voor bruiden die jullie nog niet kennen."},
+  {"fase": "TOF", "ref": "N02", "titel": "Het laatste detail van je bruidskapsel.", "invalshoek": "het gevoel", "vraag": "Hoe wil ik eruitzien op mijn trouwdag?", "waarom": "Eén sterk beeld van een bruid met jullie hairvine en weinig tekst. Zo voelt een aanstaande bruid meteen hoe het staat, nog voordat ze aan prijzen denkt."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,8 uit 5 op Trustpilot. Lees maar.", "invalshoek": "bewijs", "vraag": "Is het echt zo mooi als op de foto?", "waarom": "Drie echte reviews van jullie homepage, van Marlies, Marlot en Indra, met het product dat ze kochten. Voor wie al twijfelt: andere bruiden vertellen het beter dan wij."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt het bij je binnen.", "invalshoek": "hoe het werkt", "vraag": "Is het op tijd binnen voor de bruiloft?", "waarom": "Jullie eigen doosfoto met drie feiten van jullie site: vóór 17:00 besteld is vandaag verzonden, gratis verzending vanaf €49 in NL en BE en 14 dagen om te retourneren. Neemt de zorg over timing weg."},
+  {"fase": "BOF", "ref": "N18", "titel": "Een bedankje voor je getuigen.", "invalshoek": "deal", "vraag": "Wat geef ik mijn getuigen?", "waarom": "Jullie eigen actie: 3 sterrenbeeld-armbandjes voor €50 per stuk (normaal €59), in een sieradendoosje. Jullie noemen zelf het bedankje voor getuigen: zo koppel je de armbanden aan de bruiloft."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom! Ik ben Sally-Jane.", "kop": "Welkom! Ik ben Sally-Jane.", "tekst": "De eerste mail na het aanmelden, in de stem van Sally-Jane: van hair & make-up artist sinds 2008 tot ontwerpster, met de drie dingen die nieuwe klanten willen weten. Op jullie site zag ik nog geen aanmeldveld voor een nieuwsbrief.", "punten": ["Het verhaal van Sally-Jane", "Vóór 17:00 besteld, vandaag verzonden", "4,8 uit 5 op Trustpilot"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welk haaraccessoire past bij jouw kapsel?", "kop": "Welk haaraccessoire past bij jouw kapsel?", "tekst": "Een korte gids met drie looks van jullie eigen site: opgestoken, half los en lange golven, elk met het accessoire en de prijs. Helpt bruiden kiezen en het aan hun kapper te laten zien.", "punten": ["Opgestoken: Esther Hairpins", "Half los: Florence Hairclips", "Lange golven: Lizzie Hairclip"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
