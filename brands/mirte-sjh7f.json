@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "mirte-sjh7f",
+ "merk": "Studio Mirte",
+ "domein": "studiomirte.com",
+ "lead_id": "2026-12-16-studiomirte.com",
+ "accent": "#B43327",
+ "kop": "Vijf advertenties voor Studio Mirte, klaar om te testen.",
+ "kop_kort": "Vijf redenen om Studio Mirte aan de muur te hangen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Studio Mirte, wat me meteen opviel: elk werk wordt steek voor steek met een tuftpistool gemaakt in het atelier in Utrecht, van 100% Nieuw-Zeelandse wol, en wordt maar één keer gemaakt. Daarbij een grafisch ontwerper van de KABK die het scherm inruilde voor wol, en klanten die schrijven dat hun woonkamer nu af is. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Studio Mirte te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde getufte wandkunst",
+ "product": {
+  "naam": "Getufte wandkunst, originele werken en maatwerk",
+  "tekst": "Dezelfde getufte wandkunst van Studio Mirte, vijf verschillende redenen om er een te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 3],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu vier advertenties van jullie in Nederland, sinds oktober, rond 'Kunst op maat voor jouw interieur' en 'Maak je eigen wandkleed' (de workshops). Tuftworkshop Den Haag, Katsz en Shaggies Amsterdam draaien er elk twee, vooral rond workshops. Wat ik nog niet terugzag in jullie advertenties: hoe zacht het werk is, wat wol doet voor de akoestiek van een kamer, de drie stappen van maatwerk, wat klanten als Valerie en Jacqueline erover zeggen, en dat elk werk een origineel is dat je eerst in het atelier mag komen voelen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Kunst die je wilt aanraken.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit aan mijn muur willen?", "waarom": "Getufte wol is iets wat je wilt voelen, en dat zie je op jullie eigen foto meteen. De advertentie begint bij dat gevoel en zegt in één zin wat het is: met de hand getuft in Utrecht, elk werk maar één keer gemaakt."},
+  {"fase": "TOF", "ref": "N03", "titel": "Een lege muur en galm in de kamer?", "invalshoek": "probleem → oplossing", "vraag": "Wat lost het voor mij op?", "waarom": "Op jullie maatwerkpagina staat het al: een wandkleed op maat vult de muur en dempt de echo. Dat probleem kent iedereen met een nieuwbouwhuis of een grote woonkamer, en het opent de deur naar maatwerk."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo ontstaat jouw wandkleed op maat.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt maatwerk en wat kost het?", "waarom": "Wie twijfelt over maatwerk wil weten wat er gebeurt. Jullie drie stappen (brainstorm, drie ontwerpen, tot 13 weken tuften) en de indicatie vanaf ongeveer € 900 nemen die twijfel weg, met de foto van Mirte aan het werk."},
+  {"fase": "MOF", "ref": "N12", "titel": "Zo hangt het bij klanten thuis.", "invalshoek": "bewijs", "vraag": "Hoe ziet het eruit in een echt huis?", "waarom": "Drie echte klantreacties van jullie site, naast de foto's van hun eigen interieur. Bij kunst van een paar honderd euro of meer wil je zien hoe het bij anderen hangt voordat je kiest."},
+  {"fase": "BOF", "ref": "N17", "titel": "Elk werk is een origineel.", "invalshoek": "zekerheid", "vraag": "Wat kost het en hoe krijg ik het?", "waarom": "Voor wie bijna besluit: originele werken vanaf € 225, verzending in Nederland vanaf € 7,35, en de mogelijkheid om eerst te komen voelen in het atelier. Alles staat al op jullie site, de advertentie zet het op een rij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "De nieuwe werken staan online", "kop": "De nieuwe werken staan online.", "tekst": "Een shop-updatemail voor de nieuwsbriefleden: de nieuwe serie uit het atelier, vier werken met prijs, en de uitnodiging om eerst te komen voelen.", "punten": ["Nieuwe serie, elk werk één keer gemaakt", "Daybreak, Flux, Wander en Flurry", "Op afspraak langskomen in Utrecht"]},
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van het scherm naar een tuftpistool", "kop": "Van het scherm naar een tuftpistool.", "tekst": "Een merkverhaal over Mirte: van grafisch ontwerp aan de KABK naar tuften in Utrecht, en hoeveel werk er in één kleed zit.", "punten": ["Grafisch ontwerp aan de KABK", "Sinds 2020 aan het tuften", "Steek voor steek, met de hand"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
