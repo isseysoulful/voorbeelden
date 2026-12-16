@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "fineforest-a9bsw",
+ "merk": "Fine Forest",
+ "domein": "fineforest.nl",
+ "lead_id": "2026-12-16-fineforest.nl",
+ "accent": "#293730",
+ "kop": "Vijf advertenties voor Fine Forest, klaar om te testen.",
+ "kop_kort": "Een stukje bos op elke muur, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen beelden en productinformatie.",
+ "noot": "Hoi team Fine Forest, een vos naast de rieten stoel, een egel op het dressoir en een bosmuis die van dichtbij uit duizenden fineliner-stipjes blijkt te bestaan: jullie stickers zien er niet uit als stickers, en dat is precies het verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Fine Forest te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgetekende dieren",
+ "product": {
+  "naam": "Handgetekende transparante muurstickers",
+  "tekst": "Dezelfde handgetekende dieren, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu één advertentie, 'Gratis muursticker bij elke bestelling'; eerder liepen er ook 'Van schets tot eindproduct!' en 'Hand-drawn wall stickers'. Wie in Nederland advertenties over muurstickers ziet, krijgt onder meer zevenentwintig advertenties van Stickerkamer te zien (kerstkorting tot 50%, 'Op is op') en een muursticker met houtlook van Superzebra, dat in totaal meer dan honderd advertenties draait. Wat jullie hebben en ik niet terugzag in jullie advertentie: hoe echt het transparante, matte materiaal oogt, de verrassende plekken in huis (lichtschakelaar, deurpost, babykamer) en jullie sets met korting.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een stukje bos op je muur.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik een dier op mijn muur willen?",
+   "waarom": "Wie Fine Forest nog niet kent, koopt geen sticker maar een stukje natuur in huis. Jullie eigen beeld van de rode vos naast de rieten stoel laat dat in één keer zien, zonder uitleg."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Ziet een muursticker er niet goedkoop uit?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Ziet een muursticker er niet goedkoop uit?",
+   "waarom": "Dat is het eerste bezwaar dat veel mensen bij muurstickers hebben. Het antwoord staat al op jullie site: mat, transparant materiaal waardoor het lijkt alsof het dier op de muur getekend is. Als vraag-sticker voelt het als een gewone Instagram-story."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N06",
+   "titel": "Duizenden stipjes. Drie diktes fineliner.",
+   "invalshoek": "de maker",
+   "vraag": "Wat maakt deze stickers anders dan die van een grote webshop?",
+   "waarom": "Ingezoomd op jullie bosmuis zie je het handwerk: duizenden stipjes met drie diktes fineliner, uit de studio van William en Sophie in Den Haag. Dat onderscheidt jullie meteen van massaproductie."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Waar plak ik de egel?",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Waar plak je zo'n sticker eigenlijk?",
+   "waarom": "Jullie noemen zelf de verrassende plekken: de lichtschakelaar bij het nachtkastje, de deurpost in de hal, de commode in de babykamer. Als notitielijstje met de tip over een witte muur en daglicht helpt het twijfelaars zich het al voor te stellen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Putter en roodborst, samen.",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat kost het en waarom nu?",
+   "waarom": "Voor wie al bijna besteld heeft: de set putter en roodborst voor € 29,50 in plaats van € 40, het gratis bosmuisje bij je bestelling en gratis verzending vanaf € 50. Alles wat jullie nu al aanbieden, in één beeld."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeaus uit het bos, allemaal onder de €20",
+   "kop": "Cadeaus uit het bos, allemaal onder de €20.",
+   "tekst": "Een korte cadeaugids voor de feestdagen met vier kleine favorieten uit de shop, en de digitale cadeaubon voor wie niet weet welk dier.",
+   "punten": [
+    "Kerstkaarten ijsvogel (5 st.) voor € 9,75",
+    "Muursticker bosmuis voor € 9,50",
+    "Pothanger en vogelhuisje pimpelmees"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Zo lijkt hij écht op je muur getekend",
+   "kop": "Zo lijkt hij écht op je muur getekend.",
+   "tekst": "Een mail na aankoop met jullie eigen plakinstructies in drie stappen, zodat elke klant het mooiste effect krijgt (en minder vragen stelt).",
+   "punten": [
+    "Kies een harde, vlakke, witte ondergrond",
+    "Zoek het daglicht op",
+    "Plak hem binnen 6 weken, geen luchtbellen"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
