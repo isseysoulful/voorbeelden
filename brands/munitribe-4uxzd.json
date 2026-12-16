@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "munitribe-4uxzd",
+ "merk": "Muni Tribe",
+ "domein": "munitribe.com",
+ "lead_id": "2026-11-24-munitribe.com",
+ "accent": "#b7a377",
+ "kop": "Vijf advertenties voor Muni Tribe, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Muni Tribe te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Muni Tribe, wat me op jullie site meteen opviel: elke winter twee maanden in India om samen met kleine familiebedrijven de nieuwe collectie te maken, katoen zo ruw dat er soms nog een blaadje in zit, en zelfs de verpakking is een handgemaakte sari-tas. Dat zijn verhalen die je in een advertentie wilt zien. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie",
+ "product": {
+  "naam": "Handgemaakte fairtrade kleding van Muni Tribe",
+  "tekst": "Dezelfde collectie, vijf verschillende redenen om bij Muni Tribe te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu twee advertenties van Muni Tribe, de Winter Sale en 'Conscious Slow Fashion'. Een vergelijkbare boho-webshop als TwoSisters heeft er op dit moment meer dan zeventig actief. Wat ik nog niet zag: jullie eigen verhaal, de reis naar India, het blokdrukken met de hand en de vijf kleuren van één kimono. Daar heb ik deze vijf op gebouwd.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Elke winter twee maanden in India",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt mijn kleding eigenlijk, en onder welke omstandigheden?",
+   "waarom": "Jullie reizen elke winter naar India en maken de collectie samen met kleine familiebedrijven, zonder tussenpersonen. Een foto uit de werkplaats vertelt dat sneller dan een productfoto."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Soms zit er nog een blaadje in",
+   "invalshoek": "het gevoel",
+   "vraag": "Voelt dit anders dan kleding uit een gewone winkel?",
+   "waarom": "Op jullie over-ons-pagina staat dat je de vezels nog ziet en dat er soms een blaadje in zit. Dat detail laat iemand die nog nooit van Muni Tribe hoorde de stof bijna voelen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Zo komt de print op je kleding",
+   "invalshoek": "transparantie",
+   "vraag": "Is het echt handgemaakt, of staat dat er alleen op?",
+   "waarom": "Wie twijfelt, wil zien hoe het gemaakt wordt. Drie stappen uit jullie eigen verhaal, van ruw katoen tot blokdruk met houten blokken, maken 'handgemaakt' concreet."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Eén kimono, vijf kleuren",
+   "invalshoek": "varianten",
+   "vraag": "Welke kleur past bij mij, en is hij ook voor mannen?",
+   "waarom": "De Kyan Kimono is unisex, one size en er in vijf kleuren. Alle kleuren naast elkaar laat zien hoeveel keus er is, voor haar en voor hem."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Solstice Sale: tot 70% korting",
+   "invalshoek": "een goede deal",
+   "vraag": "Is dit het moment om te kopen?",
+   "waarom": "De Winter Sale loopt nu. Voor wie jullie al kent, haalt een duidelijke korting plus plasticvrije verpakking en verzending vanuit Nederland de laatste drempel weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij de Muni Tribe",
+   "kop": "Welkom bij de Muni Tribe",
+   "tekst": "Wie zich nu inschrijft, krijgt nog geen welkomstmail. Deze mail stelt Babette en Jelle voor, vertelt waar de kleding vandaan komt en laat twee favorieten zien.",
+   "punten": [
+    "Het verhaal sinds 2014",
+    "Fairtrade, handgemaakt en plasticvrij",
+    "Twee favorieten: Tanaia Vest en Oracle Dress"
+   ]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Van de werkplaats in India tot jouw deur",
+   "kop": "Van de werkplaats in India tot jouw deur",
+   "tekst": "Een mail over hoe de kleding gemaakt wordt: zonder tussenpersonen, met de hand bedrukt, en verstuurd in een handgemaakte sari-tas. Plus de twee stichtingen die jullie steunen.",
+   "punten": [
+    "Rechtstreeks bij de makers",
+    "Blokdruk en ruw katoen",
+    "Sari-tas, Fior Di Loto en Tolfa"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
