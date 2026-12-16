@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "jelsan-xp9h6",
+ "merk": "Jelsan",
+ "domein": "jelsanhout.nl",
+ "lead_id": "2026-12-16-jelsanhout.nl",
+ "accent": "#303030",
+ "kop": "Vijf advertenties voor Jelsan, klaar om te testen.",
+ "kop_kort": "Vijf redenen om bij Jelsan aan tafel te gaan.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Jelsan, wat me bij jullie het meest bijbleef is één zin: wij zijn geen verkopers, maar meubelmakers. Een familiebedrijf van opa op kleinzoon, met een eigen fabriek, 1.500 m² showroom en een 3D-ontwerp dat de klant eerst goedkeurt. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Jelsan te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde meubels",
+ "product": {
+  "naam": "Massief houten meubels op maat van Jelsan",
+  "tekst": "Dezelfde meubels, vijf verschillende redenen om bij Jelsan te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu 19 advertenties van jullie in Nederland, vooral productcarrousels (stoelen, wandplanken, de Talea snijplank), Artisan en uitnodigingen voor de showroom in Wijchen, plus de sterke 'Is dat massief hout? Ja.'. Old Ambt Meubelen draait er 8 rond maatwerk (tafels, kasten, badkamermeubels), Fairwood adverteert met een massief eiken eettafel vanaf €530. Wat ik nog niet terugzag: jullie familieverhaal en eigen fabriek, het 3D-ontwerp vooraf, de eerlijke uitleg over wat maatwerk kost, jullie 160 reviews en de Sample Sale.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Wij zijn geen verkopers, maar meubelmakers.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Jullie eigen zin, op jullie eigen foto uit de werkplaats. Een familiebedrijf van opa op kleinzoon met een eigen fabriek onderscheidt jullie meteen van meubelwinkels die alleen doorverkopen."},
+  {"fase": "TOF", "ref": "N05", "titel": "Wat kost een eettafel op maat?", "invalshoek": "zoekvraag → antwoord", "vraag": "Is maatwerk niet onbetaalbaar?", "waarom": "De vraag die iedereen heeft voordat hij een offerte durft aan te vragen. Het antwoord komt van jullie maatwerkpagina: de prijs hangt af van afmetingen, houtsoort, afwerking en ontwerp, en je hebt binnen 1 werkdag een vrijblijvende offerte."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eerst zie je hem in 3D. Dan pas maken we hem.", "invalshoek": "hoe het werkt", "vraag": "Wat als het straks niet past?", "waarom": "Jullie vijf stappen, met het 3D-ontwerp dat de klant goedkeurt voordat de productie start. Dat haalt de grootste angst bij maatwerk weg: een duur meubel dat anders uitvalt dan verwacht."},
+  {"fase": "MOF", "ref": "N12", "titel": "Werkelijk een plaatje.", "invalshoek": "bewijs", "vraag": "Zijn anderen er blij mee?", "waarom": "Een echte review van Inge Jacobsen van jullie site, met de 160 reviews erbij. Voor wie jullie al kent en twijfelt, zegt een andere klant meer dan jullie eigen woorden."},
+  {"fase": "BOF", "ref": "N18", "titel": "What you see is what you get.", "invalshoek": "een goede deal", "vraag": "Kan het ook voordeliger?", "waarom": "Jullie Sample Sale achterin de showroom: showroommodellen, prototypes en unieke meubels voor een scherpe prijs, vaak maar één keer beschikbaar. Een goede reden om nu naar Wijchen te komen, met de openingstijden en het adres erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van opa op kleinzoon", "kop": "Van opa op kleinzoon.", "tekst": "Een welkomstmail met jullie familieverhaal: 40 jaar geleden begonnen door opa en vader, nu gerund door de kleinzoon, betrokken bij kap, droging en bewerking van het hout. Eindigt met een uitnodiging voor de showroom of een offerte.", "punten": ["Een echt familiebedrijf", "Kap, droog en eigen fabriek", "1.500 m² showroom in Wijchen"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeau van massief hout, voor elk budget", "kop": "Een cadeau van massief hout, voor elk budget.", "tekst": "Voor wie in december nog geen eettafel koopt: vier kleinere stukken uit jullie woondecoratie, van €38 tot €69. Zo verdient de lijst ook in december.", "punten": ["Liora Round € 38", "Plano € 45", "Flora Forma € 49", "Talea € 69"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
