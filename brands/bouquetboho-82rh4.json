@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "bouquetboho-82rh4",
+ "merk": "Bouquet Boho",
+ "domein": "bouquetboho.com",
+ "lead_id": "2026-12-16-bouquetboho.com",
+ "accent": "#864F35",
+ "kop": "Vijf advertenties voor Bouquet Boho, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor een boeket van Judith te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Judith, wat me meteen opviel: elk boeket gaat door jouw handen in het atelier in Tienen, er zijn vier duidelijke stijlen met elk een eigen karakter, en je staat op 5,0 uit 19 reviews op Google. Een klant schrijft zelfs dat iedereen denkt dat het echte bloemen zijn. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Bouquet Boho te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kunstboeketten",
+ "product": {
+  "naam": "Kunstboeketten, mini gifts en losse kunstbloemen",
+  "tekst": "Dezelfde kunstboeketten van Bouquet Boho, vijf verschillende redenen om er een te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu drie advertenties van jullie, allemaal productoverzichten: 'Vier stijlen, drie formaten', de Mini Gifts en de Fall 26-boeketten. Blooming Good draait er ruim dertig, met hoeken als 'Eén keer betalen, jarenlang genieten' en 'Je moet ze eigenlijk van dichtbij zien', en ook Bloemenvankunst en Easyplants adverteren met kunstboeketten. Wat ik nog niet terugzag in jullie advertenties: Judith zelf en het atelier in Tienen, de reviews op Google, en de 10% korting op de eerste bestelling.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Bloemen die jaren mooi blijven.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik kunstbloemen in huis willen?", "waarom": "Een kunstboeket koop je om hoe het eruitziet en dat het blijft. Jullie eigen close-up van Boho Romance laat zien hoe echt het oogt, met jullie eigen belofte: natuurlijk, vol karakter en jarenlang mooi."},
+  {"fase": "TOF", "ref": "N07", "titel": "Vier stijlen. Welke is van jou?", "invalshoek": "keuze uit het assortiment", "vraag": "Is er een boeket dat bij mijn interieur past?", "waarom": "Jullie site werkt al met vier stijlen met elk een eigen karakter. Jullie vier keukenfoto's onder elkaar, met naam en vanafprijs, laten in één beeld zien welke stijl bij iemand past."},
+  {"fase": "MOF", "ref": "N12", "titel": "Iedereen denkt dat het echte bloemen zijn.", "invalshoek": "bewijs", "vraag": "Zien kunstbloemen er niet nep uit?", "waarom": "De grootste twijfel bij kunstbloemen is of ze echt ogen. Een echte Google-review van Kris V. beantwoordt dat beter dan wij ooit kunnen, samen met jullie 5,0 uit 19 reviews."},
+  {"fase": "MOF", "ref": "N09", "titel": "Elke steel gaat door mijn handen.", "invalshoek": "transparantie", "vraag": "Waarom zou ik hier kopen en niet bij een grote webshop?", "waarom": "Grote kunstbloemenwinkels verkopen dozen vol boeketten. Bij jullie schikt Judith elk boeket zelf in het atelier in Tienen. Die zin komt letterlijk van jullie homepage en maakt het verschil met de concurrent."},
+  {"fase": "BOF", "ref": "N16", "titel": "10% korting op je eerste boeket.", "invalshoek": "deal", "vraag": "Waarom zou ik nu bestellen?", "waarom": "Wie twijfelt, haalt de 10% korting bij inschrijving op de nieuwsbrief over de streep, samen met gratis verzending vanaf € 120 en verzending in 1-3 werkdagen. Alles staat al op jullie site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "The Festive Edit is er", "kop": "The Festive Edit is er.", "tekst": "Een productmail voor de nieuwsbriefleden over de twee kerstboeketten, Christmas Gold en Christmas Natural, die ook na de feestdagen blijven staan.", "punten": ["Christmas Gold, € 159", "Christmas Natural, € 115", "Gratis verzending vanaf € 120"]},
+  {"ref": "RE03", "type": "Tips", "onderwerp": "Veel genieten, weinig werk", "kop": "Veel genieten, weinig werk.", "tekst": "Een persoonlijke mail van Judith met vier tips om een kunstboeket mooi te houden, uit jullie eigen onderhoudspagina, plus de tip van de twee gezichten.", "punten": ["Geen water nodig", "Afstoffen met een zachte borstel", "Draai het boeket eens om"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
