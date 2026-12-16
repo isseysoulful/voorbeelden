@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "hugthetea-wdsf3",
+  "merk": "Hug the Tea",
+  "domein": "hugthetea.nl",
+  "lead_id": "2026-12-16-hugthetea.nl",
+  "accent": "#94AA00",
+  "kop": "Vijf advertenties voor Hug the Tea, klaar om te testen.",
+  "kop_kort": "Vijf redenen om matcha bij Hug the Tea te halen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Hug the Tea, twee zussen die sinds 2015 hun eigen bio matcha rechtstreeks uit Japan halen, met een eigen Matcha Bar in Den Haag en een plek in de schappen van Ekoplaza: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Hug the Tea te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde matcha van Hug the Tea",
+  "product": {
+    "naam": "Hug the Tea matcha",
+    "tekst": "Dezelfde bio matcha en matcha sets, vijf verschillende redenen om ze te kopen of cadeau te doen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu acht advertenties van Hug the Tea, vooral productadvertenties: Bio Ceremonial Matcha uit Japan, Premium matcha voor je latte, matcha voor de feestdagen, groene kerstkoekjes en de starterskit. Thee.be draait er op dit moment 45, Hareru er één. Wat jullie hebben en nog niet in jullie advertenties zetten: het rustmoment met een kom matcha, jullie verhaal als zussen met een eigen bar, het verschil tussen matcha A, B en C, en een set als cadeau met gratis verzending vanaf € 25.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N02", "titel": "Even niets. Alleen jij en een kom matcha.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik matcha drinken?", "waarom": "Matcha verkoop je niet alleen op smaak maar op het moment: even stilzitten met een warme kom. Deze advertentie laat dat moment zien met jullie eigen foto van een kom met schuimlaag, zonder dat er meteen een product naast hoeft."},
+    {"fase": "TOF", "ref": "N01", "titel": "Voor wie z'n latte liever groen drinkt.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Veel mensen leren matcha kennen als latte in een koffiebar. Deze advertentie spreekt precies hen aan, met jullie foto van een warme en een iced matcha latte en de Premium B die jullie voor blenden maken, vanaf € 24,95."},
+    {"fase": "MOF", "ref": "N09", "titel": "Wij zijn Claire & Lisa.", "invalshoek": "wie het maakt", "vraag": "Wie zit hierachter, en is het echt goede matcha?", "waarom": "Wie twijfelt tussen merken, wil weten waar de matcha vandaan komt. Jullie foto tussen de theestruiken in Japan en jullie eigen woorden ('the purest or nothing', 100% bio, rechtstreeks uit Uji, Kagoshima, Miyazaki en Shizuoka) beantwoorden dat in één beeld."},
+    {"fase": "MOF", "ref": "N13", "titel": "A, B of C?", "invalshoek": "vergelijken", "vraag": "Welke matcha moet ik hebben?", "waarom": "Drie zakjes die op elkaar lijken: wie nieuw is, weet niet welke hij moet kiezen. Naast elkaar staan Ceremonial A om puur te drinken, Premium B voor lattes en Classic C om mee te bakken, met de prijs per 50 gram, zodat de keuze in een paar seconden gemaakt is."},
+    {"fase": "BOF", "ref": "N16", "titel": "Iets cadeau doen dat elke dag gebruikt wordt?", "invalshoek": "seizoen/cadeau", "vraag": "Waarom nu bestellen?", "waarom": "Voor mensen die al op de site waren en nog een cadeau zoeken: de roze matcha set met kom, bamboe whisk, lepeltje en matcha naar keuze, vanaf € 79,95, met gratis verzending vanaf € 25 in Nederland en België."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Zo maak je thuis de perfecte matcha", "kop": "Zo maak je thuis de perfecte matcha", "tekst": "Een korte gids in drie stappen, met jullie eigen foto's: zeven, eerst een pasta en dan water van 70 tot 80 °C kloppen tot er schuim staat. Onderaan de matcha sets voor wie wil beginnen.", "punten": ["Twee lepeltjes, zeef ze", "Eerst een pasta", "Water van 70 tot 80 °C"]},
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van de theevelden in Japan naar onze bar in Den Haag", "kop": "Van de theevelden in Japan naar onze bar in Den Haag", "tekst": "Claire en Lisa vertellen hoe ze in 2015 hun eigen matchamerk begonnen en datzelfde jaar de eerste Matcha Tea Bar van Den Haag openden, en waar hun thee vandaan komt.", "punten": ["Sinds 2015", "Rechtstreeks uit Japan", "100% bio, zonder toevoegingen"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
