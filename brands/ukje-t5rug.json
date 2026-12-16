@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "ukje-t5rug",
+ "merk": "Ukje",
+ "domein": "ukje.nl",
+ "lead_id": "2026-12-16-ukje.nl",
+ "accent": "#121212",
+ "kop": "Vijf advertenties voor Ukje, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor een Ukje-hoes te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: het verhaal van Sifra, die in 2010 een verwassen tweedehands wipstoel had die steeds onder het eten zat, en er zelf een hoes voor naaide. Daarbij jullie 'Knoeien mag!', de hoezen die met de hand in Europa worden gemaakt, en dat jullie 20% van de winst aan goede doelen geven. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hoezen",
+ "product": {
+  "naam": "Wasbare hoezen en kussensets voor kinderstoel, wipstoel en autostoel",
+  "tekst": "Dezelfde hoezen, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: Ukje heeft nu negen advertenties actief op Meta, en bijna allemaal gaan ze over korting: 20% kerstkorting, sale tot 50%, een decembercadeau. JFR, dat ook kinderstoelkussens verkoopt, heeft er vier live met één boodschap: makkelijk schoon te maken. Jullie verhaal, de vraag of een hoes op je eigen stoel past en de reviews komen in jullie advertenties nog niet terug. Een vaste reeks daaromheen werkt ook als er geen actie loopt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Knoeien mag.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Blijft zo'n kussen wel mooi met een kind dat net leert eten?",
+   "waarom": "'Knoeien mag!' staat al op jullie homepage. Iedere ouder met een kinderstoel herkent het probleem meteen, en het geplastificeerde kussen dat je schoonveegt of op 30 graden wast is het antwoord."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Het begon met een verwassen wipstoel.",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit er achter Ukje?",
+   "waarom": "Sifra's verhaal (moeder in 2010, een tweedehands BabyBjörn die onder het eten zat, zelf een hoes genaaid) staat nu alleen op de Over ons-pagina. Het legt in drie zinnen uit waarom Ukje bestaat."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Past op jouw stoel.",
+   "invalshoek": "kiezen uit varianten",
+   "vraag": "Heeft Ukje een hoes voor mijn stoel?",
+   "waarom": "Wie twijfelt, wil vooral weten of het past. Vier soorten in één beeld (kinderstoel, wipstoel, autostoel, newborn) met de merken die ouders al in huis hebben, en één knop naar de zoekfunctie."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Ons prinsje zit heerlijk!",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn andere ouders er blij mee?",
+   "waarom": "Een echte review van Gina op Trustpilot, samen met jullie score van 4,6 en dat de hoezen met de hand in Europa worden gemaakt. Bewijs van andere ouders weegt zwaarder dan wat een merk over zichzelf zegt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Rugkussen en zitkussen in één.",
+   "invalshoek": "drempel omlaag",
+   "vraag": "Waar begin ik, en is het op tijd in huis?",
+   "waarom": "De Meegroeiset Wilde Bloemen voor € 55 in plaats van € 85,90 is een duidelijke eerste aankoop rond de feestdagen. Met 'voor 18:00 besteld, dezelfde dag verstuurd' haal je de twijfel over de levertijd weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE03",
+   "type": "Keuzehulp",
+   "onderwerp": "Welke hoes past op jouw stoel?",
+   "kop": "Welke hoes past op jouw stoel?",
+   "tekst": "Een mail die nieuwe inschrijvers in één keer laat zien welke hoes bij hun kinderstoel, wipstoel of autostoel hoort, met een knop naar de zoekfunctie.",
+   "punten": [
+    "Kinderstoel, wipstoel, autostoel en newborn naast elkaar",
+    "De merken die ouders al in huis hebben",
+    "Instructiefilmpjes en service@ukje.nl bij twijfel"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Uitleg",
+   "onderwerp": "Je hoes gaat langer mee dan je denkt",
+   "kop": "Je hoes gaat langer mee dan je denkt.",
+   "tekst": "Gebruik, geniet en verkoop weer door: een mail over wassen, tweedehands stoelen opknappen en jullie recycleprogramma, met korting op de volgende bestelling.",
+   "punten": [
+    "Wassen op 30 graden",
+    "Een tweedehands stoel als nieuw",
+    "Ukje-to-Ukje en recyclen tot vilt"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
