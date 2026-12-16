@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "blomblom-sb2g4",
+ "merk": "Blom & Blom",
+ "domein": "blomandblom.com",
+ "lead_id": "2026-12-02-blomandblom.com",
+ "accent": "#121212",
+ "kop": "Vijf advertenties voor Blom & Blom, klaar om te testen.",
+ "kop_kort": "Vijf manieren om jullie lampen te laten zien.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Kamiel, jullie lampen hebben allemaal een verhaal: fabriekslampen uit verlaten fabrieken die met respect worden gerestaureerd en een paspoort krijgen, en eigen ontwerpen zoals de Copperhead met een kern van textielafval. Dat soort verhalen werkt goed in advertenties, maar je ziet ze nu vooral op de productpagina's. Dus heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde lampen",
+ "product": {
+  "naam": "Heritage-lampen en eigen Editions, handgemaakt in Nederland",
+  "tekst": "Dezelfde lampen, vijf verschillende redenen om voor Blom & Blom te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan twee advertenties van Blom & Blom, de laatste gestart op 29 september, en op dit moment draait er geen. Lamplord heeft er nu zeven tegelijk live met vintage lampen en Industrial Light drie. Een advertentie over het paspoort bij elke Heritage-lamp of over waar de Copperhead van gemaakt is, zag ik er niet tussen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Waar is die lamp eigenlijk van gemaakt?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat maakt deze lamp anders dan andere hanglampen?",
+   "waarom": "De vraag die iedereen stelt die de Copperhead voor het eerst ziet. Het antwoord, koper en een kern van textielafval, staat nu alleen op de productpagina en is precies waarom iemand blijft kijken."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Eén lamp boven de tafel. En de hele keuken voelt anders.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe ziet dit eruit in een echt interieur?",
+   "waarom": "Jullie foto van de Copperhead in een warme keuken. Wie een lamp van deze prijs koopt, koopt eerst het beeld van zijn eigen huis, en pas daarna het product."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "22 kilo. Uit een Oost-Duits laboratorium.",
+   "invalshoek": "transparantie over herkomst",
+   "vraag": "Is dit echt een oude fabriekslamp?",
+   "waarom": "Het paspoort van de Solid White Rhino als advertentie: maker, jaren en gebruik uit jullie eigen productbeschrijving. Echtheid is bij Heritage-lampen de reden om meer te betalen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Van verlaten fabriek naar jullie plafond.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Wat gebeurt er met zo'n lamp voordat hij bij mij hangt?",
+   "waarom": "Gevonden, gerestaureerd, met paspoort: jullie werkwijze in drie stappen, met een lamp voor en na. Zo zie je in één keer waar de prijs vandaan komt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Begin klein. Met een Moon Jellyfish.",
+   "invalshoek": "zekerheid",
+   "vraag": "Is er een instapmodel om mee te beginnen?",
+   "waarom": "Voor wie twijfelt over een lamp van ruim duizend euro: de Moon Jellyfish van 160 euro, met de feiten uit jullie eigen beschrijving (laboratoriumkolf, dimbare led, getest volgens EN 60598)."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE03",
+   "type": "Verhaal achter het product",
+   "onderwerp": "22 kilo, uit een Oost-Duits laboratorium",
+   "kop": "22 kilo glas en aluminium, uit een Oost-Duits laboratorium",
+   "tekst": "Ik zag op de site alleen een nieuwsbriefveld onderin, zonder welkomstmail. Elke Heritage-lamp heeft al een paspoort met zijn geschiedenis; deze mail maakt van één paspoort een verhaal dat mensen uitlezen.",
+   "punten": [
+    "De herkomst van de Solid White Rhino in twee alinea's",
+    "Glas, gewicht en ophangen in een korte tabel",
+    "Eén knop naar de lamp"
+   ]
+  },
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom. Dit zijn wij.",
+   "kop": "Welkom. Dit zijn wij.",
+   "tekst": "De eerste mail na inschrijving: twee broers, twee soorten lampen (Heritage en Editions) en de lichtplannen op maat voor architecten, zodat nieuwe inschrijvers meteen snappen wat Blom & Blom is.",
+   "punten": [
+    "Het verhaal van de twee broers in twee zinnen",
+    "Heritage en Editions naast elkaar",
+    "Een knop naar de hele collectie"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
