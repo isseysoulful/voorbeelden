@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "grandpi-ramsh",
+ "merk": "GrandPi",
+ "domein": "grandpi.nl",
+ "lead_id": "2026-11-27-grandpi.nl",
+ "accent": "#9E1936",
+ "kop": "Vijf advertenties voor GrandPi, klaar om te testen.",
+ "kop_kort": "Vijf manieren om Pi aan ouders voor te stellen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Ronald, Marga en Amber, jullie verhaal is precies waar ouders op letten: een wiskundedocent die in de klas zag waar kinderen vastlopen, en dat samen met zijn gezin omzette in prentenboeken, spellen en doeboeken. Met de aanpak lees, speel en leer, de foto's van spelende kinderen en het gratis prentenboek bij elk spel is er genoeg om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde spellen en boeken",
+ "product": {
+  "naam": "Prentenboeken en spellen over vormen, vanaf 4 jaar",
+  "tekst": "Dezelfde spellen en boeken, vijf verschillende redenen om voor GrandPi te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait nu één advertentie van GrandPi, 'Ontdek Cirkeljacht', al sinds mei. DEPLAY heeft er op dit moment zo'n 73 tegelijk live en Kinderboeken.nl rond de 110, vooral rond kerstcadeaus. Een advertentie over jullie als familie achter de boeken, of over het gratis prentenboek bij elk spel, zag ik er nu niet tussen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Zij noemen het gewoon spelen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Is dit iets waar mijn kind echt plezier in heeft?",
+   "waarom": "Jullie eigen foto van twee kinderen die over Cirkeljacht gebogen zitten. Ouders kopen eerst het plezier en daarna pas het leren, dus het leren staat er hier als bonus onder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Waarom is een cirkel eigenlijk rond?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Hoe leg ik mijn kind uit wat een vorm is?",
+   "waarom": "De vraag komt van jullie over-ons-pagina: kinderen zitten vol vragen. Iedere ouder kent zo'n vraag, en het prentenboek is meteen het antwoord."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Lees. Speel. Leer.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Wat maakt dit anders dan een gewoon spelletje?",
+   "waarom": "Jullie aanpak met boek, spel en doeboek staat nu alleen op de over-ons-pagina. In drie stappen naast elkaar laat hij zien waarom je meer dan één product wilt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Een familiebedrijf uit Purmerend",
+   "invalshoek": "wie het maakt",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Een wiskundedocent, een schrijfster en een illustrator uit één gezin. In de vorm van een notitie, met Ronalds eigen zin over de zaden van wiskunde, voelt het persoonlijk en geloofwaardig."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Gratis prentenboek bij elk spel",
+   "invalshoek": "een goed aanbod",
+   "vraag": "Waarom zou ik nu bestellen?",
+   "waarom": "De actie loopt al op jullie site, wegens succes verlengd. Met een echte review van een ouder en de prijs van Cirkeljacht erbij is het voor wie twijfelt het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Cadeaugids",
+   "onderwerp": "Een cadeau waar ze na de feestdagen nog mee spelen",
+   "kop": "Een cadeau waar ze na de feestdagen nog mee spelen",
+   "tekst": "Ik zag op de site een nieuwsbriefveld, maar geen pop-up of welkomstmail. Deze mail zet de drie spellen met hun gratis prentenboek naast elkaar, zodat ouders en grootouders snel kunnen kiezen.",
+   "punten": [
+    "Cirkeljacht, Vormenkunst en Hekje Hoekje met hun boek",
+    "Per spel de prijs en één zin uitleg",
+    "Gratis verzending vanaf 25 euro"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "How-to",
+   "onderwerp": "Zo speel je Cirkeljacht op elk niveau",
+   "kop": "Zo speel je Cirkeljacht op elk niveau",
+   "tekst": "Een mail na de bestelling van Cirkeljacht: de drie niveaus uit jullie eigen uitleg, zodat het spel langer leuk blijft en het boek erbij in beeld komt.",
+   "punten": [
+    "Makkelijk 4+, gemiddeld 5+, moeilijk 6+",
+    "Tip voor broertjes en zusjes van verschillende leeftijden",
+    "Een knop naar Pi is zijn cirkel kwijt"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
