@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "madamecharlie-3cedf",
+ "merk": "Madame Charlie",
+ "domein": "madamecharlie.nl",
+ "lead_id": "2026-12-03-madamecharlie.nl",
+ "accent": "#2F5597",
+ "kop": "Vijf advertenties voor Madame Charlie, klaar om te testen.",
+ "kop_kort": "Vijf redenen voor een Baskische cheesecake.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Bart en Charlie, jullie verhaal van gâteau basque en mouchous naar één taart vond ik sterk: kiezen voor alleen de San Sebastián-style cheesecake, zonder matcha of chocoladesaus. Met een 4,9 uit 157 Google-reviews en foto's waar je honger van krijgt, is er genoeg om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde cheesecake",
+ "product": {
+  "naam": "Baskische burnt cheesecake, met de hand gebakken in Amsterdam",
+  "tekst": "Dezelfde cheesecake, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan sinds december vorig jaar negentien advertenties van jullie, en op dit moment draait er één. The Cheesecake Project heeft er nu vijf tegelijk live, met pre-orders voor de feestdagen. Er is dus ruimte om meer invalshoeken naast elkaar te testen in plaats van één advertentie tegelijk.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Verbrand van buiten. Fluweel van binnen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe smaakt dat eigenlijk, een burnt cheesecake?",
+   "waarom": "Wie jullie taart nog niet kent, moet hem eerst bijna kunnen proeven. De close-up met de vork erin en twee korte zinnen over de karamelkorst en het romige midden doen precies dat."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Wat er níet in onze cheesecake gaat",
+   "invalshoek": "transparantie",
+   "vraag": "Wat zit erin, en wat juist niet?",
+   "waarom": "Op jullie site staat het al: geen matcha, geen chocoladesaus, geen onnodige toevoegingen en geen gluten. Als notitie op de telefoon valt dat op tussen alle gepolijste foodfoto's."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Hoeveel gasten? Zo kies je je maat.",
+   "invalshoek": "vergelijken",
+   "vraag": "Welke maat heb ik nodig?",
+   "waarom": "Vier maten van 18 tot 26 cm is een mooie keuze, maar ook een vraag. Met personen en prijs per maat naast elkaar haal je de twijfel weg voordat iemand de productpagina opent."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N01",
+   "titel": "Jij trakteert vrijdag?",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit ook iets voor op kantoor?",
+   "waarom": "Jullie noemen zelf de koffiepauze en de traktatie op het werk. Wie op vrijdag moet trakteren, herkent zichzelf meteen in de doos van zestien."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Het toetje voor kerst? Geregeld.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik nog bestellen voor de feestdagen?",
+   "waarom": "Wie al bijna besteld heeft, wil weten wanneer en waar. Twee dagen vooraf bestellen, ophalen op 24, 25 of 31 december en de 4,9 uit 157 reviews geven het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Van gâteau basque naar één taart",
+   "kop": "Van gâteau basque naar één taart",
+   "tekst": "Ik zag op de site alleen een inschrijfveld onderaan, zonder pop-up of welkomstkorting. Dit is een eerste mail die nieuwe inschrijvers kunnen krijgen: wie Bart en Charlie zijn en waarom er nog maar één taart op het menu staat.",
+   "punten": [
+    "Van thuis en de foodmarkets naar een eigen bakkerij",
+    "Waarom alleen de San Sebastián-style cheesecake",
+    "Een knop naar de taarten"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Wat schenk je bij je cheesecake?",
+   "kop": "Wat schenk je bij je cheesecake?",
+   "tekst": "Jullie wijnen en vermouths staan nu op een eigen pagina. Deze mail zet er drie naast elkaar, zodat een bestelling voor een taart makkelijk een fles erbij krijgt.",
+   "punten": [
+    "Drie flessen uit de selectie met Wine Lab Amsterdam",
+    "Per fles de prijs en één zin",
+    "Een knop naar alle pairings"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
