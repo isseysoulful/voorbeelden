@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "hantler-5zaa6",
+ "merk": "The Hantler",
+ "domein": "thehantler.com",
+ "lead_id": "2026-11-24-thehantler.com",
+ "accent": "#965B32",
+ "kop": "Vijf advertenties voor The Hantler, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een harnas van Lotte en Birgit te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Lotte en Birgit, wat me op jullie site meteen opviel: een idee uit een gesprek tussen twee foto-editors, de eerste harnassen in een atelier achter Birgits tuin, en nu nog steeds alles met de hand in Kaatsheuvel, met vakmensen uit Waalwijk. En de foto's van fotografen met jullie harnas en schouderstrap in het veld zijn sterk genoeg om advertenties omheen te bouwen. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde leren camera harnassen",
+ "product": {
+  "naam": "Handgemaakte leren camera harnassen en schouderstraps, te graveren met je eigen logo",
+  "tekst": "Dezelfde harnassen en straps, vijf verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu vier advertenties live in Nederland, allemaal deze week gestart, rond een upgrade voor je fotografiebedrijf, een cadeau voor een fotograaf, de leren achtergronden en een tip van fotograaf tot fotograaf. Op 'camera harnas', 'fotoachtergrond' en 'camera strap leer' adverteert in Nederland verder niemand; op 'camerariem' alleen Amazon met een algemene productadvertentie. Een advertentie over hoe het voelt om een hele shoot met twee camera's te werken, of over jullie eigen verhaal uit het atelier, heb ik nog niet gezien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Twee camera's. Handen vrij.", "invalshoek": "het gevoel", "vraag": "Hoe houd ik het een hele bruiloft vol met twee camera's?", "waarom": "Een fotograaf van achteren, twee camera's aan een cognac harnas: in één beeld zie je wat het product doet. De tekst blijft bij het gevoel van in je flow blijven, niet bij specificaties."},
+  {"fase": "TOF", "ref": "N01", "titel": "Fotografeer je met één camera?", "invalshoek": "iemand zoals ik", "vraag": "Is een harnas niet te veel voor mij?", "waarom": "Niet iedereen werkt met twee camera's. Deze advertentie spreekt de fotograaf met één camera direct aan en brengt hem bij de schouderstrap, zodat het harnas geen drempel wordt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Begonnen in een atelier achter Birgits tuin.", "invalshoek": "wie het maakt", "vraag": "Wie maakt dit, en waarom kost het €245?", "waarom": "Jullie verhaal staat nu alleen op de over-ons-pagina. Als notitie uit het atelier, met jullie namen eronder, wordt een harnas een handgemaakt product van twee mensen, en dat verklaart de prijs."},
+  {"fase": "MOF", "ref": "N15", "titel": "Jouw logo, gegraveerd in leer.", "invalshoek": "hoe het werkt", "vraag": "Hoe krijg ik mijn eigen logo erop?", "waarom": "Graveren is jullie sterkste onderscheid, maar wie het niet kent weet niet hoe het gaat. Drie stappen, van model tot gravering in het rugstuk, halen die twijfel weg."},
+  {"fase": "BOF", "ref": "N12", "titel": "Voor fotografen, door fotografen.", "invalshoek": "bewijs", "vraag": "Kan ik erop vertrouwen, en wat kost het?", "waarom": "Wie al heeft gekeken, wil zekerheid. Jullie 4,95 en 170+ reviews, de prijzen van harnas en schouderstrap en gratis verzending vanaf €150 staan hier bij elkaar, zonder korting nodig te hebben."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met één zinnetje, midden 2019", "kop": "Het begon met één zinnetje, midden 2019.", "tekst": "Nieuwe leden van de Hantler club krijgen nu vooral korting en nieuws. Deze eerste mail vertelt wie Lotte en Birgit zijn en waarom alles nog met de hand wordt gemaakt.", "punten": ["Twee foto-editors en één leren harnas uit Amerika dat te ver weg was", "Van het atelier achter Birgits tuin naar Kaatsheuvel", "Een knop naar de camera harnassen"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Harnas of schouderstrap: welke past bij jou?", "kop": "Harnas of schouderstrap: welke past bij jou?", "tekst": "Wie twijfelt tussen €245 en €185 haakt makkelijk af. Deze mail helpt kiezen aan de hand van één vraag: met hoeveel camera's werk je?", "punten": ["Harnas voor twee camera's en lange dagen", "Schouderstrap voor wie met één camera werkt", "Allebei te graveren met je logo"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
