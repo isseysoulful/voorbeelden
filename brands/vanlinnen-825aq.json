@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "vanlinnen-825aq",
+ "merk": "VANLINNEN",
+ "domein": "vanlinnen.nl",
+ "lead_id": "2026-11-25-vanlinnen.nl",
+ "accent": "#a58f5f",
+ "kop": "Vijf advertenties voor VANLINNEN, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor linnen te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team VANLINNEN, ik las op jullie site hoe Kate na een stille retraite in 2019 begon met haar eigen huis in Amsterdam. Met gordijnen die handgemaakt worden in een klein Europees atelier, en foto's als die van de babykamers, is er genoeg om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde linnen gordijnen",
+ "product": {
+  "naam": "Linnen gordijnen en vouwgordijnen op maat",
+  "tekst": "Dezelfde gordijnen, vijf verschillende redenen om voor linnen op maat te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan ruim dertig advertenties van VANLINNEN, de nieuwste gestart op 7 december, en op dit moment draait er geen enkele. Ze gaan vooral over de kersttafel en over op maat gemaakt linnen. Een advertentie over jullie stalen of over de babykamers heb ik er niet tussen gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Zachter licht, rustiger huis",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat doet linnen eigenlijk met mijn kamer?",
+   "waarom": "Wie scrolt, kent jullie nog niet en zoekt ook niet naar gordijnen. Het zachte licht door jullie linnen vitrage laat in één beeld zien wat Kate op de about-pagina beschrijft: een ruimte die zachter en rustiger voelt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "De babykamer die je al voor je zag",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit iets voor mijn situatie?",
+   "waarom": "Jullie hebben prachtige foto's van babykamers met geschulpte vouwgordijnen. Aanstaande ouders zijn een groep die veel tijd en geld in één kamer steekt; als zij zichzelf herkennen in de advertentie, stoppen ze met scrollen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Van stof tot ophangen, in vier stappen",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat, gordijnen op maat laten maken?",
+   "waarom": "Maatwerk voelt voor veel mensen als gedoe. Jullie eigen vier stappen (ideeën sturen, offerte, stalen, thuis meten) maken duidelijk dat het juist makkelijk is, met persoonlijke service in Nederland en België."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waarom linnen?",
+   "invalshoek": "transparantie over het materiaal",
+   "vraag": "Waarom zou ik meer betalen voor linnen?",
+   "waarom": "Een linnen gordijn op maat kost meer dan een gordijn van de bouwmarkt. Vier eigenschappen die jullie zelf noemen, zoals dat linnen met de jaren zachter wordt en dat alles in een klein Europees atelier wordt gemaakt, beantwoorden die vraag zonder te overdrijven."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Twijfel je over de kleur?",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als de kleur thuis tegenvalt?",
+   "waarom": "De laatste drempel bij gordijnen is bijna altijd de kleur. Een staal van €16 of €40, verrekend met de bestelling, haalt dat risico weg en is een kleine eerste stap voor wie al twijfelt."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Het begon met een stille retraite",
+   "kop": "Het begon met een stille retraite",
+   "tekst": "Het verhaal van Kate staat nu op de about-pagina, waar weinig mensen komen. Deze mail brengt het naar de inbox: de retraite in 2019, eerst haar eigen huis, en nu huizen in heel Nederland en Europa.",
+   "punten": [
+    "Kate's eigen woorden als opening",
+    "Tijdlijn: 2019, thuis, nu",
+    "Twee sfeerbeelden en een knop naar de collectie"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welk linnen past bij jouw raam?",
+   "kop": "Welk linnen past bij jouw raam?",
+   "tekst": "Kiezen tussen vitrage, middelzwaar linnen en verduisterende voering is lastig. Deze mail legt de drie keuzes uit en eindigt bij de stalen, zodat mensen met een gerust gevoel bestellen.",
+   "punten": [
+    "Licht en luchtig, privacy met daglicht, echt donker",
+    "Elke keuze met een eigen foto",
+    "Stalen van €16 en €40, verrekend met de bestelling"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
