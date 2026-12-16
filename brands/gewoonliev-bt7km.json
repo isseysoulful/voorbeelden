@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "gewoonliev-bt7km",
+ "merk": "Gewoon Liev",
+ "domein": "gewoonliev.nl",
+ "lead_id": "2026-11-26-gewoonliev.nl",
+ "accent": "#E0517E",
+ "kop": "Vijf advertenties voor Gewoon Liev, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een lief kaartje te sturen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Gewoon Liev, wat me op jullie site meteen opviel: Lindy ontwerpt elk kaartje zelf, en met de schrijf- en verzendservice schrijft ze je boodschap met de hand en loopt ze er zelf mee naar de brievenbus. Dat is een verhaal dat je nergens anders koopt, en jullie foto van een hand die 'lieve jij' schrijft laat het precies zien. Dus heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kaartjes",
+ "product": {
+  "naam": "Wenskaarten met lieve woorden",
+  "tekst": "Dezelfde kaartjes, vijf verschillende redenen om voor Gewoon Liev te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zeven advertenties van Gewoon Liev, de nieuwste gestart op 14 en 15 december, allemaal gepromote Instagram-posts. Jakosawi heeft er nu negen live in Nederland met gratis wenskaarten. De schrijf- en verzendservice en jullie kaartensets zag ik in jullie advertenties nog niet terug.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Soms zijn het juist de kleinste gebaren die het meeste raken.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik nog een kaartje sturen?",
+   "waarom": "Jullie eigen zin van de homepage, op de foto van een hand die 'lieve jij' schrijft. Het gevoel van een kaartje ontvangen, nog voordat iemand weet wat jullie verkopen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Welk kaartje stuur je als je even geen woorden hebt?",
+   "invalshoek": "zoekvraag",
+   "vraag": "Wat stuur ik als ik niet weet wat ik moet zeggen?",
+   "waarom": "Die vraag stelt iedereen bij troost, een geslaagd examen of een verhuizing. De momenten komen uit jullie eigen menu, met het kaartje 'ik ben er voor je' erboven."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Van kleins af aan ben ik al bezig met mijn handschrift.",
+   "invalshoek": "transparantie · de maker",
+   "vraag": "Wie maakt deze kaartjes eigenlijk?",
+   "waarom": "Lindy's eigen zin van de over-mij-pagina, bij de foto waarop ze een kaartje ontwerpt. Mensen kopen liever bij een maker die ze kennen dan bij een grote kaartensite."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Geen tijd om te schrijven? Ik doe het voor je.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Kan ik ook een kaartje sturen zonder zelf naar de brievenbus?",
+   "waarom": "De schrijf- en verzendservice van €7,95 in drie stappen: kaartje kiezen, Lindy schrijft het met de hand, en een wandelingetje naar de brievenbus. Dat staat nu alleen op de productpagina."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Tien kerst- en nieuwjaarskaarten, één set.",
+   "invalshoek": "deal",
+   "vraag": "Hoe regel ik al mijn kerstpost in één keer?",
+   "waarom": "De set met alle tien nieuwe kerst- en nieuwjaarskaarten voor €24,95, nog geen €2,50 per kaart, en op werkdagen vóór 12.00 uur besteld is vandaag verzonden. Voor wie al keek en nu wil bestellen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom! Fijn dat je er bent",
+   "kop": "Welkom bij Gewoon Liev. Fijn dat je er bent.",
+   "tekst": "Jullie nieuwsbriefpagina belooft 10% korting op de eerste bestelling, maar ik zag geen pop-up die mensen ernaartoe leidt. Deze eerste mail stelt Lindy voor en geeft meteen die korting.",
+   "punten": [
+    "Jullie foto van een hand die 'lieve jij' schrijft",
+    "Lindy's verhaal in twee zinnen",
+    "De 10% korting en een knop naar de kaartjes"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Voor elk moment een kaartje",
+   "kop": "Voor elk moment een kaartje",
+   "tekst": "Vier ideeën per moment, van een kerstknuffel voor je beste vriendin tot tegoedbonnen en de Venrayse verjaardagskalender. Zo komen ook de producten naast de losse kaarten in beeld.",
+   "punten": [
+    "Vier momenten met jullie eigen productfoto's",
+    "Prijzen erbij, van €3,15 tot €17,95",
+    "Gratis verzending vanaf €60 als duwtje"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
