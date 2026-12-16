@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "meandsophie-edcz2",
+ "merk": "Me&Sophie",
+ "domein": "meandsophie.nl",
+ "lead_id": "2026-12-16-meandsophie.nl",
+ "accent": "#C51F63",
+ "kop": "Vijf advertenties voor Me&Sophie, klaar om te testen.",
+ "kop_kort": "Vijf manieren om de vrouwen achter jullie stukken te laten zien.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Sophie, bij Me&Sophie krijgt elke maakster een naam, een gezicht en een verhaal, en bij haar producten zit zelfs een kaartje met een QR-code. Dat is precies het soort verhaal dat in advertenties werkt, maar je leest het nu vooral op de pagina De vrouwen. Dus heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde stukken",
+ "product": {
+  "naam": "Handgemaakte stukken uit Afrika, gemaakt door vrouwen",
+  "tekst": "Dezelfde stukken, vijf verschillende redenen om voor Me&Sophie te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan tien advertenties van Me&Sophie, waarvan twee deze week gestart. De titels die ik zag zijn productnamen en collecties, zoals Sinterklaas en Voor de allerkleinste. Een advertentie over de vrouwen die de stukken maken of over het kaartje met de QR-code zag ik er niet tussen. Le Naturel en Seda's Miracle, die ook manden en woonspullen uit Afrika en Marokko verkopen, hebben er nu elk één live.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Tientallen lapjes waxprint. Geen twee plaids hetzelfde.",
+   "invalshoek": "uniek product",
+   "vraag": "Wat maakt deze plaid anders dan een gewone plaid?",
+   "waarom": "Een close-up van de waxprint stopt de duim: de kleuren doen het werk. Dat elke plaid uniek is en je zelf de achterkant kiest, staat nu alleen in de productbeschrijving."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N13",
+   "titel": "Met de hand gevlochten van savannegras.",
+   "invalshoek": "herkomst en vakmanschap",
+   "vraag": "Waar komt deze mand vandaan?",
+   "waarom": "De babymand uit Bolgatanga met jullie eigen sfeerfoto. Wie zo'n mand ziet, wil weten waar hij vandaan komt, en dat antwoord hebben jullie al: de vrouwen in het noorden van Ghana."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Scan het kaartje. Lees wie het maakte.",
+   "invalshoek": "bewijs dat het echt zo is",
+   "vraag": "Weet ik echt wie dit gemaakt heeft?",
+   "waarom": "Het kaartje met QR-code is jullie sterkste bewijs en kom ik bijna nergens anders tegen. Als advertentie maakt het van 'handgemaakt door vrouwen' iets wat je kunt controleren."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Geen liefdadigheid, maar handel waar iedereen beter van wordt.",
+   "invalshoek": "de oprichter aan het woord",
+   "vraag": "Wat gebeurt er met mijn geld?",
+   "waarom": "Sophies eigen zin van de pagina Over Me&Sophie, met de sprei als beeld. Het neemt de twijfel weg of het om goede doelen-marketing gaat: het is gewoon eerlijke handel."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Kerstcadeau? Bestel uiterlijk vrijdag 18 december.",
+   "invalshoek": "deadline",
+   "vraag": "Is het nog op tijd voor kerst?",
+   "waarom": "De besteldatum en gratis verzending uit jullie eigen balk bovenaan de site, met de placemats van 24,95 euro als instapcadeau. Voor mensen die al eerder keken en nu een reden nodig hebben."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "De maker aan het woord",
+   "onderwerp": "Moeders, dochters, buurvrouwen, zussen",
+   "kop": "Moeders, dochters, buurvrouwen, zussen.",
+   "tekst": "Jullie sturen eens per maand nieuwe verhalen van de makers. Deze mail laat zien hoe zo'n verhaal eruit kan zien: de vrouwen uit Ourika, hun vloerkleed en het kaartje met de QR-code.",
+   "punten": [
+    "Het verhaal van de vrouwen uit Ourika in twee alinea's",
+    "Een close-up van het borduurwerk",
+    "Eén knop naar hun verhaal en het kleed"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeaus onder 50 euro, met een verhaal erbij",
+   "kop": "Cadeaus onder € 50, met een verhaal erbij",
+   "tekst": "Een korte kerstmail met vier cadeaus onder 50 euro en de besteldatum van 18 december, zodat inschrijvers die nog twijfelen op tijd bestellen.",
+   "punten": [
+    "Vier cadeaus met prijs, van 12,50 tot 39,95 euro",
+    "Besteldatum en gratis verzending bovenaan",
+    "Eén knop naar alle cadeaus onder 50 euro"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
