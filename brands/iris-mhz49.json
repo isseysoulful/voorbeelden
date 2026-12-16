@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "iris-mhz49",
+ "merk": "IRIS",
+ "domein": "iris.cc",
+ "lead_id": "2026-11-11-iris.cc",
+ "accent": "#0F1E25",
+ "kop": "Vijf advertenties voor IRIS, klaar om te testen.",
+ "kop_kort": "Vijf redenen om in IRIS te fietsen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team IRIS, jullie hebben iets wat de meeste kledingmerken niet hebben: een oprichter die dertien jaar in het profpeloton reed en Nederlands kampioen werd, en die nu kleding ontwerpt die past bij het lichaam van vrouwen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, in jullie eigen Engelse toon, elk vanuit een andere reden om voor IRIS te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde fietskleding",
+ "product": {
+  "naam": "Fietskleding van IRIS",
+  "tekst": "Dezelfde fietskleding, vijf verschillende redenen om iets te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu negentien actieve advertenties van jullie in Nederland, vooral collectie- en productadvertenties zoals 'The Latest Natoora Collection', 'Merino Essentials by IRIS' en 'Confidence Collection'. Bij wielerkleding voor vrouwen zag ik Cycology Clothing met minstens vijf actieve advertenties, waaronder 'Made for Women. By Women Who Actually Ride.', en PEdALED met productadvertenties voor hun Element-lijn voor vrouwen. Wat jullie echt anders maakt, Iris als oud-Nederlands kampioen, de persoonlijke maathulp en reparaties voor de hele levensduur van een kledingstuk, zag ik in de titels van jullie advertenties nog niet terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "13 years in the pro peloton. Then she designed her own kit.", "invalshoek": "de maker", "vraag": "Wie zit hierachter?", "waarom": "Iris als oud-profrenster en Nederlands kampioen 2014 die sinds 2017 zelf ontwerpt: dat verhaal staat op jullie about-pagina en geeft vertrouwen dat de kleding echt werkt. Met jullie eigen rijfoto. Voor mensen die jullie nog niet kennen."},
+  {"fase": "TOF", "ref": "N01", "titel": "For women, by women.", "invalshoek": "iemand zoals ik", "vraag": "Is dit voor iemand zoals ik?", "waarom": "Jullie eigen zin, met twee vrouwen en hun fiets in het bos. De tekst noemt de pasvorm voor vrouwen en de maten XXS tot XXXL, zodat elke fietsster zichzelf herkent."},
+  {"fase": "MOF", "ref": "N14", "titel": "The little things you feel.", "invalshoek": "kenmerken", "vraag": "Waarom kost een shirt €129?", "waarom": "De Confidence Long Sleeve Jersey in Cobalt met vijf details uit jullie productpagina: hoge kraag, volledige YKK-rits, Italiaanse stof uit Europa, drie achterzakken en de siliconen band. Zo zie je waar de prijs in zit."},
+  {"fase": "MOF", "ref": "N17", "titel": "Not sure about your size? Ask us.", "invalshoek": "zekerheid", "vraag": "Welke maat moet ik hebben?", "waarom": "Maat is de grootste twijfel bij strakke fietskleding. Jullie bieden XXS tot XXXL, persoonlijk maatadvies via ask@iris.cc en reparaties voor de hele levensduur. Haalt de twijfel weg bij wie al kijkt."},
+  {"fase": "BOF", "ref": "N16", "titel": "Gifts for every kind of cyclist.", "invalshoek": "seizoen/cadeau", "vraag": "Wat geef ik een fietsster cadeau?", "waarom": "Jullie Gift Guide met drie makkelijke cadeaus en echte prijzen: fietssokken €20, merino nekwarmer €30, merino muts €40, plus gratis verzending in Nederland boven €100. Het laatste duwtje in december."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welcome to IRIS. I'm Iris.", "kop": "Welcome to IRIS. I'm Iris.", "tekst": "De eerste mail na het aanmelden, in de stem van Iris: haar tijd als profrenster, het ontwerp in Eindhoven en de nieuwe Confidence Collection. Nu heeft het aanmeldveld onderaan de site geen welkomstmail of voordeel.", "punten": ["Het verhaal van Iris", "Confidence Collection", "Gratis verzending boven €100"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Find your size in three steps", "kop": "Find your size in three steps.", "tekst": "Een korte maatgids uit jullie eigen fit-pagina: meten, bij winterkleding een maat groter bij twijfel, en mailen voor persoonlijk advies. Scheelt retouren en twijfel.", "punten": ["Meten in drie stappen", "Winter: maat groter", "Persoonlijk maatadvies"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
