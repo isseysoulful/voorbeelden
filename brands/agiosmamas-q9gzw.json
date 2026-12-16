@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "agiosmamas-q9gzw",
+ "merk": "Agios Mamas",
+ "domein": "agiosmamas.com",
+ "lead_id": "2026-12-16-agiosmamas.com",
+ "accent": "#171717",
+ "kop": "Vijf advertenties voor Agios Mamas, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Agios Mamas te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Agios Mamas, wat me meteen opviel: jullie zijn een familiebedrijf met een eigen fabriek in Turkije, en dat merk je aan de details. 320 tot 340 gram katoen per vierkante meter, een gebrushte binnenkant, geborduurde logo's en een showroom in Amsterdam waar je eerst kunt passen. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Agios Mamas te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde stevige basics",
+ "product": {
+  "naam": "De Basics Zip Sweater, Basics Sweatshirt en Essentials Oversized Hoodie",
+  "tekst": "Dezelfde stevige basics van 100% katoen, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 3],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu negentien advertenties van jullie in Nederland, bijna allemaal rond een deal ('2 Sweatshirts voor €89', '2 Zip Sweaters voor €99', 'tot 50% korting'). Stoked&Woke draait er achttien, allemaal met 'Buy 1 Hoodie, Get 2nd 40% Off'. Iedereen praat dus over prijs. Wat ik nog bijna niet terugzag in jullie advertenties: de eigen fabriek en het familiebedrijf, wat 320 tot 340 GSM betekent, wat klanten over de stof zeggen en de showroom in Amsterdam waar je eerst kunt passen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Die sweater die je elke ochtend pakt.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen straatfoto in Amsterdam laat zien hoe een basic voelt in het echte leven. Geen korting, alleen het gevoel van die ene sweater die je steeds weer aantrekt. Zo val je op tussen alle deal-advertenties."},
+  {"fase": "TOF", "ref": "N09", "titel": "Gemaakt in onze eigen fabriek.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Op jullie site staat dat jullie een familiebedrijf zijn met een eigen fabriek in Turkije. Dat maakt van een basic een merk met een verhaal, en het verklaart waarom de kwaliteit klopt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Daarom voelt hij zo stevig.", "invalshoek": "hoe het zit", "vraag": "Waarom is deze beter dan een goedkope?", "waarom": "320 gram katoen per vierkante meter, een gebrushte binnenkant en een geborduurd logo: het staat in jullie productteksten, maar nog niet in jullie advertenties. Jullie close-ups laten het zien."},
+  {"fase": "MOF", "ref": "N12", "titel": "Voor een tweede keer besteld.", "invalshoek": "bewijs", "vraag": "Wat zeggen anderen?", "waarom": "Echte reviews van jullie homepage, over de stof, de pasvorm en hoe snel ruilen ging, met jullie 4,5 uit 5 op Trustpilot. Wie twijfelt over kleding online, wil dat eerst horen."},
+  {"fase": "BOF", "ref": "N18", "titel": "Liever eerst passen?", "invalshoek": "zekerheid", "vraag": "Wat als hij niet past?", "waarom": "Voor wie bijna besluit: de showroom in Amsterdam op afspraak, gratis retour binnen 14 dagen, gratis verzending vanaf €50 en de Zip Sweater 2 voor €99. Alles staat op jullie site, de advertentie zet het op een rij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom bij Agios Mamas. Dit is ons verhaal", "kop": "Welkom bij Agios Mamas. Dit is ons verhaal.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: het familiebedrijf met de eigen fabriek, en in drie beelden waar jullie op letten: de stof, de afwerking en de pasvorm.", "punten": ["Eigen fabriek in Turkije", "100% katoen, 230 tot 340 GSM", "Showroom in Amsterdam op afspraak"]},
+  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Hoodie, sweater of zip? Zo kies je jouw basic", "kop": "Hoodie, sweater of zip? Zo kies je jouw basic.", "tekst": "Een keuzehulp die klanten helpt kiezen tussen de Oversized Hoodie, het Basics Sweatshirt en de Zip Sweater, met stofgewicht, pasvorm en prijs, plus een maattip.", "punten": ["Oversized Hoodie, 340 GSM", "Sweatshirt 2 voor €89", "Zip Sweater 2 voor €99"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
