@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "kloq-rkkby",
+ "merk": "KLOQ",
+ "domein": "kloq.nl",
+ "lead_id": "2026-11-23-kloq.nl",
+ "accent": "#FFD900",
+ "kop": "Vijf advertenties voor KLOQ, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor een KLOQ te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Arjan, een familie die al drie generaties met klokken werkt, een atelier in de NYMA in Nijmegen en een rijtje als vtwonen, LINDA en Tatler onder 'Gespot in': daar zit veel meer verhaal in dan je nu in de advertenties ziet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor KLOQ te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde klokken",
+ "product": {
+  "naam": "Handgemaakte design klokken",
+  "tekst": "Dezelfde klokken, vijf verschillende redenen om voor KLOQ te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van KLOQ vooral productadvertenties voor de Duet en een Wintertijd-actie. Andere winkels die wandklokken adverteren, zoals Hometastic en Ikonicdesign, doen dat ook met het product en de prijs. Wat jullie echt anders maakt, drie generaties klokkenmakers, de klok die met de hand in Nederland wordt gemaakt en de lijst bladen die jullie al spotten, zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Je kijkt er elke dag naar.", "invalshoek": "het gevoel", "vraag": "Wat doet dit met mijn kamer?", "waarom": "Jullie eigen foto van de Duet in Robijn in een kleurrijke woonkamer. Een klok hang je op een plek waar je elke dag langs loopt; dat gevoel opent de advertentie, het dubbelzijdige ontwerp en 'met de hand gemaakt in Nederland' maken het af."},
+  {"fase": "TOF", "ref": "N06", "titel": "Drie generaties klokken.", "invalshoek": "de maker", "vraag": "Wie zit er achter KLOQ?", "waarom": "De oude foto van de winkel uit jullie verhaal naast een slingerklok van nu. Het verhaal van de Haagse Driebergenstraat tot Arjan maakt van een mooie klok een klok met een geschiedenis, en dat onthouden mensen."},
+  {"fase": "MOF", "ref": "N12", "titel": "Gespot in", "invalshoek": "bewijs", "vraag": "Is dit een merk dat ik kan vertrouwen?", "waarom": "De bladen van jullie homepage, van vtwonen en LINDA tot Tatler en Maison&Objet, met de 125 verkooppunten wereldwijd erbij. Voor wie al geïnteresseerd is maar een prijs van rond de €300 even wil laten bezinken."},
+  {"fase": "MOF", "ref": "N14", "titel": "Geen getik. Wel karakter.", "invalshoek": "kenmerken", "vraag": "Hoor ik hem tikken in de slaapkamer?", "waarom": "Vier feiten uit jullie productteksten op een rij met de Pebble: het stille uurwerk, handgemaakt in Nederland, FSC-berkenmultiplex en alles erbij om op te hangen. Het beantwoordt de praktische vragen die iemand nog heeft."},
+  {"fase": "BOF", "ref": "N16", "titel": "Twijfel je over de kleur?", "invalshoek": "zekerheid", "vraag": "Wat als de kleur in het echt anders is?", "waarom": "Jullie kleurstalen zijn precies het antwoord op de grootste twijfel bij een kleurrijke klok. Met gratis verzending vanaf €100 en de boom per klok erbij, voor wie bijna besluit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom. Ik ben Arjan.", "kop": "Welkom. Ik ben Arjan.", "tekst": "De eerste mail na inschrijving: Arjan vertelt het familieverhaal van de winkel in Den Haag tot het atelier in Nijmegen en belooft als eerste nieuws over gelimiteerde edities, zoals het inschrijfformulier al zegt.", "punten": ["Het familieverhaal", "Handgemaakt in Nijmegen", "Als eerste de gelimiteerde edities"]},
+  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Welke KLOQ past bij jouw plek?", "kop": "Welke KLOQ past bij jouw plek?", "tekst": "Een kleine gids langs de Duet, Pendule, Pebble en Stolpklok, elk met waar hij het mooist hangt of staat en de prijs, en tot slot de kleurstaal voor wie twijfelt.", "punten": ["Vier vormen naast elkaar", "Waar past welke klok", "Eerst een kleurstaal"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
