@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "casilin-pjad8",
+"merk": "Casilin",
+"domein": "casilin.be",
+"lead_id": "2026-12-16-casilin.nl",
+"accent": "#70AEA9",
+"kop": "Vijf advertenties voor Casilin, klaar om te testen.",
+"kop_kort": "De zachtste badjas, in vijf advertenties.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Casilin, een Belgisch familiebedrijf dat sinds 1988 bed- en badlinnen maakt, met eigen confectie in Waasmunster en badjassen voor wellnesscentra als Thermae: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Casilin te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde Teddy badjas van Casilin",
+"product": {"naam": "De Teddy badjas van Casilin", "tekst": "Dezelfde badjas, vijf verschillende redenen om hem te bestellen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 3],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu dertien advertenties van Casilin in Nederland, allemaal met dezelfde boodschap: op tijd voor kerst, bestel voor 20 december. Tiseco draait er rond de zestig, vooral cadeautips en kersttafels, en Le Olive ruim tachtig met 'Shop jouw kerstcadeaus'. Wat jullie hebben en zij niet laten zien: dat je de badjas met een naam laat borduren, dat het een Belgisch familiebedrijf is sinds 1988, en dat hotels en wellnesscentra dezelfde kwaliteit kiezen. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Zacht van buiten. Badstof van binnen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt die badjas eigenlijk?", "waarom": "Een badjas koop je op gevoel. Jullie eigen foto van het stel in de Teddy laat dat meteen zien, en de kop vertelt in vijf woorden wat hem anders maakt: fleece buiten, katoenen badstof binnen."},
+{"fase": "TOF", "ref": "N05", "titel": "Een badjas met een naam erop?", "invalshoek": "zoekvraag → antwoord", "vraag": "Kan ik er een naam op laten zetten?", "waarom": "Veel mensen zoeken een badjas met naam als cadeau. Jullie close-up met 'Kleintje' en een hartje beantwoordt die vraag zonder woorden, met eronder precies wat kan: tot 10 tekens, 10 borduurkleuren en 3 lettertypes."},
+{"fase": "MOF", "ref": "N07", "titel": "Welke Teddy is van jou?", "invalshoek": "varianten", "vraag": "Welke kleur past bij mij?", "waarom": "Wie geïnteresseerd is, wil kiezen. Vier kleuren naast elkaar op jullie eigen productfoto's, met prijs, maakt die keuze makkelijk en laat meteen zien dat er ook een kinderversie is."},
+{"fase": "MOF", "ref": "N09", "titel": "Hotels en wellnesscentra kiezen ook voor Casilin.", "invalshoek": "transparantie", "vraag": "Is dit echt goede kwaliteit?", "waarom": "Op jullie site staan de realisaties: badjassen voor Thermae, linnen voor B&B's en hotels, eigen confectie in Waasmunster. Als professionals er dagelijks mee werken, is dat het sterkste kwaliteitsbewijs dat er is."},
+{"fase": "BOF", "ref": "N17", "titel": "Teddy badjas, €89.", "invalshoek": "zekerheid", "vraag": "Wat als hij niet past?", "waarom": "Voor wie bijna bestelt: één product met prijs, plus wat jullie zelf beloven: verzonden binnen 2 werkdagen, gratis verzending in BE en NL vanaf €75 en gratis retour binnen 14 dagen."}
+],
+"nieuwsbrieven": [
+{"ref": "RE02", "type": "Productspotlight", "onderwerp": "De zachtste badjas die we maken", "kop": "De zachtste badjas die we maken.", "tekst": "Eén product uitgelicht: de Teddy badjas. Met een close-up van het borduurwerk, twee kleuren en wat je kunt personaliseren.", "punten": ["Teddy badjas €89, XS t/m XL", "Kids €59, 110 t/m 152", "Naam tot 10 tekens, 10 borduurkleuren"]},
+{"ref": "RE04", "type": "Assortimentsmail", "onderwerp": "Van badkamer tot slaapkamer", "kop": "Van badkamer tot slaapkamer.", "tekst": "Badjassen, handdoeken, dekbedden en badmatten op een rij, elk met één zin en een prijs. Zo ontdekt een klant van de badjas ook de rest van het assortiment.", "punten": ["Royal Touch LUX vanaf €5,50", "Dekbedden vanaf €97", "Teddy badjas vanaf €89"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
