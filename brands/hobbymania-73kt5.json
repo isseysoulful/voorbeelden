@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "hobbymania-73kt5",
+ "merk": "HobbyMania",
+ "domein": "hobbymania.nl",
+ "lead_id": "2026-12-16-hobbymania.nl",
+ "accent": "#e55579",
+ "kop": "Vijf advertenties voor HobbyMania, klaar om te testen.",
+ "kop_kort": "Vijf redenen om vanavond te gaan schilderen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen beelden en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: 'Even niets moeten.' Dat is precies het gevoel waar je advertenties omheen bouwt. Daarnaast zijn de HobbyMania Originals echt eigen ontwerpen die je nergens anders vindt, en met Zelf Ontwerpen zijn jullie als eerste in Nederland. Dat zijn sterke verhalen. Dus heb ik er vijf advertenties en twee nieuwsbrieven van gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde schilderset",
+ "product": {
+  "naam": "Schilderen op nummer, 40 x 50 cm, vanaf €24,95",
+  "tekst": "Dezelfde complete schilderset, vijf verschillende redenen om hem te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de Meta Ad Library staan nu twee advertenties van jullie live, waarvan één voor Eigen Foto. Schilder Op Nummer heeft er op dit moment ruim duizend actief en Figured'Art zo'n zeventig, vooral met gratis verzending en kortingen. Wat jullie onderscheidt laten jullie nog weinig zien: het rustmoment, jullie eigen Originals en het nieuwe zelf ontwerpen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Even niets moeten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik eigenlijk gaan schilderen op nummer?",
+   "waarom": "Jullie eigen kop 'Even niets moeten.' is het sterkste wat ik op de site las. Deze advertentie verkoopt geen verf en canvas, maar een avond zonder scherm. Met jullie foto van iemand die aan het schilderen is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Wat schilder jij deze winter?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Welk schilderij past bij deze tijd van het jaar?",
+   "waarom": "In december zoeken mensen een winterse hobby of een cadeau. Vier HobbyMania Originals naast elkaar, met prijs, geven meteen antwoord. Dat het eigen ontwerpen zijn, maakt jullie anders dan de grote aanbieders."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Nooit geschilderd? Prima.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Kan ik dit wel, zonder schilderervaring?",
+   "waarom": "De grootste twijfel bij een eerste set is 'kan ik dat wel?'. Deze advertentie laat in drie stappen zien hoe het werkt, met jullie eigen uitleg, en noemt wat er in de set zit."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N08",
+   "titel": "Beschrijf het. Wij ontwerpen het.",
+   "invalshoek": "nieuw/lancering",
+   "vraag": "Wat als ik niet vind wat ik zoek?",
+   "waarom": "Zelf Ontwerpen is nieuw en volgens jullie site als eerste in Nederland. Dat is nieuws dat je moet laten zien: beschrijf iets, krijg drie ontwerpen, kies je favoriet. Met de voorbeelden van jullie productpagina."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "9,0 uit 167 reviews.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik hier zonder risico bestellen?",
+   "waarom": "Wie twijfelt, wil zekerheid. Jullie 9,0 uit 167 reviews, de 10.000+ klanten, gratis verzending, de volgende werkdag in huis en geld terug als je niet tevreden bent, alles samen in één beeld."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een cadeau om uit te pakken én te maken",
+   "kop": "Een cadeau om uit te pakken én te maken.",
+   "tekst": "Een kerstmail met vier Originals als cadeau, en eerlijk wat er nog op tijd komt: de volgende werkdag in huis, eigen foto 10 tot 16 dagen, anders de cadeaubon.",
+   "punten": [
+    "Vier Originals met prijs",
+    "Levertijden duidelijk vóór kerst",
+    "De cadeaubon als uitweg voor laatkomers"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Je set is binnen. Zo begin je.",
+   "kop": "Je set is binnen. Zo begin je.",
+   "tekst": "Een mail na aankoop met jullie eigen vier stappen, zodat ook wie nog nooit schilderde meteen begint, en een uitnodiging om het resultaat op Instagram te delen.",
+   "punten": [
+    "Jullie stappen uit 'Zo werkt het'",
+    "Drempel weg voor beginners",
+    "Deel je schilderij op Instagram"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
