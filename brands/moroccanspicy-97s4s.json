@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "moroccanspicy-97s4s",
+ "merk": "Moroccan Spicy Secrets",
+ "domein": "moroccanspicysecrets.nl",
+ "lead_id": "2026-12-16-moroccanspicysecrets.nl",
+ "accent": "#9C3B1B",
+ "kop": "Vijf advertenties voor Moroccan Spicy Secrets, klaar om te testen.",
+ "kop_kort": "Vijf redenen om met Moroccan Spicy Secrets te koken.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Moroccan Spicy Secrets, twee jonge dertigers zonder tijd om uren te koken, die met oma's hulp haar smaken in een zakje stopten, en nu vanuit een groot magazijn in Antwerpen leveren aan Delhaize en 40+ verkooppunten: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Moroccan Spicy Secrets te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kruidenmixen van Moroccan Spicy Secrets",
+ "product": {
+  "naam": "Marokkaanse kruidenmixen",
+  "tekst": "Dezelfde kruidenmixen van Moroccan Spicy Secrets, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij Moroccan Spicy Secrets nu vier advertenties, vooral recepten en geschenkdozen ('Lamsbout met pruimen voor je feesttafel', 'Het geschenk voor wie graag kookt'), en in november een reeks Black Friday-acties. TastyChef draait er op dit moment ruim dertig, bijna allemaal met korting ('Kerstactie, elke pot € 4,95'), Marocstore zeven, vooral productoverzichten. Wat jullie hebben en zij niet: oma's recepten, alles vers gemalen zonder smaakversterkers, en een 4,8 uit 59 beoordelingen op de Kefta mix. Dat zag ik nog niet terug in jullie advertenties.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Wat eten we vanavond?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat maak ik vanavond?",
+   "waarom": "De vraag die elk gezin elke avond stelt, met meteen het antwoord: één mix per gerecht. Vier van jullie eigen gerechtfoto's (kip, vis, gehakt, scampi) laten zien dat er voor elke avond een mix is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Oma's smaak. Zonder uren in de keuken.",
+   "invalshoek": "het gevoel",
+   "vraag": "Smaakt het zoals thuis?",
+   "waarom": "Jullie eigen verhaal in één zin: geen tijd om uren te koken, wel oma's smaken. Met jullie foto van een tajine vol groenten voelt het als een familiemaaltijd, zonder prijs of actie."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Kefta in drie stappen.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is het echt zo makkelijk?",
+   "waarom": "Wie twijfelt of hij het kan, ziet hier de bereiding van jullie eigen productpagina: 50 g mix op 1 kg gehakt, marineren, grill, pan of oven. En zout toevoegen hoeft niet."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Vers gemalen. Niets erbij.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat zit erin?",
+   "waarom": "De volledige ingrediëntenlijst van de Kefta mix, geen smaakversterkers of toevoegingen, en een echte beoordeling van Marijke naast de 4,8 uit 59 beoordelingen. Eerlijk laten zien wat erin zit, wekt vertrouwen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Vier mixen voor wie graag kookt.",
+   "invalshoek": "seizoen · cadeau",
+   "vraag": "Is het een goed cadeau?",
+   "waarom": "Voor wie al keek: Geschenkdoos De Basis 4 voor € 32,95, met de vier mixen in potjes, een zwarte luxedoos, binnen 2 werkdagen in huis en de factuur alleen per mail. Alles wat een cadeaukoper wil weten."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE02",
+   "type": "How-to",
+   "onderwerp": "Drie avonden, één Kefta mix",
+   "kop": "Drie avonden, één Kefta mix.",
+   "tekst": "Een receptenmail: drie gerechten uit jullie eigen blog met dezelfde Kefta mix, met de bereiding in één zin en een knop naar de mix.",
+   "punten": [
+    "Zoete aardappel gevuld met kruidig gehakt",
+    "Gehaktballetjes met jus en puree",
+    "Tajine kefta uit de pan"
+   ]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Uit oma's keuken, voor jouw doordeweekse avond",
+   "kop": "Uit oma's keuken, voor jouw doordeweekse avond.",
+   "tekst": "Een welkomstmail met jullie verhaal: geen tijd om uren te koken, de zoektocht naar oma's keuken, en pure kruiden zonder kleurstoffen of bewaarmiddelen. Met De Basis 4 als startpunt.",
+   "punten": [
+    "Het verhaal uit oma's keuken",
+    "Pure kruiden, vers gemalen",
+    "Beginnen met De Basis 4"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
