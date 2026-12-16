@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "kroost-unq53",
+  "merk": "Kroost",
+  "domein": "kroost.nl",
+  "lead_id": "2026-12-16-kroost.nl",
+  "accent": "#CC7E71",
+  "kop": "Vijf advertenties voor Kroost, klaar om te testen.",
+  "kop_kort": "Vijf redenen om dit jaar wél een babyboek te maken.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Kroost, een babyboek dat al voor 80% klaarstaat, foto's die vanzelf op leeftijd worden gesorteerd en 60 dagen bedenktijd: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Kroost te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde fotoalbums van Kroost",
+  "product": {
+    "naam": "Fotoalbums van Kroost",
+    "tekst": "Dezelfde vooraf ontworpen babyboeken, vijf verschillende redenen om ermee te beginnen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van Kroost, alle drie productadvertenties met de kop 'Baby fotoalbums', gestart in juli. Klikkie en Invulboekjes.nl draaien er samen ruim 200, met koppen als 'Bewaar hun eerste jaar voor altijd' en 'Nooit meer een moment vergeten'. Wat jullie hebben en zij niet in hun advertenties zetten: het probleem dat elke ouder herkent (3.000 foto's en nog steeds geen boek), het boek dat in één avond af is, klanten met acht albums in de kast en 60 dagen bedenktijd. Dat zag ik nog niet terug in jullie advertenties.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N02", "titel": "3.000 babyfoto's. Nog steeds geen boek.", "invalshoek": "het gevoel", "vraag": "Herken ik mezelf hierin?", "waarom": "Jullie eigen homepage zegt het al: 3.000 babyfoto's en nog steeds geen boek. Deze advertentie begint bij dat schuldgevoel, met jullie foto van de moeder met haar telefoon, en geeft pas daarna de oplossing: in één avond een boek waar je trots op bent."},
+    {"fase": "TOF", "ref": "N07", "titel": "Welk babyboek wordt het?", "invalshoek": "varianten", "vraag": "Welke boeken zijn er?", "waarom": "Ouders kiezen graag een design dat bij hen past. Vier covers naast elkaar (Little friends, Pure leaf, Happy colors en het Eenhoorn-jaarboek) maken van kijken een keuze, met de prijs van €79,95 en gratis bezorging erbij."},
+    {"fase": "MOF", "ref": "N15", "titel": "In één avond een babyboek.", "invalshoek": "hoe het werkt", "vraag": "Is het echt zo makkelijk?", "waarom": "Wie twijfelt, denkt aan de klus. Drie stappen uit jullie eigen 'Hoe het werkt': het verhaal staat al klaar, foto's worden vanzelf op leeftijd gesorteerd en het boek ligt binnen 7 werkdagen gratis bij je thuis."},
+    {"fase": "MOF", "ref": "N12", "titel": "\"Inmiddels al 8 albums besteld.\"", "invalshoek": "bewijs", "vraag": "Zijn andere ouders er blij mee?", "waarom": "Edanur schreef op 23 november dat ze al 8 albums heeft besteld en haar negende plant. Zo'n review zegt meer dan sterren alleen: ouders blijven terugkomen. Met jullie 4,8 en de foto van het stapeltje boeken."},
+    {"fase": "BOF", "ref": "N17", "titel": "60 dagen bedenktijd. Zonder vragen.", "invalshoek": "zekerheid", "vraag": "Wat als het me niet bevalt?", "waarom": "De laatste drempel is het risico. Jullie hebben een sterk antwoord: 60 dagen bedenktijd en je geld terug zonder vragen, plus gratis extra fotopagina's en gratis bezorging. Dat hoort onderaan de funnel, bij mensen die al op de site waren."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE03", "type": "Kleine gids", "onderwerp": "3.000 foto's op je telefoon. Waar begin je?", "kop": "3.000 foto's op je telefoon. Waar begin je?", "tekst": "Een korte gids voor wie zich heeft ingeschreven maar nog niet begonnen is: niet eerst sorteren, het verhaal volgen en gratis pagina's toevoegen. Zo wordt de berg foto's een klus van één avond.", "punten": ["Niet eerst sorteren", "Het verhaal staat al klaar", "Gratis extra pagina's"]},
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Op kraamvisite? Dit cadeau gebruiken ze echt", "kop": "Op kraamvisite? Geef het mooiste fotoboek van hun kind.", "tekst": "Voor opa's, oma's en vriendinnen: de cadeaubon van Kroost, waarmee de ouders zelf hun boek kiezen en het op hun eigen moment maken. Met de drie soorten boeken erbij.", "punten": ["Ouders kiezen zelf", "Zwangerschap, baby of jaarboek", "Op hun eigen moment"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
