@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "woefwoef-g74xx",
+  "merk": "Woef Woef",
+  "domein": "woefwoef.com",
+  "lead_id": "2026-12-16-woefwoef.com",
+  "accent": "#1F3BD4",
+  "kop": "Vijf advertenties voor Woef Woef, klaar om te testen.",
+  "kop_kort": "Vijf redenen voor één eerlijke snack.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Woef Woef, een snack waar maar één ding in zit, een oprichter die begon omdat hij wilde weten wat zijn hond at, en een hond met een eigen paspoort die elke snack keurt: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Woef Woef te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde Woef Woef-snacks",
+  "product": {
+    "naam": "Woef Woef",
+    "tekst": "Dezelfde natuurlijke snacks met één dierlijk eiwit, vijf verschillende redenen om ze te proberen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van Woef Woef, alle drie product en kerst: de wildzwijnstrips als kerstdiner, de kerst-cadeaubox van € 49,99 en het hertenvlees. Bellobox draait er ruim 200 tegelijk, met snackboxen en een winterbox; Suziepack zo'n 20, vooral met korting. Wat jullie hebben en nog niet in jullie advertenties zetten: het verhaal van Pieter en Maxx, Johnson met zijn hondenpaspoort, de 4,6 uit 704 reviews en het proefpakket van € 15,95.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N09", "titel": "Ik wilde gewoon weten wat mijn hond at.", "invalshoek": "wie het maakt", "vraag": "Wie zit hierachter?", "waarom": "Mensen kopen eerder van iemand dan van een merk. Pieters eigen zin van jullie site, de supermarktzak met een ingrediëntenlijst langer dan zijn boodschappenlijst, en Johnson eronder. Dat herkent elk baasje."},
+    {"fase": "TOF", "ref": "N04", "titel": "Deze meneer keurt elke snack.", "invalshoek": "humor", "vraag": "Waarom zou ik stoppen met scrollen?", "waarom": "Johnson is jullie sterkste troef: een hond met een mening en een eigen hondenpaspoort. Een paspoort met 'Lievelingswoord: Snack' laat mensen glimlachen, en zegt ondertussen dat elke snack wordt goedgekeurd."},
+    {"fase": "MOF", "ref": "N14", "titel": "Wat zit erin? Eén ding.", "invalshoek": "kenmerken", "vraag": "Wat zit er precies in?", "waarom": "Wie twijfelt, draait de zak om. Deze advertentie doet dat al voor hen: kippennekken en verder niks, met jullie vijf vaste beloftes als vinkjes: één dierlijk eiwit, graanvrij, geen E-nummers, geen toegevoegde suikers, made in Europe."},
+    {"fase": "MOF", "ref": "N12", "titel": "4,6 uit 704 reviews.", "invalshoek": "bewijs", "vraag": "Vindt mijn hond het wel lekker?", "waarom": "De grootste angst is een kieskeurige hond. Daarom een echte review van jullie site over Rik, een newfoundlander die 'eigenlijk erg kieskeurig' is en alles al op heeft, met jullie score erboven."},
+    {"fase": "BOF", "ref": "N16", "titel": "Eerst proeven? Drie kennismakers, één pakket.", "invalshoek": "drempel omlaag", "vraag": "Hoe probeer ik het zonder gedoe?", "waarom": "Voor mensen die al op de site waren: het proefpakket van € 15,95 met runderlong trainers, natvoer hert en topping kip. Een kleine eerste bestelling, en vóór 18:00 besteld is hij dezelfde werkdag weg."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met Maxx (en een zak uit de supermarkt)", "kop": "Het begon met Maxx en een zak snacks uit de supermarkt", "tekst": "Voor nieuwe inschrijvers: Pieters verhaal, van de dierenarts die zei 'kijk eens wat je hem tussendoor geeft' via het zolderkamertje met keukenweegschaal naar de loods in Zwanenburg, met zijn belofte 'als ik het mijn eigen hond niet zou geven, verkoop ik het niet'.", "punten": ["1 dierlijk eiwit per snack", "Begonnen in 2022", "50.000+ tevreden klanten"]},
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Vier cadeaus waar elke hond van kwispelt", "kop": "Vier cadeaus waar elke hond van kwispelt", "tekst": "Voor december: de Cadeaubox (€ 49,99), de Kauwsnackbox (€ 49,99), Snackbox S (€ 37,99) en het Proefpakket (€ 15,95) naast elkaar, met gratis verzending vanaf € 49.", "punten": ["Vier cadeaus naast elkaar", "Van € 15,95 tot € 49,99", "Vóór 18:00 besteld, dezelfde dag weg"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
