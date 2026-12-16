@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "alkmaarsgoud-cxupy",
+  "merk": "Alkmaars Goud",
+  "domein": "alkmaarsgoud.nl",
+  "lead_id": "2026-12-16-alkmaarsgoud.nl",
+  "accent": "#C6B04F",
+  "kop": "Vijf advertenties voor Alkmaars Goud, klaar om te testen.",
+  "kop_kort": "Vijf redenen om Alkmaarse kaas te proeven.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Alkmaars Goud, een stad die al sinds 1365 in kaas handelt en pas sinds 2023 een eigen kaas heeft, en die kaas wint dit jaar vijf gouden medailles in Londen en Lyon: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor AlkmaarsGoud te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde AlkmaarsGoud-kaas",
+  "product": {
+    "naam": "AlkmaarsGoud",
+    "tekst": "Dezelfde zeskantige Alkmaarse kaas, vijf verschillende redenen om hem te proeven, cadeau te doen of elke maand in huis te hebben. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 5],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu twee advertenties van Alkmaars Goud, allebei over het proeven van de unieke Alkmaarse kaas. De Fryske, die ook kaas online verkoopt, draait er ruim 70, met koppen als 'Prijswinnende kaas op abonnement' en 'Het cadeau voor kaasliefhebbers'; Old Amsterdam zet in op kerstcadeaus met korting. Wat jullie hebben en nog niet in jullie advertenties zetten: de vijf gouden medailles van deze maand, jullie kaasabonnement, de kerstpakketten en het verhaal van het Kaasgenootschap.",
+  "advertenties": [
+    {"fase": "TOF", "ref": "N06", "titel": "Eeuwen kaashandel. Pas sinds 2023 een eigen kaas.", "invalshoek": "het verhaal", "vraag": "Wat is AlkmaarsGoud eigenlijk?", "waarom": "Iedereen kent de Alkmaarse kaasmarkt, bijna niemand weet dat de stad pas sinds 2023 een eigen kaas heeft. Die verrassing laat mensen stoppen met scrollen. Met jullie eigen foto van de zeskantige kaas op de rijpingsplank en jullie slogan 'zeskantig van vorm, rond van smaak'."},
+    {"fase": "TOF", "ref": "N05", "titel": "Kerstcadeau voor iemand die alles al heeft?", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat geef ik met kerst?", "waarom": "In december zoekt iedereen een cadeau. Deze advertentie begint bij die vraag en geeft meteen twee antwoorden: jullie kerstpakketten van € 25 en € 50, met jullie eigen productfoto's."},
+    {"fase": "MOF", "ref": "N12", "titel": "Vijf gouden medailles. Londen én Lyon.", "invalshoek": "bewijs", "vraag": "Is het echt zo lekker?", "waarom": "Wie jullie al zag, wil weten of de kaas het waard is. Het sterkste antwoord is vers: alle vier de kaassoorten goud bij de London Tasting Awards 2027 en de Extra Belegen voor het tweede jaar op rij goud in Lyon. Met jullie eigen awardfoto."},
+    {"fase": "MOF", "ref": "N13", "titel": "Jong, extra belegen, oud of overjarig?", "invalshoek": "vergelijken", "vraag": "Welke kaas past bij mij?", "waarom": "Keuze helpt pas als je kunt vergelijken. De vier rijpingen naast elkaar, met de prijs per pond (€ 13 tot € 16) en dat ze alle vier goud wonnen. Zo kiest iemand sneller zijn eerste stuk."},
+    {"fase": "BOF", "ref": "N18", "titel": "Elke maand een kilo in je koelkast.", "invalshoek": "een goede deal", "vraag": "Hoe heb ik altijd kaas in huis?", "waarom": "Voor mensen die al op de site waren of al eens bestelden: het kaasabonnement, elke maand 1 kg in de rijping die je kiest. Jong kost € 24,70 per maand, los betaal je € 26 per kilo."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Hoe Alkmaar eindelijk een eigen kaas kreeg", "kop": "Hoe Alkmaar eindelijk een eigen kaas kreeg", "tekst": "Voor nieuwe inschrijvers: het verhaal van het Alkmaars Kaasgenootschap uit 2019, drie jaar testen met kaasmakers en certificaathouders, melk uit zes polders rond Alkmaar en een zeskantige vorm. Eindigt bij de webshop.", "punten": ["Sinds 1365 kaashandel", "Drie jaar ontwikkeld", "Melk uit zes polders"]},
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Vier kerstcadeaus met een gouden randje", "kop": "Vier kerstcadeaus met een gouden randje", "tekst": "Voor december: Kerstpakket 1 (€ 25), Kerstpakket 2 (€ 50), het Bierpakket (€ 14,95) en de Borrelbox (€ 60) naast elkaar, met de kadobon voor wie twijfelt.", "punten": ["Vier cadeaus naast elkaar", "Van € 14,95 tot € 60", "Kadobon als uitweg"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-16"
+}
