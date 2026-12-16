@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "roses-8wbzd",
+ "merk": "Roses of Eternity",
+ "domein": "rosesofeternity.nl",
+ "lead_id": "2026-12-02-rosesofeternity.nl",
+ "accent": "#1c1c1c",
+ "kop": "Vijf advertenties voor Roses of Eternity, klaar om te testen.",
+ "kop_kort": "Vijf redenen om rozen te geven die blijven.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: elke roos wordt één voor één met de hand in de doos geplaatst, de rozen blijven tot 3 jaar mooi zonder water, en jullie versturen een cadeau discreet, zonder factuur of gegevens van de koper. Daarbij 4,8 uit meer dan 350 reviews. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde rozen",
+ "product": {
+  "naam": "Longlife rozen in flowerboxen, harten en stolpen",
+  "tekst": "Dezelfde rozen, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu negen advertenties actief op Meta, en ze draaien om drie dingen: 3 jaar houdbaar, morgen in huis en kerst. Voor De Allerliefste heeft er drie live met 'een echte roos die nooit verwelkt', en AmeliaSieraden draait ruim twintig advertenties rond 'morgen in huis'. Het handwerk, de kleurkeuze en het discreet versturen zonder factuur komen in jullie advertenties nog niet terug. Juist dat onderscheidt jullie van de rest.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Een bos rozen is na een week op. Deze blijft jaren.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Waarom zou ik geen gewone bos bloemen geven?",
+   "waarom": "Iedereen kent het: na een week hangen de bloemen slap. Het verschil met jullie rozen (echte rozen, tot 3 jaar mooi zonder water) is in één zin duidelijk, met de Infinite Promise als beeld."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Elke roos wordt met de hand geplaatst.",
+   "invalshoek": "handwerk",
+   "vraag": "Wat maakt deze rozen anders dan de goedkope varianten?",
+   "waarom": "Op jullie productpagina's staat dat de rozen één voor één met de hand in de doos worden geplaatst en met precisie afgewerkt. Dat handwerk zie je nu nergens in de advertenties, terwijl het de prijs uitlegt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke kleur past bij haar?",
+   "invalshoek": "kiezen uit varianten",
+   "vraag": "Welke kleur moet ik nemen?",
+   "waarom": "De Infinite Promise is er in rood, roze, wit, blauw en zwart. Wie al twijfelt, helpt een keuzevraag over de streep: het maakt het cadeau persoonlijk in plaats van standaard."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Geen water. Geen zon. Geen verwelkte blaadjes.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe kan een echte roos jaren mooi blijven, en wat moet ik ermee doen?",
+   "waarom": "Jullie FAQ legt het simpel uit: echte rozen, zacht geconserveerd, op kamertemperatuur en uit direct zonlicht, 1 tot 3 jaar mooi. Drie korte stappen nemen de twijfel weg of het 'nep' is of veel werk."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Zij ziet de rozen. Niet de factuur.",
+   "invalshoek": "zekerheid · cadeau",
+   "vraag": "Komt het netjes en op tijd bij haar aan?",
+   "waarom": "Discreet verstuurd zonder factuur, een kaartje met je eigen tekst, zelf de bezorgdag kiezen en gratis verzending vanaf €75: alles wat een cadeaukoper wil weten vlak voor het afrekenen, in één beeld."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een cadeau dat blijft, voor elk budget",
+   "kop": "Een cadeau dat blijft, voor elk budget.",
+   "tekst": "Een mail voor de feestdagen met drie keuzes onder €100, €250 en €500, zodat inschrijvers meteen zien wat bij hun budget past.",
+   "punten": [
+    "Heart, Squared Eternity en Infinite Promise naast elkaar",
+    "Prijs en aantal rozen per keuze",
+    "Gratis verzending vanaf €75 en discreet verstuurd"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Hoe het werkt",
+   "onderwerp": "Zo blijven je rozen jaren mooi",
+   "kop": "Zo blijven je rozen jaren mooi.",
+   "tekst": "Een mail na aankomst: geen water, uit de zon, en waarom elke roos een eigen vorm heeft. Plus wat te doen als er iets beschadigd aankomt.",
+   "punten": [
+    "Geen water of voeding nodig",
+    "Kamertemperatuur, uit direct zonlicht",
+    "Beschadigd? Binnen 24 tot 48 uur een foto mailen"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
