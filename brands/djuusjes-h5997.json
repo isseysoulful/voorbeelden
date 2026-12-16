@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "djuusjes-h5997",
+ "merk": "Djuusje's Theewereld",
+ "domein": "djuusjes.nl",
+ "lead_id": "2026-11-26-djuusjes.nl",
+ "accent": "#af9175",
+ "kop": "Vijf advertenties voor Djuusje's Theewereld, klaar om te testen.",
+ "kop_kort": "Vijf redenen om losse thee te proberen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: de tekst over waarom losse thee de moeite waard is. 'Losse thee is geen luxe. Het is een klein moment van geluk.' Dat is precies het gevoel waar je advertenties omheen bouwt. Daarnaast zijn de nieuwe schaaltjesfoto's van de wintermelanges echt mooi, en de staffelkorting is een sterke reden om meer smaken tegelijk te proberen. Dus heb ik er vijf advertenties en twee nieuwsbrieven van gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde losse thee",
+ "product": {
+  "naam": "Losse thee, €2,75 per 25 gram",
+  "tekst": "Dezelfde losse thee, vijf verschillende redenen om hem te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de Meta Ad Library staan dit jaar twee advertenties van jullie (januari en begin december), en op dit moment staat er niets live. Theey heeft er nu zo'n 280 actief, vooral rond hun adventskalender, en TwisTea en CiTea samen ruim honderd, met kortingen en cadeausets. Wat jullie onderscheidt laten jullie nog niet zien: jullie eigen stem, de wintermelanges en de korting als je smaken mixt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "Een warme hand op je schouder op een drukke dag.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik losse thee kopen in plaats van zakjes?",
+   "waarom": "Jullie eigen woorden over losse thee zijn het sterkste wat ik op de site las. Deze advertentie verkoopt geen thee, maar het moment: even stilstaan met een warme kop. Met jullie sfeerfoto van Oma's Appelthee."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Thee die naar de winter smaakt?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Welke thee past bij deze koude dagen?",
+   "waarom": "In december zoeken mensen iets warms en een beetje feestelijks. Vier van jullie seizoensmelanges naast elkaar, met de prijs per 25 gram, geven meteen antwoord op die vraag."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Kijk eens wat er in je kopje zit.",
+   "invalshoek": "hoe het zit",
+   "vraag": "Wat zit er eigenlijk in een melange?",
+   "waarom": "Bij losse thee zie je alles wat erin zit, en dat is een voordeel tegenover een zakje. Deze advertentie zoomt in op Mandarijn & Peper en noemt de ingrediënten die op jullie productpagina staan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waarom losse thee voor mij altijd de moeite waard blijft.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit hierachter, en waarom zou ik hier bestellen?",
+   "waarom": "Jullie site is geschreven in de ik-vorm, door iemand die echt van thee houdt. Dat persoonlijke maakt een kleine theewinkel sterker dan een grote. Deze advertentie gebruikt jullie eigen lijstje, letterlijk."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Hoe meer smaken, hoe meer korting.",
+   "invalshoek": "een goede deal",
+   "vraag": "Is het de verzendkosten waard om te bestellen?",
+   "waarom": "Met €4,50 verzending willen kopers meer dan één zakje bestellen. Jullie staffelkorting op alle thee lost dat op: mix je smaken en elke thee wordt goedkoper. Plus de bezorging in 1 tot 3 werkdagen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom in mijn theewereld (en je €5 tegoed)",
+   "kop": "Welkom in mijn theewereld.",
+   "tekst": "De welkomstmail na inschrijving: het €5 shoptegoed dat jullie beloven, een korte zin in jullie eigen stem en drie smaken om mee te beginnen.",
+   "punten": [
+    "Het beloofde €5 shoptegoed groot in beeld",
+    "Drie wintersmaken als startpunt",
+    "Een zin over de staffelkorting"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Assortiment",
+   "onderwerp": "Diepe winterse smaken voor de koude dagen",
+   "kop": "Diepe winterse smaken, zachte warmte.",
+   "tekst": "Een seizoensmail met de vier populaire wintermelanges, elk met één zin over de smaak, en de staffelkorting eronder.",
+   "punten": [
+    "Chocolade & Munt, Amaretti & Bosbessen, Mandarijn & Peper en Gembershot",
+    "€2,75 per 25 gram",
+    "Staffelkorting als reden om te mixen"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
