@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "chewieschoice-af28c",
+ "merk": "Chewies Choice",
+ "domein": "chewieschoice.nl",
+ "lead_id": "2026-12-16-chewieschoice.nl",
+ "accent": "#8A6F5A",
+ "kop": "Vijf advertenties voor Chewies Choice, klaar om te testen.",
+ "kop_kort": "Door Chewie getest, in vijf advertenties.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Chewies Choice, een Shih Tzu die elk tuigje, elke riem en elke nieuwe kleur eerst zelf test voordat het in de collectie komt: dat verhaal verdient meer dan één advertentie. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Chewies Choice te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuigjes en wandelsets",
+ "product": {
+  "naam": "Instaptuigjes, wandelsets en hondenpenningen",
+  "tekst": "Dezelfde tuigjes en wandelsets, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland zestien advertenties, en vrijwel allemaal met dezelfde boodschap: 'Gratis hondenpenning met naam'. Wie in Nederland advertenties over hondentuigjes ziet, krijgt onder meer zestien ads van Dierenoppas Amersfoort te zien (o.a. over tuigjes die niet over het hoofd hoeven), vijf van Noor & Van Linden en drie van Always Prepared. Wat jullie hebben en ik niet terugzag in jullie advertentietitels: Chewie die alles test, het instaptuig zonder gedoe, wandelsets in bij elkaar passende kleuren en 126 reviews.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Hij test alles. Elk tuigje, elke riem, elke kleur.",
+   "invalshoek": "de mascotte",
+   "vraag": "Waarom zou ik juist dit merk kiezen?",
+   "waarom": "Chewie is jullie sterkste merkverhaal: een eigenwijze Shih Tzu die alles eerst zelf test, en wat hij niet goedkeurt komt niet in de collectie. Een hond met een karakter stopt de duim van een hondenbaasje sneller dan een productfoto. Met jullie eigen foto van Chewie in het teddy-instaptuigje."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Geen gevecht meer met pootjes en een tuig over het hoofd.",
+   "invalshoek": "het probleem",
+   "vraag": "Is er een tuigje dat makkelijk om gaat?",
+   "waarom": "Iedereen met een hond die alleen maar naar buiten wil, kent het gedoe met pootjes optillen. Jullie instaptuig lost dat op: instappen, vastklikken, klaar. Dat is jullie eigen USP op 'Over ons', en het is een herkenbaar moment voor koude baasjes die jullie nog niet kennen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Tuig, riem en zakjeshouder. Alles in één kleur.",
+   "invalshoek": "matchen",
+   "vraag": "Kan ik een complete set in één kleur kopen?",
+   "waarom": "Jullie collectie is opgebouwd in kleurlijnen als Cosy Rosy, Mellow Matcha, Savanna Stroll en Cuddly Cloud. Wie al aan het kijken is, kiest sneller een complete wandelset (Cosy Rosy € 67,95) dan losse onderdelen. Dat verhoogt ook de orderwaarde."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "“Prachtig tuigje. Sluit goed aan en de teddy stof is erg mooi.”",
+   "invalshoek": "bewijs",
+   "vraag": "Is de kwaliteit echt goed?",
+   "waarom": "Een echte review van Melanie uit november, met wat twijfelaars willen horen: pasvorm, de teddy stof en een persoonlijke touch bij de levering. Samen met de 126 reviews op jullie site haalt dit de twijfel over kwaliteit en maat weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Gratis hondenpenning met de naam van je hond.",
+   "invalshoek": "de deal",
+   "vraag": "Waarom zou ik nu bestellen?",
+   "waarom": "Jullie eindejaarsdeal is er al: een gratis gepersonaliseerde penning vanaf € 29,95, plus gratis bezorging in Nederland vanaf hetzelfde bedrag en voor 15:00 besteld dezelfde dag verzonden. Voor wie al twijfelt, is dat het laatste duwtje. Met jullie foto van de penning met 'Chewie'."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom! Maak kennis met Chewie",
+   "kop": "Welkom! Maak kennis met Chewie.",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers met het verhaal achter het merk: de zoektocht naar het perfecte tuigje voor Chewie, waarom jullie het zelf gingen maken en wat je mag verwachten.",
+   "punten": ["Chewie test alles", "Voor 15:00 besteld, dezelfde dag verzonden", "Hulp bij de juiste maat"]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Instaptuig of Y-tuig: welke past bij jouw hond?",
+   "kop": "Instaptuig of Y-tuig: welke past bij jouw hond?",
+   "tekst": "Een korte keuzehulp tussen het instaptuig en het Y-tuig, met een tip om de borstomvang te meten en het aanbod om mee te kijken bij twijfel over de maat.",
+   "punten": ["Instaptuig: instappen, vastklikken, klaar", "Y-tuig met teddy stof", "Zo meet je de juiste maat"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
