@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "walhalla-y4jv3",
+ "merk": "Brouwerij Walhalla",
+ "domein": "walhallacraftbeer.nl",
+ "lead_id": "2026-11-27-walhallacraftbeer.nl",
+ "accent": "#FFD335",
+ "kop": "Vijf advertenties voor Brouwerij Walhalla, klaar om te testen.",
+ "kop_kort": "Vijf redenen om bier van de goden te bestellen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie webshop.",
+ "noot": "Wat me in jullie webshop meteen opviel: elke maand een nieuw bier, een eigen god op elk blik en etiketten die je zo zou ophangen. Daarbij verzenden jullie rechtstreeks uit de brouwerij, gratis vanaf 60 euro, en heb je met LUNA zelfs een 0,5% IPA. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bieren",
+ "product": {
+  "naam": "Craftbier in 4-packs en bierpakketten, rechtstreeks uit de brouwerij",
+  "tekst": "Dezelfde bieren, vijf verschillende redenen om ze te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu vier advertenties live in de Meta-advertentiebibliotheek, twee daarvan gestart op 16 december. Uiltje heeft er tegelijk minstens veertien actief, vooral rond kerst en bierpakketten, en ook bierwinkels als Dare to Drink Different adverteren volop met pakketten. Jullie hebben iets wat zij niet hebben: elke maand een nieuwe release met een eigen god en eigen artwork. Daar kun je een vaste reeks advertenties omheen bouwen, met de bierpakketten als vangnet voor wie nog twijfelt. Alcoholadvertenties alleen naar 18+, met de STIVA-regel erbij.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "DOUBLE ELIXER XIV is er.",
+   "invalshoek": "nieuw",
+   "vraag": "Wat is er nieuw, en waarom zou ik het nu proberen?",
+   "waarom": "Jullie brengen elke maand een nieuw bier uit. Een release-advertentie met het vers afgevulde blik, de hop en de smaken trekt bierliefhebbers die altijd op zoek zijn naar iets nieuws."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N11",
+   "titel": "Zeus smijt met bliksem. Wij met hop.",
+   "invalshoek": "humor",
+   "vraag": "Wat maakt dit bier anders dan de rest?",
+   "waarom": "Elk bier van jullie is een god met een eigen verhaal, en jullie schrijven daar zelf al met een knipoog over. Een grap die past bij het blik valt op tussen de gewone bieradvertenties."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Rechtstreeks uit onze brouwerij.",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie brouwt dit, en waar komt het vandaan?",
+   "waarom": "Jullie zijn een Amsterdamse microbrouwerij met een proeflokaal naast de brouwerij en verzenden alles zelf. Dat maakt het verschil met een bierwinkel die van alles verkoopt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welke god drink jij?",
+   "invalshoek": "vergelijken",
+   "vraag": "Welk bier past bij mij, en wat kost het?",
+   "waarom": "Jullie beschrijven de familie zelf van de lichte LOKI tot de krachtige ZEUS. Vier bieren naast elkaar met prijs, inclusief de 0,5% LUNA, maken kiezen makkelijk."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N19",
+   "titel": "15 bieren. Eén doos.",
+   "invalshoek": "een goede deal",
+   "vraag": "Hoe probeer ik meerdere bieren zonder veel verzendkosten?",
+   "waarom": "Het Bierpakket XL kost 60 euro in plaats van 65, en vanaf 60 euro verzenden jullie gratis. Dat is het laatste zetje voor iemand die al nieuwsgierig is."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE02",
+   "type": "Productspotlight",
+   "onderwerp": "Vers afgevuld: DOUBLE ELIXER XIV",
+   "kop": "Vers afgevuld: DOUBLE ELIXER XIV",
+   "tekst": "Een releasemail voor elk nieuw bier: de hop, de smaken, de stijl en de prijs, met een tip om aan te vullen tot gratis verzending.",
+   "punten": ["Het nieuwe bier in één beeld", "Stijl, alcohol en prijs op een rij", "Tip voor gratis verzending vanaf 60 euro"]
+  },
+  {
+   "ref": "RE06",
+   "type": "Cadeaumail",
+   "onderwerp": "Een doos vol goden onder de boom",
+   "kop": "Een doos vol goden onder de boom",
+   "tekst": "Een cadeaumail voor de feestdagen met drie bierpakketten naast elkaar, van 30 euro tot de XXL Viking Party Box.",
+   "punten": ["Drie pakketten met prijs", "Rechtstreeks uit de brouwerij", "Gratis verzending vanaf 60 euro"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
