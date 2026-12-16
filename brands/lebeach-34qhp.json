@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "lebeach-34qhp",
+ "merk": "LE BEACH",
+ "domein": "lebeach.eu",
+ "lead_id": "2026-12-02-lebeach.eu",
+ "accent": "#AC6606",
+ "kop": "Vijf advertenties voor LE BEACH, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor jullie glow te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Michelle, druppels die je zelf door je dagcrème doseert, een instant glow die je 's avonds weer afwast en een butter die je kleur langer vasthoudt: drie heel verschillende manieren om bruin te worden, en dat verhaal zie je nu nauwelijks terug in jullie advertenties. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor LE BEACH te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde LE BEACH-glow",
+ "product": {
+  "naam": "Tantasy Drops, Holliday Skin en Tantasy Butter",
+  "tekst": "Dezelfde LE BEACH-glow, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zo'n 31 advertenties van LE BEACH sinds begin 2026; de nieuwste startte rond 20 november en nu draait er geen enkele. De meeste hebben geen kop, een paar sturen naar Instagram. Ondertussen draait Textre Care in Nederland ruim 35 advertenties rond zelfbruinerdruppels, met koppen als 'Jij bepaalt hoeveel' en 'Twee druppels, kleur in laagjes'. Jullie hebben precies dat product, plus een instant glow en een butter, en 4,92 uit 63 reviews. Die keuze en dat bewijs zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Geen vaste tint. Jij kiest de druppels.", "invalshoek": "probleem → oplossing", "vraag": "Kan ik zelf bepalen hoe bruin ik word?", "waarom": "Het grootste bezwaar tegen zelfbruiner is een kleur die je niet zelf kiest. Tantasy Drops lossen dat op: een paar druppels door je eigen dagcrème, meer druppels is meer kleur, resultaat na 4 tot 6 uur. Precies zoals jullie het zelf uitleggen, met jullie eigen foto."},
+  {"fase": "TOF", "ref": "N02", "titel": "Net terug van het strand. In december.", "invalshoek": "het gevoel", "vraag": "Hoe zie ik er uitgerust uit zonder zelfbruiner?", "waarom": "Holliday Skin verkoopt een gevoel: die vakantiegloed, nu meteen. Midden in de winter raakt dat precies. Jullie eigen voor-en-na-foto laat het zien, en de tekst neemt de twijfel weg: het is karamel, je wast het er 's avonds af."},
+  {"fase": "MOF", "ref": "N13", "titel": "Direct, vanavond of geleidelijk?", "invalshoek": "vergelijken", "vraag": "Welke van jullie tanners past bij mij?", "waarom": "Drie tanners naast elkaar met in één woord het verschil: direct (Holliday Skin), in 4 tot 6 uur (Tantasy Drops) of geleidelijk (Tantasy Butter), met prijs. Voor wie al rondkijkt helpt een eerste keuze meer dan nog een productfoto."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,92 uit 63 reviews.", "invalshoek": "bewijs", "vraag": "Werkt het echt bij mensen zoals ik?", "waarom": "Jullie score staat op de homepage, maar nog in geen advertentie. Met de voor-en-na-foto van Kim (drie druppels door haar dagcrème, geen make-up) zie je het resultaat bij een gewone klant, niet bij een model."},
+  {"fase": "BOF", "ref": "N18", "titel": "Je tan-set, handschoen gratis.", "invalshoek": "een goede deal", "vraag": "Is er een voordelige manier om te beginnen?", "waarom": "Voor wie al twijfelt: de Tantasy Drops Bundle met Pearly Skin voor €84 in plaats van €99, de Eraser handschoen gratis erbij en gratis verzending vanaf €55. Alles wat je nodig hebt voor een egale tan in één bestelling."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom, ik ben Michelle", "kop": "Welkom. Ik ben Michelle.", "tekst": "De eerste mail voor nieuwe inschrijvers: Michelle stelt zich voor (18 jaar in de beautywereld, drie Europese labs, producten die meer dan één ding doen) en laat drie producten zien om mee te beginnen.", "punten": ["Wie er achter LE BEACH zit", "Een product moet zijn plek verdienen", "Drie om mee te beginnen"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Zo krijg je een egale tan in drie stappen", "kop": "Zo krijg je een egale tan in drie stappen", "tekst": "Een korte gids: scrubben met de Eraser handschoen, Tantasy Drops door je crème mengen en 4 tot 6 uur wachten. Waardevol voor de lezer en een natuurlijke brug naar de bundel.", "punten": ["Scrub", "Mix", "Wacht"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
