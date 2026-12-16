@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "teddyandwool-9ke9t",
+ "merk": "Teddy and Wool",
+ "domein": "teddyandwool.com",
+ "lead_id": "2026-11-25-teddyandwool.com",
+ "accent": "#B59D6C",
+ "kop": "Vijf advertenties voor Teddy and Wool, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een werk van Rianne aan de muur te hangen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Rianne, wat me op je site meteen raakte: van een rechtendiploma naar een atelier in Bedum, en nu werk bij meer dan 3.000 verzamelaars in ruim 50 landen, met opdrachten voor Google, Starbucks en Hilton. Dat verhaal, de 800+ vijfsterrenreviews en het idee dat textielkunst ook galm dempt, zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met je eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kunstwerken",
+ "product": {
+  "naam": "Textielkunst, met de hand gemaakt door Rianne Aarts",
+  "tekst": "Dezelfde kunstwerken, vijf verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu vijf advertenties van Teddy and Wool, vooral producten met hun naam, zoals PATRICIA en LAUREN, en eerder een kortingsactie van 15%. Murale.nl, dat ook muurkunst verkoopt, heeft er op dit moment minstens negen tegelijk live, allemaal rond sfeer in je interieur. Een advertentie over jou als maker, over akoestiek of over hoe maatwerk werkt heb ik er nog niet tussen gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Die ene muur die nog leeg is.",
+   "invalshoek": "het probleem in huis",
+   "vraag": "Wat hang ik op die grote lege muur?",
+   "waarom": "Bijna iedereen heeft die ene muur waar nog niets hangt. Een sfeerfoto van VERA boven een lage bank laat in één beeld zien hoe die muur er ook uit kan zien."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Ze studeerde rechten. In 2016 koos ze voor de kunst.",
+   "invalshoek": "wie het maakt",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Wie een werk van duizenden euro's koopt, koopt ook de maker. Jouw keuze van rechten naar het atelier staat nu alleen op de about-pagina; als advertentie wordt het de reden om te blijven kijken."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Mooi aan de muur. En minder galm in de kamer.",
+   "invalshoek": "een tweede voordeel",
+   "vraag": "Is dit alleen mooi, of heb ik er ook iets aan?",
+   "waarom": "Je site legt uit dat de vezels geluid opnemen, vooral bij hoge plafonds en harde vloeren. Dat maakt van een mooi werk ook een praktische aankoop, en dat helpt bij de twijfel over de prijs."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo krijg je een werk dat precies past",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe weet ik of het in mijn ruimte past?",
+   "waarom": "Maatwerk klinkt al snel ingewikkeld. Drie stappen, met de visualisatie vooraf en de gratis, verzekerde verzending, laten zien dat het juist makkelijk is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "800+ vijfsterrenreviews",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik dit zonder het te zien met een gerust hart kopen?",
+   "waarom": "Wie al bijna besteld heeft, wil zekerheid. De 800+ reviews en een echte klantreactie van Pia geven het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Van een rechtendiploma naar een atelier in Bedum",
+   "kop": "Van een rechtendiploma naar een leven als kunstenaar",
+   "tekst": "Nieuwe inschrijvers krijgen nu 5% korting, maar nog niet het verhaal achter de werken. Deze mail vertelt het in een korte tijdlijn, van de eerste plantenhangers op Etsy tot 3.000 verzamelaars.",
+   "punten": [
+    "Van Minerva en rechten naar Teddy and Wool",
+    "Opdrachten voor Google, Starbucks en Hilton",
+    "Een knop naar de collectie NEW HORIZONS"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welk werk past op jouw muur?",
+   "kop": "Welk werk past op jouw muur?",
+   "tekst": "Bij een groot kunstwerk twijfelen mensen vooral over formaat en kleur. Deze mail helpt ze in drie stappen kiezen en eindigt bij de gratis visualisatie.",
+   "punten": [
+    "Meet je muur",
+    "Kies je kleuren, met drie werken naast elkaar",
+    "Vraag een visualisatie in je eigen ruimte aan"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
