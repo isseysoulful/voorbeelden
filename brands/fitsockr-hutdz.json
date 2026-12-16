@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "fitsockr-hutdz",
+ "merk": "FitSockr",
+ "domein": "fitsockr.nl",
+ "lead_id": "2026-12-16-fitsockr.nl",
+ "accent": "#FA2603",
+ "kop": "Vijf advertenties voor FitSockr, klaar om te testen.",
+ "kop_kort": "Grip voor elke sport, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team FitSockr, gripsokken die profs als Marco Bizot en Luuk Brouwers dragen, één grip voor voetbal, padel, fitness en pilates, en voor 17:30 besteld is vandaag verzonden: jullie hebben meer verhalen in huis dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor FitSockr te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gripsokken",
+ "product": {
+  "naam": "Gripsokken voor voetbal, padel, fitness en pilates",
+  "tekst": "Dezelfde gripsokken, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu zeven advertenties, vooral rond de Holiday Sale ('tot 52% korting'), 'Wat de profs dragen, nu onder de boom', 'Kies de kleur, wij zorgen voor de grip' en een bedankje voor het jaar. Wie in Nederland advertenties over gripsokken ziet, krijgt onder meer zeven advertenties van Elevenplts ('Gripsokken die blijven zitten'), vier van Grips Socks (korting met een gratis totebag) en vier van GXOX ('Weer sokken met kerst?') te zien. Wat jullie hebben en ik niet terugzag in jullie advertenties: de Balance-sokken voor pilates en reformer, wat er precies onder de voet zit, de keuze tussen One, V2 Line en V2 Stripe, en dat je voor 17:30 besteld vandaag verzonden krijgt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Glijden? Doe dat op de padelbaan.",
+   "invalshoek": "humor",
+   "vraag": "Waarom zou ik andere sokken in mijn schoenen dragen?",
+   "waarom": "Een knipoog valt op tussen alle kortingsadvertenties in de feed. Jullie eigen foto van de blauwe One tegen de lucht laat meteen de noppen zien, en de grap legt in één zin uit waar gripsokken voor zijn."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Voor wie elke week voluit gaat.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit ook iets voor mij, of alleen voor profs?",
+   "waarom": "De amateur die op zaterdag om negen uur op het kunstgras staat, herkent zichzelf in deze advertentie. De namen van Marco Bizot en Luuk Brouwers, van jullie eigen site, geven daarna het vertrouwen dat het goed spul is."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Wat zit er onder je voet?",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat maakt deze sok anders dan een gewone sportsok?",
+   "waarom": "Wie jullie al eens gezien heeft, wil weten wat de sok echt doet. De close-up van de noppen en drie concrete punten van jullie site (noppen, spandex, maat 32 tot 48) beantwoorden dat zonder lange tekst."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welke past bij jou?",
+   "invalshoek": "vergelijken",
+   "vraag": "Welk model moet ik kiezen?",
+   "waarom": "Met One, V2 Line, V2 Stripe en Balance is de keuze groot. Vier modellen naast elkaar, met jullie eigen boodschap dat de grip overal gelijk is en alleen de stijl verschilt, haalt de twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Voor 17:30 besteld. Vandaag verzonden.",
+   "invalshoek": "zekerheid",
+   "vraag": "Heb ik ze op tijd voor mijn volgende training of als cadeau?",
+   "waarom": "Voor wie al bijna besteld heeft, telt vooral de zekerheid. Snelle verzending, gratis vanaf 35 euro en de digitale cadeaubon staan al op jullie site en maken van twijfel een bestelling."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE02",
+   "type": "Productspotlight",
+   "onderwerp": "Grip op de reformer",
+   "kop": "Grip op de reformer.",
+   "tekst": "Een productspotlight voor de Balance-sokken, gericht op iedereen die pilates of reformer doet, met beide kleuren en de sets.",
+   "punten": [
+    "Antislipnoppen voor de carriage en de mat",
+    "Beige en bruin, los of als set",
+    "Gratis verzending vanaf € 35"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welke maat past jou?",
+   "kop": "Welke maat past jou?",
+   "tekst": "Een korte maatgids die twijfel over de pasvorm wegneemt, met de drie maten en waarom de spandex zich aan je voet aanpast.",
+   "punten": [
+    "Small 30–37, Medium 38–43, Large 44–48",
+    "Past in elk model of merk schoen",
+    "Voor 17:30 besteld, vandaag verzonden"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
