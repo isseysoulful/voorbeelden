@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "vetgezellig-aqm82",
+ "merk": "Vet Gezellig",
+ "domein": "vetgezellig.shop",
+ "lead_id": "2026-11-25-vetgezellig.shop",
+ "accent": "#E8578A",
+ "kop": "Vijf advertenties voor Vet Gezellig, klaar om te testen.",
+ "kop_kort": "Vijf redenen om het gesprek te beginnen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Alwin en Ghislaine, een kaartspel dat jullie samen met een GZ-psycholoog ontwikkelden, alles van ontwerp tot verzending zelf doen, en een 9,9 uit meer dan 500 reviews waarin mensen het over jullie handgeschreven kaartjes hebben: daar zit veel meer verhaal in dan je nu in de advertenties ziet. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Vet Gezellig te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde kaartspel",
+ "product": {
+  "naam": "Het Mentale Gezondheid Spel",
+  "tekst": "Hetzelfde kaartspel, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait nu één advertentie van Vet Gezellig (een productcarrousel met het boek, de junior-editie en de prints). Eerder dit najaar liepen er vooral advertenties voor het kookboek en voor het spel als gespreksstarter ('Leer elkaar écht beter kennen', '60 vragen voor echte verbinding'). Vertellis draait er zo'n 200 en Diep'r 33, vooral rond kerstcadeaus. Wat jullie echt anders maakt, de GZ-psycholoog achter het spel, jullie twee als makers en die 9,9 uit 500+ reviews, zag ik nog in geen enkele advertentie terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Wat zou je willen doorgeven aan anderen?", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Begint met een echte vraag uit het spel, dezelfde die op jullie eigen foto in iemands handen ligt. Wie de vraag leest, beantwoordt hem in zijn hoofd al, en snapt meteen wat het spel doet."},
+  {"fase": "TOF", "ref": "N09", "titel": "Wij zijn Alwin en Ghislaine.", "invalshoek": "wie het maakt", "vraag": "Wie zit er achter dit merk?", "waarom": "Jullie eigen foto en jullie eigen woorden van de over-ons-pagina. Bij een product over open gesprekken wil je weten wie het maakt, en 'het kaartje schrijven we met de hand' zegt meer dan een korting."},
+  {"fase": "MOF", "ref": "N15", "titel": "60 vragen. 3 manieren om te spelen.", "invalshoek": "hoe het werkt", "vraag": "Hoe speel je het eigenlijk?", "waarom": "Basis, verdiepend of solo, en een potje van 10 minuten of een uur: precies wat de productpagina uitlegt. Voor wie het spel al gezien heeft en wil weten of het bij zijn gezelschap past."},
+  {"fase": "MOF", "ref": "N12", "titel": "Ontwikkeld met een GZ-psycholoog.", "invalshoek": "bewijs", "vraag": "Is dit serieus genoeg?", "waarom": "De samenwerking met GZ-psycholoog Céline Mollink staat op jullie productpagina maar in geen enkele advertentie. Voor coaches, docenten en zorgprofessionals, en voor wie het spel cadeau wil doen, is dat precies het zetje."},
+  {"fase": "BOF", "ref": "N17", "titel": "9,9 uit 500+ reviews.", "invalshoek": "zekerheid", "vraag": "Kan ik hier met een gerust hart bestellen?", "waarom": "De score van jullie homepage met een echte review over het handgeschreven kaartje, en de prijs erbij. Voor wie al twijfelt en een laatste zetje nodig heeft."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Hoi, wij zijn Alwin en Ghislaine", "kop": "Hoi, wij zijn Alwin en Ghislaine.", "tekst": "De eerste mail voor nieuwe leden van de Vet Gezellig Club: jullie stellen je voor met de tekst van de over-ons-pagina, laten drie favorieten zien en nodigen uit om gerust te mailen.", "punten": ["Wie we zijn", "Drie favorieten", "Mail ons gerust"]},
+  {"ref": "RE02", "type": "How-to", "onderwerp": "Zo begin je een diep gesprek", "kop": "Zo begin je een diep gesprek (zonder dat het zwaar wordt)", "tekst": "Een mail die jullie blog over 10 vragen voor een diep gesprek gebruikt, met drie echte vragen uit het spel om vanavond mee te beginnen. Waardevol voor de lezer, en een natuurlijke brug naar het spel.", "punten": ["Eén vraag is genoeg", "Drie vragen voor vanavond", "60 vragen in het spel"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
