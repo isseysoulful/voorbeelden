@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "amilishly-ghdjd",
+ "merk": "Amilishly",
+ "domein": "amilishly.nl",
+ "lead_id": "2026-12-16-amilishly.nl",
+ "accent": "#E9618C",
+ "kop": "Vijf advertenties voor Amilishly, klaar om te testen.",
+ "kop_kort": "Poppen haken zonder naaiwerk, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Amilishly, Elsa op een festival met haar mochila, Felicia met een discobal in een jumpsuit uit de jaren zeventig, en een Granny-outfit die je los kunt combineren: jullie poppen hebben elk een eigen verhaal, en dat is precies wat ze zo leuk maakt om te haken. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Amilishly te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde poppen van Alexa",
+ "product": {
+  "naam": "Haakpatronen en haakboeken voor aankleedpoppen",
+  "tekst": "Dezelfde poppen van Alexa, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu één advertentie, een carrousel met 'Haak je eigen Modieuze Pop met Amilishly!'. Wie in Nederland advertenties over haakpakketten ziet, krijgt onder meer zestien advertenties van Caro's Atelier te zien (een Carolientje Christmas CAL en 'Haak je eigen kerstcadeau') en een carrousel van Garenkunst.nl. Wat jullie hebben en ik niet terugzag in jullie advertentie: dat alles zonder naaiwerk te haken is, het verhaal van Alexa zelf, de outfits die Elsa, Malaika en Malu onderling ruilen, en dat het boek op verzoek gesigneerd wordt, een mooi cadeau-argument.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Een pop haken die je kunt aankleden. Zonder naaiwerk.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Moet ik bij een gehaakte pop niet alles aan elkaar naaien?",
+   "waarom": "Voor veel hakers is het aannaaien van armpjes en beentjes het minst leuke deel. Jullie poppen haak je zonder naaiwerk; dat in de kop zetten trekt precies die mensen aan. Elsa in haar festivaloutfit laat meteen zien wat het resultaat is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "Nieuw: Yet Another Granny Outfit",
+   "invalshoek": "nieuw/lancering",
+   "vraag": "Wat is er nieuw bij Amilishly?",
+   "waarom": "Een nieuw patroon is een natuurlijke reden om op te vallen, ook bij mensen die jullie nog niet kennen. Jullie eigen foto van Elsa in het nieuwe Granny-setje en de prijs van € 4,50 maken het laagdrempelig."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Eén pop. Steeds een nieuwe outfit.",
+   "invalshoek": "varianten",
+   "vraag": "Wat kan ik nog meer maken als mijn pop af is?",
+   "waarom": "Wie Elsa al gehaakt heeft, wil verder. Dat Elsa, Malaika en Malu hun kleding onderling ruilen en elk patroon de garderobe uitbreidt, is jullie sterkste reden voor een tweede en derde aankoop."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Alexa haakt al sinds 2009 amigurumi.",
+   "invalshoek": "wie het maakt",
+   "vraag": "Wie zit er achter deze patronen?",
+   "waarom": "Achter Amilishly zit één ontwerpster met een herkenbare stijl en drie haakboeken. Dat verhaal, van jullie eigen over-pagina, geeft vertrouwen voordat iemand een patroon koopt. Felicia uit de jaren zeventig laat het vakmanschap zien."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Modieuze Poppen Haken, desgewenst gesigneerd.",
+   "invalshoek": "seizoen/cadeau",
+   "vraag": "Wat geef ik iemand die graag haakt?",
+   "waarom": "Voor wie twijfelt over een cadeau: elf poppen van 1920 tot nu, 192 pagina's, voor € 24,99, en op verzoek gesigneerd door Alexa. Dat laatste kan geen andere winkel bieden."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Hoi! Leuk dat je er bent",
+   "kop": "Hoi! Leuk dat je er bent.",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers, in Alexa's eigen toon, die meteen de weg wijst naar de gratis patronen, de tips en Elsa's avonturen.",
+   "punten": [
+    "Gratis patronen uit de Amilishly Freebies",
+    "Amigurumi tips, van kleur wisselen tot een stevige nek",
+    "De blogserie Elsa's Adventures"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeautjes voor iemand die haakt",
+   "kop": "Cadeautjes voor iemand die haakt.",
+   "tekst": "Een korte cadeaugids voor de feestdagen met vier favorieten uit de shop, van een stitchmarkerset tot het nieuwste haakboek.",
+   "punten": [
+    "Modieuze Poppen Haken voor € 24,99",
+    "Kledinghangertjes, set van 3, voor € 9,95",
+    "Elsa Enamel Pin en stitchmarkersets"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
