@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "prikbordstudio-wqwmb",
+ "merk": "Prikbord Studio",
+ "domein": "prikbordstudio.nl",
+ "lead_id": "2026-11-25-prikbordstudio.nl",
+ "accent": "#B9824F",
+ "kop": "Vijf advertenties voor Prikbord Studio, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een prikbord van Ilse en Bart te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Ilse en Bart, wat me op jullie site meteen opviel: sinds 2014 maken jullie iedere lijst met de hand in je eigen werkplaats, met extra dik kurk en een massief eiken lijst als je dat wilt. En de foto's van jullie borden in echte huizen, van een kinderkamer tot een thuiswerkplek, zijn sterk genoeg om advertenties omheen te bouwen. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde prikborden",
+ "product": {
+  "naam": "Handgemaakte prikborden op maat, in eiken, wit of mat zwart",
+  "tekst": "Dezelfde prikborden, vijf verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan op dit moment geen advertenties van Prikbord Studio. Kurk24, dat ook kurken prikborden verkoopt, heeft er nu vijf tegelijk live, allemaal productoverzichten met maten en prijzen. Een advertentie over jullie als makers, over hoe je een bord samenstelt of over waar je het thuis ophangt heb ik in Nederland nog niet gezien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Waar hang je alles wat je niet kwijt wilt?", "invalshoek": "de vraag die iedereen thuis heeft", "vraag": "Waar laat ik al die tekeningen en kaartjes?", "waarom": "Bijna elk gezin heeft een volle koelkastdeur. Een foto van een wit prikbord vol tekeningen laat in één beeld zien waar het wél kan."},
+  {"fase": "TOF", "ref": "N01", "titel": "Voor wie thuis werkt en alles in één oogopslag wil zien.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mijn werkplek?", "waarom": "Thuiswerkers herkennen zichzelf meteen in een eiken prikbord boven een bureau. De advertentie spreekt hen direct aan, zonder korting of uitleg."},
+  {"fase": "MOF", "ref": "N09", "titel": "Ilse ontwerpt. Bart timmert.", "invalshoek": "wie het maakt", "vraag": "Wie maakt dit eigenlijk, en waarom is het meer dan een kurkplaat?", "waarom": "Jullie verhaal staat nu alleen op de over-ons-pagina. Een close-up van eiken en kurk met jullie namen erbij maakt van een prikbord een handgemaakt product, en dat verklaart de prijs."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo stel je jouw prikbord samen", "invalshoek": "hoe het werkt", "vraag": "Welke lijst, welk kurk, welke maat?", "waarom": "Drie lijsten, drie soorten kurk en vijf maten is veel keuze. In drie stappen laten zien hoe je kiest, haalt de twijfel weg voordat iemand afhaakt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Klaar om op te hangen.", "invalshoek": "zekerheid", "vraag": "Komt het goed aan en hang ik het makkelijk op?", "waarom": "Wie al heeft gekeken, wil weten wat het kost en of het veilig aankomt. Vanaf €104, het meest verkochte formaat, onzichtbare ophanging en aangetekende verzending staan hier bij elkaar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Ilse ontwerpt, Bart timmert. Zo begon het.", "kop": "Ilse ontwerpt, Bart timmert. Zo begon het.", "tekst": "Er is nu geen nieuwsbrief en geen welkomstmail. Deze eerste mail vertelt nieuwe inschrijvers wie de prikborden maakt, van de eerste borden in 2014 tot de eigen werkplaats.", "punten": ["Ilse als ontwerper, Bart als timmerman", "Sinds 2014 iedere lijst met de hand gemaakt", "Een knop naar de drie lijsten"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welk formaat past op jouw muur?", "kop": "Welk formaat past op jouw muur?", "tekst": "Bij een prikbord op maat twijfelen mensen vooral over het formaat. Deze mail helpt ze in drie stappen kiezen en eindigt bij het meest verkochte formaat of maatwerk.", "punten": ["Plak het formaat af met schilderstape", "Denk aan wat erop komt", "Kies een standaardmaat of laat hem op maat maken"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
