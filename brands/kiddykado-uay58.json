@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "kiddykado-uay58",
+ "merk": "KiddyKado",
+ "domein": "kiddykado.nl",
+ "lead_id": "2026-12-16-kiddykado.nl",
+ "accent": "#6B7F4E",
+ "kop": "Vijf advertenties voor KiddyKado, klaar om te testen.",
+ "kop_kort": "Een naam erop, in vijf advertenties.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen beelden en productinformatie.",
+ "noot": "Hoi team KiddyKado, begonnen aan de keukentafel met één borduurmachine, nu een eigen borduurstudio in Drenthe die duizenden persoonlijke cadeaus per jaar verstuurt, met een 9,6 uit 888 reviews: dat is een verhaal dat jonge ouders en kraamvisite meteen snappen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor KiddyKado te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde geborduurde naam",
+ "product": {
+  "naam": "Badcape en kerstsok met naam",
+  "tekst": "Dezelfde geborduurde naam uit jullie eigen studio, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu vijf advertenties, onder meer voor de kerstsok en het douchelaken met naam en een productoverzicht van Trixie. Bij 'kraamcadeau met naam geborduurd' adverteren ook Little Mack, Hippevlaggenlijntjes en Bebetos.com, dus de kraamvisite ziet die naamcadeaus al voorbijkomen. Wat jullie hebben en ik nog niet terugzag in jullie advertenties: het verhaal van de keukentafel en de eigen borduurstudio, de uitleg dat het echt garen is en geen print, de complete cadeausets en jullie 9,6 uit 888 reviews.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Een kraamcadeau dat niemand anders geeft?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat geef ik op kraamvisite?",
+   "waarom": "Veel mensen zoeken letterlijk naar een origineel kraamcadeau. Deze advertentie stelt die vraag en geeft meteen het antwoord: de naam erop, geborduurd in jullie eigen studio in Drenthe en gratis ingepakt, met jullie foto van de badcape van Sem."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Wees het cadeau dat ze onthouden.",
+   "invalshoek": "humor",
+   "vraag": "Hoe val ik op tussen de andere cadeaus?",
+   "waarom": "Iedereen die op kraamvisite gaat, kent het: het derde rompertje. Een knipoog daarnaar maakt de badcape met naam vanaf € 13,50 meteen de slimme keuze, zonder dat het een verkooppraatje wordt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Geen sticker. Geen print. Garen.",
+   "invalshoek": "transparantie",
+   "vraag": "Blijft die naam er wel goed op?",
+   "waarom": "Op jullie pagina over borduren staat precies wat twijfelaars willen weten: de naam gaat rechtstreeks in de stof, er zijn geen losse draadjes en je kunt het gewoon wassen. Dat neemt de angst voor een print die na drie wasbeurten loslaat weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Eén pakje. Klaar voor het eerste badje.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Kan ik in één keer een compleet cadeau geven?",
+   "waarom": "Jullie cadeausets lossen het zoeken in één keer op: badcape met naam, bijtring beer en een BIBS fopspeen voor € 28,95, gratis ingepakt. Handig voor wie snel iets moois wil dat compleet voelt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Hun eerste kerst. Hun eigen sok.",
+   "invalshoek": "seizoen/cadeau",
+   "vraag": "Waarom nu bestellen?",
+   "waarom": "Voor wie bijna koopt: de kerstsok met naam kost € 14,95 en elke sok wordt speciaal geborduurd, dus op tijd bestellen loont. Met jullie 9,6 uit 888 reviews via WebwinkelKeur als laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Welkom! Zo begon Kiddykado aan de keukentafel",
+   "kop": "Welkom! Zo begon Kiddykado aan de keukentafel.",
+   "tekst": "Een welkomstmail met het verhaal van de keukentafel en die ene borduurmachine, de eigen borduurstudio in Drenthe en hoe bestellen werkt: kies je cadeau, geef de naam door, binnen 2 à 3 werkdagen gratis ingepakt op de post.",
+   "punten": ["Begonnen aan de keukentafel", "Wij borduren zelf", "Zo werkt het in drie stappen"]
+  },
+  {
+   "ref": "RE03",
+   "type": "Gids",
+   "onderwerp": "Welke badcape kies je? Een kleine gids",
+   "kop": "Welke badcape kies je? Een kleine gids.",
+   "tekst": "Een keuzegids voor de badcape met naam: Jollein vanaf € 13,50, de cadeauset met bijtring en fopspeen voor € 28,95 of de Funnies met figuurtje, plus kleuren en het kiezen van lettertype en garenkleur.",
+   "punten": ["Drie badcapes naast elkaar", "Kleur kiezen", "Naam, lettertype en garen"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
