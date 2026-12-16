@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "isele-pwtxw",
+ "merk": "By Isèle",
+ "domein": "byisele.nl",
+ "lead_id": "2026-12-17-byisele.nl",
+ "accent": "#D18FB2",
+ "kop": "Vijf advertenties voor By Isèle, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor kleding te kiezen die echt lekker zit.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team By Isèle, op jullie homepage staat een zinnetje dat meer zegt dan een hele campagne: getest door mijn dochter, als iets prikt of knelt, gaat het uit. Met dat verhaal, de kleine oplages en alles met de hand gemaakt in jullie eigen atelier, is er genoeg om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kleding",
+ "product": {
+  "naam": "Handgemaakte meisjeskleding die echt lekker zit",
+  "tekst": "Dezelfde kleding, vijf verschillende redenen om voor By Isèle te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van jullie, rond de feestcollectie en 'Maar 10 gemaakt: op = op'. JL Kids & More heeft er op dit moment 18 tegelijk live, Kids &meer 5. Een advertentie over waarom jullie kleding zo lekker zit, getest door je eigen dochter, heb ik er nu niet tussen gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Getest door mijn dochter.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk, en waarom?",
+   "waarom": "Jullie eigen regel van de homepage: als iets prikt of knelt, gaat het uit. Een moeder die kleding maakt voor haar dochter is meteen geloofwaardig voor andere ouders, nog voordat ze een prijs zien."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Een feestrok waar ze ook gewoon in kan spelen.",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Is er een feestoutfit die ook lekker zit?",
+   "waarom": "Veel ouders zoeken rond de feestdagen een outfit die mooi is én niet knelt. De velours rok met de tailleband die nooit knelt is precies dat antwoord, in jullie eigen woorden."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waarom er bij ons nooit een stapel voorraad ligt",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom is dit anders dan kleding uit de winkel?",
+   "waarom": "Jullie 'op = op'-advertentie zegt dát het schaars is; deze legt uit waarom: kleine oplages, veel stuks pas na de bestelling met de hand gemaakt. Dat verklaart de prijs en maakt nieuwsgierig."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Wat je krijgt bij By Isèle",
+   "invalshoek": "kenmerken-checklist",
+   "vraag": "Wat krijg ik precies voor mijn geld?",
+   "waarom": "Zachte stoffen, met de hand gemaakt, kleine oplages, maat 92 t/m 140 en snel verzonden: het staat allemaal op de site, maar verspreid. In één beeld wordt het een rustig antwoord voor wie twijfelt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "De complete look, gratis verzonden",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat kost het en wanneer heb ik het?",
+   "waarom": "Wie al bijna besteld heeft, wil de som zien. Shirt en rokje samen zijn € 69,90, ruim boven de grens voor gratis verzending, en binnen 1 tot 5 werkdagen onderweg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "De maker aan het woord",
+   "onderwerp": "Welkom bij By Isèle",
+   "kop": "Welkom bij By Isèle. Fijn dat je er bent.",
+   "tekst": "De eerste mail voor nieuwe inschrijvers: wie er achter By Isèle zit, waarom alles zo zacht moet zijn en hoe de kleding gemaakt wordt.",
+   "punten": [
+    "Getest door een dochter: prikt of knelt het, dan gaat het uit",
+    "Kleine oplages, met de hand gemaakt in het eigen atelier",
+    "Een knop naar de collectie"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Wide leg, flared of een rokje?",
+   "kop": "Wide leg, flared of een rokje?",
+   "tekst": "Drie pasvormen is een mooie keuze, maar ook een vraag. Deze mail zet ze naast elkaar, met per pasvorm een foto en één zin.",
+   "punten": [
+    "Wide leg, flared en rokje naast elkaar",
+    "Per pasvorm waar hij goed voor is",
+    "Alles in maat 92 t/m 140"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
