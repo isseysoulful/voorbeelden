@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "terroso-ud3tr",
+ "merk": "Terroso Collection",
+ "domein": "terroso.nl",
+ "lead_id": "351",
+ "accent": "#004225",
+ "kop": "Vijf advertenties voor Terroso Collection, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een vaas van Terroso in huis te halen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Terroso, wat me op jullie site meteen opviel: elk stuk is met de hand geblazen en geen twee vazen zijn exact hetzelfde. Daarbij zes kleuren marmerglas, de Jungle-vazen die ook zonder bloemen af zijn, en een breuk- en schadegarantie op elke zending. Glas online kopen voelt spannend, en jullie hebben precies de antwoorden die die twijfel wegnemen. Dus heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgeblazen vazen",
+ "product": {
+  "naam": "Handgeblazen glazen vazen in marmerlook, van Jungle tot Arctic",
+  "tekst": "Dezelfde handgeblazen vazen, vijf verschillende redenen om ervoor te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu 2 advertenties live in Nederland, 'Elk stuk uniek' en een carrousel met urnen; eerder liep er 10% Black Friday-korting op de vazen. LUMA. amsterdam heeft 8 advertenties voor zijn vazen live ('De vaas die blijft staan', 15% korting) en Luxury Lifestyle Boutique 7, vooral rond kerstdecoratie. Een advertentie die laat zien welke kleur bij welk interieur past, of dat glas bij jullie verzekerd en dezelfde dag de deur uitgaat, heb ik nog niet gezien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een vaas die ook zonder bloemen af is.", "invalshoek": "het gevoel", "vraag": "Wat doet zo'n vaas met mijn kamer?", "waarom": "De Jungle-vazen zijn zelf het kunstwerk. Wie nog niet zoekt, stopt bij het beeld van twee kleurrijke vazen op een dressoir, en de zin zegt waarom: ook leeg zijn ze af."},
+  {"fase": "TOF", "ref": "N06", "titel": "Geen twee hetzelfde.", "invalshoek": "handwerk", "vraag": "Waarom niet gewoon een vaas van de woonwinkel?", "waarom": "Drie vazen uit dezelfde Jungle-collectie naast elkaar laten in één oogopslag zien wat 'handgeblazen' betekent: kleur en lijnen verschillen per stuk. Dat maakt jullie vaas anders dan wat de grote ketens verkopen."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke past bij jouw interieur?", "invalshoek": "varianten", "vraag": "Welke kleur moet ik kiezen?", "waarom": "Met zes collecties marmerglas is kiezen de grootste stap. Arctic, Sand, Goud, Ice, Zwart en Mokka naast elkaar maken van kijken al een keuze, en een keuze is de eerste stap naar een bestelling."},
+  {"fase": "MOF", "ref": "N10", "titel": "Glas per post? Wij dragen het risico.", "invalshoek": "service", "vraag": "Komt het wel heel aan?", "waarom": "Bij glas is breuk de grootste twijfel. Jullie verzekeren elke zending met een breuk- en schadegarantie, verzenden voor 15:00 dezelfde dag en geven 30 dagen retour. Drie regels die die twijfel wegnemen."},
+  {"fase": "BOF", "ref": "N12", "titel": "9,4 klantwaardering.", "invalshoek": "bewijs", "vraag": "Kan ik deze webshop vertrouwen?", "waarom": "Wie al heeft gekeken, wil weten of anderen tevreden zijn. Een 9,4 via WebwinkelKeur en gratis verzending op alle bestellingen geven het laatste duwtje."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Welkomstmail met merkverhaal", "onderwerp": "Terroso betekent 'aards'", "kop": "Terroso betekent 'aards'.", "tekst": "Nieuwe inschrijvers krijgen meteen het verhaal achter de naam en het handwerk: Portugees voor 'van de aarde', en geen twee stukken hetzelfde. Zo gaat de eerste bestelling niet alleen over de prijs.", "punten": ["Waar de naam Terroso vandaan komt", "Waarom elk stuk uniek is", "Een knop naar de collectie"]},
+  {"ref": "RE02", "type": "Stylinggids", "onderwerp": "Eén vaas is mooi. Drie hoogtes is een stilleven.", "kop": "Eén vaas is mooi. Drie hoogtes is een stilleven.", "tekst": "Een korte gids in drie stappen om vazen te groeperen, met de Arctic-collectie in 38, 25 en 21 cm. Zo koopt een klant er makkelijker twee of drie tegelijk.", "punten": ["Kies één kleur", "Speel met hoogte: 38, 25 en 21 cm", "Eén groen ding is genoeg"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
