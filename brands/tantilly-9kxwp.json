@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "tantilly-9kxwp",
+ "merk": "Tantilly",
+ "domein": "tantilly-shop.com",
+ "lead_id": "2026-10-29-tantilly-shop.com",
+ "accent": "#E55F93",
+ "kop": "Vijf advertenties voor Tantilly, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Tantilly te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Tantilly, kleding die Chantal ontwerpt en jullie eigen kleermakers boven de winkel in Deventer naaien, van maat 36 tot 56 en zo nodig op maat: dat verhaal is sterker dan de meeste modemerken kunnen vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Tantilly te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kleurrijke Tantilly-kleding",
+ "product": {
+  "naam": "Jurken, wikkelrokken, de Yaya jumpsuit en de sjaals",
+  "tekst": "Dezelfde kleurrijke Tantilly-kleding, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van Tantilly, sinds 13 december, met als kop vooral de naam van de webshop. Succubus (vier actieve advertenties) zet zijn eigen retromerk vooraan en Mart Visser draait een hele reeks winter-sale-advertenties met kleurrijke prints. Wat jullie hebben en zij niet: een eigen naaiatelier in Deventer, maten tot 56 en kleding die op jouw taille en lengte gemaakt kan worden. Dat zag ik nog nergens in jullie advertenties terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Genaaid in ons atelier, boven de winkel.", "invalshoek": "de maker", "vraag": "Wie maakt deze kleding eigenlijk?", "waarom": "Jullie over-ons-pagina vertelt het: begonnen in 2009 als winkeltje in Deventer, Chantal ontwerpt, en de eigen kleermakers naaien in de ateliers in Deventer en Zoetermeer. Dat maakt Tantilly anders dan elke webshop met ingekochte jurken."},
+  {"fase": "TOF", "ref": "N01", "titel": "Van maat 36 tot 56.", "invalshoek": "iemand zoals ik", "vraag": "Hebben ze iets in mijn maat?", "waarom": "Veel vrouwen haken af bij mode omdat het niet past. Jullie maken van S tot 4XL en soms 7XL, en op maat als je je taille en lengte doorgeeft. Met twee vrouwen in jullie eigen wikkelrokken laat de advertentie dat in één beeld zien."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eén rok. Twee kanten.", "invalshoek": "hoe het werkt", "vraag": "Wat maakt deze rok bijzonder?", "waarom": "De dubbelzijdige wikkelrok heeft aan elke kant een andere kleur van de print, is van 100% katoen en past door de wikkel van S tot 5XL. Wie al twijfelt, ziet in één advertentie twee rokken voor één prijs."},
+  {"fase": "MOF", "ref": "N07", "titel": "De Yaya. Kies je print.", "invalshoek": "varianten", "vraag": "Welke print past bij mij?", "waarom": "Jullie noemen de Yaya jullie populaire jumpsuit. Door twee prints naast elkaar te zetten kiest de klant tussen twee Tantilly-items in plaats van tussen Tantilly en niets."},
+  {"fase": "BOF", "ref": "N18", "titel": "Kerstspecial: 3 sjaals voor €99.", "invalshoek": "een goede deal", "vraag": "Is er een voordelige manier om te bestellen?", "waarom": "Voor wie al op de site was: de kerstactie met drie sjaals naar keuze voor €99 (los €49,99 per stuk), samengesteld op favoriete kleuren en alleen voor de eerste 15 dames. Een duidelijke reden om nu te bestellen, net voor de feestdagen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom in de kleurrijke wereld van Tantilly", "kop": "Welkom in de kleurrijke wereld van Tantilly!", "tekst": "De eerste mail voor nieuwe inschrijvers: het verhaal van het winkeltje uit 2009, het eigen atelier en de maten tot 56, met drie favorieten om mee te beginnen. Nu belooft het aanmeldformulier acties en kortingscodes, maar een welkomstmail zag ik niet.", "punten": ["Het verhaal van Chantal en het atelier", "Maten 36 tot 56, ook op maat", "Drie favorieten om mee te beginnen"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een kleurrijk cadeau voor elke vriendin", "kop": "Een kleurrijk cadeau voor elke vriendin.", "tekst": "Een korte cadeaugids voor december: de sjaals-kerstspecial, de dubbelzijdige wikkelrok en de Yaya jumpsuit, elk voor een ander type ontvanger.", "punten": ["Voor wie het koud heeft", "Voor wie van retro houdt", "Voor wie zichzelf verwent"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
