@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "barbarywool-ft6zp",
+ "merk": "Barbary Wool",
+ "domein": "barbarywool.nl",
+ "lead_id": "2026-11-25-barbarywool.nl",
+ "accent": "#2D3822",
+ "kop": "Vijf advertenties voor Barbary Wool, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een handgeknoopt kleed te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Barbary Wool, wat me op jullie site meteen opviel: elk kleed wordt in jullie eigen atelier in het Atlasgebergte met de hand geknoopt, en wie twijfelt kan nu langskomen in de nieuwe studio in Utrecht of drie favorieten thuis laten bekijken. Dat zijn sterke redenen om advertenties omheen te maken, zeker in de maanden waarin mensen hun huis warmer willen maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vloerkleden",
+ "product": {
+  "naam": "Handgeknoopte wollen vloerkleden uit eigen atelier",
+  "tekst": "Dezelfde vloerkleden, vijf verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 19 advertenties van Barbary Wool, de laatste gestart op 27 september; nu draait er geen enkele. Casemira, dat ook handgemaakte Berberkleden verkoopt, heeft er op dit moment zes tegelijk live in Nederland en rozenkelim.nl twee. Juist nu, met de nieuwe studio in Utrecht en de koude maanden, is er veel te vertellen: het handwerk, de thuisservice en de geurkaars bij een groot kleed.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Knoop voor knoop. Met de hand.",
+   "invalshoek": "handwerk",
+   "vraag": "Waarom kost een kleed van wol meer dan een uit de woonwinkel?",
+   "waarom": "Jullie foto van handen aan het weefgetouw laat in één beeld zien wat het verschil is. Wie dat ziet, begrijpt de prijs en de wachttijd van 5 tot 10 weken zonder uitleg."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "Gemaakt om generaties mee te gaan.",
+   "invalshoek": "product in gebruik",
+   "vraag": "Hoe ziet zo'n kleed eruit in een gewoon huis?",
+   "waarom": "Iemand die thuis een kleed uitrolt, is een beeld waar mensen voor stoppen. Jullie eigen belofte erboven en 'vanaf €495' eronder maken meteen duidelijk wat het is en wat het kost."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Twijfel je? We nemen er drie mee naar huis.",
+   "invalshoek": "gemak",
+   "vraag": "Wat als het kleed in het echt niet past bij mijn kamer?",
+   "waarom": "Bij een kleed van honderden euro's is twijfel over kleur en maat de grootste rem. Jullie thuisservice met drie favorieten neemt die twijfel weg, maar staat nu alleen diep op de site."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Wat je in huis haalt.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat krijg ik precies voor mijn geld?",
+   "waarom": "Wie aan het vergelijken is, wil de feiten op een rij: natuurlijke wol, eigen atelier, certificaat van echtheid en maatwerk. Met het BENI OUARAIN-kleed erboven en jullie Trustpilot-score eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Wol kies je met je handen.",
+   "invalshoek": "seizoen · zekerheid",
+   "vraag": "Kan ik het eerst zien en voelen voordat ik bestel?",
+   "waarom": "De nieuwe studio in Utrecht is de beste reden om nu te komen kijken. Vrije inloop en de geurkaars van €60 bij een kleed vanaf 6 m² geven het laatste duwtje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom in ons atelier",
+   "kop": "Welkom in ons atelier.",
+   "tekst": "In de footer kun je je aanmelden voor nieuws over nieuwe collecties, maar ik zag nog geen welkomstmail. Deze mail vertelt het verhaal uit het Atlasgebergte en laat drie kleden zien om mee te beginnen.",
+   "punten": [
+    "Jullie foto van het groene Barbary Wool-boekje op de Marokkaanse tegels",
+    "MARWA, ADAMAS en CHEBKA met hun vanaf-prijs",
+    "Liever eerst voelen: de studio in Utrecht of de thuisservice"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Hoe het werkt",
+   "onderwerp": "Zo blijft je wollen vloerkleed mooi",
+   "kop": "Zo blijft je wollen vloerkleed mooi",
+   "tekst": "Een mail voor na de aankoop, met de onderhoudstips die al op jullie productpagina's staan. Zo blijft het kleed mooi en blijven klanten aan jullie denken.",
+   "punten": [
+    "Vier gewoontes in vier stappen",
+    "Een close-up van de wol als beeld",
+    "Vragen? Mail info@barbarywool.com"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
