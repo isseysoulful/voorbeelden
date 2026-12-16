@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "chewies-prshg",
+ "merk": "Chewies&more",
+ "domein": "chewiesandmore.com",
+ "lead_id": "2026-12-16-chewiesandmore.com",
+ "accent": "#59533F",
+ "kop": "Vijf advertenties voor Chewies&more, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Chewies&more te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Chewies&more, een moeder die in 2016 aan de keukentafel begon omdat ze geen bijtspeelgoed vond dat praktisch én mooi was, nu met een team in Zwolle en 250 verkooppunten, en nog steeds elke Chewie en clip met de hand gemaakt: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Chewies&more te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bijtringen en speenkoorden van Chewies&more",
+ "product": {
+  "naam": "Bijtringen en speenkoorden met naam",
+  "tekst": "Dezelfde producten van Chewies&more, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  4
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij Chewies&more nu tien advertenties, vooral productadvertenties als 'Bestel een fruitspeen voor jouw kleintje' en 'Nieuwe stoffe speenkoord met naam'. May Mays draait er op dit moment ruim veertig, vaak met acties als 1+1 gratis, en Beebs 'n Beads minstens acht, met humor ('Speentje kwijt? Alweer?!') en hun beoordelingen. Wat jullie hebben en zij niet: Christine en het verhaal vanaf de keukentafel, alles met de hand gemaakt in Zwolle, en borduren in 17 garenkleuren. Dat zag ik nog niet terug in jullie advertenties.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Met de hand gemaakt in Zwolle.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Bij babyspullen wil je weten wie erachter zit. Jullie eigen foto van een clip op een vestje, met de zin die op jullie site staat: elke Chewie en elke clip wordt met de hand gemaakt, door Christine en haar team, sinds 2016."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Nu zijn bijtring. Later een aandenken.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom een bijtring met naam?",
+   "waarom": "Jullie schrijven zelf dat een item met naam ook een aandenken voor later is. Met de foto van een baby die op zijn eigen naam bijt, wordt dat gevoel in één beeld duidelijk, zonder dat er een prijs of actie nodig is."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "17 garenkleuren. Jouw naam erop.",
+   "invalshoek": "varianten",
+   "vraag": "Kan ik het zelf samenstellen?",
+   "waarom": "Wie twijfelt, wil zien hoeveel keuze er is. Jullie eigen kleurenkaart met 17 garenkleuren en de geborduurde teddy-speenkoorden Lou en Ruby laten zien dat elk koord echt uniek wordt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Naam én geboortedatum, erin gegraveerd.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat krijg ik precies?",
+   "waarom": "Een duidelijk overzicht van de Chewie bijtring Bear: naam en geboortedatum in de houten ring, zacht silicone met een beertje en klein genoeg voor kleine handjes, met de prijs erbij. Zo weet je wat je koopt voordat je klikt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Kraamcadeau met naam? Snel in huis.",
+   "invalshoek": "zekerheid",
+   "vraag": "Is het op tijd binnen?",
+   "waarom": "Voor wie al op de site keek en een kraamcadeau zoekt: binnen 2 werkdagen verzonden en gratis verzending boven € 35, met jullie eigen foto van een ingepakte bijtring met kaartje. Dat neemt de laatste twijfel weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Hoi, ik ben Christine van Chewies&more",
+   "kop": "Hoi, ik ben Christine van Chewies&more.",
+   "tekst": "Een welkomstmail waarin Christine vertelt hoe ze in 2016 aan de keukentafel begon, op zoek naar bijtspeelgoed dat praktisch én mooi was, en hoe het team in Zwolle alles nog steeds met de hand maakt.",
+   "punten": [
+    "Het begin aan de keukentafel",
+    "Met de hand gemaakt in Zwolle",
+    "Hoe je iets met naam laat maken"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Drie kraamcadeaus met naam",
+   "kop": "Drie kraamcadeaus met naam.",
+   "tekst": "Een cadeaugids met de gegraveerde Chewie bijtring Bear, het geborduurde speenkoord Teddy en de Name Chewie, plus gratis verzending boven € 35.",
+   "punten": [
+    "Drie cadeaus met naam",
+    "Binnen 2 werkdagen verzonden",
+    "Gratis verzending boven € 35"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
