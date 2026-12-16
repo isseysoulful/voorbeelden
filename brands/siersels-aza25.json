@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "siersels-aza25",
+ "merk": "Siersels",
+ "domein": "siersels.nl",
+ "lead_id": "2026-11-05-siersels.nl",
+ "accent": "#DB9C92",
+ "kop": "Vijf advertenties voor Siersels, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Siersels te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Siersels, een merk dat in 2017 begon met een voorraad kralen en nu een eigen winkel in hartje Middelburg heeft, met armbandjes die jullie zelf in het atelier rijgen: dat verhaal hoor ik zelden zo duidelijk. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Siersels te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Siersels-sieraden",
+ "product": {
+  "naam": "Chunky kralenarmbanden, de DIY-box en de ringen sets",
+  "tekst": "Dezelfde Siersels-sieraden, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van Siersels, allemaal met de kop 'Leuke zilveren sieraden? We got you!'. Bozasieraden draait er op dit moment minstens twaalf met 'Kerstcadeau gezocht?' en My Ocean Jewellery zet 'waterproof' vooraan. Wat jullie hebben en zij niet: zelfgemaakte armbandjes uit een eigen atelier, een winkel in Middelburg en een DIY-box waarmee je samen je eigen sieraden maakt. Dat zag ik nog nergens in jullie advertenties terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Met de hand geregen, in ons eigen atelier.", "invalshoek": "de maker", "vraag": "Wie maakt deze sieraden eigenlijk?", "waarom": "Jullie our-story-pagina vertelt het: Romy begon in 2017 met een voorraad kralen, en de chunky kralenarmbanden worden nog steeds met de hand gemaakt in het eigen atelier in Middelburg. Dat maakt Siersels anders dan elke webshop met ingekochte sieraden."},
+  {"fase": "TOF", "ref": "N02", "titel": "Vrijdagavond. Kralen op tafel.", "invalshoek": "het gevoel", "vraag": "Wat doen we deze vrijdag?", "waarom": "De DIY-box verkoopt eigenlijk een avond met vriendinnen. Jullie eigen foto van vier vriendinnen aan tafel laat dat gevoel zien voordat het over kralen en tangen gaat."},
+  {"fase": "MOF", "ref": "N15", "titel": "Wat zit er in de DIY-box?", "invalshoek": "hoe het werkt", "vraag": "Kan ik dit wel, en wat krijg ik precies?", "waarom": "Wie twijfelt, wil weten wat er in de doos zit en of het lukt zonder ervaring. De advertentie zet de inhoud uit jullie productpagina op een rij: kralen, slotjes, tangen en legbord, en video-uitleg via een QR-code."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,93 uit 47 reviews.", "invalshoek": "bewijs", "vraag": "Is de kwaliteit goed?", "waarom": "Bij sieraden van €15 tot €50 is de vraag of ze mooi blijven. Jullie reviewscore van 4,93 uit 47 en het stainless steel (sterk, huidvriendelijk en waterproof, zoals jullie zelf schrijven) beantwoorden dat in één beeld."},
+  {"fase": "BOF", "ref": "N16", "titel": "Drie ringen. Eén setprijs.", "invalshoek": "een goede deal", "vraag": "Is er een voordelige manier om te bestellen?", "waarom": "Voor wie al op de site was: de ringen sets kosten €32,99 in plaats van €38,97 los, zijn al gecombineerd en verstelbaar. Met gratis verzending vanaf €40 en 'voor 15:00 besteld, vandaag verzonden' is er een duidelijke reden om nu te bestellen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met een voorraad kralen", "kop": "Het begon met een voorraad kralen.", "tekst": "Een mail met het verhaal van Romy: van armbandjes op de markt in 2017 naar de eigen winkel in Middelburg, met de handgemaakte chunky kralenarmband als product om mee te beginnen. Het aanmeldformulier belooft 10% korting; een verhaal erbij maakt van een kortingscode een merk.", "punten": ["Romy's verhaal vanaf 2017", "Zelf gemaakt in winkel en atelier", "De chunky kralenarmband als start"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Drie cadeaus die altijd goed vallen", "kop": "Drie cadeaus die altijd goed vallen.", "tekst": "Een korte cadeaugids voor december: de DIY-box, een ringen set en de forever bracelet cadeaubon, elk voor een ander type vriendin.", "punten": ["Voor de creatieve vriendin", "Voor wie van ringen houdt", "Voor een moment samen"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
