@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "dragonsgarden-kufww",
+ "merk": "Dragons' Garden",
+ "domein": "dragons-garden.eu",
+ "lead_id": "2026-11-27-dragons-garden.eu",
+ "accent": "#8468ff",
+ "kop": "Vijf advertenties voor Dragons' Garden, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een draak te adopteren.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Dragons' Garden, ik las op jullie site dat Nina elke draak zelf in elkaar zet: geen fabriek, geen lopende band. Met 767 reviews en draken als Sunny en Gia is er genoeg om advertenties omheen te maken, dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgemaakte draken",
+ "product": {
+  "naam": "Weighted Jumbo Dragons en Micro Dragons",
+  "tekst": "Dezelfde draken, vijf verschillende redenen om er een te adopteren. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zes advertenties van Dragons' Garden, de laatste gestart op 6 december, en op dit moment draait er geen enkele. Een advertentie voor bijvoorbeeld de Mystery Bags of jullie reviews heb ik er niet tussen gezien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "200 gram pure knuffel",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik een knuffel van €95 kopen?",
+   "waarom": "Wie scrolt, kent jullie nog niet. Het gewicht van Sunny (zo'n 200 gram korreltjes) is iets wat je bijna kunt voelen door het scherm heen, en het maakt meteen duidelijk dat dit geen gewone knuffel is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-notitie",
+   "titel": "Alleen ik en mijn naalden",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt deze draken eigenlijk?",
+   "waarom": "Jullie sterkste zin staat op de homepage: geen fabriek, geen lopende band. Als notitie van Nina zelf voelt het als een bericht, niet als reclame, en dat valt op tussen gewone advertenties."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Naai je eigen draakje",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Kan ik dit zelf maken, ook als beginner?",
+   "waarom": "De Dragon Hatchling-kit is voor beginners, met drie bedrukte stofpanelen en uitleg in het Nederlands, Engels of Duits. Drie stappen laten zien hoe makkelijk het is, voor €20."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Na twee jaar nog als nieuw",
+   "invalshoek": "bewijs",
+   "vraag": "Is het de prijs waard, gaat het lang mee?",
+   "waarom": "Met 767 reviews hebben jullie meer bewijs dan de meeste webshops. Een echte review over een sleutelhanger die na twee jaar nog mooi is, beantwoordt de vraag of handgemaakt de prijs waard is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Twee draakjes voor €55",
+   "invalshoek": "een goede deal",
+   "vraag": "Hoe begin ik met verzamelen zonder te veel uit te geven?",
+   "waarom": "Los kost een Micro Dragon €35 tot €42, in een Mystery Bag krijg je er twee voor €55. Dat staat al op jullie site; als laatste duwtje met de verrassing erbij werkt het goed voor wie al twijfelt."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Elke draak maak ik zelf",
+   "kop": "Elke draak maak ik zelf",
+   "tekst": "Het verhaal van Nina staat nu op de about-pagina, waar weinig mensen komen. Deze mail brengt het naar de inbox: sinds 2013 draken, sinds 2019 patronen, en nog steeds alles met de hand.",
+   "punten": [
+    "Nina's eigen woorden als opening",
+    "Tijdlijn: 2013, 2019, nu",
+    "Drie draken met naam en een knop naar de collectie"
+   ]
+  },
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom in de tuin",
+   "kop": "Welkom in de tuin!",
+   "tekst": "Jullie nieuwsbriefblok onderaan de site belooft 'News & Cuteness'. Dit is de eerste mail die daarna komt: wat Dragons' Garden anders maakt en twee makkelijke manieren om te beginnen.",
+   "punten": [
+    "Handgemaakt, eigen ontwerpen, verzending bijna overal heen",
+    "De kit van €20 en de Mystery Bag van €55",
+    "Eén knop: vind je nieuwe vriendje"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
