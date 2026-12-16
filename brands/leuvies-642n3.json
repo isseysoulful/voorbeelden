@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "leuvies-642n3",
+ "merk": "Leuvies",
+ "domein": "leuvies.nl",
+ "lead_id": "2026-11-24-leuvies.nl",
+ "accent": "#682F35",
+ "kop": "Vijf advertenties voor Leuvies, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Leuvies te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Angela, wat me bij Leuvies meteen raakte: je begon tijdens je zwangerschapsverlof, eerst alleen voor je eigen meisjes, en een van de kronen heet gewoon Jill. Dat soort verhaal werkt goed in advertenties, maar je leest het nu alleen op de pagina Over Leuvies. Dus heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kronen en speldjes",
+ "product": {
+  "naam": "Handgemaakte verjaardagskronen en haaraccessoires",
+  "tekst": "Dezelfde kronen en speldjes, vijf verschillende redenen om voor Leuvies te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat nu één advertentie van Leuvies, over de luxe pietenpakken, terwijl Sinterklaas al voorbij is. Over de verjaardagskronen, de antislip speldjes of jouw eigen verhaal zag ik geen advertentie. littleyune.nl heeft er nu drie live over antislip speldjes ('Antislip speldjes die wél blijven zitten') en Studio Frommie één.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eén dag per jaar draagt ze een kroon.", "invalshoek": "het gevoel", "vraag": "Hoe maak ik haar verjaardag extra bijzonder?", "waarom": "Een kind met een kroon met naam en cijfer: ouders voelen meteen hoe die dag eruitziet. Wolvilt, handgemaakt en met naam staat eronder, zodat het niet bij een mooi plaatje blijft."},
+  {"fase": "TOF", "ref": "N05", "titel": "Welke speldjes blijven zitten in de eerste plukjes haar?", "invalshoek": "zoekvraag → antwoord", "vraag": "Welke speldjes glijden niet uit dun babyhaar?", "waarom": "Precies de vraag die ouders van een kindje met weinig haar googelen. Het antwoord staat al op jullie homepage: antislip, voor kort of glad haar, vanaf 2,99 euro."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eén kroon. Elk jaar een nieuw cijfer.", "invalshoek": "hoe het werkt", "vraag": "Kan ik zo'n kroon vaker gebruiken?", "waarom": "De wisselbare cijfers met klittenband zijn jullie slimste vondst, maar staan nu alleen in de productomschrijving. In drie stappen zie je dat de kroon jaren meegaat, voor 2,50 euro per extra cijfer."},
+  {"fase": "MOF", "ref": "N09", "titel": "Toen ik met zwangerschapsverlof was van Jill kreeg ik een nieuw creatief idee.", "invalshoek": "wie het maakt", "vraag": "Wie zit hierachter?", "waarom": "Jouw eigen zin van de pagina Over Leuvies, met jouw foto. Mensen kopen liever bij een moeder die het zelf maakt dan bij een anonieme webshop, en de naam Leuveren maakt het af."},
+  {"fase": "BOF", "ref": "N18", "titel": "10% op de hele collectie, nog tot het einde van 2026.", "invalshoek": "een goede deal", "vraag": "Is dit het moment om te bestellen?", "waarom": "De korting uit jullie eigen balk bovenaan de site, voor mensen die al eerder keken. Met de strikken als beeld, omdat die ook na kerst nog passen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Waar de naam Leuvies vandaan komt", "kop": "Waar de naam Leuvies vandaan komt", "tekst": "Een welkomstmail in jouw eigen woorden: hoe Leuvies begon tijdens je zwangerschapsverlof, waar de naam vandaan komt en de kroon die Jill heet.", "punten": ["Jouw verhaal in twee korte alinea's", "Verjaardagskroon Jill als eerste product", "Eén knop naar de verjaardagskronen"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Kleine kerstcadeautjes, allemaal onder 25 euro", "kop": "Kleine kerstcadeautjes, allemaal onder € 25", "tekst": "Een korte kerstmail met vier cadeautjes van 2,99 tot 22,50 euro, de 10% korting bovenaan en de verzendpauze van 18 tot en met 27 december, zodat niemand voor een verrassing staat.", "punten": ["Vier cadeautjes met prijs", "Korting en verzendpauze duidelijk vermeld", "Eén knop naar de kerstcollectie"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
