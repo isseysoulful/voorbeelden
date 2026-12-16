@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "yvra-xgmtb",
+ "merk": "YVRA 1958",
+ "domein": "yvra1958.com",
+ "lead_id": "2026-11-13-yvra1958.com",
+ "accent": "#4A5C49",
+ "kop": "Vijf advertenties voor YVRA 1958, klaar om te testen.",
+ "kop_kort": "Vijf geuren, vijf verhalen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team YVRA, achter elk nummer op jullie flessen zit een verhaal: Florence in 1979, het jaar van het web, Rubirosa. Dat is precies wat een niche-geur onderscheidt van massaparfum, en het is zonde als dat alleen op de productpagina staat. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor YVRA te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde geuren",
+ "product": {
+  "naam": "Eau de parfums van YVRA 1958",
+  "tekst": "Dezelfde geuren, vijf verschillende redenen om er een te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie zo'n 130 advertenties, de laatste rond Black Friday ('The Black Friday Weekend', 'The YVRA Selection'), en nu geen actieve. Bij het zoekwoord niche parfum zag ik Ascent Club met tientallen actieve advertenties, waaronder 'Try six bestsellers for €25', en Les Soeurs de Noé met zes, zoals 'The scent they'll ask about'. Wat jullie echt anders maakt, het verhaal achter elk nummer, Yvo als journalist die de grote parfumeurs sprak en jullie Discovery Set met €25 terug, zag ik in jullie advertenties nog niet terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Fris als de eerste ochtend na een lange reis.", "invalshoek": "het gevoel", "vraag": "Hoe ruikt het eigenlijk?", "waarom": "Jullie eigen citroenfoto met de fles van YVRA 58 ervoor: je ruikt het bijna. De tekst haalt het beeld uit jullie productbeschrijving, de lichtheid na een lange reis. Voor mensen die jullie nog niet kennen."},
+  {"fase": "TOF", "ref": "N09", "titel": "Hij sprak de grote parfumeurs. Toen maakte hij zijn eigen.", "invalshoek": "wie het maakt", "vraag": "Wie zit hierachter?", "waarom": "Yvo als lifestylejournalist die in de studio's van de grote neuzen zat en in 2015 zijn eigen geur maakte, als antwoord op massaparfum. Een niche-merk verkoopt op de maker; met jullie moodshot van de 1991-fles."},
+  {"fase": "MOF", "ref": "N07", "titel": "Vijf geuren, vijf verhalen.", "invalshoek": "varianten", "vraag": "Welke past bij mij?", "waarom": "Alle vijf de flessen naast elkaar met in een paar woorden het verhaal en de noten: Florence 1979, het jaar van het web, Rubirosa. Maakt kiezen makkelijk en verwijst twijfelaars naar de Discovery Set."},
+  {"fase": "MOF", "ref": "N12", "titel": "De meest besproken geur van de beurs.", "invalshoek": "bewijs", "vraag": "Is het echt zo goed?", "waarom": "Jullie eigen claim over Pitti Fragranze 2021 als bewijs, met de productfoto van YVRA 91 en de belofte uit de beschrijving: fris, en het blijft langer dan je verwacht. Voor wie al twijfelt."},
+  {"fase": "BOF", "ref": "N18", "titel": "Eerst ruiken, dan kiezen.", "invalshoek": "een goede deal", "vraag": "Wat als ik de geur niet mooi vind?", "waarom": "De Discovery Set: vijf flesjes voor €24,95 en €25 terug op je favoriete grote fles. Haalt het risico van een parfum online kopen weg. Het laatste duwtje voor wie al keek."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Je 20% korting staat klaar", "kop": "Je 20% korting staat klaar.", "tekst": "De eerste mail na het aanmelden: de beloofde 20% korting uit jullie aanmeldvenster, wat YVRA anders maakt, en de Discovery Set als makkelijke eerste stap.", "punten": ["20% welkomstkorting", "Discovery Set als start", "Gratis verzending vanaf €85"]},
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Waarom heet een geur 79?", "kop": "Waarom heet een geur 79?", "tekst": "Een korte mail over het verhaal achter drie nummers, Florence, het web en Rubirosa, met de noten erbij. Maakt van een fles een verhaal dat mensen doorvertellen.", "punten": ["79: Florence", "91: het web", "65: Rubirosa"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
