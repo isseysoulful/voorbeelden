@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "muze-zxaqg",
+ "merk": "MUZE",
+ "domein": "muze-earrings.com",
+ "lead_id": "2026-11-23-muze-earrings.com",
+ "accent": "#E2067D",
+ "kop": "Vijf advertenties voor MUZE, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor MUZE te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Esther, wat me op je site meteen opviel: je verhaal over asymmetrie. 'Waarom moet alles eigenlijk symmetrisch zijn?' is een zin die blijft hangen. Daarbij elke set zelf gemaakt in je atelier in Tilburg, in kleine oplages, en een 4,8 uit meer dan 600 reviews. Dat zijn sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met je eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde oorbellen",
+ "product": {
+  "naam": "Handgemaakte statement oorbellen van MUZE",
+  "tekst": "Dezelfde oorbellen, vijf verschillende redenen om bij MUZE te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu vijf advertenties van MUZE, vooral rijen producten uit de catalogus. SilsJewels, ook statement oorbellen met Swarovski-kristal, heeft er 37 actief en Le Rêve Amsterdam 73. Wat ik nog niet zag: jouw eigen verhaal, waarom de oorbellen expres niet symmetrisch zijn, de keuze tussen goud, zilver en clips, en je reviews. Daar heb ik deze vijf op gebouwd.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Oorbellen die opvallen, zonder schreeuwerig te zijn",
+   "invalshoek": "het gevoel",
+   "vraag": "Durf ik zulke grote oorbellen te dragen?",
+   "waarom": "Je zegt het zelf op je over-ons-pagina: oorbellen die opvallen zonder schreeuwerig te zijn. Met je eigen Audace Muse-beeld spreekt dat gevoel de vrouw aan die nog niet naar oorbellen zoekt, maar er wel zin in krijgt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Ik ben Esther",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt deze oorbellen eigenlijk?",
+   "waarom": "Je begon aan de keukentafel en maakt nog steeds elke set zelf in Tilburg. Een gezicht en een eerlijke vraag maken het verschil met de grote sieradenwinkels, die alleen producten laten zien."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Waarom zijn mijn twee oorbellen niet hetzelfde?",
+   "invalshoek": "de vraag die ze stellen",
+   "vraag": "Is het de bedoeling dat ze niet gelijk zijn?",
+   "waarom": "Wie een asymmetrisch paar ziet, vraagt zich dat af. Het antwoord staat al in je eigen woorden: twee vormen die samen één geheel vormen, net als vrouwen zelf. Zo wordt een twijfel juist de reden om te kopen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Goud of zilver. Steker of clip.",
+   "invalshoek": "varianten",
+   "vraag": "Is er ook iets dat bij mij past, ook zonder gaatjes?",
+   "waarom": "Zes sets naast elkaar laten zien hoeveel keus er is. En dat je stekers voor €9,95 laat vervangen door clips, haalt een drempel weg die veel vrouwen hebben."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "4,8 uit meer dan 600 reviews",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn ze in het echt net zo mooi als op de foto?",
+   "waarom": "Wie al twijfelt over een paar van €69,95, wil weten wat andere vrouwen ervan vinden. Je 4,8 uit meer dan 600 reviews en gratis verzending vanaf €89 in Nederland en België maken de laatste stap klein."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Waarom jouw oorbellen niet symmetrisch zijn",
+   "kop": "Waarom zijn jouw oorbellen niet symmetrisch?",
+   "tekst": "Ik zag op je site geen inschrijving voor een nieuwsbrief. Deze mail vertelt nieuwe inschrijvers in jouw woorden het verhaal achter MUZE en laat drie van de nieuwste sets zien.",
+   "punten": [
+    "Het verhaal: van keukentafel tot atelier in Tilburg",
+    "Waarom asymmetrie je handtekening werd",
+    "Drie nieuwe sets: Bold Crystal, Bold Cognac II, Grey Hematite II"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Een cadeau voor wie durft op te vallen",
+   "kop": "Een cadeau voor wie durft op te vallen",
+   "tekst": "Rond de feestdagen zoeken mensen een cadeau voor een ander. Deze mail zet drie sets en de cadeaukaart naast elkaar, voor wie twijfelt welke kleur past.",
+   "punten": [
+    "Drie sets van €69,95 tot €79,95",
+    "Luxe MUZE Gift Card vanaf €25",
+    "Gratis verzending vanaf €89 in NL en BE"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
