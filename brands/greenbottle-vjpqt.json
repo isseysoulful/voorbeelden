@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "greenbottle-vjpqt",
+ "merk": "The Green Bottle Garden",
+ "domein": "thegreenbottlegarden.com",
+ "lead_id": "2026-11-24-thegreenbottlegarden.com",
+ "accent": "#3F6B4E",
+ "kop": "Vijf advertenties voor The Green Bottle Garden, klaar om te testen.",
+ "kop_kort": "Vijf redenen voor een flessentuin.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team The Green Bottle Garden, wat jullie maken is eigenlijk het perfecte antwoord voor iedereen die elke plant laat doodgaan: een gesloten terrarium dat geen water meer nodig heeft zodra de kurk erop zit, met de hand gemaakt en kant-en-klaar bezorgd. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor een flessentuin te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde flessentuinen",
+ "product": {
+  "naam": "Handgemaakte terrariums en flessentuinen",
+  "tekst": "Dezelfde flessentuinen, vijf verschillende redenen om er een te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu vier actieve advertenties van jullie, vooral productcarrousels met producttitels als 'Gesloten terrarium' en 'Plant met LED-verlichting'. Bij het zoekwoord terrarium zag ik urbanjngl met minstens veertien actieve advertenties, met teksten als 'Voor wie elke plant laat sterven' en 'Deze houd je wel in leven', en vdvelde.com met vier kerstadvertenties over 'een kerstcadeau dat blijft leven'. Wat jullie echt anders maakt, de kurk met de datum op het kaartje, het handwerk en 9 van de 10 keer morgen in huis, zag ik in jullie advertenties nog niet terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Handgemaakt. Stuk voor stuk.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Jullie eigen foto van het glasblazen bovenaan en de Jona Rocky eronder: zo zie je in één beeld dat elke flessentuin handwerk is, in Nederland beplant en kant-en-klaar bezorgd. Voor mensen die jullie nog niet kennen."},
+  {"fase": "TOF", "ref": "N05", "titel": "Geen water meer nodig, zodra de kurk erop zit.", "invalshoek": "zoekvraag → antwoord", "vraag": "Bestaat er een plant die ik niet kan vergeten water te geven?", "waarom": "Begint bij wat mensen echt intypen, een plant zonder water geven, en geeft meteen het antwoord: jullie gesloten terrarium. Met de Druppel in huis en de echte reactie van Sanne uit Haarlem van jullie homepage."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werkt een gesloten terrarium", "invalshoek": "hoe het werkt", "vraag": "Hoe kan een plant zonder water leven?", "waarom": "De kringloop in drie stappen uit jullie eigen productbeschrijving: de laagjes, de kurk met de datum op het groene kaartje, en daarna geen water en geen voeding meer. Plus de enige eis: een lichte plek, 18 tot 24 graden. Haalt de twijfel weg bij wie al geïnteresseerd is."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke past bij jou?", "invalshoek": "varianten", "vraag": "Welke kies ik?", "waarom": "Zes terrariums naast elkaar met jullie eigen productfoto's en prijzen, van de Trendy voor €23,95 tot de Cactus Bose. Maakt de keuze makkelijk en laat zien hoe breed het assortiment is."},
+  {"fase": "BOF", "ref": "N16", "titel": "Nog een kerstcadeau nodig?", "invalshoek": "seizoen/cadeau", "vraag": "Is het op tijd in huis?", "waarom": "Jullie Amaryllis Hert & Sneeuw met de drie zekerheden die op jullie site staan: vóór 12:00 besteld 9 van de 10 keer morgen in huis, heatpacks bij kou en gratis verzending boven €80. Het laatste duwtje voor wie al keek."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom! Hier is je 10% korting", "kop": "Welkom! Een stukje natuur dat voor zichzelf zorgt.", "tekst": "De eerste mail na het aanmelden voor de nieuwsbrief: de beloofde 10% korting, drie favorieten en de levertijd. Zo wordt de korting uit jullie aanmeldveld meteen een eerste bestelling.", "punten": ["10% welkomstkorting", "Drie favorieten", "Morgen in huis"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Open of gesloten: welke past bij jou?", "kop": "Open of gesloten: welke past bij jou?", "tekst": "Een korte gids over het verschil tussen een open en een gesloten terrarium, met de verzorgtips van jullie productpagina's. Helpt twijfelaars kiezen en laat zien dat het weinig werk is.", "punten": ["Gesloten: eigen kringloop", "Open: licht en lucht", "18 tot 24 °C"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
