@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "casa-9dun7",
+ "merk": "Casa Comodo",
+ "domein": "casacomodo.nl",
+ "lead_id": "2026-12-16-casacomodo.nl",
+ "accent": "#696B25",
+ "kop": "Vijf advertenties voor Casa Comodo, klaar om te testen.",
+ "kop_kort": "Vijf redenen om in Casa Comodo-linnen te slapen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Joanna, wat me meteen opviel: altijd 100% linnen, in 27 kleuren, met Oeko-Tex en Masters of FLAX FIBRE, plasticvrij verpakt. En in bijna elke review komt hetzelfde terug: prachtig ingepakt, snel geleverd en een attent kaartje van jou erbij. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Casa Comodo te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde linnen beddengoed",
+ "product": {
+  "naam": "Linnen dekbedovertrekken, spreien, kussens en plaids",
+  "tekst": "Hetzelfde linnen beddengoed van Casa Comodo, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu tien advertenties van jullie in Nederland, allemaal onder 'Premium kwaliteit linnen' of 'Altijd 100% linnen'. Lien's Linnen draait er zo'n vijftien, Coco & Cici ruim honderdvijftig, en Dekbed-Discounter adverteert met 'Het mooiste linnen, nu betaalbaar'. Wat ik nog niet terugzag in jullie advertenties: de 27 kleuren, waar jullie vlas vandaan komt, de reviews over het inpakken en het kaartje van Joanna, en de gratis kleurstalen die de twijfel over de kleur wegnemen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Elke avond een bed dat luxe voelt.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik linnen beddengoed willen?", "waarom": "Linnen koop je om hoe het voelt en hoe het eruitziet. Jullie eigen foto van het Barely Beige bed laat dat meteen zien, met één zin uit een echte review: 'Het straalt luxe uit en het slaapt heerlijk.'"},
+  {"fase": "TOF", "ref": "N07", "titel": "27 kleuren linnen. Welke is van jou?", "invalshoek": "keuze uit het assortiment", "vraag": "Is er een kleur die bij mijn slaapkamer past?", "waarom": "Jullie grootste troef naast het linnen zelf: 27 kleuren, van Classic Sand tot Mystic Purple. Zes van jullie eigen slaapkamerfoto's naast elkaar laten in één oogopslag zien hoeveel keuze er is."},
+  {"fase": "MOF", "ref": "N09", "titel": "Van vlasveld tot jouw bed.", "invalshoek": "transparantie", "vraag": "Waarom is dit linnen zijn prijs waard?", "waarom": "Wie € 190 voor een dekbedovertrek overweegt, wil weten wat hij koopt. Jullie pagina's over keurmerken en principes geven het antwoord: vlas uit Nederland, België en Frankrijk, Oeko-Tex en Masters of FLAX FIBRE, plasticvrij verpakt."},
+  {"fase": "MOF", "ref": "N12", "titel": "Met een attent kaartje van Joanna.", "invalshoek": "bewijs", "vraag": "Hoe bevalt het andere klanten?", "waarom": "Drie echte reviews van jullie site, en wat bijna iedereen noemt: hoe mooi het ingepakt is en het kaartje van Joanna. Dat persoonlijke maakt het verschil met een grote linnenwinkel."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vraag gratis kleurstalen aan.", "invalshoek": "zekerheid", "vraag": "Wat als de kleur in het echt tegenvalt?", "waarom": "De grootste twijfel bij 27 kleuren is de kleur zelf. Jullie gratis kleurstalen (tot 5 kleuren), gratis bezorgen en retourneren vanaf € 75 en 14 dagen retourrecht nemen die twijfel weg vlak voor de aankoop."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Nieuw: de mousseline linnen plaid", "kop": "Nieuw: de mousseline linnen plaid.", "tekst": "Een productmail voor de nieuwsbriefleden over de nieuwe mousseline plaids van 100% linnen, in vijf kleuren die bij het beddengoed passen.", "punten": ["Nieuw in de collectie, 100% linnen", "Vijf kleuren, € 139,95", "Gratis bezorgen vanaf € 75"]},
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Altijd welkom in ons magazijn", "kop": "Altijd welkom in ons magazijn.", "tekst": "Een persoonlijke mail van Joanna: kleurstaaltjes voor thuis, of op afspraak het linnen komen voelen aan de grote tafel in het magazijn in Oisterwijk.", "punten": ["Gratis kleurstaaltjes", "Op afspraak in Oisterwijk", "Samen kleuren combineren"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
