@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "chocolatestories-z9p9d",
+ "merk": "Chocolate Stories",
+ "domein": "chocolatestories.nl",
+ "lead_id": "2026-11-26-chocolatestories.nl",
+ "accent": "#2a2422",
+ "kop": "Vijf advertenties voor Chocolate Stories, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een chocoladeboek te sturen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Wat me op jullie site meteen opviel: een chocoladeboek dat gewoon door de brievenbus past, Stories die met de hand laagje voor laagje gemaakt worden, en dit jaar een zilveren Vertex Award, een RetailRookie-nominatie en de Retailprijs in Deventer. Dat zijn allemaal sterke redenen om advertenties omheen te maken. Dus heb ik er vijf en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde chocoladeboeken",
+ "product": {
+  "naam": "Chocoladeboeken met handgemaakte Stories",
+  "tekst": "Dezelfde chocoladeboeken, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie laatste advertenties op Meta (oktober tot begin november) gingen bijna allemaal over 'Bekroond relatiegeschenk, vraag een offerte aan', en op dit moment staat er niets live. Chocoladebezorgd.nl heeft er nu meer dan twintig live, over brievenbuscadeaus en 'vandaag verzonden', en Bonoir een handvol met hun reviewscore. Voor particulieren die nu nog een kerstcadeau zoeken, laten jullie de sterkste dingen nog niet zien: dat het boek door de brievenbus past, het handwerk en de tekst binnenin die je zelf kiest.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Soms wil je iemand gewoon in het zonnetje zetten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik zomaar iemand iets sturen?",
+   "waarom": "Jullie eigen verhaal begint hier: een bedankje, een felicitatie of zomaar een verrassing. Dat gevoel van geven is de reden dat iemand blijft hangen, nog voordat het over chocolade gaat. Met jullie sterkste portretfoto."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Een chocoladeboek dat door de brievenbus past.",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat is een origineel cadeau dat ik gewoon kan opsturen?",
+   "waarom": "Veel mensen zoeken in december letterlijk naar een origineel brievenbuscadeau. Deze advertentie begint met die zoekvraag en geeft meteen het antwoord, met prijs, zodat het voelt als de oplossing waar ze naar zochten."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "De bite van een reep. Het hart van een bonbon.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Wat is een Story eigenlijk, en waarom kost het meer dan een reep?",
+   "waarom": "Op jullie over-ons-pagina leggen jullie het mooi uit: met de hand, laagje voor laagje, de kleur bovenop vertelt welke Story het is, en hij is ontworpen als tweehapper. Drie korte regels maken het product begrijpelijk en de prijs logisch."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Een kleine maker uit Deventer. Al drie keer in de prijzen.",
+   "invalshoek": "bewijs",
+   "vraag": "Is dit wel echt zo bijzonder?",
+   "waarom": "Een zilveren Vertex Award voor de Winter Express, een nominatie voor RetailRookie of the Year en de Retailprijs in Deventer, allemaal in 2026. Jullie gebruiken 'bekroond' nu alleen voor zakelijke klanten, terwijl het ook particulieren overtuigt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Vóór 15.00 besteld, vandaag nog onderweg.",
+   "invalshoek": "zekerheid",
+   "vraag": "Is het nog op tijd binnen, en kan ik er iets persoonlijks bij zetten?",
+   "waarom": "Vlak voor de feestdagen wil een koper maar drie dingen weten: wordt het vandaag verzonden, past het door de bus, en kan ik er een tekst in zetten. Alle drie staan al op jullie productpagina; deze advertentie zet ze bij elkaar."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Nog een cadeau nodig? Dit past door elke brievenbus",
+   "kop": "Nog een cadeau nodig? Dit past door elke brievenbus.",
+   "tekst": "Een mail voor de laatste weken voor kerst met vier chocoladeboeken naast elkaar, van €15,90 tot €27,90, zodat inschrijvers in één blik kiezen.",
+   "punten": [
+    "Winter Express, De klassiekers, Alles voor jou XL en zelf samenstellen",
+    "Prijs en korte omschrijving per boek",
+    "Vóór 15.00 besteld, dezelfde dag verzonden"
+   ]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Het begon op een vrijdag om vijf uur",
+   "kop": "Het begon op een vrijdag om vijf uur.",
+   "tekst": "Een welkomstmail met het verhaal van Marleen en Peter in drie korte hoofdstukken, net als op jullie site, en de Herdruk als slot.",
+   "punten": [
+    "Het idee, de Story en de Herdruk",
+    "Jullie eigen quote als afsluiter",
+    "Knop naar de Stories"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
