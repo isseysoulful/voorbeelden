@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "bykay-j9q7s",
+ "merk": "ByKay",
+ "domein": "bykay.com",
+ "lead_id": "2026-12-16-bykay.nl",
+ "accent": "#467C45",
+ "kop": "Vijf advertenties voor ByKay, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor ByKay te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team ByKay, een moeder met een huilbaby die in 2003 aan de keukentafel achter de naaimachine ging zitten, zonder plan en zonder investeringsgeld, en daar een internationaal merk van maakte met levenslange garantie en een eigen reparatieatelier: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor ByKay te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde draagzakken en draagdoeken van ByKay",
+ "product": {
+  "naam": "Draagzakken en draagdoeken",
+  "tekst": "Dezelfde producten van ByKay, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij ByKay nu zo'n veertien advertenties, vooral rond ergonomische babydragers. Lumbaya draait er op dit moment ruim veertig, met kerstcadeaus, levering voor Kerst en hun luiertassen, en MOMCIE negen, rond comfort en 20% winterkorting. Wat jullie hebben en zij niet: het verhaal vanaf de keukentafel sinds 2003, levenslange garantie met reparatie in jullie eigen atelier, en de bladen waarin jullie al stonden. Dat zag ik nog niet terug in de advertenties.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Begonnen aan de keukentafel. Met een huilbaby.",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit hierachter?",
+   "waarom": "Jullie oprichtster vertelt op de site hoe ze in 2003 zelf achter de naaimachine ging zitten, omdat een mooie, ergonomische drager niet bestond. Dat verhaal maakt ByKay meteen anders dan een merk uit een catalogus, en het past bij jullie eigen foto in de tuin."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Dicht bij je. Daar voelt je baby zich veilig.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik mijn baby dragen?",
+   "waarom": "Jullie eigen zin over dragen (troost, hechting, veilig voelen) met de foto van een lachende baby in de luipaardprint. Geen product of prijs, alleen het gevoel waar ouders voor kiezen. Carry your love blijft erin."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welke draagzak past bij jullie?",
+   "invalshoek": "vergelijken",
+   "vraag": "Welk model heb ik nodig?",
+   "waarom": "Wie twijfelt, ziet hier Tiny Click, Click Classic en Click Toddler naast elkaar, per fase en met prijs, in de woorden van jullie productpagina's. De knop gaat naar jullie keuzehulp."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Gezien in Libelle, Kek Mama en Ouders van Nu.",
+   "invalshoek": "bewijs",
+   "vraag": "Is dit een merk dat ik kan vertrouwen?",
+   "waarom": "Op jullie homepage staat 'Gezien bij' met een rij bladen. Dat is sterk bewijs voor iemand die jullie nog niet kent, en het staat nu nog nergens in jullie advertenties."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Een draagzak voor jaren. Met levenslange garantie.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als er iets kapotgaat?",
+   "waarom": "Een draagzak van € 189 koop je niet zomaar. Levenslange garantie, reparatie in jullie atelier in Nederland, vóór 15:00 besteld zelfde dag verzonden en gratis verzending boven € 50 nemen de laatste twijfel weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Hoe het in 2003 begon, aan de keukentafel",
+   "kop": "Hoe het in 2003 begon, aan de keukentafel.",
+   "tekst": "Het verhaal van de oprichtster: eerste kind in 2001, een huilbaby, geen mooie ergonomische drager te vinden, en in 2003 zelf aan de naaimachine. Met daaronder Nederlands design, levenslange garantie en de bomen die jullie planten.",
+   "punten": ["Het begin aan de keukentafel", "Levenslange garantie en eigen atelier", "Twee keer zoveel bomen geplant"]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Welke draagzak past bij jullie?",
+   "kop": "Welke draagzak past bij jullie?",
+   "tekst": "Een korte gids met Tiny Click, Click Classic en Click Toddler: voor welke fase, wat het verschil is en wat ze kosten, met een knop naar de keuzehulp.",
+   "punten": ["Drie modellen per fase", "Prijs per draagzak", "Door naar de keuzehulp"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
