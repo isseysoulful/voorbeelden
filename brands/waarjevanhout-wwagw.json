@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "waarjevanhout-wwagw",
+ "merk": "Waarjevanhout",
+ "domein": "waarjevanhout.com",
+ "lead_id": "2026-12-16-waarjevanhout.com",
+ "accent": "#E8621A",
+ "kop": "Vijf advertenties voor Waarjevanhout, klaar om te testen.",
+ "kop_kort": "Jouw foto in hout, vijf redenen om te bestellen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Waarjevanhout, een oude familiefoto op een boomstamschijf, een hondenportret op leisteen en een werkplaats in Maartensdijk waar Harry zaagt en Frederike graveert: daar zit veel meer verhaal in dan één collectie-advertentie. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Waarjevanhout te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gravures",
+ "product": {
+  "naam": "Fotogravures op hout en leisteen",
+  "tekst": "Dezelfde gravures, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland één advertentie, een collectie met houten gravures. Wie in Nederland advertenties over gegraveerde houten cadeaus ziet, krijgt onder meer zeventien advertenties van Namensmij te zien (van relatiegeschenken tot 'eigen foto graveren') en een hele reeks van Brand Houtproducten ('Jouw tekst gratis in het hout'). Wat jullie hebben en ik niet terugzag in jullie advertentie: de echte gravures van klantfoto's, Harry en Frederike in de werkplaats, hoe eenvoudig het is (foto sturen, gemiddeld 3 tot 7 werkdagen) en de keuze tussen hout en leisteen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Zijn eerste pet. Voor altijd in hout.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik een foto laten graveren?",
+   "waarom": "Wie Waarjevanhout nog niet kent, koopt geen plank maar een herinnering die blijft. Jullie eigen fotogravure van Daantje laat dat in één beeld zien, zonder uitleg."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Voor de opa die alles al heeft.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Wat geef ik iemand die niets meer nodig heeft?",
+   "waarom": "Iedereen kent die ene persoon voor wie je nooit een cadeau weet. De boomstamschijf met 'Opa's schuur' en zijn motto is precies het antwoord, met jullie eigen foto."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N06",
+   "titel": "Harry zaagt en schuurt. Frederike graveert.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Op jullie site staat het al: twee mensen, één werkplaats in Maartensdijk, en de meeste stukken worden pas na bestelling gemaakt. Dat onderscheidt jullie van grote graveerwebshops, en het maakt een persoonlijk cadeau nog persoonlijker."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Van oude foto naar hout in drie stappen.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is mijn foto wel geschikt, en hoe gaat dat?",
+   "waarom": "Wie twijfelt, wil weten hoe makkelijk het is: foto sturen per mail of WhatsApp, jullie kijken naar uitsnede, contrast en nerf, en gemiddeld 3 tot 7 werkdagen later is hij klaar. Met de prijs erbij (€ 45, exclusief hout) en jullie eigen foto van de motor-gravure."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Een cadeau dat niemand anders heeft.",
+   "invalshoek": "seizoen/cadeau",
+   "vraag": "Wat kost het en wat kies ik?",
+   "waarom": "Voor wie al bijna besteld heeft: twee keuzes naast elkaar met prijs, de foto op leisteen (€ 40) en de boomstamschijf met foto (€ 50), plus de levertijd. Zo is de laatste stap klein."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Twee mensen, één werkplaats",
+   "kop": "Twee mensen, één werkplaats en altijd meer ideeën dan tijd.",
+   "tekst": "Harry en Frederike stellen zich voor: wie zaagt, wie graveert, en waarom ze het liefst iets maken waar een verhaal achter zit. Eindigt met een uitnodiging om een eigen idee te sturen.",
+   "punten": [
+    "Harry zaagt, schuurt en bewerkt het hout",
+    "Frederike ontwerpt, lasersnijdt en graveert",
+    "Hout, leisteen en epoxy, vaak in overleg gemaakt"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Hout of leisteen? Zo kies je",
+   "kop": "Hout of leisteen? Zo kies je.",
+   "tekst": "Een korte keuzehulp uit jullie eigen blog: wat de ondergrond met je foto doet, wanneer hout of leisteen mooier is, en drie tips voor de beste foto.",
+   "punten": [
+    "Hout: warme tint, de nerf blijft zichtbaar",
+    "Leisteen: lichte tekening op donkere steen",
+    "Zoom in op de ogen: zijn ze scherp?"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
