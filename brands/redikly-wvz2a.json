@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "redikly-wvz2a",
+ "merk": "Redikly",
+ "domein": "redikly.nl",
+ "lead_id": "2026-12-16-redikly.nl",
+ "accent": "#e67634",
+ "kop": "Vijf advertenties voor Redikly, klaar om te testen.",
+ "kop_kort": "Vijf redenen om voor Redikly te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team Redikly, wat me meteen opviel: elk stuk dat jullie maken bestaat maar één keer, omdat het van een andere hergebruikte stof komt, en klanten schrijven precies dat in hun reviews. Daarnaast hebben jullie custom made, workshops en sinds kort DIY-pakketten. Dat zijn veel goede redenen om voor Redikly te kiezen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde unieke stukken van hergebruikt textiel",
+ "product": {
+  "naam": "Blazers, Party-collectie, custom made items en DIY-pakketten",
+  "tekst": "Dezelfde unieke stukken van hergebruikt textiel, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu drie advertenties van jullie in Nederland, alle drie met de kop 'Uniek en creatief cadeau nodig?'. Christel stoffen en lessen draait er twee met naaipakketten, Bloesem Vintage en Fair Priced Vintage elk één. Wat ik nog niet terugzag in jullie advertenties: dat niemand anders hetzelfde stuk draagt, de Party-collectie voor de feestdagen, hoe custom made werkt, jullie Google-reviews en het DIY-pakket van €29,99.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Niemand anders draagt deze blazer.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Het sterkste gevoel bij Redikly is dat je iets draagt wat niemand anders heeft. Jullie eigen foto van de blazer met bloemenmouwen laat dat in één beeld zien, en de tekst komt van jullie site: elk product is uniek."},
+  {"fase": "TOF", "ref": "N03", "titel": "Kerstborrel, en weer niks om aan te trekken?", "invalshoek": "probleem → oplossing", "vraag": "Heb ik hier iets aan?", "waarom": "In december zoekt bijna iedereen iets feestelijks voor de borrel of oudejaarsavond. Jullie Party Blazers van hergebruikte glitter- en feeststoffen zijn daar het antwoord op, en een herkenbaar probleem trekt nieuwe mensen binnen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo ontwerp je je eigen Redikly-item.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt custom made?", "waarom": "Custom made is bijzonder, maar wie het niet kent, weet niet hoe het gaat. De drie stappen van jullie site (stof kiezen, WhatsAppje sturen, samen samenstellen) maken het makkelijk om de eerste stap te zetten."},
+  {"fase": "MOF", "ref": "N12", "titel": "“Je komt echt niemand anders tegen met dezelfde.”", "invalshoek": "bewijs", "vraag": "Wat zeggen anderen?", "waarom": "Twee echte Google-reviews van jullie homepage, over de stof, de fit en het contact. Voor een blazer van ongeveer honderd euro wil iemand eerst horen wat anderen ervan vinden."},
+  {"fase": "BOF", "ref": "N18", "titel": "Naai je eigen statement tas.", "invalshoek": "instapaanbod", "vraag": "Wat is een makkelijke eerste aankoop?", "waarom": "Het DIY-pakket knotbag van €29,99 is een laagdrempelige eerste aankoop, met stoffen, garen en een handleiding met foto's. Dat staat allemaal op jullie productpagina; de advertentie zet het op een rij voor wie bijna besluit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Waarom Redikly bestaat", "kop": "Hoi, ik ben Isa. Dit is waarom Redikly bestaat.", "tekst": "Een mail met het verhaal van de oprichter: wat ze tijdens haar modeopleiding zag, waarom ze bestaand textiel een tweede leven geeft en een uitnodiging voor de winkel in de Haverstraatpassage.", "punten": ["Het verhaal achter Redikly", "Gemaakt in het eigen atelier in Enschede", "Uitnodiging voor de winkel"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Feestkleding die niemand anders aanheeft", "kop": "Feestkleding die niemand anders aanheeft.", "tekst": "Een spotlight op de Party-collectie voor de feestdagen, met de Party Blazer en de Party Bow Bag, plus de tip om via custom made iets helemaal eigen te laten maken.", "punten": ["Party Blazer €104,99", "Party Bow Bag €69,99", "Custom made via WhatsApp"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
