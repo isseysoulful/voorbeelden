@@ -1,0 +1,29 @@
+{
+"v": 8,
+"slug": "greenfield-y6syr",
+"merk": "Greenfield Selection",
+"domein": "greenfieldselection.com",
+"lead_id": "2026-12-16-greenfieldselection.com",
+"accent": "#071D3E",
+"kop": "Vijf advertenties voor Greenfield Selection, klaar om te testen.",
+"kop_kort": "Van de stal tot in de ring, in vijf advertenties.",
+"intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Greenfield Selection, een familiebedrijf sinds 2010, borduren in eigen atelier in Ruiselede en een olympisch springruiter als ambassadeur: dat is een sterk verhaal. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Greenfield te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde uitrusting van Greenfield Selection",
+"product": {"naam": "Zadeldekjes, dekens en hoofdstellen van Greenfield Selection", "tekst": "Dezelfde uitrusting voor paard en ruiter, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu tien advertenties van Greenfield Selection in Nederland, bijna allemaal productcarrousels zoals 'Ontdek onze zadeldekjes!' en 'Hoofdstel Rome'. Equicom draait er ruim veertig, vooral met kortingen als 'Vanaf 3 producten: -25%', en Velder Horsewear twaalf, ook productcarrousels. Wat jullie hebben en zij niet laten zien: Gilles Thomas en de andere ambassadeurs, het borduren in eigen atelier en het familieverhaal sinds 2010. Dat zag ik nog niet terug in jullie advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Van de stal tot in de ring.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij en mijn paard?", "waarom": "Jullie eigen zin op de over-ons-pagina vat het hele merk samen. Twee echte foto's, een springparcours en een paard in de wei met een Greenfield-deken, laten in één beeld zien dat het om de hele dag van een ruiter gaat, niet om één product."},
+{"fase": "TOF", "ref": "N12", "titel": "Gekozen door ruiters als Gilles Thomas.", "invalshoek": "bewijs", "vraag": "Is dit goed genoeg voor serieus rijden?", "waarom": "Een olympisch springruiter die met jullie traint is sterker bewijs dan welke korting ook. De advertentie noemt wat op jullie ambassadeurspagina staat: zijn titels uit 2025 en zijn favorieten, het Strong halster, het Training hoofdstel en het zadeldoek Arrow."},
+{"fase": "MOF", "ref": "N06", "titel": "Geborduurd in ons eigen atelier.", "invalshoek": "de maker", "vraag": "Kan ik er mijn stalnaam op laten zetten?", "waarom": "Personalisatie is volgens jullie eigen site een belangrijk deel van wat jullie doen, en dat kunnen weinig concurrenten zeggen. Met jullie foto van het Woodland Stables-dekje en het borduurvoorbeeld zie je meteen het resultaat."},
+{"fase": "MOF", "ref": "N14", "titel": "Gemaakt voor de hele winter.", "invalshoek": "kenmerken", "vraag": "Wat maakt deze deken beter dan een andere?", "waarom": "Wie een buitendeken zoekt, vergelijkt eigenschappen. Vier kenmerken uit jullie productbeschrijving van de Guardian buitendeken 300 gram op een rij, met de prijs en de maten, en een close-up van de sluitingen."},
+{"fase": "BOF", "ref": "N17", "titel": "Zadeldoek Arrow, €59.", "invalshoek": "zekerheid", "vraag": "Wat als hij niet bevalt?", "waarom": "Voor wie bijna koopt: één product met prijs en kleuren, plus wat jullie zelf beloven, gratis verzending in de EU vanaf €150, 15 dagen om te retourneren en betalen met iDEAL. Zo valt de laatste twijfel weg."}
+],
+"nieuwsbrieven": [
+{"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Welkom bij een familiebedrijf sinds 2010", "kop": "Welkom bij Greenfield Selection. Een familiebedrijf sinds 2010.", "tekst": "Een welkomstmail met het verhaal van de familie Stampaert: van kleine werkplaats tot merk voor paarden, ruiters en honden, nu geleid door Chloé. Met de belofte dat alles samen met ruiters en professionals wordt getest.", "punten": ["Sinds 2010", "Borduren in eigen atelier", "Gratis verzending in de EU vanaf €150"]},
+{"ref": "RE03", "type": "Vergelijking", "onderwerp": "Arrow, Cookie of Classic?", "kop": "Arrow, Cookie of Classic: welk zadeldekje past bij jou?", "tekst": "Jullie drie lijnen zadeldekjes naast elkaar, met prijs en waar ze goed in zijn, in jullie eigen woorden. Zo kiest een klant sneller en weet ze meteen welk dekje geschikt is om te laten borduren.", "punten": ["Arrow €59", "Cookie €59", "Classic vanaf €34"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-16"
+}
