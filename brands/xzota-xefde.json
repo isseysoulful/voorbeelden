@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "xzota-xefde",
+ "merk": "XZOTA",
+ "domein": "xzota.com",
+ "lead_id": "2026-12-13-xzota.com",
+ "accent": "#1a1a1a",
+ "kop": "Vijf advertenties voor XZOTA, klaar om te testen.",
+ "kop_kort": "Vijf redenen om een XZOTA-sieraad te dragen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi team XZOTA, wat me op jullie site meteen opviel: elk sieraad wordt in Rotterdam getekend en daarna op Bali door jullie vaste goudsmeden gewalst, gesmeed, gesoldeerd en gepolijst. Op jullie pagina 'Handmade just for you' staat dat hele proces stap voor stap, met Eka en Kadek erbij. Dat is een verhaal dat je nergens anders koopt. Dus heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sieraden",
+ "product": {
+  "naam": "Sieraden, ontworpen in Rotterdam en handgemaakt op Bali",
+  "tekst": "Dezelfde sieraden, vijf verschillende redenen om voor XZOTA te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan sinds begin dit jaar zo'n 25 advertenties van XZOTA, vooral voor de workshops en voor sales, de nieuwste 'Niet zomaar een sieraad' van november. Free Spirit sieraden heeft nu meerdere advertenties live met 'handgemaakt in Bali'. Hoe jullie sieraden gemaakt worden en jullie snelle levering zag ik in jullie eigen advertenties nog niet terug.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Ontworpen in Rotterdam. Met de hand gemaakt op Bali.",
+   "invalshoek": "handwerk",
+   "vraag": "Wat maakt deze sieraden anders dan die van een keten?",
+   "waarom": "Jullie eigen zin uit de aankondigingsbalk, op de zwart-witfoto van de werkbank. Het handwerk is het eerste wat iemand moet zien, nog voordat het over een specifiek sieraad gaat."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een sieraad draagt herinneringen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik meer uitgeven aan een sieraad?",
+   "waarom": "Uit jullie over-ons-pagina: een sieraad vertelt een verhaal, mag een leven lang meegaan en wordt misschien ooit doorgegeven. Dat gevoel verkoopt beter dan een losse productfoto."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo wordt jouw sieraad gemaakt.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe wordt zo'n sieraad eigenlijk gemaakt?",
+   "waarom": "De vijf stappen van jullie pagina 'Handmade just for you', van ontwerp in Rotterdam tot polijsten op Bali. Wie al twijfelt, ziet hier waar de prijs vandaan komt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Gemaakt om te blijven.",
+   "invalshoek": "kenmerken",
+   "vraag": "Gaat dit niet verkleuren of snel kapot?",
+   "waarom": "Vier feiten van jullie site in één beeld: de materialen, kleine oplages, 3 jaar garantie op verkleuring en vandaag besteld, morgen in huis. Op de foto met de ringen in het zonlicht."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Vóór 15.00 uur besteld, vandaag verzonden.",
+   "invalshoek": "zekerheid · deadline",
+   "vraag": "Is het nog op tijd voor de feestdagen?",
+   "waarom": "Voor wie al keek en nu wil bestellen: jullie verzendbelofte, gratis verzending boven €99 en de 15% korting voor nieuwe nieuwsbriefleden, vlak voor de feestdagen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij onze familie",
+   "kop": "Welkom bij onze familie",
+   "tekst": "Jullie beloven 15% korting aan wie zich aanmeldt, maar dat formulier staat alleen onderaan de pagina. Deze eerste mail vertelt het moeder-dochterverhaal en geeft meteen die korting.",
+   "punten": [
+    "Het verhaal van Tessy, Danielle, Eka en Kadek",
+    "Foto's uit het atelier",
+    "De 15% korting met een knop naar de collectie"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeaus met een verhaal",
+   "kop": "Cadeaus met een verhaal",
+   "tekst": "Vier sieraden van €24,95 tot €59,95, plus de ringworkshop als cadeau. Met jullie verzendbelofte erbij, zodat het nog op tijd onder de boom ligt.",
+   "punten": [
+    "Vier cadeaus met jullie eigen productfoto's",
+    "De workshop 'maak je eigen ring' als ervaring, vanaf €79",
+    "Gratis verzending boven €99"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
