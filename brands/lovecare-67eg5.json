@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "lovecare-67eg5",
+ "merk": "Love & Care by JSM",
+ "domein": "loveandcarebyjsm.nl",
+ "lead_id": "2026-12-16-loveandcarebyjsm.nl",
+ "accent": "#E9A9B4",
+ "kop": "Vijf advertenties voor Love & Care by JSM, klaar om te testen.",
+ "kop_kort": "Vijf redenen om Queenie te proberen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie webshop.",
+ "noot": "Wat me in jullie webshop meteen opviel: Queenie is al meer dan tien jaar jullie bestseller, met 181 reviews op Queenie en een 4,8 uit klantenreviews. En het verhaal erachter is sterk: Jesslinda vond geen haarproducten die ze vertrouwde en maakte ze zelf. Daar heb ik vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde olie",
+ "product": {
+  "naam": "Queenie Super Growth Oil en de Curly Girl-haarroutine",
+  "tekst": "Dezelfde olie, vijf verschillende redenen om hem te proberen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben nu drie advertenties live in de Meta-advertentiebibliotheek, en sinds november een stuk of twintig gedraaid, vooral rond 1+1 gratis, Black Friday en reviews in UGC-stijl. Care For Hair heeft er ruim honderd actief en La Rhodé acht, allebei met routines voor een haarprobleem. Wat ik bij jullie nog niet terugzag: het moment zelf (de hoofdhuidmassage), Jesslinda's verhaal, hoe je de olie op drie manieren gebruikt en welke maat bij wie past. Dat zijn precies de vragen die iemand heeft voordat de 1+1-actie het laatste zetje geeft.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Tien druppels. Vijf minuten. Helemaal voor jou.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik hier tijd voor maken?", "waarom": "Jullie zeggen zelf dat self-care geen luxe is maar een glow-moment. Een advertentie over het moment zelf, de massage en de geur van rozemarijn en citrus, spreekt mensen aan die nog niet zoeken naar haarolie."},
+  {"fase": "TOF", "ref": "N09", "titel": "Ze vond geen haarproducten die ze vertrouwde. Dus maakte ze ze zelf.", "invalshoek": "de maker", "vraag": "Wie zit hierachter, en waarom zou ik dit merk vertrouwen?", "waarom": "Het verhaal van Jesslinda staat nu alleen op de over-ons-pagina. Een merk dat begon bij een moeder die zelf iets beters zocht, onderscheidt jullie van de grote haarmerken."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eén olie, drie momenten.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik het eigenlijk?", "waarom": "Op de productpagina leggen jullie drie manieren uit: op de hoofdhuid, vóór het wassen en als finishing touch. Wie twijfelt, ziet zo dat één fles in elke routine past."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke Queenie past bij jouw routine?", "invalshoek": "varianten", "vraag": "Welke maat moet ik nemen, en wat kost het?", "waarom": "Queenie is er van een roller van 10 ml tot een fles van 250 ml. Vier maten met prijs en waarvoor je ze gebruikt, maken kiezen makkelijk."},
+  {"fase": "BOF", "ref": "N12", "titel": "Al 10+ jaar onze bestseller.", "invalshoek": "bewijs", "vraag": "Werkt het voor anderen, en waarom nu bestellen?", "waarom": "4,8 uit klantenreviews, 181 reviews op Queenie en tien jaar bestseller, met de lopende 1+1-actie en levering in 1 tot 2 dagen. Dat is het laatste zetje voor wie al nieuwsgierig is."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Waarom Jesslinda haar eigen haarproducten begon te maken", "kop": "Het begon met één vraag", "tekst": "Een welkomst- of merkverhaalmail over Jesslinda, de Curly Girl-producten en waarom Queenie nog altijd de bestseller is.", "punten": ["Het verhaal van Jesslinda sinds 2015", "Eigen woorden over zelfliefde en zelfzorg", "2015, 30+ producten, 5.000+ klanten"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Jouw wasdag in vier stappen", "kop": "Jouw wasdag in vier stappen", "tekst": "Een gids die de vier haarproducten na elkaar uitlegt, met de Complete Haar Routine als bundel.", "punten": ["Shampoo, conditioner, masker en Queenie", "Per stap hoe je het gebruikt", "Bundel voor €79,95 in plaats van €118,30"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
