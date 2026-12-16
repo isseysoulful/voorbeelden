@@ -14,18 +14,79 @@
   "naam": "RVS lunchboxen, snackboxen en servies, vrij van plastic",
   "tekst": "Dezelfde lunchboxen, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
  },
- "fan": [1, 4, 5],
- "funnel_obs": "Wat ik zag: Talli Tiffin heeft nu elf advertenties actief op Meta, en het grootste deel draait om een kortingscode (INSTA10, HERFST15, 10% korting) of om 'stop met plastic'. Valdoro, dat ook lunchboxen verkoopt, heeft er ruim twintig tegelijk live, met steeds een ander moment van de dag. Een vaste reeks rond jullie verhaal, de lekvrij-vraag en een duidelijke eerste aankoop zou naast de kortingsacties goed werken, zonder steeds korting te hoeven geven.",
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: Talli Tiffin heeft nu elf advertenties actief op Meta, en het grootste deel draait om een kortingscode (INSTA10, HERFST15, 10% korting) of om 'stop met plastic'. Valdoro, dat ook lunchboxen verkoopt, heeft er zo'n twintig tegelijk live, met steeds een ander moment van de dag. Een vaste reeks rond jullie verhaal, de lekvrij-vraag en een duidelijke eerste aankoop zou naast de kortingsacties goed werken, zonder steeds korting te hoeven geven.",
  "advertenties": [
-  {"fase": "TOF", "ref": "N02", "titel": "Deze is van mij.", "invalshoek": "laten zien", "vraag": "Hoe ziet dat eruit, zo'n RVS lunchbox voor mijn kind?", "waarom": "Jullie eigen foto van een jongetje dat zijn naam op zijn lunchbox plakt. Ouders zien in één beeld dat RVS niet saai hoeft te zijn, en dat de stickers gewoon de vaatwasser in kunnen."},
-  {"fase": "TOF", "ref": "N09", "titel": "Al ruim dertig jaar elke dag op tafel.", "invalshoek": "het verhaal", "vraag": "Wie zit er achter dit merk, en waarom RVS?", "waarom": "Simons familie gebruikt sinds hun tijd in India elke dag RVS-servies en het gaat niet kapot. Dat verhaal staat nu alleen op de Over ons-pagina, terwijl het precies uitlegt waarom jullie bestaan."},
-  {"fase": "MOF", "ref": "N14", "titel": "Alleen je lunch.", "invalshoek": "kenmerken-checklist", "vraag": "Is het echt veilig voor mijn kind?", "waarom": "Wie twijfelt tussen plastic en RVS wil zekerheid. Vier feiten van jullie site in één rustig overzicht: vrij van plastic, BPA en BPS, getest door SGS, geur- en smaakloos, vaatwasbestendig."},
-  {"fase": "MOF", "ref": "N05", "titel": "Lekt het niet?", "invalshoek": "de vraag beantwoorden", "vraag": "Kan ik er ook yoghurt of saus in meenemen?", "waarom": "Het is de eerste vraag in jullie FAQ, en jullie antwoord is eerlijk: niet elk model is lekvrij. Die eerlijkheid maakt de lekvrije bakjes met siliconen ring juist geloofwaardig."},
-  {"fase": "BOF", "ref": "N13", "titel": "Begin met twee bakjes.", "invalshoek": "instapproduct met prijs", "vraag": "Waar begin ik?", "waarom": "De lekvrije snackbox, set van 2 (250 en 480 ml) voor € 24,95 is een lage drempel voor een eerste bestelling. Met gratis verzending vanaf € 50 en levering binnen 1 werkdag is de volgende stap een lunchbox erbij."}
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Deze is van mij.",
+   "invalshoek": "laten zien",
+   "vraag": "Hoe ziet dat eruit, zo'n RVS lunchbox voor mijn kind?",
+   "waarom": "Jullie eigen foto van een jongetje dat zijn naam op zijn lunchbox plakt. Ouders zien in één beeld dat RVS niet saai hoeft te zijn, en dat de stickers gewoon de vaatwasser in kunnen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Al ruim dertig jaar elke dag op tafel.",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit er achter dit merk, en waarom RVS?",
+   "waarom": "Simons familie gebruikt sinds hun tijd in India elke dag RVS-servies en het gaat niet kapot. Dat verhaal staat nu alleen op de Over ons-pagina, terwijl het precies uitlegt waarom jullie bestaan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Alleen je lunch.",
+   "invalshoek": "kenmerken-checklist",
+   "vraag": "Is het echt veilig voor mijn kind?",
+   "waarom": "Wie twijfelt tussen plastic en RVS wil zekerheid. Vier feiten van jullie site in één rustig overzicht: vrij van plastic, BPA en BPS, getest door SGS, geur- en smaakloos, vaatwasbestendig."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Lekt het niet?",
+   "invalshoek": "de vraag beantwoorden",
+   "vraag": "Kan ik er ook yoghurt of saus in meenemen?",
+   "waarom": "Het is de eerste vraag in jullie FAQ, en jullie antwoord is eerlijk: niet elk model is lekvrij. Die eerlijkheid maakt de lekvrije bakjes met siliconen ring juist geloofwaardig."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N13",
+   "titel": "Begin met twee bakjes.",
+   "invalshoek": "instapproduct met prijs",
+   "vraag": "Waar begin ik?",
+   "waarom": "De lekvrije snackbox, set van 2 (250 en 480 ml) voor € 24,95 is een lage drempel voor een eerste bestelling. Met gratis verzending vanaf € 50 en levering binnen 1 werkdag is de volgende stap een lunchbox erbij."
+  }
  ],
  "nieuwsbrieven": [
-  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Waarom we geen plastic bakjes meer willen", "kop": "Waarom twee vrienden uit Eindhoven geen plastic bakjes meer willen.", "tekst": "Ik zag op de site wel een nieuwsbrief, maar geen welkomstmail die vertelt wie jullie zijn. Deze mail vertelt het verhaal van Thijs en Simon, India en de zoektocht naar de juiste leverancier, als eerste kennismaking.", "punten": ["Het verhaal van Simons familie in India", "Een citaat van jullie zelf", "Doorklik naar het hele verhaal"]},
-  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Lekvrij of niet: welke lunchbox heb jij nodig?", "kop": "Lekvrij of niet: welke lunchbox heb jij nodig?", "tekst": "Twee lunchboxen naast elkaar, zodat iemand die twijfelt in één oogopslag kiest: de vierkante voor brood en fruit, de lekvrije voor yoghurt of een restje.", "punten": ["RVS lunchbox vierkant, vanaf € 15,95", "Lunchbox lekvrij groot met divider, € 29,95", "Allebei vaatwasbestendig en vrij van plastic"]}
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Waarom we geen plastic bakjes meer willen",
+   "kop": "Waarom twee vrienden uit Eindhoven geen plastic bakjes meer willen.",
+   "tekst": "Een eerste mail voor nieuwe inschrijvers: het verhaal van Thijs en Simon, India en de zoektocht naar de juiste leverancier, als kennismaking met wie er achter Talli Tiffin zit.",
+   "punten": [
+    "Het verhaal van Simons familie in India",
+    "Een citaat van jullie zelf",
+    "Doorklik naar het hele verhaal"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Vergelijking",
+   "onderwerp": "Lekvrij of niet: welke lunchbox heb jij nodig?",
+   "kop": "Lekvrij of niet: welke lunchbox heb jij nodig?",
+   "tekst": "Twee lunchboxen naast elkaar, zodat iemand die twijfelt in één oogopslag kiest: de vierkante voor brood en fruit, de lekvrije voor yoghurt of een restje.",
+   "punten": [
+    "RVS lunchbox vierkant, vanaf € 15,95",
+    "Lunchbox lekvrij groot met divider, € 29,95",
+    "Allebei vaatwasbestendig en vrij van plastic"
+   ]
+  }
  ],
  "ai_sfeer": false,
  "gemaakt": "2026-12-16"
