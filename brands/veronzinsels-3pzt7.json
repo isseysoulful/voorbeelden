@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "veronzinsels-3pzt7",
+ "merk": "Veronzinsels",
+ "domein": "veronzinsels.nl",
+ "lead_id": "2026-12-16-veronzinsels.nl",
+ "accent": "#E57928",
+ "kop": "Vijf advertenties voor Veronzinsels, klaar om te testen.",
+ "kop_kort": "Vijf redenen om iemand mooie woorden te geven.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie op jullie site.",
+ "noot": "Hoi Lowieke, wat me bij Veronzinsels meteen opviel: alles komt uit een boerderij uit 1851 in Eext, waar je tekent, schrijft, drukt, knipt en kleit, en waar het inpakwerk zoveel mogelijk gedaan wordt door mensen met een afstand tot de arbeidsmarkt. Daar zit zoveel verhaal in. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, elk vanuit een andere reden om voor Veronzinsels te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde poëtische cadeautjes",
+ "product": {
+  "naam": "Mooiewoordentegels, mokken, kaarten en agenda's van Veronzinsels",
+  "tekst": "Dezelfde poëtische cadeautjes van Veronzinsels, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu zes advertenties van jullie in Nederland, sinds half november, rond 'fijns voor fijne herfstdagen' en 'voor wie wat veerkracht kan gebruiken'. Daarvoor vooral productcarrousels. ROIAN en Klein gelök draaien er nu elk één. Wat ik nog niet terugzag in jullie advertenties: jij zelf in het atelier, de boerderij in Eext die elke vrijdag open is, het inpakwerk door mensen met een afstand tot de arbeidsmarkt, en de vraag waar veel kopers mee zitten: welke zin past bij haar?",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Ik teken, schrijf, druk, knip en klei.", "invalshoek": "de maker", "vraag": "Wie maakt dit?", "waarom": "Op jullie pagina 'de maker' vertel je zelf hoe Veronzinsels ontstond en wat je allemaal doet om ze te maken. Mensen kopen een poëtisch cadeautje liever bij een maker dan bij een webshop, en jij komt nog niet in jullie advertenties voor."},
+  {"fase": "TOF", "ref": "N05", "titel": "Soms zeggen een paar woorden genoeg.", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat geef je iemand die het even zwaar heeft?", "waarom": "Jullie cadeautips hebben een eigen categorie 'hart onder de riem'. Die vraag stellen mensen zich echt; de advertentie begint bij die vraag en geeft de tegel 'laat los wat zelf kan vliegen' als antwoord."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke zin past bij haar?", "invalshoek": "varianten", "vraag": "Welke kies ik?", "waarom": "Bij meer dan 250 producten is kiezen het lastigste. Vier van jullie eigen teksten naast elkaar, met de prijs erbij, maakt van twijfel een leuke keuze."},
+  {"fase": "MOF", "ref": "N09", "titel": "Met zorg gemaakt, met zorg ingepakt.", "invalshoek": "transparantie", "vraag": "Waar komt het vandaan?", "waarom": "Op 'wat is een Veronzinsel?' staat dat het inpak- en productiewerk zoveel mogelijk door mensen met een afstand tot de arbeidsmarkt gebeurt en dat jullie op duurzaam papier drukken. Voor wie jullie al kent en twijfelt, is dat een reden extra."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een heel jaar mooie woorden.", "invalshoek": "zekerheid", "vraag": "Wat kost het en hoe krijg ik het?", "waarom": "Voor wie bijna besluit: de agenda 2027 vanaf €19,95, gratis verzending vanaf €50, ophalen in Eext of achteraf betalen. Alles staat al op jullie site, de advertentie zet het op een rij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom! Dit is waar het gemaakt wordt", "kop": "Welkom! Dit is waar het gemaakt wordt.", "tekst": "Een welkomstmail voor nieuwe inschrijvers, met Lowieke aan het woord: de boerderij in Eext, hoe een Veronzinsel ontstaat, en de uitnodiging om op vrijdag langs te komen.", "punten": ["Boerderij uit 1851 in Eext", "Teken, schrijf, druk, knip en klei", "Elke vrijdag 11-17 uur open"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeautje voor elk moment, en de woorden erbij", "kop": "Een cadeautje voor elk moment, en de woorden erbij.", "tekst": "Vier cadeautjes uit de webshop per gelegenheid, van hart onder de riem tot kerst, met de verzendvoorwaarden erbij.", "punten": ["Mooiewoordentegel laat los € 17,50", "Zonnige mok ik voor jou € 18,50", "Kerstbal geniet € 12,50", "Canvas tas gelukt € 27,50"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-16"
+}
