@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "tresbien-hmv8u",
+ "merk": "Très Bien",
+ "domein": "tresbien.nl",
+ "lead_id": "2026-12-17-tresbien.nl",
+ "accent": "#B48D4B",
+ "kop": "Vijf advertenties voor Très Bien, klaar om te testen.",
+ "kop_kort": "Sinds 1971 uit Groningen, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Très Bien, jullie begonnen in 1971 als notenkraam op de vismarkt in Groningen en zitten sinds 1982 aan de Stoeldraaierstraat. Inmiddels maken jullie de bonbons zelf in jullie eigen chocoladekeuken, van echte Callebaut chocolade, en branden jullie de noten zelf. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Très Bien te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 2 advertenties, waaronder een overzicht van jullie kerstpakketten en handgemaakte bonbons. Wie in Nederland advertenties over handgemaakte bonbons ziet, ziet daarnaast onder andere Madaq Chocolates (minstens 13 advertenties), Chocoladebezorgd.nl (minstens 7) en Het Coffy-huys. Wat jullie hebben en ik niet terugzag in jullie advertenties: het verhaal sinds 1971, de eigen chocoladekeuken, de smaken van de huisgemaakte bonbons, en de winkel in Groningen waar je alles kunt proeven.",
+ "product_zin": "Dezelfde Très Bien",
+ "product": {
+  "naam": "Très Bien bonbons, noten en cadeaupakketten",
+  "tekst": "Dezelfde winkel, vijf verschillende redenen om er iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Uit onze eigen chocoladekeuken.", "invalshoek": "de maker", "vraag": "Is dit echt zelfgemaakt?", "waarom": "Iedereen verkoopt bonbons, maar weinig winkels maken ze zelf. Jullie chocolatiers maken ze met de hand in de eigen chocoladekeuken in Groningen, en jullie walnootbonbon van dichtbij laat dat in één beeld zien."},
+  {"fase": "TOF", "ref": "N05", "titel": "Een cadeau dat wél persoonlijk voelt?", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat geef ik iemand die al alles heeft?", "waarom": "Jullie zeggen het zelf: jullie pakketten ogen persoonlijker dan die van de grote leveranciers. Deze advertentie begint bij de vraag die iemand zich stelt voor een verjaardag, bedankje of relatiegeschenk, met Explosion of taste en de prijs erbij."},
+  {"fase": "MOF", "ref": "N09", "titel": "Het begon met een notenkraam.", "invalshoek": "het verhaal", "vraag": "Wie zit hier eigenlijk achter?", "waarom": "Een notenkraam op de vismarkt in 1971, een eigen winkel sinds 1982 en nu een eigen chocoladekeuken. Dat verhaal maakt van een webshop een familiebedrijf waar je graag bestelt."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke wordt jouw favoriet?", "invalshoek": "varianten", "vraag": "Welke smaken hebben ze?", "waarom": "Zes huisgemaakte bonbons naast elkaar, van walnoot tot cashew chilipeper, elk voor €8,99 per doosje. Kiezen voelt als proeven, en dat maakt de stap naar bestellen klein."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vandaag besteld, binnen 48 uur verzonden.", "invalshoek": "zekerheid", "vraag": "Is het wel op tijd binnen?", "waarom": "Voor wie al bijna besteld heeft: binnen 48 uur verzonden, gratis bezorging vanaf €40, luxe cadeauverpakking en afhalen in de winkel. Alles wat twijfel over levering wegneemt, in één beeld."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeau voor elk budget", "kop": "Een cadeau voor elk budget.", "tekst": "Vier cadeaupakketten op een rij, van de Goodiebag vanaf €19,99 tot het Gold pakket vanaf €76,99, met voor wie ze passen.", "punten": ["Van klein bedankje tot verwennerij", "Met liefde samengesteld in Groningen", "Of samen samenstellen in de winkel"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Gebrand, ongebrand of gekarameliseerd?", "kop": "Gebrand, ongebrand of gekarameliseerd?", "tekst": "Een kleine notengids: wat het verschil is tussen ongebrand, gebrand met en zonder zout en gekarameliseerd, met een noot per soort.", "punten": ["Macadamia's uit Bundaberg", "Bij bijna elke noot drie keuzes", "Helpt kiezen zonder te twijfelen"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
