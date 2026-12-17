@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "adams-z5fkd",
+  "merk": "AdamsAcrylics",
+  "domein": "adamsacrylics.nl",
+  "lead_id": "2026-12-17-adamsacrylics.nl",
+  "accent": "#103E4A",
+  "kop": "Vijf advertenties voor AdamsAcrylics, klaar om te testen.",
+  "kop_kort": "Vijf redenen om je collectie achter acryl te zetten.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team AdamsAcrylics, jullie verkopen iets waar verzamelaars echt wakker van liggen: een box die over tien jaar nog net zo mooi is als vandaag. Wat me opviel: jullie leggen op de site precies uit waarom jullie cases beter zijn, van gegoten acryl en panelen tot 8 mm tot de UV-bescherming die jullie zelf testen, en dat wordt bevestigd door een 4,9 uit 500+ reviews. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor AdamsAcrylics te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu 1 advertentie, een productcarrousel met jullie cases. Eerder liepen er advertenties rond 'Cadeau bij je bestelling!'. Wie in Nederland acryl cases zoekt, ziet ook Frylics (2 advertenties, productcarrousels met cases voor ETB en UPC), TCG Company (2, cases tussen hun Pokémon-producten) en Gemloader (2, Engelstalige displays). Niemand vertelt waarom hun acryl beter is. Precies daar zitten jullie sterkste verhalen, en waar ik telkens een eigen advertentie van zou maken: een collectie die mooi blijft, de case die op de millimeter past, het verschil tussen gegoten en goedkoop acryl, jullie reviews en de gratis cadeaus bij een bestelling.",
+  "product_zin": "Dezelfde acryl cases van AdamsAcrylics",
+  "product": {
+    "naam": "Acryl cases van AdamsAcrylics",
+    "tekst": "Dezelfde cases, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Je collectie verdient meer dan een plank vol stof.",
+      "invalshoek": "het gevoel",
+      "vraag": "Blijft mijn collectie wel mooi?",
+      "waarom": "Verzamelaars kopen een box om hem te bewaren, niet om hem te zien verstoffen. Deze advertentie laat jullie eigen foto van een rij boosterboxen achter acryl zien en speelt op dat gevoel: dat je box blijft zoals op de dag dat je hem kocht."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N05",
+      "titel": "Hoe bewaar ik mijn elite trainer box?",
+      "invalshoek": "zoekvraag → antwoord",
+      "vraag": "Hoe bewaar ik mijn box zonder dat hij beschadigt?",
+      "waarom": "Dit is precies de vraag die verzamelaars googelen. De advertentie begint als een zoekbalk en geeft meteen het antwoord: een case die op de millimeter past, met tot 99% UV-bescherming, panelen tot 8 mm en N52-magneten. Zo vang je mensen die nog niet weten dat jullie bestaan."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N13",
+      "titel": "Niet elk acryl is even helder.",
+      "invalshoek": "vergelijken",
+      "vraag": "Waarom zou ik meer betalen dan voor een goedkope case?",
+      "waarom": "Jullie schrijven zelf dat goedkoper acryl een melkachtige waas, luchtbelletjes en onzuiverheden kan hebben. Deze advertentie zet dat naast jullie gegoten, met de hand nagepolijste acryl. Dat beantwoordt de prijsvraag voordat iemand afhaakt."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N12",
+      "titel": "4,9/5 uit 500+ reviews.",
+      "invalshoek": "bewijs",
+      "vraag": "Is dit echt zo goed als ze zeggen?",
+      "waarom": "Een 4,9 uit meer dan 500 reviews is sterk bewijs, en de reviews zelf klinken als echte verzamelaars: mensen die vaker bestellen en zelfs in jullie WhatsApp-groep zitten. Deze advertentie laat twee van die reviews zien, met jullie foto van de Blooming Waters-case."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N18",
+      "titel": "Gratis cadeaus bij je bestelling.",
+      "invalshoek": "een goede deal",
+      "vraag": "Waarom zou ik nu bestellen?",
+      "waarom": "Voor wie al twijfelt: vanaf €100 een gratis random PSA Slab Guard, vanaf €150 ook een gratis Pokémon boosterpack, en 5% korting met WELKOM5 op de eerste bestelling. Allemaal acties die al op jullie site staan, nu als laatste duwtje."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE05",
+      "type": "Welkomstmail",
+      "onderwerp": "Welkom! Hier is je 5% korting",
+      "kop": "Welkom bij AdamsAcrylics. Hier is je 5% korting.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers: het verhaal van Casper, de code WELKOM5 en de zes kernwaarden van jullie cases op een rij.",
+      "punten": [
+        "Opgericht in 2022 door verzamelaar Casper Adams",
+        "WELKOM5 voor 5% korting",
+        "Zes kernwaarden, van gegoten acryl tot N52-magneten"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Past jouw box erin? Zo kies je de juiste case",
+      "kop": "Past jouw box erin? Zo kies je de juiste case.",
+      "tekst": "Een korte gids die de meest gestelde vraag beantwoordt: welke case past bij welke box, van boosterbox en ETB tot boosterpack en graded slab, met de uitzonderingen uit jullie FAQ.",
+      "punten": [
+        "Boosterbox, ETB, boosterpack en slabs",
+        "Uitzonderingen: WOTC, E-series, EX, longcrimp",
+        "Vragen? Antwoord binnen 24 uur"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
