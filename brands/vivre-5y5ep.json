@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "vivre-5y5ep",
+ "merk": "Vivre Atelier",
+ "domein": "vivre-atelier.nl",
+ "lead_id": "2026-12-17-vivre-atelier.nl",
+ "accent": "#89545C",
+ "kop": "Vijf advertenties voor Vivre Atelier, klaar om te testen.",
+ "kop_kort": "Kleur, handwerk en een verhaal, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Vivre Atelier, jullie tassen en jassen worden met de hand gemaakt in India, met blockprint van houten stempels, vintage kantha en sari's, en reststoffen die de voering worden. Daarbovenop doneren jullie elke maand aan Stichting Purple. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Vivre te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 3 advertenties, twee keer 'Bestellers' en één 'Handgemaakt in India'; eerder liep er ook een actie met 50% korting. Weldaad adverteert in Nederland nu met 35 advertenties (vooral cadeaus onder een bepaald bedrag), Indiedhaga met 2 voor suzani-jassen. Wat ik niet terugzag in jullie advertenties: hoe een blockprint-tas met houten stempels ontstaat, dat reststoffen de voering worden, het Purple Partnership, de genummerde tassen in kleine oplage en de Mix & Match-sets.",
+ "product_zin": "Dezelfde Vivre Atelier",
+ "product": {
+  "naam": "Tassen en jassen van Vivre Atelier",
+  "tekst": "Dezelfde winkel, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Kleur dragen voelt anders.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik iets anders dragen dan iedereen?", "waarom": "Jullie eigen foto van de geborduurde jas en tas in het veld laat het gevoel zien zonder uitleg: kleur, zomer, iets wat niet iedereen heeft. Met jullie eigen zin 'Handgemaakt in India, met liefde en een verhaal' eronder."},
+  {"fase": "TOF", "ref": "N07", "titel": "Welke is van jou?", "invalshoek": "varianten", "vraag": "Welke print past bij mij?", "waarom": "Zes reversible tassen naast elkaar, elk met een eigen nummer. Kiezen tussen prints voelt als spelen, en 'kleine oplage' (uit jullie eigen veelgestelde vragen) geeft een reden om niet te lang te wachten."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo ontstaat jouw tas.", "invalshoek": "hoe het werkt", "vraag": "Wat maakt deze tas anders dan een gewone tas?", "waarom": "Wie twijfelt over €34,50 voor een tas, wil weten wat erin zit: met de hand gestempeld met houten stempels, gemaakt door kleinschalige ambachtslieden, en reststoffen die de voering worden. Alles uit jullie eigen About-pagina."},
+  {"fase": "MOF", "ref": "N09", "titel": "Je koopt een tas. Zij start een bedrijf.", "invalshoek": "transparantie", "vraag": "Waar gaat mijn geld eigenlijk naartoe?", "waarom": "Het Purple Partnership is een sterk verhaal dat nu alleen op jullie site staat. Elke maand een donatie, microgiften voor vrouwen in India: dat geeft iemand die al twijfelt een extra reden om bij jullie te kopen in plaats van bij een grote keten."},
+  {"fase": "BOF", "ref": "N18", "titel": "Mix & Match Set 1 voor €46,50.", "invalshoek": "een goede deal", "vraag": "Is dit het moment om te bestellen?", "waarom": "Voor wie al bijna besteld heeft: de set met tas en toilettas van €59,00 voor €46,50, gratis verzending vanaf €50, deze week een gratis handgemaakt cadeautje en binnen 2 werkdagen op de post. Alles wat nu al op jullie site staat."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Achter elke tas zit een verhaal", "kop": "Achter elke tas zit een verhaal.", "tekst": "Een merkverhaal over slow fashion: vintage kantha-dekens en sari's, blockprint met houten stempels, reststoffen als voering en het Purple Partnership.", "punten": ["Handgemaakt in India", "Vintage stoffen en reststoffen", "Officieel Purple Partner"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke Vivre-tas past bij jou?", "kop": "Welke Vivre-tas past bij jou?", "tekst": "Een kleine gids: vier tassen voor vier momenten, van de reversible tas voor elke dag tot de laptophoes voor op je werk.", "punten": ["Reversible tas €34,50", "Duffelbag €59,00, toilettas €24,50", "Gratis verzending vanaf €50"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
