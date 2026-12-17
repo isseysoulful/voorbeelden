@@ -1,0 +1,93 @@
+{
+  "v": 8,
+  "slug": "bonbeaujoli-ad4y9",
+  "merk": "Bon Beau Joli",
+  "domein": "bonbeaujoli.com",
+  "lead_id": "2026-12-17-bonbeaujoli.com",
+  "accent": "#00273D",
+  "kop": "Vijf advertenties voor Bon Beau Joli, klaar om te testen.",
+  "kop_kort": "Van het verhaal tot de cadeaudoos, vijf keer verteld.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Bon Beau Joli, jullie maken pyjama's en ondergoed voor kinderen van 2 tot 13 met prints die in jullie eigen atelier met de hand getekend worden, alle stoffen OEKO-TEX® Klasse I, en jullie hangen al bij Galeries Lafayette en Le Bon Marché in Parijs. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Bon Beau Joli te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 4 advertenties, vooral productcarrousels met boxershorts, T-shirts en een pyjamaset. Wie in Nederland kinderpyjama's zoekt, ziet onder andere House of Bears (15 advertenties tegelijk), Claesen's (10) en Jusqu'au Lever du Jour (2). Wat jullie hebben en ik niet terugzag in jullie advertenties: het verhaal achter het merk, jullie handgetekende prints en de OEKO-TEX® Klasse I-stoffen, en dat elk stuk in een cadeaudoos komt.",
+  "product_zin": "Dezelfde pyjama's",
+  "product": {
+    "naam": "Bon Beau Joli pyjama's en ondergoed",
+    "tekst": "Dezelfde collectie, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [
+    1,
+    4,
+    5
+  ],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N08",
+      "titel": "De kleding die niemand ziet, voelen ze het meest.",
+      "invalshoek": "het gevoel",
+      "vraag": "Waarom zou ik hier meer aandacht aan geven?",
+      "waarom": "Jullie eigen gedachte, dat de stukken die niemand ziet het meest bepalen hoe een kind zich voelt, is een sterke opener voor ouders die nog nooit van jullie gehoord hebben. De foto van het jongetje bij het raam in Toile de Rêve laat dat gevoel zien zonder uitleg."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Vijftien jaar in de mode. Het beste idee kwam bij het naar bed brengen.",
+      "invalshoek": "de maker",
+      "vraag": "Wie zit hierachter?",
+      "waarom": "Een merk dat begint bij een moeder die elke avond haar eigen kinderen in bed legt, is herkenbaarder dan een productfoto. Het verhaal van jullie oprichter van de over-ons-pagina geeft vertrouwen aan ouders die het merk nog niet kennen."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N09",
+      "titel": "Wat er tegen hun huid zit.",
+      "invalshoek": "transparantie",
+      "vraag": "Is dit veilig en goed gemaakt?",
+      "waarom": "Ouders die twijfelen willen weten wat er tegen de huid van hun kind zit. OEKO-TEX® Standard 100 Klasse I, met de hand getekende prints en kleine series zijn feiten die jullie al hebben, met Galeries Lafayette en Le Bon Marché als stil bewijs eronder."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N07",
+      "titel": "Welke print past bij jullie?",
+      "invalshoek": "varianten",
+      "vraag": "Welke past bij mijn kind?",
+      "waarom": "Wie al geïnteresseerd is, moet nog kiezen. Jullie stofstalen van Toile de Rêve, seersucker en de fijne streep naast elkaar maken die keuze leuk in plaats van lastig, en laten zien hoe eigen jullie prints zijn."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Een cadeau dat ze elke avond aantrekken.",
+      "invalshoek": "seizoen/cadeau",
+      "vraag": "Is dit een goed cadeau?",
+      "waarom": "Rond de feestdagen zoeken veel mensen een cadeau voor een kind. Dat elk stuk in een cadeaudoos komt, met gratis verzending vanaf € 100 en 14 dagen retour, haalt de laatste drempel weg voor wie al bijna besteld heeft."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Waarom we Bon Beau Joli heten (en ons logo een koekje is)",
+      "kop": "Waarom we Bon Beau Joli heten.",
+      "tekst": "Het verhaal achter de naam en het petit beurre-logo, en hoe jullie in het eigen atelier werken: met de hand getekende prints, kleine series en OEKO-TEX® Klasse I.",
+      "punten": [
+        "Bon, beau, joli: goed, mooi, lief",
+        "Een logo als eerbetoon aan het petit beurre-koekje",
+        "Prints met de hand getekend, in kleine series"
+      ]
+    },
+    {
+      "ref": "RE04",
+      "type": "Cadeaugids",
+      "onderwerp": "Cadeaugids: iets voor onder de boom",
+      "kop": "Cadeaugids voor kleine dromers.",
+      "tekst": "Cadeaus voor 2 tot 13 jaar op budget: ondergoed en boxershorts tot € 30, complete pyjama's vanaf € 79,90, alles in een cadeaudoos.",
+      "punten": [
+        "Tot € 30: ondergoed en boxershorts",
+        "Complete pyjama's in Toile de Rêve of Pink Poudrée",
+        "Altijd in een cadeaudoos, gratis verzending vanaf € 100"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
