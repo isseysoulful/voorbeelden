@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "lievf-kbwut",
+ "merk": "Lievf",
+ "domein": "lievf.nl",
+ "lead_id": "2026-12-17-lievf.nl",
+ "accent": "#A97F73",
+ "kop": "Vijf advertenties voor Lievf, klaar om te testen.",
+ "kop_kort": "Gemaakt door een oud-juf, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Lievf, Sabine stond 15 jaar voor de klas en maakt nu in een loods in Maastricht bijna alles zelf, met twee lasergraveermachines, een uv-printer en twee snijplotters. Van de snackplankjes met naam tot de beloningspot en het theedoosje voor de juf, en klanten geven een 9,8 via WebwinkelKeur. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Lievf te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 3 advertenties, alle drie over kerstballen met naam en op tijd bestellen voor kerst. Wie op kerstbal met naam zoekt, ziet ook Lief&Loof (zeker 9 advertenties tegelijk), Laserboertje (3) en Bkado.nl (2). Wat jullie hebben en ik niet terugzag in jullie advertenties: dat Sabine 15 jaar juf was en daarom anders naar kindercadeaus kijkt, dat bijna alles in jullie eigen loods wordt gemaakt, de 9,8 van klanten, en het hele jaar rond: oma, de juf, de beloningspot, het snackplankje.",
+ "product_zin": "Dezelfde Lievf",
+ "product": {
+  "naam": "Lievf cadeaus met naam",
+  "tekst": "Dezelfde winkel, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Haar kleinkinderen, op hout.", "invalshoek": "iemand zoals ik", "vraag": "Wat geef ik de oma die alles al heeft?", "waarom": "Iedereen kent iemand voor wie je nooit iets weet. Jullie eigen foto van de bloemenkaart 'Bloemen voor oma' met de namen van de kleinkinderen laat meteen zien voor wie het is, zonder uitleg."},
+  {"fase": "TOF", "ref": "N05", "titel": "Cadeau voor de juf? Bedacht door een oud-juf.", "invalshoek": "zoekvraag", "vraag": "Wat geef je de juf?", "waarom": "Elk jaar zoeken ouders naar een cadeau voor de juf of meester. Dat Sabine zelf 15 jaar voor de klas stond, maakt jullie het geloofwaardigste antwoord op die vraag. Het theedoosje 'Liefste juffen thee' is daar het bewijs van."},
+  {"fase": "MOF", "ref": "N09", "titel": "Geen fabriek. Een loods in Maastricht.", "invalshoek": "transparantie", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Bij gepersonaliseerde cadeaus vraag je je af of het een massaproduct is. Twee lasergraveermachines, een uv-printer en Sabine, met jullie foto van een stapel leeswijzers met namen, laat zien dat het echt handwerk is."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,8 van klanten.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Wie twijfelt, kijkt naar anderen. De 9,8 via WebwinkelKeur staat groot bovenaan, met het snackplankje van Fem eronder: een cijfer en een product dat je direct begrijpt."},
+  {"fase": "BOF", "ref": "N16", "titel": "Met naam, en toch snel in huis.", "invalshoek": "zekerheid", "vraag": "Is het wel op tijd binnen?", "waarom": "Bij iets met een naam erop is de grootste twijfel de levertijd. Drie feiten van jullie eigen site (1 tot 7 werkdagen, spoed in het winkelmandje, ophalen in Maastricht) nemen die twijfel weg bij wie al bijna besteld heeft."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van de woonkamer naar een loods", "kop": "Hoi, ik ben Sabine.", "tekst": "Een merkverhaal in Sabines eigen stem: van By Juul in de woonkamer naar een loods in Maastricht, en waarom een oud-juf anders naar kindercadeaus kijkt.", "punten": ["Begonnen in de woonkamer als By Juul", "15 jaar juf in het basisonderwijs", "9,8 van klanten via WebwinkelKeur"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Sparen voor iets leuks", "kop": "De beloningspot: sparen voor iets leuks.", "tekst": "Een spotlight op de beloningspot: samen een doel kiezen, een vormpje in de pot, en een beloning als hij vol is.", "punten": ["Hout met acrylaat voorkant, steeds opnieuw te gebruiken", "Met een of meerdere namen", "Vanaf €23,95"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
