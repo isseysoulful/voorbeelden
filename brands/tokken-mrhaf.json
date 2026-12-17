@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "tokken-mrhaf",
+  "merk": "Tokkenspel",
+  "domein": "tokkenspel.nl",
+  "lead_id": "2026-12-17-tokkenspel.nl",
+  "accent": "#47704C",
+  "kop": "Vijf advertenties voor Tokkenspel, klaar om te testen.",
+  "kop_kort": "Vijf redenen om aan tafel te gaan tokken.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Tokkenspel, ik kwam jullie advertentie tegen toen ik in de advertentiebibliotheek van Meta zocht op puzzel. Wat me meteen opviel: de Puzzel 4 tot 6 personen staat op gemiddeld 4,8 uit 334 beoordelingen, en aan het Nederlands Kampioenschap Tokkenspel 2026 deden 232 mensen mee. Dat is een spel met een echte achterban. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor het Tokkenspel te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu twee advertenties, allebei over het originele Tokkenspel. Uitdeoudedoos.nl adverteert tegelijk met vier advertenties, onder meer over houten keezen voor €30,95 en 'cadeaus die wél gespeeld worden', en Spellenrijk heeft een keezenspel in de advertenties. Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: het gevoel van nog één potje, het kampioenschap met 232 deelnemers en jullie reviews, de zwarte stip, de jokers en de vijf die het spel anders maken, de keuze voor 2 tot 8 spelers, en het Tokkenspel als cadeau of cadeaubon.",
+  "product_zin": "Hetzelfde spel",
+  "product": {
+    "naam": "Tokkenspel Puzzel 4 tot 6 personen",
+    "tekst": "Hetzelfde spel, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 2, 4],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Nog één potje?",
+      "invalshoek": "het gevoel",
+      "vraag": "Waarom zou ik een nieuw bordspel proberen?",
+      "waarom": "Geen productfoto maar het moment zelf: jullie eigen foto van een potje aan de keukentafel, met kaarten en pionnen. Met jullie woorden eronder, keer op keer spanning voor jong én oud, voor wie het Tokkenspel nog niet kent."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N12",
+      "titel": "232 deelnemers aan het NK Tokkenspel.",
+      "invalshoek": "bewijs",
+      "vraag": "Is dit spel echt zo leuk?",
+      "waarom": "Een spel waar een Nederlands Kampioenschap voor is, met 232 deelnemers in 2026, zegt meer dan elke belofte. Daaronder de 4,8 uit 334 beoordelingen van jullie Puzzel 4 tot 6, op jullie foto van een bord in gebruik."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N14",
+      "titel": "Wat het Tokkenspel anders maakt.",
+      "invalshoek": "kenmerken",
+      "vraag": "Wat is het verschil met keezen?",
+      "waarom": "Wie keezen kent, wil weten wat er nieuw is. Jullie noemen het zelf op de homepage: de zwarte stip om over te springen, de jokers en de vijf waarmee je de tegenstander voorbij het thuishonk zet. Drie punten, rustig onder elkaar, met een link naar de spelregels."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N07",
+      "titel": "Met hoeveel spelen jullie?",
+      "invalshoek": "varianten",
+      "vraag": "Welk Tokkenspel moet ik kiezen?",
+      "waarom": "Jullie hebben een spel voor elk gezelschap: de Duo voor twee, de Classic voor vier en de Puzzel tot zes of acht spelers. Wie twijfelt, ziet in één beeld welk bord past, met de prijzen erbij."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Geef dit jaar jarenlang speelplezier.",
+      "invalshoek": "seizoen/cadeau",
+      "vraag": "Is dit een goed kerstcadeau?",
+      "waarom": "Jullie eigen zin over de cadeaubon, 'jarenlang speelplezier cadeau', vlak voor de feestdagen. Met de doos als cadeau in beeld, de instapprijs vanaf €24,95 en de cadeaubon voor wie niet weet welk bord het moet worden."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Twee enthousiastelingen en één houten bord",
+      "kop": "Twee enthousiastelingen en één houten bord",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers in jullie eigen woorden: wie het spel bedacht, wat het anders maakt dan andere bordspellen, een echte reactie van een speler en het kampioenschap.",
+      "punten": [
+        "Bedacht door twee enthousiastelingen",
+        "De zwarte stip, jokers en de vijf",
+        "232 deelnemers aan het NK 2026"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Zo speel je je eerste potje Tokken",
+      "kop": "Zo speel je je eerste potje Tokken",
+      "tekst": "Een korte gids na aankoop: de spelregels in vier stappen, zodat nieuwe spelers meteen aan tafel zitten, met een link naar alle regels.",
+      "punten": [
+        "Teams van twee",
+        "Kaarten en jokers per speler",
+        "Delen, ruilen en het thuishonk"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
