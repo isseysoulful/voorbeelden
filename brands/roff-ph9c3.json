@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "roff-ph9c3",
+  "merk": "RØFF Socks",
+  "domein": "roffsocks.com",
+  "lead_id": "2026-12-17-roffsocks.com",
+  "accent": "#F6AF33",
+  "kop": "Vijf advertenties voor RØFF Socks, klaar om te testen.",
+  "kop_kort": "Vijf redenen om op RØFF te wandelen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team RØFF, ik kwam jullie tegen toen ik zocht naar wandelsokken. Jullie naam vertelt meteen het verhaal: RØFF klinkt als rough, en jullie missie is een einde maken aan het ruwe leven van je voeten. Wat me opviel: de Amazing Sleeve Sock met dat kapje over de rand van je schoen staat op 4,7 uit 63 beoordelingen, en achter het jonge merk zit meer dan veertig jaar ervaring met sokken voor grote wereldmerken. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor RØFF te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu tien advertenties, en ze gaan allemaal over de Amazing Sleeve Sock ('Droge, propere voeten. Elke wandeling.' en 'Geniet van de RØFF Amazing Sleeve Sock'). Andere sokkenmerken adverteren hier volop: Nordic Socks met minstens negen advertenties over wandelcomfort, Danish Endurance met zes over merino wandelsokken en CEP met vijf. Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: het gevoel ('blije voeten maken blije mensen'), de Trail Sock met merinowol en naadloze teensluiting, de keuze tussen Sleeve, Trail en Hike, en jullie bundels met 20% korting en gratis verzending vanaf €40.",
+  "product_zin": "Dezelfde sokken",
+  "product": {
+    "naam": "The Amazing Sleeve Sock",
+    "tekst": "Dezelfde sokken, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 2, 4],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N03",
+      "titel": "Nooit meer steentjes in je schoenen.",
+      "invalshoek": "probleem → oplossing",
+      "vraag": "Wat doe ik aan zand en steentjes in mijn schoenen?",
+      "waarom": "Iedere wandelaar kent het: halverwege je schoen uitdoen voor een steentje. De Amazing Sleeve Sock lost dat op met een kapje over de rand van je schoen. Jullie eigen herfstfoto laat precies dat moment zien, met de 4,7 uit 63 beoordelingen als bewijs eronder."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Blije voeten maken blije mensen.",
+      "invalshoek": "het gevoel",
+      "vraag": "Hoe voelt wandelen op goede sokken?",
+      "waarom": "Jullie eigen zin van de Over RØFF-pagina, op jullie foto van een wandelaar tussen de bladeren. Geen productlijst maar het gevoel van een tocht zonder gedoe, voor wie jullie nog niet kent."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N14",
+      "titel": "Gebouwd voor lange tochten.",
+      "invalshoek": "kenmerken",
+      "vraag": "Wat maakt deze sok beter dan een gewone sok?",
+      "waarom": "De Trail Sock heeft drie sterke punten die jullie zelf op de productfoto's noemen: merinowol, een naadloze teensluiting en demping op drukpunten. Hier staan ze rustig naast de packshot, voor wie aan het vergelijken is."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N07",
+      "titel": "Welke RØFF past bij jouw pad?",
+      "invalshoek": "varianten",
+      "vraag": "Welke sok moet ik kiezen?",
+      "waarom": "Jullie hebben drie wandelsokken met elk een eigen taak: de Sleeve tegen vuil en steentjes, de Trail met merino voor lange tochten en de Hike met badstof voor extra zachtheid. Wie twijfelt, ziet in één beeld welke sok bij zijn of haar tocht past."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Hoe meer, hoe beter.",
+      "invalshoek": "aanbod",
+      "vraag": "Waarom nu en waarom meer dan één paar?",
+      "waarom": "Jullie eigen 'Pak jouw voordeel'-tekst, met de drie redenen om nu te bestellen: 20% korting op de bundels, gratis verzending vanaf €40 in België en Nederland en een kraftpapieren envelop die door de brievenbus past. Op jullie foto van de Hike Sock die wordt aangetrokken."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "RØFF klinkt als rough. Daar zijn we ook voor.",
+      "kop": "RØFF klinkt als rough. Daar zijn we ook voor.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers in jullie eigen woorden: waar de naam vandaan komt, de veertig jaar ervaring achter het merk en jullie keuzes in materialen en verpakking.",
+      "punten": [
+        "Waar de naam RØFF vandaan komt",
+        "Veertig jaar ervaring met sokken",
+        "Merinowol, mulesing vrij"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Welke sok voor welke wandeling?",
+      "kop": "Welke sok voor welke wandeling?",
+      "tekst": "Een korte gids door jullie drie wandelsokken, zodat iedereen in één minuut de juiste kiest, met de bundelkorting en gratis verzending onderaan.",
+      "punten": [
+        "Zand en grind: Amazing Sleeve Sock",
+        "Lange tochten: Trail Sock",
+        "Extra zacht: Hike Sock"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
