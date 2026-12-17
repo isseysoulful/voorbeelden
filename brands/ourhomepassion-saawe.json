@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "ourhomepassion-saawe",
+ "merk": "OurHomePassion",
+ "domein": "ourhomepassion.com",
+ "lead_id": "2026-12-17-ourhomepassion.com",
+ "accent": "#A8865A",
+ "kop": "Vijf advertenties voor OurHomePassion, klaar om te testen.",
+ "kop_kort": "Echte woonkamers, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team OurHomePassion, sinds 2019 bouwen jullie een eigen collectie op: vloerkleden, plexiglas- en canvaskunst, vazen en Japandi-salontafels, met een showroom in Uithoorn die elke dag open is. Wat me het meest opviel waren de foto's van echte woonkamers met jullie hoogpolige kleden en de reviews over het tapijt en de hulp in de showroom. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor OurHomePassion te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 4 advertenties, vooral carrousels met productbeelden en prijzen (Japandi organisch vanaf €125, deuren en bogen €175, salontafel XL €195, plexiglas 80x120) en 'Kom kijken in Uithoorn'. Wie naar een hoogpolig vloerkleed zoekt, ziet ook Tapeso Vloerkleden (zo'n 59 advertenties tegelijk), Carpetique (62) en Tapijtenloods (56), bijna allemaal met korting of snelle levering. Wat jullie hebben en ik niet terugzag in jullie advertenties: foto's van echte woonkamers met jullie kleden, de close-ups van het Blacklabel-kleed, wat klanten zeggen over kwaliteit en service, en het gemak van gratis verzending en vóór 14:00 besteld, dezelfde dag verzonden.",
+ "product_zin": "Dezelfde OurHomePassion",
+ "product": {
+  "naam": "Blacklabel en de eigen collectie",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Mooie bank. En nu de vloer.", "invalshoek": "probleem → oplossing", "vraag": "Waarom voelt mijn woonkamer nog niet af?", "waarom": "Veel mensen hebben een mooie bank maar een kale vloer, en voelen dat er iets mist. Jullie eigen foto van een echte zithoek met een hoogpolig kleed laat de oplossing zien voordat er een prijs in beeld komt."},
+  {"fase": "TOF", "ref": "N01", "titel": "Voeten in het kleed, thee op tafel.", "invalshoek": "iemand zoals ik", "vraag": "Past dit bij hoe wij thuis leven?", "waarom": "Een gestylede studio-foto voelt als een catalogus. Een echte woonkamer met een glanzend hoogpolig kleed laat kijkers zichzelf op die bank zien, en dat stopt de duim in de feed."},
+  {"fase": "MOF", "ref": "N14", "titel": "Hoogpolig, van dichtbij.", "invalshoek": "kenmerken", "vraag": "Hoe ziet het kleed er echt uit, en welke maat past?", "waarom": "Wie twijfelt, wil het materiaal zien. Jullie eigen close-ups van het Blacklabel-kleed met de drie kleuren en drie maten op een rij beantwoorden die vragen zonder dat iemand hoeft te zoeken."},
+  {"fase": "MOF", "ref": "N12", "titel": "Gekocht, bezorgd en goedgekeurd.", "invalshoek": "bewijs", "vraag": "Is de kwaliteit echt goed?", "waarom": "Bij een kleed van een paar honderd euro kijken mensen naar anderen. Drie echte reviews van jullie site over kwaliteit, bezorging en service doen dat werk, rustig en zonder korting."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kom het kleed zelf aanraken.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst zien voordat ik koop?", "waarom": "De laatste drempel bij een vloerkleed is twijfel over kleur en gevoel. De showroom in Uithoorn (7 dagen open) en voor wie online koopt gratis verzending en verzending dezelfde werkdag nemen die twijfel weg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom! Hier is je 10% korting", "kop": "Welkom! Hier is je 10% korting.", "tekst": "Een welkomstmail voor nieuwe inschrijvers met de 10% die jullie pop-up belooft, drie plekken om te beginnen en de showroom.", "punten": ["10% op de hele eerste bestelling", "Vloerkleden, wanddecoratie of meubels", "Showroom in Uithoorn, elke dag open"]},
+  {"ref": "RE04", "type": "Assortimentsmail", "onderwerp": "Vloer, tafel, muur. In die volgorde.", "kop": "Vloer, tafel, muur. In die volgorde.", "tekst": "Een assortimentsmail die laat zien hoe je met de eigen collectie een woonkamer afmaakt.", "punten": ["Blacklabel hoogpolig vanaf €275", "Japandi salontafel vanaf €85", "Emerald Door op plexiglas €175"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
