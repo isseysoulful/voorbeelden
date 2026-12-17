@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "boterkoek-qxhvg",
+  "merk": "De Boterkoek Broers",
+  "domein": "deboterkoekbroers.nl",
+  "lead_id": "2026-12-17-deboterkoekbroers.nl",
+  "accent": "#F39200",
+  "kop": "Vijf advertenties voor De Boterkoek Broers, klaar om te testen.",
+  "kop_kort": "Eén boterkoek, vijf redenen om hem te sturen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi Symen en Olle-Olaf, jullie boterkoek is zo'n product dat je op een foto meteen wilt proeven: die goudbruine korst met het ribbelpatroon, op een stenen bord. Wat me opviel: een handgeschreven recept van jullie overgrootvader, elke koek dagelijks vers gebakken in Amsterdam en met de hand verpakt, en een doos die gewoon door de brievenbus past, met gratis wenskaart. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor jullie boterkoek te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu tien advertenties, onder meer over het recept van jullie opa, de traktatie per post, 'Sorry, niet sorry' en jullie 4,8 van 125+ klanten. Wie in Nederland lekkers door de brievenbus verkoopt, ziet bijvoorbeeld Chocoladebezorgd.nl met ruim 200 advertenties tegelijk, vaak per smaak, prijs of moment. Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: de geur van echte boterkoek op de deurmat, jullie twee als bakkers, de keuze uit acht smaken, hoe makkelijk het versturen gaat, en boterkoek als zakelijk geschenk met eigen logo.",
+  "product_zin": "Dezelfde boterkoek",
+  "product": {
+    "naam": "Boterkoek",
+    "tekst": "Dezelfde ambachtelijke boterkoek, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 3, 4],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Wie wordt er nou niet blij van de geur van echte boterkoek op de deurmat?",
+      "invalshoek": "het gevoel",
+      "vraag": "Waarom zou ik iemand boterkoek sturen?",
+      "waarom": "Die zin staat op jullie eigen 'Ons verhaal'-pagina en zegt in één keer waarom dit een fijn cadeau is. Wie jullie nog niet kent, ziet jullie echte foto van boterkoek bij de koffie en leest dat hij dagelijks vers gebakken en met de hand verpakt is. Het gevoel eerst, het product daarna."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Twee broers. Eén bakkerij in Amsterdam.",
+      "invalshoek": "de maker",
+      "vraag": "Wie bakt dit eigenlijk?",
+      "waarom": "Boterkoek koop je ook in de supermarkt. Wat die niet heeft: Symen en Olle-Olaf, opgegroeid in de bakkerij van hun ouders, die nu zelf bakken met het recept van hun overgrootvader. Jullie gezicht staat al in het logo; deze advertentie vertelt het verhaal erachter, in jullie eigen oranje."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N07",
+      "titel": "Welke smaak wordt het?",
+      "invalshoek": "varianten",
+      "vraag": "Welke smaak moet ik nemen?",
+      "waarom": "Jullie hebben naturel, speculaas, stroopwafel, Oreo, Lotus, chocochips en meer, maar de huidige advertenties laten er vaak één tegelijk zien. Zes smaken naast elkaar met jullie eigen productfoto's en de prijs (6 stuks vanaf €13,50) helpen wie al geïnteresseerd is om te kiezen, of zelf een doos samen te stellen."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Past gewoon door de brievenbus.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Hoe werkt dat, boterkoek opsturen?",
+      "waarom": "Wie twijfelt, wil weten of het gedoe is. Drie stappen met jullie eigen beloftes nemen dat weg: kies je smaak, schrijf je boodschap op de gratis wenskaart, en voor 14:00 besteld is dezelfde dag verzonden. Met de echte foto van de open doos erbij."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N18",
+      "titel": "Boterkoek voor je hele team, met jullie logo.",
+      "invalshoek": "een goede deal",
+      "vraag": "Kan ik dit ook voor mijn collega's of klanten bestellen?",
+      "waarom": "Jullie pagina 'Boterkoek voor bedrijven' heeft een sterk aanbod dat nu nergens in een advertentie staat: vanaf 20 stuks gratis gepersonaliseerd met logo of boodschap, portie-, groot- of luxe cadeaudozen en betalen via maandelijkse factuur. Voor bedrijven die rond de feestdagen of een jubileum iets willen geven, is dat een duidelijke reden om nu een offerte te vragen."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Een recept van ruim 80 jaar oud",
+      "kop": "Een recept van ruim 80 jaar oud, in jouw brievenbus.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers in jullie eigen woorden: de bakkerij van jullie ouders, het handgeschreven recept van overgrootvader en hoe elke koek dagelijks vers in Amsterdam wordt gebakken.",
+      "punten": [
+        "Ouders openden hun eerste bakkerij in 1991",
+        "Handgeschreven recept van overgrootvader",
+        "Dagelijks vers, met de hand verpakt"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Drie momenten voor een stukje boterkoek",
+      "kop": "Drie momenten voor een stukje boterkoek.",
+      "tekst": "Een korte gids met de momenten die jullie zelf op de site noemen: bij de koffie, als dessert met vanille-ijs en als cadeau door de brievenbus.",
+      "punten": [
+        "Bij de koffie of thee",
+        "Als dessert met een bolletje vanille-ijs",
+        "Als cadeau, met gratis wenskaart"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
