@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "aveya-vby29",
+  "merk": "AVEYA",
+  "domein": "aveya.nl",
+  "lead_id": "2026-12-17-aveya.nl",
+  "accent": "#B86577",
+  "kop": "Vijf advertenties voor AVEYA, klaar om te testen.",
+  "kop_kort": "Vijf redenen voor haar AVEYA-jurk.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team AVEYA, ik kwam jullie tegen toen ik zocht naar een babyjurkje. Wat me meteen opviel: elke jurk krijgt gratis haar naam op een gegraveerd gouden label, en hij komt aan in een poederroze herinneringsdoos met zijden strik. Daar staat een 10/10 uit 247 reviews bij WebwinkelKeur naast. In jullie merk zitten meer redenen om te kopen dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor AVEYA te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu vijftien advertenties, en ze draaien vooral om drie dingen: haar naam op de jurk ('Haar naam, haar jurk, haar moment'), de eerste verjaardag ('Haar allereerste verjaardagsjurk') en kerst ('The perfect Christmas dress'). Rond meisjesjurken adverteren in Nederland opvallend weinig merken: ik vond alleen Fashion by Wendela met twee advertenties, en op 'bruidsmeisjesjurk' en 'feestjurk meisje' niemand. Wat jullie nog niet laten zien en waar ik telkens een eigen advertentie van zou maken: het handwerk uit jullie atelier, de bruidsmeisjesjurken, die 10/10 uit 247 reviews en de zekerheid van één keer gratis omruilen en vóór 14:00 vandaag verzonden.",
+  "product_zin": "Dezelfde jurken",
+  "product": {
+    "naam": "AVEYA® meisjesjurken",
+    "tekst": "Dezelfde jurken, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 2, 4],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Tot in elk bloemetje.",
+      "invalshoek": "de maker",
+      "vraag": "Wat maakt deze jurk anders dan een jurk uit de winkel?",
+      "waarom": "Jullie zeggen zelf dat elke jurk met liefde is handgemaakt in jullie atelier, met tule, kant, 3D-bloemen en parels. Een close-up van de Valentina laat dat handwerk zien voordat er ook maar een prijs in beeld komt. Zo'n detailbeeld stopt de duim van iemand die jullie nog niet kent."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N05",
+      "titel": "Op zoek naar een bruidsmeisjesjurk?",
+      "invalshoek": "zoekvraag → antwoord",
+      "vraag": "Waar vind ik een mooie jurk voor mijn dochter als bruidsmeisje?",
+      "waarom": "Jullie advertenties gaan nu over verjaardagen en kerst, maar jullie hebben ook een eigen collectie bruidsmeisjesjurken. Deze advertentie stelt de vraag die ouders van een bruidsmeisje zelf stellen, en geeft meteen het antwoord: de Amora flowergirl dress met grote satijnen strik, in roze of wit, € 169."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Haar naam, in goud. Zo werkt het.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Hoe werkt dat personaliseren precies?",
+      "waarom": "Jullie advertenties beloven haar naam op de jurk, maar laten niet zien hoe makkelijk het is. Hier staat het in drie stappen, precies zoals op jullie personalisatiepagina: jurk kiezen, naam of datum invullen (maximaal 12 tekens), en jullie graveren het gouden label zonder meerprijs."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N12",
+      "titel": "10/10, gebaseerd op 247 reviews.",
+      "invalshoek": "bewijs",
+      "vraag": "Kan ik een jurk van € 119 tot € 169 online kopen bij een merk dat ik niet ken?",
+      "waarom": "Een luxe jurk koop je niet zomaar bij een onbekende webshop. Jullie WebwinkelKeur-score van 10/10 uit 247 reviews neemt die twijfel weg. Het cijfer staat groot over jullie eigen foto van de Rose Belle dress, zodat het in één oogopslag te lezen is."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Bestel gerust. Wij regelen de rest.",
+      "invalshoek": "zekerheid",
+      "vraag": "Wat als de maat niet past?",
+      "waarom": "De laatste drempel bij kinderkleding is de maat. Jullie bieden één keer gratis omruilen voor een andere maat, verzenden vóór 14:00 nog dezelfde dag en sturen gratis vanaf € 100. Die vier zekerheden op een rij, met de herinneringsdoos, voor wie al bijna besteld heeft."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Voor haar moment. Voor altijd.",
+      "kop": "Voor haar moment. Voor altijd.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers in jullie eigen woorden: waarom AVEYA in 2024 begon, de ateliers die door sterke, onafhankelijke vrouwen worden gerund, en de twee dingen die bij elke jurk horen: haar naam en de herinneringsdoos. Met de € 10 korting van de AVEYA Momsclub onderaan.",
+      "punten": [
+        "Waarom AVEYA begon",
+        "Haar naam, gratis gegraveerd",
+        "De herinneringsdoos"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Welke jurk voor welk moment?",
+      "kop": "Welke jurk voor welk moment?",
+      "tekst": "Een korte gids langs drie momenten: haar eerste verjaardag, een bruiloft en de feestdagen, elk met de jurk die erbij past. Met gratis omruilen en vóór 14:00 vandaag verzonden onderaan, voor wie twijfelt over de maat.",
+      "punten": [
+        "Eerste verjaardag: Avélie of Valentina",
+        "Bruiloft: Amora flowergirl dress",
+        "Feestdagen: Noélie dress"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
