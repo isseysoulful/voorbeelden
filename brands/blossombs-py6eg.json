@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "blossombs-py6eg",
+  "merk": "Blossombs",
+  "domein": "blossombs.nl",
+  "lead_id": "2026-12-17-blossombs.nl",
+  "accent": "#697B56",
+  "kop": "Vijf advertenties voor Blossombs, klaar om te testen.",
+  "kop_kort": "Kleine bommetjes, vijf redenen om te bloeien.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Blossombs, jullie zaadbommetjes zijn zo'n product dat je in één keer snapt: gooien, water, bloemen. Wat me opviel: biologisch gecertificeerd (SKAL), gemaakt in Nederland met sociale werkplaatsen, bijna alles past door de brievenbus en op werkdagen voor 11:00 besteld gaat het dezelfde dag de deur uit. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Blossombs te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 15 advertenties, onder meer rond 'Red de bij en vlinder', 'Mooi voor jou. Mooi voor de natuur', 'Klein cadeau, groot gebaar', de Dag van de leraar en de nijntje-collectie. Wie in Nederland een klein cadeau door de brievenbus zoekt, ziet ook Kaartje2go (92 advertenties tegelijk, met zaadbommetjes 'Kerst' tussen de kaarten) en Fleurop (20, met 'Bloeigeluk door de brievenbus'). Wat jullie hebben en zij niet, en waar ik telkens een eigen advertentie van zou maken: het verhaal van de bij, het bedankje voor de juf, hoe het in drie stappen werkt, wat er echt in een bommetje zit, en de snelle verzending met echte reviews.",
+  "product_zin": "Dezelfde Blossombs zaadbommetjes",
+  "product": {
+    "naam": "Blossombs zaadbommetjes",
+    "tekst": "Dezelfde zaadbommetjes, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N03",
+      "titel": "Minder bloemen, minder bijen.",
+      "invalshoek": "probleem → oplossing",
+      "vraag": "Kan ik zelf iets doen voor bijen en vlinders?",
+      "waarom": "Jullie zijn begonnen omdat jullie schrokken van de bijen- en vlindersterfte. Deze advertentie zet dat probleem en de oplossing naast elkaar: een bommetje gooien, en na zo'n 8 weken bloemen waar bijen op afkomen. Met de SKAL-certificering erbij is het meteen geloofwaardig."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N05",
+      "titel": "Een bedankje dat gaat bloeien.",
+      "invalshoek": "zoekvraag → antwoord",
+      "vraag": "Wat geef ik de juf of meester als klein bedankje?",
+      "waarom": "Ouders zoeken elk jaar naar een klein bedankje voor de juf. Jullie hebben er een eigen collectie en zelfs een blog over. Deze advertentie begint bij die zoekvraag en geeft het antwoord: de Schoolbus 'Bedankt', vanaf €4,45 en door de brievenbus."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Zo werkt een Blossomb.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Moet ik verstand hebben van tuinieren?",
+      "waarom": "Wie nog nooit iets gezaaid heeft, twijfelt of het lukt. Jullie eigen drie stappen, gooi, water, groei, met de foto's van jullie shoot, laten zien dat het nauwelijks moeite kost. De zaaitijd onderaan neemt de laatste vraag weg."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N14",
+      "titel": "Wat zit er in zo'n bommetje?",
+      "invalshoek": "kenmerken",
+      "vraag": "Is dit echt natuurlijk, of gewoon een leuk balletje?",
+      "waarom": "Een duurzaam cadeau moet ook echt duurzaam zijn. Vier feiten van jullie eigen site op een rij: natuurlijke klei, biologische wilde bloemzaadjes, gemaakt in Nederland met sociale werkplaatsen en ruim 2 jaar houdbaar. Dat maakt het verschil met goedkopere zaadballen."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Vandaag besteld, vandaag op weg.",
+      "invalshoek": "zekerheid",
+      "vraag": "Komt het op tijd, en is het wel leuk om te krijgen?",
+      "waarom": "Voor wie bijna bestelt, vaak op het laatste moment. Op werkdagen voor 11:00 besteld is dezelfde dag verzonden, en een echte review van jullie site ('past door de brievenbus, goed voor de natuur en een uniek cadeau') laat zien dat het aankomt. Met de prijs van de Gift Box Small erbij."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Waarom wij bommetjes gooien",
+      "kop": "Waarom wij bommetjes gooien.",
+      "tekst": "Een mail voor nieuwe inschrijvers: waarom Daisy en Geerten Blossombs begonnen, waarom bloemen zo belangrijk zijn voor bijen en vlinders, en hoe een bommetje gemaakt wordt, van klei tot doos.",
+      "punten": [
+        "Opgericht vanwege de bijen- en vlindersterfte",
+        "Biologische wilde bloemzaadjes (SKAL)",
+        "Gemaakt met sociale werkplaatsen"
+      ]
+    },
+    {
+      "ref": "RE04",
+      "type": "Cadeaugids",
+      "onderwerp": "Een cadeautje voor elk moment",
+      "kop": "Een cadeautje voor elk moment.",
+      "tekst": "Een cadeaugids per moment: een bedankje voor de juf, zomaar voor iemand, voor op het balkon en om uit te delen, elk met prijs en allemaal door de brievenbus.",
+      "punten": [
+        "Schoolbus 'Bedankt' vanaf €4,45",
+        "Gift Box Small €11,95",
+        "Voor 11:00 besteld, dezelfde dag verzonden"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
