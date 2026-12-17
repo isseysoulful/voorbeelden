@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "flextap-8dnfb",
+ "merk": "FlexTap",
+ "domein": "flextap.nl",
+ "lead_id": "2026-12-17-flextap.nl",
+ "accent": "#D1021D",
+ "kop": "Vijf advertenties voor FlexTap, klaar om te testen.",
+ "kop_kort": "Eén kraan, vijf redenen om hem te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team FlexTap, jullie verkopen luxe kokendwaterkranen vanaf € 349, in zes modellen van de Square tot de Avora, in RVS, zwart, gun metal en chroom. Daarbij kokend, gefilterd, gekoeld of bruisend water, 3 jaar garantie, 30 dagen bedenktijd en voor 23:59 besteld, morgen bezorgd. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor FlexTap te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 10 advertenties: heel december 30% korting, morgen in huis op tijd voor kerst, 3 jaar garantie en achteraf betalen, zelf installeren in een middag en direct kokend water uit je kraan. Wie in Nederland advertenties over kokendwaterkranen ziet, ziet daarnaast onder andere HOWAT Kokendwaterkranen (minstens 18 advertenties), Kokendwatergigant (minstens 8) en Technim (minstens 7). Wat jullie hebben en ik niet terugzag in jullie advertenties: de zes modellen naast elkaar, de keuze tussen kokend, gefilterd, gekoeld en bruisend water, en wat er allemaal in de complete set zit.",
+ "product_zin": "Dezelfde kraan",
+ "product": {
+  "naam": "FlexTap kokendwaterkranen",
+  "tekst": "Dezelfde kranen, vijf verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Wat kost een kokendwaterkraan? Vanaf € 349.", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat kost een kokendwaterkraan eigenlijk?", "waarom": "Veel mensen denken bij een kokendwaterkraan aan een paar duizend euro. De advertentie begint bij de vraag die ze zelf intikken en geeft meteen jullie antwoord: vanaf € 349, op een echte foto van de zwarte kraan in een lichte keuken."},
+  {"fase": "TOF", "ref": "N07", "titel": "Zes modellen. Eén past bij jouw keuken.", "invalshoek": "varianten", "vraag": "Is er een kraan die bij mijn keuken past?", "waarom": "Jullie hebben zes modellen in vier kleuren, maar in de advertenties zie je er telkens één. Naast elkaar laten ze in één beeld zien dat er voor elke keuken een past, van de hoekige Square tot de Avora in L-vorm."},
+  {"fase": "MOF", "ref": "N13", "titel": "Welk water wil jij uit je kraan?", "invalshoek": "vergelijken", "vraag": "Wat is het verschil tussen kokend, gefilterd, gekoeld en bruisend?", "waarom": "Wie verder kijkt, wil weten wat hij kiest. Vier soorten water op een rij, met in een paar woorden wat elk doet, maakt de keuze makkelijk en stuurt naar het samenstellen van de kraan."},
+  {"fase": "MOF", "ref": "N10", "titel": "Alles zit erbij. Echt alles.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik eigenlijk allemaal?", "waarom": "Bij een kraan met boiler, chiller en filters vraagt iedereen zich af wat er nog extra bij moet. De complete set met namen erbij beantwoordt dat in één beeld, met de installatieservice voor wie het liever laat doen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Rustig kiezen. Zonder risico.", "invalshoek": "zekerheid", "vraag": "Wat als hij toch niet bevalt?", "waarom": "Voor wie twijfelt: 3 jaar garantie, altijd 30 dagen bedenktijd, achteraf betalen en morgen in huis, samen op één donkere kaart met de stomende kraan, plus de decembercode voor wie nu wil beslissen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Ons bestverkochte model, in vier kleuren", "kop": "Het bestverkochte model. Een helder statement.", "tekst": "Een spotlight op de FlexTap Square: de hoekige vorm, kokend, gefilterd, gekoeld of bruisend water, en de zekerheden van garantie, bedenktijd en snelle levering.", "punten": ["Het bestverkochte model", "Kokend, gefilterd, gekoeld of bruisend", "RVS, zwart, gun metal of chroom"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke kokendwaterkraan past bij jou? Drie vragen", "kop": "Welke kokendwaterkraan past bij jou? Drie vragen.", "tekst": "Een kleine keuzegids in drie vragen: welke vorm, welke kleur en welk water, met de keuzehulp op de site als laatste stap.", "punten": ["Zes vormen, van Square tot Flexibel", "Vier kleuren", "Kokend plus gefilterd, gekoeld of bruisend"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
