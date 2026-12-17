@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "joyffee-tag3v",
+ "merk": "Joyffee",
+ "domein": "joyffee.com",
+ "lead_id": "2026-12-17-joyffee.com",
+ "accent": "#CA783F",
+ "kop": "Vijf advertenties voor Joyffee, klaar om te testen.",
+ "kop_kort": "Eén geode, vijf redenen om hem te dragen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Joyffee, vanuit Hasselt bouwen jullie een soulcare shop met edelstenen, juweeltjes en coaching, en in december staat de pop-up in Quartier Bleu er alweer voor de zevende keer. Wat me opviel: de nieuwe Agaat Geode juweeltjes, waarbij elk stuk een eigen naam heeft en maar één keer bestaat, in zes kleuren. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Joyffee te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 2 advertenties. Wie in Nederland naar edelstenen en sieraden zoekt, ziet ook Mineralistic (8 advertenties tegelijk), JututBeyond (2) en Sacredstones.nl (2). Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: het nieuwe van de Agaat Geode lijn, het gevoel van een steen die niemand anders draagt, de zes kleuren naast elkaar, Joyce zelf met de pop-up in Hasselt, en het sieradendoosje als kerstcadeau.",
+ "product_zin": "Hetzelfde Agaat Geode juweeltje",
+ "product": {
+  "naam": "Agaat Geode juweeltjes",
+  "tekst": "Hetzelfde juweeltje, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Nieuw: Agaat Geode juweeltjes.", "invalshoek": "nieuw/lancering", "vraag": "Wat is er nieuw, en past het bij mij?", "waarom": "De Agaat Geode lijn staat net online. Een lancering is het makkelijkste moment om mensen die jullie nog niet kennen te laten stoppen: jullie eigen modelfoto laat meteen zien hoe klein en fijn de ketting draagt, met de prijs erbij."},
+  {"fase": "TOF", "ref": "N02", "titel": "Glinstering die niemand anders draagt.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om iets unieks te dragen?", "waarom": "Deze advertentie verkoopt geen ketting maar het gevoel dat jouw steen de enige is. Jullie close-up van de fuchsia geode met de piepkleine kristalletjes doet dat beter dan welke tekst ook."},
+  {"fase": "MOF", "ref": "N07", "titel": "Zes kleuren. Welke is van jou?", "invalshoek": "varianten", "vraag": "Welke kleur past bij mij?", "waarom": "Wie twijfelt, wil kunnen kiezen. Alle zes de ringen naast elkaar, met hun namen, maakt van twijfel een spelletje: welke is van mij? Dat geeft een reden om door te klikken naar de collectie."},
+  {"fase": "MOF", "ref": "N06", "titel": "Hoi, ik ben Joyce.", "invalshoek": "de maker", "vraag": "Wie zit erachter, en kan ik haar vertrouwen?", "waarom": "Bij een kleine soulcare shop koop je ook van de persoon. Joyce zelf, haar liefde voor edelstenen sinds ze klein was en de pop-up in Quartier Bleu die er voor de zevende keer staat, geven vertrouwen dat geen korting kan kopen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Het kerstcadeau dat niemand anders heeft.", "invalshoek": "seizoen/cadeau", "vraag": "Is dit een goed cadeau, en is de kwaliteit goed?", "waarom": "In december zoeken mensen een cadeau. Deze advertentie haalt de laatste twijfels weg met wat er echt in de productbeschrijving staat: natuurlijke Druzy Agaat Geode, hypoallergeen, en geleverd in een mooi sieradendoosje."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Uitgelicht: de geode in Vanilla Latte", "kop": "De Agaat Geode ketting in Vanilla Latte", "tekst": "Een productspotlight op één ketting, met de steen, de lengte, het materiaal en de prijs in één oogopslag, en de oorbellen en ring in dezelfde tinten.", "punten": ["100% natuurlijke Druzy Agaat Geode", "45 cm + 5 cm verlengketting", "Elk stuk is one of a kind"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Kerstcadeaus die maar één keer bestaan", "kop": "Kerstcadeaus die maar één keer bestaan", "tekst": "Een korte kerstgids met drie geode-juweeltjes en de cadeaubon voor wie nog twijfelt.", "punten": ["Ketting, ring en oorbellen", "Geleverd in een sieradendoosje", "Cadeaubon voor edelstenen of een sessie"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
