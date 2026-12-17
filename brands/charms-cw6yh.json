@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "charms-cw6yh",
+ "merk": "Charms Of Chapters",
+ "domein": "charmsofchapters.nl",
+ "lead_id": "2026-12-17-charmsofchapters.nl",
+ "accent": "#8E4F5B",
+ "kop": "Vijf advertenties voor Charms Of Chapters, klaar om te testen.",
+ "kop_kort": "Een boek dat je nog niet hebt, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Emma, wat begon omdat je geen creditcard had voor buitenlandse boek boxen, is nu een eigen boekwinkel: surprise boxen die je kiest op iemands boekenkast en leesprofiel, met de hand ingepakt, plus je eigen stickers en gehaakte booksleeves. Met 107 reviews in je gastenboek en drie boxen van €25,95 tot €31,95 zitten er meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Charms Of Chapters te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jou nu 1 advertentie. Eerder dit jaar liepen 'Laat mij je volgende boek kiezen' en 'Laat je volgende boek een verrassing zijn'. Andere boekboxen zoals Time To Read ('Een blind date met een boek') en Toff kado adverteerden dit jaar ook, maar hebben nu geen actieve advertenties in Nederland. Wat jij hebt en ik niet terugzag in je advertenties: jouw eigen verhaal, de drie boxen naast elkaar met prijs, de reviews uit je gastenboek en de 10% korting op een eerste bestelling.",
+ "product_zin": "Dezelfde Surprise Boek Box",
+ "product": {
+  "naam": "Surprise Boek Boxen van Charms Of Chapters",
+  "tekst": "Dezelfde boxen, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Al je boeken al gelezen?",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Wat lees ik hierna?",
+   "waarom": "Begint bij een herkenbaar lezersprobleem en geeft jouw antwoord: een boek in je favoriete genre, gekozen op je boekenkast en leesprofiel, dus nooit een boek dat je al hebt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Ik had geen creditcard.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Jouw ontstaansverhaal in één zin, met je eigen foto. Mensen kopen graag bij een Nederlandse small business als ze zien wie de boeken kiest en inpakt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Welke box past bij jou?",
+   "invalshoek": "vergelijken",
+   "vraag": "Wat is het verschil tussen de boxen?",
+   "waarom": "Basic, Classic en Premium naast elkaar, met prijs en wat erin zit. Zo hoeft niemand te zoeken en valt de bestseller meteen op."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "107 reviews uit je gastenboek.",
+   "invalshoek": "bewijs",
+   "vraag": "Krijg ik echt een boek dat bij me past?",
+   "waarom": "Twee echte reviews van lezers, van Ariette en Michelle, over het inpakken en een boek dat precies binnen hun stijl paste."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Een nieuw hoofdstuk, voor jezelf of als cadeau.",
+   "invalshoek": "een goede deal",
+   "vraag": "Waarom nu bestellen?",
+   "waarom": "Voor wie bijna besteld heeft: 10% korting op de eerste bestelling, geen abonnement, binnen 1–3 werkdagen onderweg en een digitale cadeaubon voor wie te laat is voor een pakketje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeau voor een lezer",
+   "kop": "Cadeau voor een lezer",
+   "tekst": "Een cadeaugids van de Premium-box tot kleine bookish extraatjes, met de digitale cadeaubon voor wie te laat is voor een pakketje.",
+   "punten": [
+    "Premium-box: het complete uitpakmoment (€31,95)",
+    "Gehaakte boekenlegger, duimring en keramische tegel",
+    "Digitale cadeaubon vanaf €10"
+   ]
+  },
+  {
+   "ref": "RE07",
+   "type": "De maker aan het woord",
+   "onderwerp": "Hi, ik ben Emma!",
+   "kop": "Hi, ik ben Emma!",
+   "tekst": "Een welkomstmail waarin Emma in drie korte hoofdstukken vertelt hoe Charms of Chapters begon.",
+   "punten": [
+    "Geen creditcard voor buitenlandse boxen",
+    "Binnen een week een eigen webshop, met iDEAL",
+    "Gehaakte booksleeves, stickervellen en markten"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
