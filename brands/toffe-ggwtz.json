@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "toffe-ggwtz",
+  "merk": "Toffe Traktaties",
+  "domein": "toffetraktaties.nl",
+  "lead_id": "2026-12-17-toffetraktaties.nl",
+  "accent": "#D3478A",
+  "kop": "Vijf advertenties voor Toffe Traktaties, klaar om te testen.",
+  "kop_kort": "Vijf redenen om bij Toffe Traktaties te trakteren.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Toffe Traktaties, jullie webshop voelt meteen als een feestje: vrolijke kopkaartjes, een dino die poep uitdeelt en een sticker met de naam van de jarige erop. Wat me opviel: jullie maken al jullie ontwerpen zelf, van kopkaartje tot label, en met Lindsay als creatieveling en Hein als grafisch vormgever is dat ook echt te zien. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om bij jullie te trakteren. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu één advertentie, 'Voor ieder feestmoment een Toffe Traktatie!'. Andere aanbieders van kant-en-klare traktaties adverteren ook: Traktaties en bedankjes in style met drie advertenties en Leuk voor een feest met vier, vooral met producten in beeld. Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: de humor van traktaties als Dino poep, het verhaal van jullie twee als ouders, de sticker met naam en leeftijd, de echte Google-reviews van ouders, en de zekerheid dat de traktatie op tijd binnen is.",
+  "product_zin": "Dezelfde traktaties",
+  "product": {
+    "naam": "Kant-en-klare traktaties",
+    "tekst": "Dezelfde traktaties, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N04",
+      "titel": "Dino poep. De klas gaat stuk.",
+      "invalshoek": "humor en herkenning",
+      "vraag": "Wordt dit de traktatie waar de klas over praat?",
+      "waarom": "Ouders willen vooral dat hun kind trots kan uitdelen. Jullie Dino poep traktatie (chocoladerozijnen met een eigen dino-kopkaartje) doet dat in twee woorden, en laat meteen zien dat jullie traktaties nét even anders zijn. Met jullie eigen productfoto."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N-oprichters",
+      "titel": "Een creatieve mama. Een grafische papa.",
+      "invalshoek": "het verhaal",
+      "vraag": "Wie maakt deze traktaties eigenlijk?",
+      "waarom": "Op jullie over-ons-pagina staat het mooiste verkoopargument: Lindsay en Hein, ouders van Fien en Cas, die al hun ontwerpen zelf maken. Voor ouders die nog nooit van jullie hoorden, is dat de reden om niet de eerste de beste webshop te kiezen. Met de ruimte traktatie als voorbeeld van een eigen ontwerp."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N05",
+      "titel": "Kan er ook een naam op? Ja.",
+      "invalshoek": "zoekvraag → antwoord",
+      "vraag": "Kan ik de traktatie persoonlijk maken?",
+      "waarom": "De vraag die veel ouders zich stellen voordat ze bestellen. Jullie antwoord staat bij veel traktaties: een gepersonaliseerde sticker met naam en leeftijd, via het opmerkingenveld. Met de regenboog traktatie en jullie eigen stickeropties."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N12",
+      "titel": "Wat een leuke traktaties!",
+      "invalshoek": "bewijs",
+      "vraag": "Ziet het er in het echt ook zo leuk uit?",
+      "waarom": "Een echte Google-review van jullie site, van Sharon: zure grasmatten voor de achtste verjaardag van haar zoon, mooi verzorgd en een superblije jarige. Een andere ouder overtuigt beter dan iets wat jullie zelf zeggen. Met jullie foto van de voetbal traktatie."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N18",
+      "titel": "Geef je traktatiedatum door.",
+      "invalshoek": "zekerheid",
+      "vraag": "Heb ik de traktatie op tijd binnen?",
+      "waarom": "Wie bijna besteld heeft, twijfelt vooral over de timing. Jullie hebben daar een slim antwoord op dat nu in geen advertentie staat: zet de traktatiedatum in het opmerkingenveld, dan proberen jullie een week ervoor te versturen. Plus kant-en-klaar geleverd, gratis verzending vanaf €70 en bij spoed even bellen of appen."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE04",
+      "type": "Assortiment",
+      "onderwerp": "Voor ieder feestmoment een toffe traktatie",
+      "kop": "Voor ieder feestmoment een toffe traktatie.",
+      "tekst": "Een overzichtsmail voor nieuwe inschrijvers: verjaardag, afscheid, juf en meester en geboorte, elk met een eigen traktatie, zodat ouders in één keer zien wat er bij hun moment past.",
+      "punten": [
+        "Verjaardag: unicorn, ruimte, regenboog",
+        "Afscheid en juf of meester bedanken",
+        "Bij veel traktaties een sticker met naam"
+      ]
+    },
+    {
+      "ref": "RE07",
+      "type": "De maker aan het woord",
+      "onderwerp": "Zo ontstaat een toffe traktatie",
+      "kop": "Zo ontstaat een toffe traktatie.",
+      "tekst": "Lindsay en Hein vertellen in hun eigen woorden hoe het begon bij de verjaardagen van Fien en Cas, waarom ze alle ontwerpen zelf maken en dat je met een speciale wens altijd bij ze terecht kunt.",
+      "punten": [
+        "Begonnen bij de verjaardagen van Fien en Cas",
+        "Alle ontwerpen zelf gemaakt",
+        "Speciale wensen? Laat het weten"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
