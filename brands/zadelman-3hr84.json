@@ -1,0 +1,81 @@
+{
+ "v": 8,
+ "slug": "zadelman-3hr84",
+ "merk": "Zadelman",
+ "domein": "zadelman.com",
+ "lead_id": "2026-12-17-zadelman.com",
+ "accent": "#f4233d",
+ "kop": "Vijf advertenties voor Zadelman, klaar om te testen.",
+ "kop_kort": "Eén zadel, vijf redenen om op te stappen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Zadelman, jullie maken leren fietszadels in eigen fabriek in Oldenzaal, met de kennis van Technische Veren Twente, dat tot 2020 frames en veren aan Lepper leverde. Een Zadelscan die op zithouding kiest in plaats van op fietstype, en een zadel dat zich in 150 tot 200 kilometer naar je vormt: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Zadelman te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 7 advertenties, over comfortabel fietsen, de kerst, de prijs van 2026, de test van Bike Explorer, jullie 4,6 op Trustpilot en 'gemaakt in Oldenzaal'. Wie op 'fietszadel' zoekt, ziet vooral ISM (1 advertentie) en een paar winkels met losse accessoires. Wat jullie hebben en ik niet terugzag in jullie advertenties: de Zadelscan, het verschil tussen leer en gel of foam, de inrijperiode van 150 tot 200 kilometer en de keuze per zithouding (Tour, Modern, Classic).",
+ "product_zin": "Hetzelfde Zadelman-zadel",
+ "product": {
+  "naam": "Leren fietszadels Tour, Modern en Classic",
+  "tekst": "Hetzelfde zadel, vijf verschillende redenen om het te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Fris aankomen op je werk.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe voelt fietsen naar mijn werk straks?",
+   "waarom": "Wie dagelijks naar het werk fietst, denkt niet aan een zadel maar aan hoe je aankomt. Jullie eigen foto van een forens met de belofte van jullie site: leer ademt en warmt niet op."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N13",
+   "titel": "Gel geeft mee. Leer draagt.",
+   "invalshoek": "vergelijken",
+   "vraag": "Waarom leer en niet gewoon gel?",
+   "waarom": "De meeste mensen kennen alleen gel- en foamzadels. Naast elkaar, in de woorden van jullie veelgestelde vragen, zie je in één blik waarom leer de zitbotten ondersteunt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Na 200 km is hij van jou.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is een leren zadel niet hard?",
+   "waarom": "Stug in het begin is de grootste twijfel bij leer. Door de inrijperiode van 150 tot 200 kilometer eerlijk te laten zien, wordt dat bezwaar juist een reden: het zadel wordt van jou."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welk zadel past bij jouw zit?",
+   "invalshoek": "kiezen uit varianten",
+   "vraag": "Welke van de drie moet ik hebben?",
+   "waarom": "Drie modellen kunnen keuzestress geven. Jullie eigen houdingsiconen met de prijs per model laten zien dat je kiest op zithouding, niet op fietstype."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Twijfel je welk zadel bij je past?",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als ik het verkeerde kies?",
+   "waarom": "Wie bijna koopt, wil zekerheid. De Zadelscan, geen verzendkosten op zadels naar NL en BE, levering in 1 tot 2 werkdagen en jullie 4,6 op Trustpilot nemen die twijfel weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Zo rijd je je nieuwe zadel in",
+   "kop": "Zo rijd je je nieuwe zadel in.",
+   "tekst": "Een mail direct na de bestelling: inrijden, opspannen, invetten en regen, uit jullie eigen veelgestelde vragen, met de onderhoudskit erbij.",
+   "punten": ["150 tot 200 km inrijden", "Een halve slag opspannen", "Een tot twee keer per jaar invetten"]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Een leren zadel uit Oldenzaal",
+   "kop": "Een leren zadel uit Oldenzaal.",
+   "tekst": "Het verhaal achter Zadelman: waarom leer, de samenwerking met Technische Veren Twente en de eigen fabriek in Oldenzaal.",
+   "punten": ["Natuurlijk gelooid leer uit de EU", "RVS klinknagels", "Ontworpen en gemaakt in Nederland"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
