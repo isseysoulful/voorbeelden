@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "welded-2sdcz",
+ "merk": "Welded",
+ "domein": "welded.nl",
+ "lead_id": "2026-12-17-welded.nl",
+ "accent": "#F87400",
+ "kop": "Vijf advertenties voor Welded, klaar om te testen.",
+ "kop_kort": "Handgemaakt in Uden, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Welded, jullie bouwen sinds 2019 elke vuurschaal-BBQ met de hand in de eigen werkplaats in Uden, ongeveer 200 per jaar en steeds door dezelfde maker. Met een traploos regelbare luchttoevoer die het vuur vrijwel rookloos laat branden, en een Drum met een kookhoogte van 60 cm, zodat je er ook zittend omheen kookt. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Welded te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 3 advertenties, vooral productoverzichten met de BBQ's en hun prijzen. Wie zoekt op vuurschaal BBQ, ziet daarnaast onder andere ASH - Grill & Heat (3 advertenties), Corten House en Roost Buitenkoken. Wat jullie hebben en ik niet terugzag in jullie advertenties: het vrijwel rookloze vuur, de maker en de ±200 BBQ's per jaar, de drie kooktechnieken op één BBQ, en dat je hem in Uden kunt komen proberen.",
+ "product_zin": "Dezelfde Welded",
+ "product": {
+  "naam": "Welded vuurschaal BBQ",
+  "tekst": "Dezelfde BBQ, vijf verschillende redenen om er een te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Veel vuur. Bijna geen rook.", "invalshoek": "probleem → oplossing", "vraag": "Stinkt zo'n vuurschaal niet de hele tuin uit?", "waarom": "Rook is het bezwaar dat iedereen bij koken op hout heeft. Jullie regelbare luchttoevoer is precies het antwoord, en dat wordt het eerste wat iemand ziet, met jullie eigen foto van het vuur onder de pan."},
+  {"fase": "TOF", "ref": "N06", "titel": "±200 BBQ's per jaar. Niet meer.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Bij een BBQ van €1.300 of meer koop je ook de maker. Dat jullie er bewust maar zo'n 200 per jaar bouwen, met de hand in Uden, maakt van een product een merk."},
+  {"fase": "MOF", "ref": "N10", "titel": "Compleet uitgerust. Alles zit er standaard bij.", "invalshoek": "alles-in-één", "vraag": "Wat moet ik er nog allemaal bij kopen?", "waarom": "Wie twijfelt over de prijs, rekent bij elkaar wat er nog bij moet. Aslade, luchtklep, wok- en grillring, bakplaat, wielen en afdekplaat zitten er bij jullie standaard bij. Dat in één lijstje laten zien maakt de prijs logisch."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eén BBQ. Drie manieren van koken.", "invalshoek": "hoe het werkt", "vraag": "Wat kan ik er allemaal mee?", "waarom": "Plancha, asado en roken op dezelfde BBQ: met de ASADOR en de Barrel Smoker groeit hij mee. Drie foto's laten in één oogopslag zien waarom het een multi cooking systeem is."},
+  {"fase": "BOF", "ref": "N16", "titel": "Twijfel je nog? Kom hem proberen.", "invalshoek": "zekerheid", "vraag": "Kan ik hem eerst zien voordat ik zoveel uitgeef?", "waarom": "Voor wie al bijna overtuigd is: in de werkplaats in Uden kun je hem op afspraak proberen, en je praat met degene die hem zelf maakt. Met de Drum 800 vanaf €1.310 erbij haal je de laatste twijfel weg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE03", "type": "Vergelijking", "onderwerp": "Barrel of Drum? 800 of 1000?", "kop": "Barrel of Drum? 800 of 1000?", "tekst": "Een kleine keuzehulp: de vier BBQ's naast elkaar, met het verschil in vorm, kookhoogte en prijs.", "punten": ["Barrel met houtopslag en handvatten", "Drum met kookhoogte van 60 cm", "Alle vier volledig uitgerust"]},
+  {"ref": "RE07", "type": "De maker aan het woord", "onderwerp": "Het begon met een frustratie", "kop": "Het begon met een frustratie.", "tekst": "Het verhaal van de eerste WELDED in 2019: een vuurschaal die je echt kunt regelen, nog altijd gebouwd in dezelfde werkplaats.", "punten": ["Ontworpen in CAD, gelast in Uden", "Ongeveer 200 per jaar", "Je spreekt altijd de maker zelf"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
