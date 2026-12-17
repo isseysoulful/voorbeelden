@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "borrel-2k5up",
+ "merk": "Stokerij Borrel",
+ "domein": "stokerijborrel.be",
+ "lead_id": "2026-12-17-stokerijborrel.nl",
+ "accent": "#A3664F",
+ "kop": "Vijf advertenties voor Stokerij Borrel, klaar om te testen.",
+ "kop_kort": "Uit het land van de meetjes, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Celine, jullie stoken in Eeklo gins, eaux de vie en likeuren met de beste lokale ingrediënten, en elke fles draagt de naam van een oud meetje uit de legende van het Meetjesland. Van Limoncello Louise met bio-citroenen van de Amalfikust tot Léonie op Jamaica rumvaten: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Stokerij Borrel te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie nu 1 advertentie, over jullie geschenkboxen. Wie in Nederland advertenties over ambachtelijke gin of limoncello ziet, ziet daarnaast onder andere Tailor Taste Distillery (minstens 12 advertenties), Villa Massa Limoncello (minstens 5) en Tasting Collection. Wat jullie hebben en ik niet terugzag in jullie advertenties: de stokerij zelf en Dries aan de ketels, het verhaal van de meetjes achter elke naam, de verschillen tussen jullie vier gins, en wat Limoncello Louise anders maakt.",
+ "product_zin": "Dezelfde Stokerij Borrel",
+ "product": {
+  "naam": "Gins, eaux de vie en likeuren van Stokerij Borrel",
+  "tekst": "Dezelfde stokerij, vijf verschillende redenen om er een fles te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Elke fles begint hier, in onze stokerij.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Een gin uit de winkel kan overal vandaan komen. Dries in zijn schort voor de koperen ketels in Eeklo laat in één beeld zien dat jullie alles zelf stoken, met lokale ingrediënten en recepten zonder compromissen."},
+  {"fase": "TOF", "ref": "N09", "titel": "Waarom heten al onze flessen Louise, Léonie of Celia?", "invalshoek": "het verhaal", "vraag": "Wat is het verhaal achter die namen?", "waarom": "De legende van Keizer Karel en de meetjes is het soort verhaal dat mensen doorvertellen. Een vraag als kop maakt nieuwsgierig, en de flessen met hun namen eronder maken het merk meteen herkenbaar."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke gin past bij jou?", "invalshoek": "varianten", "vraag": "Welke gin moet ik nemen?", "waarom": "Vier London Dry Gins naast elkaar, met de botanicals en het alcoholpercentage per fles. Wie twijfelt tussen fris, kruidig, klassiek of fruitig ziet in één keer welke het wordt."},
+  {"fase": "MOF", "ref": "N14", "titel": "Limoncello, maar dan zonder de bitterheid.", "invalshoek": "kenmerken", "vraag": "Wat maakt deze limoncello anders?", "waarom": "Jullie zeggen het zelf: bio-citroenen van de Amalfikust, jullie eigen distillaat en zachte maceratie, zonder de gebruikelijke bitterheid. Vier feiten onder elkaar naast de fles, met de prijs erbij, nemen de twijfel weg."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een straffe fles voor straffe feestdagen.", "invalshoek": "seizoen/cadeau", "vraag": "Wat geef ik met de feestdagen?", "waarom": "Voor wie al bijna besteld heeft: jullie eigen kerstfoto, twee geschenkpakketten met prijs, de luxe geschenkverpakking en gratis verzending vanaf €100. Dat maakt van een idee een cadeau."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Welkom in het land van de meetjes", "kop": "Welkom in het land van de meetjes.", "tekst": "De legende van Keizer Karel en de oude vrouwtjes die aan hun deur zaten te spinnen, en waarom elke fles de naam van een meetje draagt.", "punten": ["Louise, Odette, Elvire en Simonne", "Dries aan het werk in de stokerij", "Momenten distilleren, met lokale ingrediënten"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Eau de vie: streekfruit op een bijzonder vat", "kop": "Eau de vie: streekfruit, op een bijzonder vat.", "tekst": "Een kleine gids bij jullie drie eaux de vie: welk streekfruit erin zit en op welk vat het rust.", "punten": ["Odette: Gala-appel op calvadosvat", "Léonie: Conference-peer op rumvat", "Alice: mirabel met een lange afdronk"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
