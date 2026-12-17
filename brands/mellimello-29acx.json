@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "mellimello-29acx",
+ "merk": "Melli Mello",
+ "domein": "mellimello.com",
+ "lead_id": "2026-12-17-mellimello.nl",
+ "accent": "#b8964f",
+ "kop": "Vijf advertenties voor Melli Mello, klaar om te testen.",
+ "kop_kort": "Why choose? Vijf keer Melli Mello.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen productfoto's en productinformatie.",
+ "noot": "Hoi team Melli Mello, wat me meteen opviel is jullie motto: Why choose? Have it all! Méli Mélo, de mengelmoes van floraal, grafisch, romantisch en etnisch met altijd dat zwart-witte accent, zie je terug in alles, van de agenda's voor 2027 tot de nieuwe Ambrose-geurlijn. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Melli Mello te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu één advertentie, voor de geurstokjes. Pip Studio, met een vergelijkbare uitbundige bloemenstijl, heeft er zo'n 48 tegelijk lopen, Studio Meex 3. Wat jullie hebben en ik niet terugzag in jullie advertenties: het Méli Mélo-verhaal van Lobna en Erdem, de keuze uit zeven agenda's voor 2027 en de hele Ambrose-lijn van € 17,95 tot € 44,95.",
+ "product_zin": "Dezelfde Melli Mello",
+ "product": {
+  "naam": "Agenda's, geuren en woonaccessoires",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N07", "titel": "Why choose? Have it all.", "invalshoek": "varianten", "vraag": "Is er iets bij dat bij mij past?", "waarom": "Jullie motto is de sterkste haak die er is: niet kiezen. Zes agenda-covers naast elkaar laten in één beeld zien hoe breed de stijlmix is, met een instapprijs van € 9,95."},
+  {"fase": "TOF", "ref": "N02", "titel": "Thuiskomen in sandelhout en amber.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit willen?", "waarom": "Een huisgeur koop je om het gevoel van thuiskomen. De matzwarte Ambrose-fles met goud op een warme achtergrond verkoopt dat gevoel voordat iemand de prijs ziet."},
+  {"fase": "MOF", "ref": "N14", "titel": "Het hele gezin op één plek.", "invalshoek": "kenmerken", "vraag": "Is hij ook handig, of alleen mooi?", "waarom": "Wie de Love Birds-agenda mooi vindt, wil weten of hij werkt. Drie kenmerken uit jullie eigen productbeschrijving en de prijs beantwoorden dat in een paar seconden."},
+  {"fase": "MOF", "ref": "N09", "titel": "Méli Mélo, Frans voor mengelmoes.", "invalshoek": "wie het maakt", "vraag": "Wie zit erachter?", "waarom": "Achter jullie prints zit een verhaal: Lobna bedenkt, Erdem brengt het op de markt. Dat maakt van een agenda een merk, en het staat al op jullie 'Ons verhaal'-pagina."},
+  {"fase": "BOF", "ref": "N18", "titel": "Vier manieren om je huis te laten geuren.", "invalshoek": "een goede deal", "vraag": "Wat kost het en waar begin ik?", "waarom": "Wie de geurlijn al kent, wil prijzen zien. De vier Ambrose-producten naast elkaar met gratis verzending vanaf € 50 en Klarna maken de keuze makkelijk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Méli Mélo betekent mengelmoes", "kop": "Méli Mélo betekent mengelmoes. Daar draait alles om.", "tekst": "Een merkverhaal in jullie eigen woorden: Lobna en Erdem, de naam, de stijlmix met het zwart-witte accent en waarom je nooit hoeft te kiezen.", "punten": ["Why choose? Have it all!", "Ambrose geurkaars € 17,95", "Gratis verzending in NL en BE vanaf € 50"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Cadeaus onder de € 30", "kop": "Cadeaus onder de € 30, geen één hetzelfde.", "tekst": "Vijf cadeaus uit jullie collectie met echte prijzen, van miniagenda tot waterfles.", "punten": ["Flower Pop miniagenda € 9,95", "Botanical Bloom notitieboek € 14,95", "Floral Mandala waterfles € 29,95"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
