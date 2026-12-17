@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "fungies-4mqu2",
+ "merk": "Fryslân Fungies",
+ "domein": "fryslanfungies.nl",
+ "lead_id": "2026-12-17-fryslanfungies.nl",
+ "accent": "#8b4939",
+ "kop": "Vijf advertenties voor Fryslân Fungies, klaar om te testen.",
+ "kop_kort": "Van koffiedik tot oogst, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Fryslân Fungies, jullie verhaal begint in twee oude zeecontainers aan het spoor in Leeuwarden en eindigt bij iemand thuis op het aanrecht, met oesterzwammen op het eigen koffiedik. Daartussen zitten de stappen van de growkit, drie kleuren kweeksets die door de brievenbus passen en een pakket dat voor 16:00 nog dezelfde dag de deur uit gaat. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Fryslân Fungies te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu 5 advertenties, waaronder de kerstcadeaus en kweken op koffiedik. Wie in Nederland advertenties over paddenstoelen kweken ziet, ziet daarnaast onder andere Rotterzwam (3 actieve advertenties) en ToshiFarm (2). Wat jullie hebben en ik niet terugzag in jullie advertenties: het begin in de zeecontainers, de drie stappen van de growkit, de keuze tussen grijs, roze en geel, en de belofte dat een bestelling voor 16:00 dezelfde dag verzonden wordt.",
+ "product_zin": "Dezelfde Fryslân Fungies growkits",
+ "product": {
+  "naam": "Oesterzwam growkits en kweeksets van Fryslân Fungies",
+  "tekst": "Dezelfde kweeksets, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Elke dag gooi je koffiedik weg. Er groeit eten op.", "invalshoek": "probleem → oplossing", "vraag": "Kan ik iets met mijn koffiedik?", "waarom": "Iedereen gooit dagelijks koffiedik weg, dus iedereen herkent het probleem. De growkit is het antwoord: oesterzwammen kweken op je eigen koffiedik, gewoon op het aanrecht. Met jullie eigen foto van de growkit in de keuken."},
+  {"fase": "TOF", "ref": "N06", "titel": "Het begon in 2018, in twee oude zeecontainers.", "invalshoek": "de maker", "vraag": "Wie zit hierachter?", "waarom": "Een merk met een begin dat je onthoudt: koffiedik door een cementmolen, zakken vullen in twee zeecontainers aan het spoor in Leeuwarden. Met de foto van Wander en Michiel bij de eerste oogsten. Dat verhaal staat op jullie site, maar nog niet in een advertentie."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo kweek je oesterzwammen op je eigen koffiedik.", "invalshoek": "hoe het werkt", "vraag": "Is dat niet moeilijk?", "waarom": "Wie twijfelt, denkt dat kweken lastig is. Jullie eigen drie stappen van de homepage, opstarten, bijvullen en oogsten, met jullie foto's per stap, laten zien dat het past in een gewone week."},
+  {"fase": "MOF", "ref": "N07", "titel": "Grijs, roze of geel?", "invalshoek": "varianten", "vraag": "Welke kweekset kies ik?", "waarom": "Drie kweeksets naast elkaar, met kleur en prijs. Kiezen wordt een spelletje, en wie niet kan kiezen, ziet meteen de voordeelbundel met alle drie."},
+  {"fase": "BOF", "ref": "N17", "titel": "Voor 16:00 besteld, dezelfde dag verzonden.", "invalshoek": "zekerheid", "vraag": "Is het op tijd in huis?", "waarom": "Voor wie in december nog een cadeau zoekt: jullie eigen beloftes op een rij. Dezelfde dag verzonden op werkdagen, past door de brievenbus en gratis verzending vanaf €40 naar Nederland en België."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Acht jaar geleden wist ik niet wat een oesterzwam was", "kop": "Acht jaar geleden wist ik niet eens wat een oesterzwam was.", "tekst": "Wander vertelt hoe het begon: een oud-klasgenoot, koffiedik, twee zeecontainers in Leeuwarden, en hoe dat in de growkit terechtkwam.", "punten": ["Hoe Wander en Michiel begonnen in 2018", "Koffiedik, een cementmolen en twee containers", "Van de container naar jouw aanrecht"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een cadeau dat blijft groeien, voor wie?", "kop": "Een cadeau dat blijft groeien, voor wie?", "tekst": "Een korte cadeaugids: per persoon het cadeau dat past, van de kweekset door de brievenbus tot het pakket Kweek, kook, scrub.", "punten": ["Kweekset voor de collega", "Growkit voor de koffiedrinker", "Kweek, kook, scrub voor wie alles al heeft"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
