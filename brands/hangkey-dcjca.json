@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "hangkey-dcjca",
+ "merk": "HangKey Plankie",
+ "domein": "hangkey.nl",
+ "lead_id": "2026-12-17-hangkey.nl",
+ "accent": "#A8774A",
+ "kop": "Vijf advertenties voor HangKey Plankie, klaar om te testen.",
+ "kop_kort": "Eén plankje, vijf redenen om het op te hangen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team HangKey Plankie, sinds 2021 maken jullie in Haarlem massief houten sleutelplankjes met supersterke magneten, in zeven houtsoorten, en voor elke eikenplank gaat er een boom terug de grond in. Wat me opviel: meer dan 4.000 klanten, een 4,7 op Trustpilot en reviews die het hout en de service noemen. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor HangKey te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 7 advertenties, vooral rond het product zelf: 'Al je sleutels op één plek', 'Nooit meer zoeken naar je sleutels' en 'Supersterke magneten'. Wie een houten cadeau voor het nieuwe huis zoekt, ziet ook Woodwidecities (zo'n 20 advertenties tegelijk) en Mijnhuisportret (4). Wat jullie hebben en ik niet terugzag in jullie advertenties: het moment van thuiskomen, de herkenbare zoektocht naar sleutels met een knipoog, de zeven houtsoorten naast elkaar, jullie Trustpilot-reviews en de 4.000 klanten, en het housewarming-cadeau dat door de brievenbus past.",
+ "product_zin": "Dezelfde HangKey Plankie",
+ "product": {
+  "naam": "HangKey Plankie X en XL",
+  "tekst": "Hetzelfde plankje, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Thuis. Sleutels los. Klaar.", "invalshoek": "het gevoel", "vraag": "Wordt thuiskomen hier rustiger van?", "waarom": "Jullie huidige advertenties beginnen bij het product. Deze begint bij het moment dat iemand de deur binnenkomt en de sleutels kwijt wil. Jullie eigen foto van het eiken plankje met sleutels laat dat gevoel zien in één beeld."},
+  {"fase": "TOF", "ref": "N04", "titel": "Wie heeft de autosleutels??", "invalshoek": "humor", "vraag": "Herken ik dit?", "waarom": "Iedereen kent de ochtendlijke zoektocht naar sleutels. Een nagebouwd gezinsappje met een knipoog stopt de duim in de feed, en de foto van het plankje in gebruik geeft meteen het antwoord."},
+  {"fase": "MOF", "ref": "N14", "titel": "Klein plankje. Supersterke magneten.", "invalshoek": "kenmerken", "vraag": "Houdt het mijn sleutelbos echt vast, en welk hout past bij mijn hal?", "waarom": "Wie twijfelt, wil weten hoe het in elkaar zit. Jullie eigen close-up van de magneten, de maten en de houtsoorten naast elkaar beantwoorden die vragen zonder dat iemand hoeft door te klikken."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,7 op Trustpilot.", "invalshoek": "bewijs", "vraag": "Is de kwaliteit goed, en zijn anderen tevreden?", "waarom": "Bij een merk dat iemand nog niet kent, kijken mensen naar anderen. Drie echte Trustpilot-reviews over het hout en de service, plus de 4.000 klanten sinds 2021, doen dat werk zonder korting."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeau voor het nieuwe huis.", "invalshoek": "zekerheid", "vraag": "Is dit een goed cadeau, en komt het makkelijk aan?", "waarom": "Jullie hebben al een pagina over housewarming cadeaus. Deze advertentie haalt de laatste twijfels weg: met de hand gemaakt in Haarlem, een boom terug voor elke eikenplank, past door de brievenbus en gratis verzending vanaf €50."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Uitgelicht: de XL in notenhout", "kop": "Uitgelicht: de XL in notenhout", "tekst": "Een productspotlight op één plankje, met de magneten, het hout en de prijs in één oogopslag, en de compacte X als alternatief.", "punten": ["7 magneten onder massief notenhout", "Met de hand gemaakt in Haarlem", "Komt als brievenbuspakket"]},
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom! Zo begon HangKey.", "kop": "Welkom! Zo begon HangKey.", "tekst": "Een welkomstmail voor nieuwe inschrijvers met het begin van HangKey, de werkplaats in Haarlem, het HangKey-bos en drie plankjes om mee te beginnen.", "punten": ["Sinds 2021, 4.000+ klanten", "72 bomen via Trees for All", "Drie houtsoorten om mee te beginnen"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
