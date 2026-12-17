@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "labelsix-phy5g",
+ "merk": "Label Six",
+ "domein": "labelsix.nl",
+ "lead_id": "2026-12-17-labelsix.nl",
+ "accent": "#a3741a",
+ "kop": "Vijf advertenties voor Label Six, klaar om te testen.",
+ "kop_kort": "Zelf gerijgd, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Label Six, wat in 2010 begon met jullie liefde voor armbanden is nu een eigen sieradenlabel met meer dan 150 armbanden, die Ingrid en Agnes grotendeels zelf ontwerpen en maken, van XXXS tot XXXL. Met een handgeschreven kaartje in elk pakketje en 25+ verkooppunten: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Label Six te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu twee advertenties: een link naar de webshop met 'Trendy sieraden & armbanden voor dames' en een gepromote Instagram-post. Wie naar armbanden zoekt, ziet vooral Caro Cadeau (zo'n 27 advertenties tegelijk) en Hippe Kraal (4). Wat jullie hebben en ik niet terugzag in jullie advertenties: dat jullie de armbanden zelf maken in elke maat, Ingrid en Agnes als gezichten van het merk, het handgeschreven kaartje en de kerstactie met shoptegoed.",
+ "product_zin": "Dezelfde Label Six",
+ "product": {
+  "naam": "Armbanden en armbandensets",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Je outfit is pas af met iets om je pols.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik dit willen?",
+   "waarom": "Een armbandenset koop je om hoe hij staat, niet om de kralen. Jullie eigen foto van een volle stack laat dat gevoel zien voordat er tekst nodig is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Brede pols of smalle pols? Er is altijd een maat die past.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Past dit wel bij mij?",
+   "waarom": "Veel vrouwen kopen geen armbanden omdat ze nooit goed zitten. Dat jullie van XXXS tot XXXL op maat maken, spreekt precies die groep aan, en die zien concurrenten niet."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N06",
+   "titel": "Achter Label Six zit geen anonieme webshop.",
+   "invalshoek": "de makers",
+   "vraag": "Wie zit hierachter?",
+   "waarom": "Sieraden online kopen voelt snel anoniem. Ingrid en Agnes als gezichten, 15 jaar ervaring en het handgeschreven kaartje maken van een webshop een merk waar je graag bij koopt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Goed om te weten.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar moet ik op letten?",
+   "waarom": "Wie twijfelt, wil weten of het sieraad huidvriendelijk is en wat er gebeurt als het niet past. Vier feiten van jullie eigen site nemen die vragen weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Bestel je cadeautjes op tijd.",
+   "invalshoek": "seizoen/actie",
+   "vraag": "Waarom nu bestellen?",
+   "waarom": "Wie Label Six al kent, heeft nu een reden nodig. Jullie kerstactie met € 10 shoptegoed vanaf € 70 en een gratis basisarmbandje vanaf € 100 geeft die reden."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Hoi, wij zijn Ingrid en Agnes",
+   "kop": "Hoi, wij zijn Ingrid en Agnes.",
+   "tekst": "Een welkomstmail in jullie eigen woorden: sinds 2010 armbanden ontwerpen, veel zelf maken in verschillende maten, en het handgeschreven kaartje.",
+   "punten": [
+    "Meer dan 150 armbanden",
+    "Zelf ontworpen en gemaakt",
+    "Handgeschreven kaartje bij elk pakketje"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Keuzehulp",
+   "onderwerp": "Welke maat past bij jouw pols?",
+   "kop": "Welke maat past bij jouw pols?",
+   "tekst": "Jullie blog over pols opmeten als korte mail in drie stappen, met 18 of 20 cm of een afwijkende maat op aanvraag.",
+   "punten": [
+    "Meet net achter je polsbotje",
+    "Tel er 1,5 tot 2 cm bij op",
+    "Kies 18 of 20 cm, of vraag een andere maat aan"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
