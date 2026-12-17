@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "woodreformer-7ub4j",
+  "merk": "Wood Reformer",
+  "domein": "woodreformer.nl",
+  "lead_id": "2026-12-17-woodreformer.nl",
+  "accent": "#584B3B",
+  "kop": "Vijf advertenties voor Wood Reformer, klaar om te testen.",
+  "kop_kort": "Vijf redenen om thuis op hout te trainen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Wood Reformer, jullie verkopen iets wat je zelden in een woonkamer ziet: een reformer die er als meubel uitziet. Massief eik, walnoot of esdoorn, en na de training vouw je hem op. Wat me opviel: jullie leveren én installeren gratis in de Benelux, de installatie duurt zo'n halfuur, ook in het weekend, en op het eikenhouten frame zit 10 jaar garantie. Daarnaast een 4,8 op Trustpilot. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Wood Reformer te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 4 advertenties, met de reformers in een huiselijke setting. Wie in Nederland een reformer voor thuis zoekt, ziet ook Mewave (10 actieve advertenties, onder meer 'Voor maar €49,99 per maand'), Fit at Home NL (3, pilates thuis op elk moment) en The Reformer Club (1, reformerlessen thuis). Wat niemand laat zien is hoe zo'n toestel echt in huis past en wat er na de bestelling gebeurt. Precies daar zitten jullie sterkste verhalen, en waar ik telkens een eigen advertentie van zou maken: thuis je eigen studio, hoe weinig plek hij opgevouwen inneemt, wat je precies krijgt, de keuze tussen drie houtsoorten en de gratis levering met installatie.",
+  "product_zin": "Dezelfde houten reformers van Wood Reformer",
+  "product": {
+    "naam": "Reformers van Wood Reformer",
+    "tekst": "Dezelfde reformers, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Je eigen studio. Gewoon in de woonkamer.",
+      "invalshoek": "het gevoel",
+      "vraag": "Kan ik reformer pilates ook gewoon thuis doen?",
+      "waarom": "Jullie eigen foto van een training naast de bank laat in één beeld zien wat de belofte is: geen abonnement en geen rit naar de les, wel een reformer die past bij een mooi interieur. Mensen die nog niet aan een eigen toestel dachten, zien hier voor het eerst dat het kan."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N05",
+      "titel": "Past een reformer wel in mijn huis?",
+      "invalshoek": "zoekvraag → antwoord",
+      "vraag": "Heb ik wel genoeg ruimte voor een reformer?",
+      "waarom": "De grootste twijfel bij een reformer thuis is de ruimte. Deze advertentie stelt die vraag letterlijk en geeft jullie eigen antwoord: opgevouwen is The Oak Foldable 128 cm hoog, 67 cm breed en maar 37 cm diep, en hij rolt op wieltjes naar de kant."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N14",
+      "titel": "Wat je krijgt voor €1.949.",
+      "invalshoek": "kenmerken",
+      "vraag": "Wat zit er precies bij en is het die prijs waard?",
+      "waarom": "Wie een reformer van bijna tweeduizend euro overweegt, wil weten wat hij krijgt. Jullie close-up van de gekleurde veren maakt nieuwsgierig, de lijst eronder komt rechtstreeks uit jullie productpagina: massief eik, vijf veren, footbar in zeven standen, long box en jump board erbij en tien jaar garantie op het frame."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N07",
+      "titel": "Eik, walnoot of esdoorn?",
+      "invalshoek": "varianten",
+      "vraag": "Welk model en welke houtsoort past bij mij?",
+      "waarom": "Jullie hebben drie houtsoorten en twee soorten modellen, en dat is een sterk verkoopargument: een reformer kies je hier ook op je interieur. Deze advertentie zet The Oak, The Walnut en The Maple Studio naast elkaar met hun prijs, zodat kiezen makkelijker wordt."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Wij leveren én installeren hem. Gratis.",
+      "invalshoek": "zekerheid",
+      "vraag": "Hoe krijg ik zo'n groot toestel in huis en opgebouwd?",
+      "waarom": "Een reformer van 65 kilo bestellen voelt als een gedoe. Deze advertentie haalt die drempel weg met wat jullie al beloven: levering binnen 1 tot 5 dagen, gratis installatie van zo'n halfuur met uitleg erbij, ook in het weekend, tien jaar garantie op het frame en een 4,8 op Trustpilot."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE05",
+      "type": "Welkomstmail",
+      "onderwerp": "Welkom! Hier is je €50 korting",
+      "kop": "Welkom. Hier is €50 korting op je eerste reformer.",
+      "tekst": "De mail die nieuwe inschrijvers direct krijgen: de €50 korting die jullie site al belooft, kort wie Wood Reformer is en de drie redenen om te kiezen.",
+      "punten": [
+        "€50 korting op de eerste reformer",
+        "Opvouwbaar, van massief hout",
+        "Gratis installatie in de Benelux"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Foldable of Studio? Zo kies je",
+      "kop": "Foldable of Studio? Zo kies je.",
+      "tekst": "Een korte keuzehulp tussen de opvouwbare modellen en de studiomodellen, met de prijzen en wat erbij zit, plus een tip voor studio's die willen leasen.",
+      "punten": [
+        "Foldable: vanaf €1.949, vouwt op tot 37 cm",
+        "Studio: vanaf €2.749, 6 veren en 3 spring bars",
+        "Leasen kan voor bedrijven"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
