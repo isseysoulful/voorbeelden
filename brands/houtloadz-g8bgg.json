@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "houtloadz-g8bgg",
+ "merk": "Houtloadz",
+ "domein": "houtloadz.nl",
+ "lead_id": "2026-12-17-houtloadz.nl",
+ "accent": "#7D9388",
+ "kop": "Vijf advertenties voor Houtloadz, klaar om te testen.",
+ "kop_kort": "Eiken op maat uit Dedemsvaart, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Houtloadz, jullie maken in de eigen werkplaats in Dedemsvaart eiken meubels volledig op maat, van begin tot eind: op maat gemaakt, bewerkt, geschuurd en afgewerkt. Daarbij nieuw eiken, oud eiken met sporen van vroeger, notenhout, kleurstalen voor thuis en gratis levering en montage van jullie tafels. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Houtloadz te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu 11 advertenties, vooral over de showroom, de kleuren, oud eiken en de wandplanken. Wie in Nederland advertenties over eiken tafels op maat ziet, ziet daarnaast onder andere Trend Table (16 advertenties), Tables by TIM (11) en Tverdi (8). Wat jullie hebben en ik niet terugzag in jullie advertenties: jullie klantreviews, de vergelijking tussen nieuw en oud eiken, en de drie manieren om bij een meubel te komen (advies, zelf samenstellen of direct uit voorraad).",
+ "product_zin": "Dezelfde Houtloadz-tafels",
+ "product": {
+  "naam": "Eiken meubels op maat van Houtloadz",
+  "tekst": "Dezelfde werkplaats, vijf verschillende redenen om een tafel te laten maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Geen standaardmaat. Gewoon jouw tafel.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik een tafel laten maken?", "waarom": "Een grote close-up van jullie eigen massief eiken tafel, met de belofte waar het om draait: met de hand gemaakt in jullie werkplaats in Dedemsvaart, op jouw maat. Wie scrolt, voelt het hout voordat hij iets leest."},
+  {"fase": "TOF", "ref": "N03", "titel": "Nergens de juiste tafel gevonden?", "invalshoek": "probleem → oplossing", "vraag": "Wat als ik in de winkel niets vind dat past?", "waarom": "Het probleem dat veel mensen herkennen, beantwoord met de woorden van een echte klant van jullie site: in de winkels niet geslaagd, dus een salontafel laten maken, precies zoals ze hem wilde."},
+  {"fase": "MOF", "ref": "N13", "titel": "Nieuw eiken of oud eiken?", "invalshoek": "vergelijken", "vraag": "Welk hout past bij mij?", "waarom": "Twee karakters naast elkaar, met jullie eigen foto's en jullie eigen omschrijving. Wie twijfelt tussen strak en doorleefd ziet in één keer het verschil, en wordt uitgenodigd het hout in de showroom te voelen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Drie manieren om bij jouw meubel te komen.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt dat, een tafel op maat?", "waarom": "Maatwerk klinkt voor veel mensen ingewikkeld. Jullie eigen drie routes, persoonlijk advies, zelf samenstellen of direct uit voorraad, maken het simpel. Met een foto van de showroom erboven."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kijk eerst thuis welke kleur past.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik zeker dat de kleur bij mijn vloer past?", "waarom": "Voor wie al bijna kiest: de kleurstalen die je thuis naast je vloer legt, gratis levering en montage van jullie tafels en de showroom op donderdag, vrijdag en zaterdag. Alles wat nog twijfel geeft, staat er in drie regels."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met een bijbaan in 2007", "kop": "Van bijbaan in een meubelmakerij naar een eigen werkplaats.", "tekst": "Het verhaal van Niels en Houtloadz: van een bijbaan in 2007 tot de eigen werkplaats in Dedemsvaart, waar elk meubel van begin tot eind gemaakt wordt.", "punten": ["Begin 2007 als bijbaan in een meubelmakerij", "Eind 2024 officieel van start", "FSC- en PEFC-gecertificeerd Europees eiken"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welk hout past bij jouw tafel?", "kop": "Welk hout past bij jouw tafel?", "tekst": "Een kleine gids door de vier materialen, met de kleurstalen als volgende stap voor wie nog twijfelt.", "punten": ["Nieuw eiken: veelzijdig in kleur en afwerking", "Oud eiken: doorleefd, met sporen van vroeger", "Notenhout en HPL naast elkaar"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
