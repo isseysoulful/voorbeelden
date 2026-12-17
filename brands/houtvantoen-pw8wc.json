@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "houtvantoen-pw8wc",
+ "merk": "Hout van Toen",
+ "domein": "houtvantoen.nl",
+ "lead_id": "2026-12-17-houtvantoen.nl",
+ "accent": "#AB9C86",
+ "kop": "Vijf advertenties voor Hout van Toen, klaar om te testen.",
+ "kop_kort": "Oud eikenhout uit Barneveld, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Hout van Toen, sinds 2017 maken jullie meubels, deuren en trappen van oud eikenhout, met de hand en volledig op maat in jullie eigen werkplaats in Barneveld. Jullie zagen en drogen de oude eiken balken zelf, en jullie eigen vakmensen leveren en monteren alles bij de klant thuis. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Hout van Toen te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 19 advertenties: tv-meubels en salontafels uit de collectie, de nieuwe showroom, keukens, sierbalken, de trapconfigurator en een vacature. Wie in Nederland advertenties over tv-meubels op maat ziet, ziet daarnaast onder andere Monoz (minstens 6 advertenties), Tv-kasten.nl (minstens 6), Studiomeen (minstens 6) en PUUUR (minstens 3). Wat jullie hebben en ik niet terugzag in jullie advertenties: jullie 4,9 van klanten met hun eigen woorden, de vijf stappen van wens tot montage, en dat jullie het hout zelf inkopen, drogen en zagen, zonder tussenhandel.",
+ "product_zin": "Hetzelfde oude eikenhout",
+ "product": {
+  "naam": "Hout van Toen meubels op maat van oud eikenhout",
+  "tekst": "Dezelfde werkplaats, vijf verschillende redenen om een meubel te laten maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Hout met een verleden. Gemaakt voor jouw huis.", "invalshoek": "het gevoel", "vraag": "Wat maakt oud eikenhout anders?", "waarom": "Jullie visgraatdeuren van oud eikenhout laten in één beeld zien wat geen fabrieksmeubel heeft: karakter. De advertentie verkoopt eerst dat gevoel, nog voordat iemand aan maten of prijzen denkt."},
+  {"fase": "TOF", "ref": "N03", "titel": "Past nét niet? Dan maken we hem op maat.", "invalshoek": "probleem → oplossing", "vraag": "Waar vind ik een meubel dat echt past?", "waarom": "Iedereen kent het meubel dat bijna past. Jullie belofte is precies het antwoord: jij bepaalt afmetingen, bewerking en afwerking, geen loze hoeken. Het zwevende tv-meubel naast de haard maakt het concreet."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt jouw meubel tot stand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat maatwerk eigenlijk in zijn werk?", "waarom": "Maatwerk voelt voor veel mensen ingewikkeld. Jullie vijf stappen, van wensen vertellen tot gebruiksklaar neerzetten, halen die drempel weg. De close-up van het oude eikenhout met de originele bout laat het ambacht zien."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,9 van onze klanten.", "invalshoek": "bewijs", "vraag": "Zijn andere klanten tevreden?", "waarom": "Bij een meubel van een paar duizend euro wil je weten of het goed komt. Jullie 4,9 en drie echte reviews over de showroom, de levering en het meedenken doen dat beter dan elke belofte."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kom het hout voelen in Barneveld.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst zien en voelen?", "waarom": "Voor wie al twijfelt tussen een paar meubels: het hele team in de showroom, met eigen levering en montage, een eerlijke prijs zonder tussenhandel en afspraak is afspraak. De laatste stap is langskomen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Dit hout heeft al een heel leven gehad", "kop": "Dit hout heeft al een heel leven gehad.", "tekst": "Het verhaal achter het hout: oude eiken balken, gebinten en spoorbielzen die jullie zelf zagen en drogen tot meubelplanken, met een uitnodiging voor de showroom en werkplaats.", "punten": ["Eigen voorraad oude eiken balken", "Zelf gezaagd en gedroogd, zonder tussenhandel", "Showroom en werkplaats in Barneveld"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Drie vragen die we vaak krijgen over maatwerk", "kop": "Drie vragen die we vaak krijgen over maatwerk.", "tekst": "Een kleine maatwerkgids met jullie eigen antwoorden: wat er kan, of maatwerk duur is (tv-meubel vanaf €825) en hoe je het hout schoonhoudt.", "punten": ["Eigenlijk alles is mogelijk", "Maatwerk hoeft niet duurder te zijn", "Onderhoud met een vochtige doek"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
