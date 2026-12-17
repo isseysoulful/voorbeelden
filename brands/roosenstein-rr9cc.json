@@ -1,0 +1,81 @@
+{
+  "v": 8,
+  "slug": "roosenstein-rr9cc",
+  "merk": "Roosenstein Wolke",
+  "domein": "roosensteinwolke.nl",
+  "lead_id": "2026-12-17-roosensteinwolke.nl",
+  "accent": "#1E2A44",
+  "kop": "Vijf advertenties voor Roosenstein Wolke, klaar om te testen.",
+  "kop_kort": "Bijna 140 jaar knitwear, vijf keer verteld.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Roosenstein Wolke, jullie verhaal begint in 1886 met een zeilpet in Sneek, en vijf generaties later maken jullie de Rooscap nog altijd. Wat me opviel: de Friese schipperstrui wordt al sinds de jaren 70 bij dezelfde breier gemaakt, met anti-pilling klasse 4 van 4, en jullie coupeuse repareert een trui liever dan dat hij wordt weggegooid. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Roosenstein Wolke te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 3 advertenties, twee rond 'since 1886' en een met de collectie. Wie in Nederland op schipperstruien let, ziet ook Lindbergh Fashion (34 advertenties tegelijk, waaronder 'Onze schipperstrui is perfect voor de winter') en Only for Men, dat schipperstruien in 2-voor-1-acties verkoopt. Wat jullie hebben en zij niet, en waar ik telkens een eigen advertentie van zou maken: de Rooscap en het familieverhaal, het gevoel van een trui die overal bij past, waarom de Fries jaren meegaat, de Ids in tien kleuren, en de reparatie door jullie eigen coupeuse.",
+  "product_zin": "Dezelfde Roosenstein Wolke knitwear",
+  "product": {
+    "naam": "Friese schipperstrui en Rooscap",
+    "tekst": "Dezelfde knitwear, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Sinds 1886.",
+      "invalshoek": "de maker",
+      "vraag": "Wie zit hierachter, en waarom zou ik ze vertrouwen?",
+      "waarom": "Een merk dat al vijf generaties bestaat is zeldzaam. Deze advertentie vertelt dat in twee zinnen, met de Rooscap die Johannes Roosenstein in 1886 in Sneek begon en die jullie nog altijd maken. Wie het verhaal kent, kijkt anders naar de prijs van een trui."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Aan boord. In de duinen. Of gewoon op dinsdag.",
+      "invalshoek": "het gevoel",
+      "vraag": "Past dit bij mijn leven, ook als ik geen schipper ben?",
+      "waarom": "Een schipperstrui klinkt voor veel mensen als iets voor op het water. Met jullie eigen woorden, 'aan boord, door de duinen of gewoon', laat deze advertentie zien dat de Ids een trui voor elke dag is."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N14",
+      "titel": "Waarom de Friese schipperstrui jaren meegaat.",
+      "invalshoek": "kenmerken",
+      "vraag": "Is €179 voor een trui het waard?",
+      "waarom": "Wie twijfelt over de prijs, wil weten wat hij krijgt. Vijf feiten van jullie eigen productpagina op een rij: zuivere scheerwol, anti-pilling klasse 4 van 4, dubbele boord, al 40 jaar dezelfde breier en gewoon machinewasbaar."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N07",
+      "titel": "Welke kleur wordt de jouwe?",
+      "invalshoek": "varianten",
+      "vraag": "Welke kleur en welke trui past bij mij?",
+      "waarom": "De Ids heeft de pasvorm van de Fries in een fijnere wol, voor wie de klassieke wol te stug vindt. Zes van de tien kleuren naast elkaar, met prijs en maten, maken kiezen makkelijk en sturen iemand meteen naar zijn kleur."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Gekocht voor jaren. Niet voor één seizoen.",
+      "invalshoek": "zekerheid",
+      "vraag": "Wat als hij niet past, of na jaren slijt?",
+      "waarom": "Voor wie bijna koopt. Truien die al meer dan 30 jaar gedragen worden, een coupeuse die reparaties doet, en 30 dagen om te retourneren of een andere maat te kiezen: alles van jullie eigen site, en het haalt de laatste twijfel weg."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Vijf generaties, één ambacht",
+      "kop": "Vijf generaties, één ambacht.",
+      "tekst": "Een mail voor nieuwe inschrijvers: het familieverhaal van 1886 tot nu in vijf jaartallen, van de eerste zeilpet in Sneek tot Hessel, de vijfde generatie, met de schipperstrui als rode draad.",
+      "punten": ["1886: de Rooscap in Sneek", "1965: de Friese schipperstrui", "Nog altijd dezelfde breier in de EU"]
+    },
+    {
+      "ref": "RE02",
+      "type": "Productspotlight",
+      "onderwerp": "Uitgelicht: de lange zeemansmuts",
+      "kop": "De lange zeemansmuts. Al 40 jaar onveranderd.",
+      "tekst": "Eén product uitgelicht: de muts waar opa Frans en oma Hetty mee begonnen, met de wol, de pasvorm, de signature stitch en de zes kleuren.",
+      "punten": ["100% wol, warm en zacht", "De signature stitch", "Zes kleuren, €49"]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
