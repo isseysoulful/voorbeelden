@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "artemis-zg6kj",
+ "merk": "Brouwerij Artemis",
+ "domein": "brouwerijartemis.nl",
+ "lead_id": "2026-12-17-brouwerijartemis.nl",
+ "accent": "#31503C",
+ "kop": "Vijf advertenties voor Brouwerij Artemis, klaar om te testen.",
+ "kop_kort": "Maak het beest los, in vijf advertenties.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Artemis, jullie brouwen op de boerderij in Flevoland, sinds 2017, en sinds dit jaar zelfs met eigen pilsmout van Zuyder Mout. Telen, mouten, brouwen en distilleren op één plek, en elk biertje heeft een eigen diertje op het etiket, van de vos op de Tripel tot de beer op de Stout. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Artemis te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu 1 advertentie, 'Beestachtig lekker bier'. Wie in Nederland advertenties over speciaalbier ziet, ziet daarnaast onder andere Stadsbrouwerij van Kollenburg (39 actieve advertenties) en Brouwerij Bluswater (21). Wat jullie hebben en ik niet terugzag in jullie advertenties: de boerderij en het eigen graan, de dieren op de etiketten als serie, de podiumplek van de Keiler, en de winterbieren als cadeau.",
+ "product_zin": "Dezelfde bieren",
+ "product": {
+  "naam": "Artemis speciaalbieren",
+  "tekst": "Dezelfde bieren, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N09", "titel": "Van Flevolandse bodem.", "invalshoek": "waar het vandaan komt", "vraag": "Wie maakt dit bier eigenlijk, en waar?", "waarom": "Jullie eigen oogstfoto laat zien wat bijna geen brouwerij kan laten zien: het graan groeit naast de brouwketel. Telen, mouten, brouwen maakt meteen duidelijk dat dit geen bier van een fabriek is."},
+  {"fase": "TOF", "ref": "N04", "titel": "Elk biertje een ander diertje.", "invalshoek": "humor en herkenning", "vraag": "Waarom zou ik deze fles uit het schap pakken?", "waarom": "Jullie etiketten zijn een verzameling: haas, vos, everzwijn, beer. Dat maakt nieuwsgierig en nodigt uit om ze allemaal te proberen, met jullie eigen zin 'Maak het beest los' als knop."},
+  {"fase": "MOF", "ref": "N12", "titel": "Op het podium bij de Brand bierbrouwwedstrijd.", "invalshoek": "bewijs", "vraag": "Is dit echt goed bier, of vooral een mooi etiket?", "waarom": "Wie twijfelt, wil weten of het klopt. De podiumplek van de Keiler in 2019 is bewijs van buitenaf, zonder dat jullie zelf iets hoeven te beloven."},
+  {"fase": "MOF", "ref": "N-smaakkaart", "titel": "Welke Artemis past bij jou?", "invalshoek": "keuze", "vraag": "Welk bier moet ik als eerste proberen?", "waarom": "Wie jullie kent, twijfelt vooral welk bier. Vijf flessen op een rij van licht naar donker, met alcohol en smaak uit jullie eigen productteksten, maken die keuze in één blik."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kruip je burcht in.", "invalshoek": "seizoen/cadeau", "vraag": "Wat bestel ik nu, voor de koude dagen of als cadeau?", "waarom": "Voor wie bijna koopt: drie winterbieren met prijs, en de optie om ze zaterdag zelf bij de brouwer op te halen. Jullie eigen zin over de burcht geeft er een knipoog bij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Bier van hier, van onze eigen boerderij", "kop": "Bier van hier, van onze eigen boerderij.", "tekst": "Een welkomstmail met jullie verhaal: Theo en Laura beginnen in 2017 op de boerderij, in 2022 komt Haegens Distillery, in 2026 Zuyder Mout met eigen pilsmout.", "punten": ["Op de boerderij in Flevoland gebrouwen", "Telen, mouten, brouwen, distilleren", "Bierderijwinkel elke zaterdag open"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Cadeau voor de bierliefhebber", "kop": "Cadeau voor de bierliefhebber.", "tekst": "Een cadeaumail met vier bieren voor de feestdagen, van de Barrelaged Barley Wine van € 6,50 tot de Stout, met de bierderijwinkel als ophaaloptie.", "punten": ["Barrelaged Barley Wine € 6,50", "Dubbel bock en Tripel € 3,50", "Zelf ophalen op zaterdag in Dronten"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
