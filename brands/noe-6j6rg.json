@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "noe-6j6rg",
+ "merk": "Noé Collections",
+ "domein": "noecollections.nl",
+ "lead_id": "2026-12-17-noecollections.nl",
+ "accent": "#644F24",
+ "kop": "Vijf advertenties voor Noé Collections, klaar om te testen.",
+ "kop_kort": "Geur als herinnering, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Noé, jullie maken in Breda handgemaakte sojakaarsen die meer zijn dan een geur: Noé Moments met een boodschap op het label, Rewined-kaarsen in wijnflessen van Bredase horecazaken, cocktailkaarsen in een echt glas en DIY-pakketten om zelf te maken. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Noé te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie nu 1 advertentie. Wie in Nederland advertenties over geurkaarsen ziet, ziet daarnaast onder andere Madevie (6 actieve advertenties) en NÛMA Home Fragrance (3). Wat jullie hebben en ik niet terugzag in jullie advertenties: de boodschappen van Noé Moments, het verhaal van de upcycled wijnflessen uit Breda, de cocktailkaarsen naast elkaar en de digitale Gift Card als lastminute cadeau.",
+ "product_zin": "Dezelfde Noé-kaarsen",
+ "product": {
+  "naam": "Handgemaakte geurkaarsen van Noé Collections",
+  "tekst": "Dezelfde kaarsen, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Voor de vriendin die alles al heeft.", "invalshoek": "iemand zoals ik", "vraag": "Wat geef ik iemand die alles al heeft?", "waarom": "Iedereen kent zo iemand. Noé Moments geeft het antwoord met een boodschap op het label, van I love you tot A True Friend, voor €19,95. Jullie eigen foto van de witte potten met goudfolie doet de rest."},
+  {"fase": "TOF", "ref": "N09", "titel": "Deze kaars was ooit een wijnfles in Breda.", "invalshoek": "transparantie", "vraag": "Wat maakt deze kaars anders?", "waarom": "Een zin die je laat stoppen met scrollen: de flessen komen van Bredase horecazaken en krijgen bij jullie een tweede leven als geurkaars van 100% sojawas. Dat verhaal staat op jullie productpagina, maar nog niet in een advertentie."},
+  {"fase": "MOF", "ref": "N10", "titel": "Alles zit erin. Jij maakt de kaars.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies in het pakket?", "waarom": "Wie twijfelt over een DIY-pakket wil weten wat er in de doos zit. Jullie eigen lijst, als afvinklijst onder de foto van het pakket: glas, sojawas, lont, geurolie, decoraties en de handleiding, voor €34,95 in een luxe zwarte verpakking."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke cocktail steek jij aan?", "invalshoek": "varianten", "vraag": "Welke kaars past bij mij?", "waarom": "Drie cocktailkaarsen naast elkaar, met naam en prijs: Espresso Martini, Pornstar Martini en de champagne coupe. Kiezen wordt een spelletje, en wie al weet welke cocktail hij drinkt, weet ook welke kaars het wordt."},
+  {"fase": "BOF", "ref": "N16", "titel": "Nog niets gevonden? Geef een moment.", "invalshoek": "seizoen/cadeau", "vraag": "Kan ik nog op tijd iets geven?", "waarom": "Voor wie in december nog zoekt: de digitale Gift Card zit direct in de mail, en de ontvanger kiest zelf tussen een kaars, de Candle Bar of een workshop in Breda. Met jullie eigen foto van de workshopkaarsen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Eén geur, en je bent ineens weer daar", "kop": "Eén geur, en je bent ineens weer daar.", "tekst": "Naomi vertelt waarom Noé in 2022 begon: geur, reizen en de herinneringen die daaraan vastzitten. Met haar eigen foto en de stap van kaars naar beleving in de winkel in Breda.", "punten": ["Waarom Noé begon in 2022", "Geur als herinnering", "Van kaars naar beleving: Candle Bar en workshops"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Een kaars met een boodschap, voor wie?", "kop": "Een kaars met een boodschap, voor wie?", "tekst": "Een korte cadeaugids door Noé Moments: per persoon de kaars met de juiste boodschap, en de Gift Card voor wie nog twijfelt.", "punten": ["Momcandle voor mama", "I love you en Tiny Miracle", "Digitale Gift Card als lastminute cadeau"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
