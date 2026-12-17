@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "renzo-snfh2",
+ "merk": "Renzo Roastery",
+ "domein": "renzo.coffee",
+ "lead_id": "2026-12-17-renzo.coffee",
+ "accent": "#63391E",
+ "kop": "Vijf advertenties voor Renzo Roastery, klaar om te testen.",
+ "kop_kort": "Kakelvers uit Tilburg, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Renzo, jullie branden in Tilburg specialty koffie in kleine batches op een Giesen W6, met bonen van boeren met wie jullie direct en eerlijk samenwerken, zoals Cesar Marin en zijn familie in Peru. Van een zachte Brazilië voor €9 tot de funky Santa Adela uit Nicaragua: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Renzo te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu 6 advertenties, allemaal over het proef- of cadeaupakket van €30. Wie in Nederland advertenties over koffiebonen ziet, ziet daarnaast onder andere Man met de Baard (minstens 19 advertenties) en Koffiebranderij Peeze (minstens 13). Wat jullie hebben en ik niet terugzag in jullie advertenties: de boeren en de plantages zelf, Sven aan de branderij, de smaakverschillen tussen jullie koffies, en de fietsbezorging in Tilburg voor €1.",
+ "product_zin": "Dezelfde Renzo-koffie",
+ "product": {
+  "naam": "Specialty koffie van Renzo Roastery",
+  "tekst": "Dezelfde branderij, vijf verschillende redenen om een zak koffie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Kakelvers. Vers gebrand in Brabant.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik verse koffie halen?", "waarom": "Jullie eigen belofte, groot in beeld: hoge kwaliteit, eerlijke inkoop, kakelvers. Met een hand om een kopje op een houten tafel voel je de ochtend al voordat je iets leest."},
+  {"fase": "TOF", "ref": "N05", "titel": "Wat maakt koffie eigenlijk specialty?", "invalshoek": "zoekvraag → antwoord", "vraag": "Wat is het verschil met gewone koffie?", "waarom": "Veel mensen kennen het woord specialty, maar weten niet wat erachter zit. Jullie antwoord staat al op de site: directe samenwerking met de boer, de herkomst van elke boon en branden in kleine batches. Met jullie eigen foto van de koffiebessen erboven."},
+  {"fase": "MOF", "ref": "N13", "titel": "Van zacht tot funky. Welke past bij jou?", "invalshoek": "vergelijken", "vraag": "Welke koffie moet ik nemen?", "waarom": "Drie koffies naast elkaar, met jullie eigen smaaklabels, de smaaktonen en de prijs. Wie twijfelt tussen een toegankelijke Brazilië en de funky Santa Adela ziet in één keer welke het wordt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van de boer naar jouw kopje.", "invalshoek": "hoe het werkt", "vraag": "Hoe vers is het echt, en hoe krijg ik het?", "waarom": "Drie stappen die jullie verschil laten zien: eerlijk ingekocht bij boeren als Cesar Marin, gebrand door Sven op de Giesen W6, en bezorgd op de fiets in Tilburg of gratis in heel Nederland vanaf €60."},
+  {"fase": "BOF", "ref": "N17", "titel": "Een cadeau dat elke ochtend smaakt.", "invalshoek": "zekerheid", "vraag": "Komt het op tijd en wat kost bezorgen?", "waarom": "Voor wie al bijna besteld heeft: de giftcard vanaf €20 die jullie geprint opsturen, gratis bezorging vanaf €60 en €1 fietsbezorging in Tilburg. Alles wat nog twijfel geeft, staat er in drie regels."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Een bak koffie begint ver voordat jij hem vasthoudt", "kop": "Een bak koffie begint ver voordat jij hem vasthoudt.", "tekst": "Het verhaal van boer tot branderij: de plantages, de directe samenwerkingen, en Sven die in Tilburg in kleine batches brandt.", "punten": ["Directe en eerlijke samenwerking met boeren", "Kleine batches op een Giesen W6", "Sven Bentum stelt zich voor"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke koffie past bij jou?", "kop": "Welke koffie past bij jou?", "tekst": "Een kleine gids door drie koffies uit de shop, van zacht en chocoladeachtig tot de meest funky koffie die jullie tot nu toe brandden.", "punten": ["Brazilië: chocolade, karamel, hazelnoot", "Costa Rica: melkchocolade en nectarine", "Santa Adela: roos, kers, rum en appel"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
