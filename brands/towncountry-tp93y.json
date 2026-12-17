@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "towncountry-tp93y",
+ "merk": "Town & Country",
+ "domein": "town-and-country.nl",
+ "lead_id": "2026-12-17-town-and-country.nl",
+ "accent": "#892333",
+ "kop": "Vijf advertenties voor Town & Country, klaar om te testen.",
+ "kop_kort": "Bedlinnen uit Portugal, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Town & Country, jullie bedlinnen wordt in Portugal gemaakt bij fabrikanten die jullie zelf regelmatig bezoeken, jullie linnen is aan beide kanten 100% linnen, en klanten geven jullie een 4,96 uit 5 over 656 beoordelingen. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Town & Country te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 2 advertenties, waaronder 'Slaap in zachtheid. Word wakker in luxe.' Wie in Nederland advertenties over dekbedovertrekken ziet, ziet daarnaast onder andere Beddengoeddeals.nl (minstens 189 advertenties), Ritser (4) en Sofiben (4). Wat jullie hebben en ik niet terugzag in jullie advertenties: de productie in Portugal, het verschil tussen linnen, percal en mousseline, de hoeslakens met hoeken van 35 cm voor dikke matrassen, en jullie reviews.",
+ "product_zin": "Hetzelfde Town & Country",
+ "product": {
+  "naam": "Town & Country dekbedovertrekken, hoeslakens en spreien",
+  "tekst": "Dezelfde collectie, vijf verschillende redenen om er iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Geniet jij ook zo van een fris opgemaakt bed?", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Jullie stellen die vraag zelf op de homepage, en wie ja zegt is precies jullie klant. Een foto van een lui ochtendje in jullie linnen laat het gevoel zien voordat er over stof of prijs wordt gepraat."},
+  {"fase": "TOF", "ref": "N05", "titel": "Een hoeslaken dat wél om je matras past.", "invalshoek": "zoekvraag → antwoord", "vraag": "Past dit om mijn dikke matras?", "waarom": "Veel mensen zoeken een hoeslaken voor een dik matras of topper. Jullie percal hoeslakens hebben hoeken van 35 cm voor matrassen tot 28 cm dik: een concreet antwoord op een concreet probleem, en een makkelijke eerste aankoop."},
+  {"fase": "MOF", "ref": "N09", "titel": "Gemaakt in Portugal. Gecontroleerd door ons.", "invalshoek": "transparantie", "vraag": "Waar en hoe wordt dit gemaakt?", "waarom": "Jullie bezoeken de fabrikanten in Portugal zelf en jullie linnen is aan beide kanten 100% linnen, 170 tot 180 gram per m². Wie twijfelt tussen jullie en een goedkopere webshop, ziet hier waar het verschil zit."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,96 uit 5, over 656 beoordelingen.", "invalshoek": "bewijs", "vraag": "Zijn andere kopers tevreden?", "waarom": "Een echte review van Marieke over de Mousseline rosewood, met de winkelwaardering van 4,96 uit 656 beoordelingen eronder. Bij beddengoed, waar je de stof niet kunt voelen, overtuigen andere kopers het best."},
+  {"fase": "BOF", "ref": "N17", "titel": "Binnen 1–2 dagen verzonden.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het in huis?", "waarom": "Voor wie al bijna besteld heeft: binnen 1 tot 2 dagen verzonden, gratis verzending vanaf €45 en de Mousseline zand vanaf €79,95. Alles wat de laatste twijfel wegneemt, in één beeld."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Linnen, percal of mousseline?", "kop": "Linnen, percal of mousseline: welke stof past bij jou?", "tekst": "Een kleine stoffengids: puur linnen, percal katoen, mousseline en gewassen katoen naast elkaar, met per stof wat je voelt en waarom je hem kiest.", "punten": ["Vier stoffen, één overzicht", "Met jullie eigen productinfo", "Helpt kiezen zonder te twijfelen"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Nieuw: Aqua Flower, twee kanten op", "kop": "Aqua Flower: country style, twee kanten op.", "tekst": "Een spotlight op het nieuwe dubbelzijdige Aqua Flower dekbedovertrek in percal, met wat het bijzonder maakt en de andere kleuren.", "punten": ["100% percal, 240 thread count", "Dubbelzijdig met twee dessins", "Vanaf €69,95, gratis verzonden"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
