@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "troostmaatje-sg94n",
+ "merk": "Troostmaatje",
+ "domein": "troostmaatje.nl",
+ "lead_id": "2026-12-17-troostmaatje.nl",
+ "accent": "#4E2B1F",
+ "kop": "Vijf advertenties voor Troostmaatje, klaar om te testen.",
+ "kop_kort": "Een omhelzing van 2,2 kilo, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Troostmaatje, jullie verzwaarde knuffels zijn begonnen met heimwee naar een kat op reis, en dat hoor je nog steeds terug: 2,2 kilo van top tot teen, een buikvakje voor het pittenzakje, een hartslagmodule en outfits per maatje. Met 685 reviews en een gemiddelde van 4,8 is er meer te vertellen dan één advertentie kan dragen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Troostmaatje te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu 9 advertenties, rond 'Ontmoet de Hond', 'Op tijd voor kerst' en 'Weer landen na een lange dag'. Wie in Nederland advertenties over verzwaringsknuffels ziet, ziet daarnaast onder andere Lotgenootje (meer dan 50 actieve advertenties) en Kudlworld (meer dan 40). Wat jullie hebben en ik niet terugzag in jullie advertenties: het verhaal van Donna en kat Tommie, de reviews van klanten, de keuze tussen beer, kat, hond, koe en teddy met eigen outfits, en 30 dagen proefknuffelen.",
+ "product_zin": "Dezelfde verzwaarde knuffels",
+ "product": {
+  "naam": "Verzwaringsknuffels van Troostmaatje",
+  "tekst": "Dezelfde knuffels van 2,2 kg, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Op reis miste ik mijn kat. Dus maakten we er een.", "invalshoek": "het verhaal van de maker", "vraag": "Waar komt dit merk vandaan?", "waarom": "Jullie beste verhaal staat op de over-ons-pagina: Donna kreeg op reis heimwee naar haar kat Tommie en wilde een knuffel met ongeveer het formaat en gewicht van een huisdier. Een eerlijk begin laat mensen stoppen met scrollen, en het staat nog niet in een advertentie."},
+  {"fase": "TOF", "ref": "N06", "titel": "2,2 kg. Van top tot teen verzwaard.", "invalshoek": "uniek product", "vraag": "Wat maakt deze knuffel anders?", "waarom": "Het gewicht is wat Troostmaatje anders maakt dan elke andere knuffel. Eén groot getal en jullie eigen foto van de teddy op de poef: in een seconde duidelijk, zonder uitleg."},
+  {"fase": "MOF", "ref": "N12", "titel": "685 reviews. Dit is er één van.", "invalshoek": "bewijs", "vraag": "Werkt het echt voor anderen?", "waarom": "Wie twijfelt, wil horen van iemand zoals hij. Een echte review van Carolien over haar kat, met jullie 4,8 uit 5 en 5.000+ klanten eronder, zegt meer dan elke claim van het merk zelf."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welk maatje wordt het?", "invalshoek": "varianten", "vraag": "Welke past bij mij?", "waarom": "Beer, kat, hond, koe of teddy, en dan nog een eigen tuinbroek erbij. Kiezen wordt een spelletje, en wie al een favoriet heeft, heeft ook al bijna besteld. Met jullie eigen productfoto's en de prijs vanaf €59,95."},
+  {"fase": "BOF", "ref": "N17", "titel": "30 dagen proefknuffelen.", "invalshoek": "zekerheid · cadeau", "vraag": "Wat als het niet bevalt, en is het op tijd?", "waarom": "Voor wie bijna besteld heeft: alle zekerheden van jullie site op een rij. Vóór 17:00 besteld is morgen knuffelen, gratis verzending, het cadeaupapier voor €4,95 en 30 dagen om het te proberen. Precies goed in de weken voor kerst."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met heimwee naar een kat", "kop": "Het begon met heimwee naar een kat.", "tekst": "Donna vertelt hoe Troostmaatje ontstond: van heimwee op reis via schetsen aan de keukentafel en de eerste samples tot de start van de verkoop in juni 2025.", "punten": ["Waarom Donna en Julius begonnen", "Van eerste sample tot échte omhelzing", "Wat er in een maatje zit"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Vier manieren om je maatje nóg fijner te maken", "kop": "Vier manieren om je maatje nóg fijner te maken", "tekst": "Een korte gids langs de extra's: het verwarmbare pittenzakje, de hartslagmodule, de geluidsmodule en de knuffelkruik, met prijzen.", "punten": ["Warmte in het buikvakje", "Een hartslag van 60 BPM", "Een eigen boodschap in de geluidsmodule"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
