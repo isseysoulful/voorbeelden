@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "bijpip-mnjrf",
+ "merk": "Bij pip",
+ "domein": "bijpip.nl",
+ "lead_id": "2026-12-17-bijpip.nl",
+ "accent": "#883756",
+ "kop": "Vijf advertenties voor Bij pip, klaar om te testen.",
+ "kop_kort": "Van een kaartje een feestje, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Bij pip, Marinka ontwerpt de kaarten zelf, zoekt er papier, lint en stickers bij die precies passen, en pakt elke bestelling met de hand in, met een kleine verrassing erbij. Wat begon in de winkel van haar ouders, is nu een webshop met verkooppunten door heel Zeeland. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Bij pip te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu 1 advertentie, een carrousel met kaarten uit de catalogus; eerder liepen er kerstverpakkingen, inpakmateriaal en een Black Friday-actie. ROIAN en Jolly Wrinkles adverteren nu ook met wenskaarten (elk 1 advertentie). Wat ik niet terugzag in jullie advertenties: dat Marinka de kaarten zelf ontwerpt, dat één persoon alles met de hand inpakt, de foto's van achter de schermen, de reviews van klanten en 'voor 15:00 besteld, vandaag op de post'.",
+ "product_zin": "Dezelfde Bij pip",
+ "product": {
+  "naam": "Kaarten en inpakmateriaal van Bij pip",
+  "tekst": "Dezelfde winkel, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het pakje is al half het cadeau.", "invalshoek": "het gevoel", "vraag": "Hoe maak ik van een cadeautje iets bijzonders?", "waarom": "Jullie eigen motto 'Maak van elk cadeau een feestje' is precies het gevoel dat iemand wil hebben als ze een cadeau geeft. De foto van het pakje met 'Van harte!' laat dat zien zonder uitleg."},
+  {"fase": "TOF", "ref": "N05", "titel": "Een kaartje dat echt bij het cadeau past?", "invalshoek": "zoekvraag → antwoord", "vraag": "Waar vind ik kaart en inpakpapier die bij elkaar passen?", "waarom": "Wie een cadeau inpakt, zoekt los naar een kaart, papier en lint. Jullie combineren dat al: kaart, papier, lint en sticker in dezelfde kleuren, en inpakken op verzoek."},
+  {"fase": "MOF", "ref": "N06", "titel": "Eén persoon die alles inpakt. Met de hand.", "invalshoek": "de maker", "vraag": "Wie zit hier eigenlijk achter?", "waarom": "Bij een kleine webshop koop je ook de persoon. Marinka aan het werk in haar eigen ruimte, met de zelf ontworpen kaarten en de verrassing bij elke bestelling, maakt dat het geen anoniem pakketje wordt."},
+  {"fase": "MOF", "ref": "N12", "titel": "Wat klanten zeggen.", "invalshoek": "bewijs", "vraag": "Is het echt zo leuk als het eruitziet?", "waarom": "Drie echte reacties van jullie homepage, van de webshop, de fair en het afhalen, onder jullie foto van de waaier kaarten. Dat overtuigt wie twijfelt meer dan een korting."},
+  {"fase": "BOF", "ref": "N17", "titel": "Voor 15:00 besteld, vandaag op de post.", "invalshoek": "zekerheid", "vraag": "Is het op tijd binnen?", "waarom": "Een kaartje koop je vaak op het laatste moment. Vandaag op de post, gratis verzenden vanaf €65, gratis afhalen in Oostkapelle en appen mag altijd: alle twijfel weg voor wie al bijna besteld heeft."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van de zorg naar Bij Pip", "kop": "Hoi, ik ben Marinka.", "tekst": "Een merkverhaal in Marinka's eigen stem: van de zorg naar haar eigen webshop, begonnen met zelf ontworpen kaarten in de winkel van haar ouders.", "punten": ["Kaarten zelf ontworpen", "Elke bestelling met de hand ingepakt", "Op afspraak shoppen in Oostkapelle"]},
+  {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Voor welk moment zoek je een kaartje?", "kop": "Voor welk moment zoek je een kaartje?", "tekst": "Een kleine cadeaugids: vier zelf ontworpen kaarten per gelegenheid, met drie stappen om er met papier, lint en sticker een feestje van te maken.", "punten": ["Geboorte, verjaardag, bedankje, feestje", "Wenskaarten vanaf € 1,60", "Laten inpakken en direct naar de jarige sturen"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
