@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "vantafel-h4quf",
+ "merk": "Van Tafel",
+ "domein": "vantafel.nl",
+ "lead_id": "2026-12-17-vantafel.nl",
+ "accent": "#87826c",
+ "kop": "Vijf advertenties voor Van Tafel, klaar om te testen.",
+ "kop_kort": "Op maat gemaakt, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Van Tafel, jullie maken tafels, stoelen, kasten en taatsdeuren op maat in jullie eigen werkplaats in Oirschot, met een eigen spuiterij en jullie eigen bezorging. Een adviesgesprek van anderhalf uur met een rondleiding door de werkplaats, en de meubelhistorie van Marc's opa en vader bij Teurlincx & Meijers: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Van Tafel te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu zo'n 16 advertenties, vooral over de poef-actie, gratis kleurstalen, maatwerk uit eigen werkplaats en een afspraak plannen. Wie naar een tafel op maat zoekt, ziet ook Trend Table (zo'n 16 advertenties tegelijk) en Firma Hout & Staal (12). Wat jullie hebben en ik niet terugzag in jullie advertenties: het adviesgesprek van 1,5 uur met rondleiding door de werkplaats, de eigen spuiterij en bezorging, gratis montage op de begane grond, en het verhaal van Oirschot als meubeldorp.",
+ "product_zin": "Dezelfde Van Tafel",
+ "product": {
+  "naam": "Tafels, stoelen en meubels op maat",
+  "tekst": "Hetzelfde assortiment, vijf verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Een eettafel die precies past?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Waar vind ik een tafel die echt in mijn ruimte past?",
+   "waarom": "Wie een eettafel zoekt, loopt vaak vast op standaardmaten. De vraag uit hun eigen hoofd als kop, met jullie antwoord eronder: vorm, maat, houtsoort en afwerking kies je zelf."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Van ruwe plank tot jouw tafel.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Meubels online voelen al snel als fabriekswerk. Een echte foto uit jullie werkplaats laat zien dat er vakmensen in Oirschot aan werken, inclusief eigen spuiterij en bezorging."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt jouw tafel tot stand.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat, een meubel op maat laten maken?",
+   "waarom": "Maatwerk voelt voor veel mensen als een groot, onduidelijk traject. Vier stappen, van het adviesgesprek van 1,5 uur tot de montage thuis, maken het overzichtelijk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Goed om te weten.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar moet ik rekening mee houden?",
+   "waarom": "Wie twijfelt, wil weten hoe kiezen, bezorgen en afspreken werkt. Vier feiten van jullie eigen site nemen die vragen weg voordat ze een drempel worden."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Een poef op maat cadeau.",
+   "invalshoek": "een goede deal",
+   "vraag": "Waarom nu beslissen?",
+   "waarom": "Wie Van Tafel al kent, heeft een reden nodig om nu een afspraak te maken. Jullie actie met een poef op maat ter waarde van €300 tot en met 15 januari geeft die reden."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Oirschot is van oudsher een meubeldorp",
+   "kop": "Oirschot is van oudsher een meubeldorp.",
+   "tekst": "Het verhaal achter Van Tafel: Marc's opa en vader bij Teurlincx & Meijers, en alles onder één dak, van advies tot bezorging.",
+   "punten": [
+    "Met de hand gemaakt in Oirschot",
+    "Eigen werkplaats en spuiterij",
+    "Geen enkel meubel hetzelfde"
+   ]
+  },
+  {
+   "ref": "RE03",
+   "type": "Kleine gids",
+   "onderwerp": "Zo haal je het meeste uit je bezoek aan de toonkamer",
+   "kop": "Zo haal je het meeste uit je bezoek aan de toonkamer.",
+   "tekst": "Vier tips uit jullie eigen toonkamerpagina, als mail voor iedereen die twijfelt of ze al langs kunnen komen.",
+   "punten": [
+    "Breng foto's van je interieur mee",
+    "Neem kleurstalen mee naar huis",
+    "Kom op afspraak, ook 's avonds"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
