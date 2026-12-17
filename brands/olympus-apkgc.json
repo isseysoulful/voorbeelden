@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "olympus-apkgc",
+  "merk": "Olympus Jewelry",
+  "domein": "olympusjewelry.nl",
+  "lead_id": "2026-12-17-olympusjewelry.nl",
+  "accent": "#D4AF37",
+  "kop": "Vijf advertenties voor Olympus Jewelry, klaar om te testen.",
+  "kop_kort": "Van Zeus om je nek tot levenslange garantie.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Olympus Jewelry, jullie hangers hebben iets wat de meeste herensieraden missen: een verhaal. Zeus, Athena's uil, Medusa, Icarus, allemaal op premium 316L staal met 18k PVD-goud. Daarbij een 4,86 uit 666 reviews, levenslange garantie tegen vervagen en groen worden, en gratis verzending binnen de EU. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Olympus Jewelry te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 10 advertenties, vooral 'Buy 2, Get 1 Free', 'Make a set'-carrousels en 'Blijvende kwaliteit. Tijdloze stijl.'. Wie in Nederland herensieraden zoekt, ziet onder andere Ninetwofive, Thomasiny en Papilio Design, samen 192 advertenties tegelijk, vooral met gratis cadeaus en kortingscodes. Wat jullie hebben en ik niet terugzag in jullie advertenties: het verhaal van de goden achter elke hanger, jullie 4,86 uit 666 reviews, en het antwoord op de vraag die elke koper van stalen sieraden heeft: verkleurt het?",
+  "product_zin": "Dezelfde sieraden",
+  "product": {
+    "naam": "Olympus Jewelry kettingen en hangers",
+    "tekst": "Dezelfde collectie, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {"fase": "TOF", "ref": "N02", "titel": "Zeus om je nek. Gewoon op een dinsdag.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om dit te dragen?", "waarom": "Jullie merk draait om 'Be a god amongst men'. Jullie eigen foto uit Rome met de Zeus-hanger laat dat gevoel zien zonder uitleg, en de knipoog naar een gewone dinsdag maakt het draagbaar voor elke dag."},
+    {"fase": "TOF", "ref": "N01", "titel": "Ketting om in de gym? Hij kan ertegen.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Veel mannen twijfelen of een ketting wel past bij hun leven. Wie traint, herkent zich meteen, en jullie geven het antwoord zelf al: water- en zweetbestendig, en hij verkleurt niet tijdens het sporten."},
+    {"fase": "MOF", "ref": "N09", "titel": "Wat zit er onder dat goud?", "invalshoek": "transparantie", "vraag": "Waarom is dit beter dan een goedkope ketting?", "waarom": "Bij € 50 voor een gouden ketting denkt iedereen aan een dun laagje dat afbladdert. Laten zien wat erin zit, premium 316L staal met 18k PVD-plating die volgens jullie tot 10 keer sterker is dan een traditionele coating, neemt die twijfel weg."},
+    {"fase": "MOF", "ref": "N12", "titel": "4,86 gemiddeld uit 666 reviews.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Een merk uit 2022 moet bewijzen dat het meer is dan een mooie foto. Jullie 4,86 uit 666 productreviews, met de Cuban Chain 3 mm op 4,93 uit 28, zegt dat sneller dan elke productbeschrijving."},
+    {"fase": "BOF", "ref": "N17", "titel": "Verkleurt hij toch? Dan krijg je een nieuwe.", "invalshoek": "zekerheid", "vraag": "Wat als hij na een paar maanden verkleurt?", "waarom": "De laatste twijfel bij stalen sieraden is groen worden of vervagen. Jullie levenslange garantie daarop, gratis verzending binnen de EU en verzending dezelfde of volgende werkdag halen die twijfel weg, precies voor wie al bijna besteld heeft."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Elke hanger heeft een god achter zich", "kop": "Elke hanger heeft een god achter zich.", "tekst": "Het verhaal van Olympus Jewelry, sinds 2022 uit Nederland, en vier hangers met hun god: Zeus, Athena's Owl, Medusa en de nieuwe Icarus Wings.", "punten": ["Geïnspireerd op de Griekse goden en mythes", "Premium 316L staal, 18k goud of zilver", "Levenslange garantie tegen vervagen"]},
+    {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke ketting past bij jou?", "kop": "Welke ketting past bij jou?", "tekst": "Cuban, Rope of Figaro, en 3, 5 of 7 mm: een korte gids die de keuze makkelijk maakt, met de prijzen erbij.", "punten": ["Drie schakels uitgelegd", "3 mm € 54, 5 mm € 59, 7 mm € 64", "In 18k goud of zilver"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
