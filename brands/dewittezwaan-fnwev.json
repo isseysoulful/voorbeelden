@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "dewittezwaan-fnwev",
+  "merk": "De Witte Zwaan",
+  "domein": "dewittezwaan.be",
+  "lead_id": "2026-12-17-dewittezwaan.be",
+  "accent": "#1A1A18",
+  "kop": "Vijf advertenties voor De Witte Zwaan, klaar om te testen.",
+  "kop_kort": "Vijf generaties koffie, vijf redenen om te proeven.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team De Witte Zwaan, jullie hebben iets wat bijna geen koffiemerk heeft: een branderij die sinds 1902 in dezelfde familie zit, met Pieter-Jan als vijfde generatie. Wat me opviel: op elke zak staan herkomst, hoogte, variëteit en oogstmethode, de kleur van het etiket vertelt de smaak en een symbooltje de zetwijze. En elke classic scoort minstens 84+, elke specialty 86+. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor De Witte Zwaan te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 13 advertenties, onder meer rond persoonlijk advies in de winkel, koffiecadeaus en de koffiebox, de Santa Blend, specialty koffies en koffie op de werkvloer. Wie in Nederland koffiebonen online zoekt, ziet ook Man met de Baard (73 advertenties tegelijk, met onder meer 20% korting op de eerste bestelling) en Bocca Coffee Roasters (4, rond 'koffiebarkwaliteit, gewoon thuis' en herleidbaar tot aan de boer). Wat jullie hebben en zij niet, en waar ik telkens een eigen advertentie van zou maken: vijf generaties koffiebranders, maling voor elke zetwijze, de zak die alles vertelt, de keuze tussen classic en specialty, en de giftbox voor onder de kerstboom.",
+  "product_zin": "Dezelfde koffie van De Witte Zwaan",
+  "product": {
+    "naam": "Koffie van De Witte Zwaan",
+    "tekst": "Dezelfde vers gebrande koffie, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Vijfde generatie. Nog elke week aan de brander.",
+      "invalshoek": "de maker",
+      "vraag": "Wie brandt mijn koffie eigenlijk?",
+      "waarom": "Een familiebranderij sinds 1902 is een verhaal dat niemand kan namaken. Deze advertentie zet Pieter-Jan, de vijfde generatie, vooraan, met jullie eigen foto van hem en een zak koffie. Wie jullie nog niet kent, snapt meteen dat dit geen supermarktkoffie is."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N01",
+      "titel": "Koffie zoals in de koffiebar. Maar dan thuis.",
+      "invalshoek": "iemand zoals ik",
+      "vraag": "Heb ik hier wel de juiste machine voor?",
+      "waarom": "Voor de thuisbarista die net een espressomachine of een V60 heeft. Elke koffie bestel je in bonen of gemalen voor espresso, filter of cafetière. Dat neemt de twijfel weg of het wel past bij wat er thuis op het aanrecht staat."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N09",
+      "titel": "Alles wat je wilt weten, staat op de zak.",
+      "invalshoek": "transparantie",
+      "vraag": "Hoe weet ik of deze koffie bij mijn smaak past?",
+      "waarom": "Jullie zak vertelt herkomst, smaakprofiel, hoogte, variëteit, oogstmethode en brandmethode, met een kleur voor de smaak en een symbooltje voor de zetwijze. Bijna niemand laat dat zien. Deze advertentie maakt van de verpakking het bewijs."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N13",
+      "titel": "Classic of specialty?",
+      "invalshoek": "vergelijken",
+      "vraag": "Wat is het verschil, en welke moet ik nemen?",
+      "waarom": "Wie twijfelt tussen een vertrouwde blend en iets uitgesprokens, krijgt hier het antwoord naast elkaar: classics met minimaal 84+, specialty met minimaal 86+, met een echte prijs per kant. Zo wordt kiezen makkelijk in plaats van spannend."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Een koffieliefhebber op je lijstje?",
+      "invalshoek": "seizoen/cadeau",
+      "vraag": "Wat geef ik iemand die van goede koffie houdt?",
+      "waarom": "Voor wie nu een kerstcadeau zoekt. De Classic Collection met R-blend, Houseblend en Darkblend, een brew guide erbij, voor €28, en jullie sturen hem naar elk adres. Een concreet cadeau met prijs, op het moment dat mensen kopen."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Vijf generaties, één koffiebranderij",
+      "kop": "Vijf generaties, één koffiebranderij.",
+      "tekst": "Een mail voor nieuwe inschrijvers: hoe De Witte Zwaan in 1902 begon, de verhuizing naar de Boelare in Eeklo, Pieter-Jan als vijfde generatie en wat jullie anders doen, van de boon tot het lichter branden.",
+      "punten": [
+        "Sinds 1902 in dezelfde familie",
+        "Elke week vers gebrand in Lievegem",
+        "Direct trade met de boeren"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Welke maling past bij jouw zetwijze?",
+      "kop": "Welke maling past bij jouw zetwijze?",
+      "tekst": "Een korte gids: espresso, filter, cafetière of bonen, wat past bij welke machine, en hoe je op het etiket meteen ziet welke zetwijze jullie aanraden.",
+      "punten": [
+        "Fijn, medium of grof gemalen",
+        "Symbooltje op het etiket = zetwijze",
+        "Doorklik naar de Brewguide"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
