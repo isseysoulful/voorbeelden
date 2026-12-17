@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "gonna-bke7d",
+  "merk": "GONNA",
+  "domein": "gonnafuel.nl",
+  "lead_id": "2026-12-17-gonnafuel.nl",
+  "accent": "#D4FF32",
+  "kop": "Vijf advertenties voor GONNA, klaar om te testen.",
+  "kop_kort": "Vijf redenen om voor GONNA te gaan.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team GONNA, jullie merk voelt meteen anders dan de rest van het sportvoedingsschap: zwart-wit beeld, dat limoengeel en een verhaal dat begint met intentie in plaats van met labtaal. Wat me opviel: een 4,91 uit 449 reviews, 48 g koolhydraten in één strip, vandaag verzonden uit Amsterdam en een belofte die ik zelden zie: weinig producten, met opzet. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor GONNA te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu vijf advertenties, en alle vijf gaan over de Kerstbox van €55. Andere aanbieders van sportvoeding in Nederland adverteren daar nu weinig: Velosportvoeding.nl met één advertentie en Sports Nutrition Advice met twee, vooral productlijsten van Maurten. Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: de belofte aan jezelf ('Ik ga de marathon lopen'), de chew als alternatief voor plakkerige gels, jullie eerlijke formules zonder tussenhandel, de 449 reviews, en de zekerheid van snelle verzending uit Amsterdam.",
+  "product_zin": "Dezelfde fuel",
+  "product": {
+    "naam": "C.O1 Carb Chew",
+    "tekst": "Dezelfde sportvoeding, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 2, 4],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N01",
+      "titel": "Ik ga de marathon lopen.",
+      "invalshoek": "iemand zoals ik",
+      "vraag": "Is dit merk voor iemand zoals ik?",
+      "waarom": "Jullie 'Ons verhaal' begint met de zinnen die elke duursporter tegen zichzelf zegt: ik ga de marathon lopen, ik ga de Ironman uitlopen, ik ga opnieuw beginnen. Wie jullie nog niet kent, herkent zichzelf daarin voordat er één product in beeld is. Met jullie eigen studiofoto van de bidon in het achterzakje."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N03",
+      "titel": "Vermijd de gels.",
+      "invalshoek": "probleem → oplossing",
+      "vraag": "Wat is er mis met de gels die ik nu neem?",
+      "waarom": "Iedere loper of fietser kent het gedoe met gels. Jullie zeggen het zelf al op de site ('Vermijd de gels'), en de C.O1 Carb Chew is het antwoord: 48 g koolhydraten per strip, gewoon in je zak. Op jullie eigen foto van handen die een strip openmaken naast een rode bidon."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N09",
+      "titel": "Formules die je in één zin kunt uitleggen.",
+      "invalshoek": "transparantie",
+      "vraag": "Waarom zou ik GONNA nemen en niet een bekend merk?",
+      "waarom": "Jullie zeggen hardop wat de rest van de industrie verzwijgt: simpele formules, precies vertellen wat erin zit en eerlijke prijzen door de tussenhandel weg te snijden. Die vier beloftes van jullie site staan hier als lijstje onder de foto van de drankmix, voor wie al twijfelt tussen merken."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N12",
+      "titel": "4,91 uit 449 reviews.",
+      "invalshoek": "bewijs",
+      "vraag": "Werkt het echt in een wedstrijd?",
+      "waarom": "Een echte review van jullie homepage, van Michiel: de marathon van Den Haag gelopen op 5 strips, veel fijner dan gels. Samen met jullie score van 4,91 uit 449 reviews is dat sterker dan iets wat jullie zelf over de chew kunnen zeggen. In jullie limoengeel, met de echte packshot."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Klaar voor je volgende start.",
+      "invalshoek": "zekerheid",
+      "vraag": "Heb ik het op tijd binnen?",
+      "waarom": "Wie bijna besteld heeft, wil weten dat het snel en zonder gedoe gaat. Jullie hebben daar drie sterke punten voor die nu in geen enkele advertentie staan: vandaag verzonden uit Amsterdam, gratis verzending vanaf €55 en gemaakt in de Benelux. Met jullie eigen foto van de teal bidon naast de loopschoenen."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Twee vrienden en een shot die je nergens kon kopen",
+      "kop": "Twee vrienden en een shot die je nergens kon kopen.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers in jullie eigen woorden: Tom de triatleet, Bas van merk en design, en waarom jullie weinig producten maken met formules die je in één zin kunt uitleggen.",
+      "punten": [
+        "Begonnen als twee vrienden",
+        "Weinig producten, met opzet",
+        "Eerlijke prijzen zonder tussenhandel"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Drie manieren om te fuelen",
+      "kop": "Drie manieren om te fuelen. Kies wat bij jouw training past.",
+      "tekst": "Een korte gids door jullie drie producten: de drankmix in je bidon, de chew in je zak en de performance shot wanneer jij hem nodig hebt, met een link naar de Fuel Calculator.",
+      "punten": [
+        "D.O1: 32 g per schep, in je bidon",
+        "C.O1: 48 g per strip, in je zak",
+        "P.O1: 200 mg cafeïne, voor de start"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
