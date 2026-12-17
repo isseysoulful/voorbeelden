@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "worldofwater-2rusq",
+  "merk": "World of Water",
+  "domein": "worldofwater.nl",
+  "lead_id": "2026-12-17-worldofwater.nl",
+  "accent": "#000D63",
+  "kop": "Vijf advertenties voor World of Water, klaar om te testen.",
+  "kop_kort": "Eén fles, vijf redenen om haar te kiezen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi Elenoor, de Queen of Water is zo'n product dat je op een foto meteen wilt vastpakken: helder glas, roségouden doppen en de kristallen zichtbaar in de bodem. Wat me opviel: de fles is van borosilicaatglas met 200 gram echte kristallen in een afgesloten dubbele bodem, ze komt in een luxe koker, en de Vlinderlijn heeft doppen die kunstenares Nicôle Coffe met de hand beschildert. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor de Queen of Water te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu één advertentie, voor de Queen of Water met rozenkwarts. Wie in Nederland rond beter of mooier drinkwater adverteert, ziet bijvoorbeeld FluoFree (6 advertenties tegelijk, vooral over waterfilters en meetresultaten). Wat jullie hebben en zij niet, en waar ik telkens een eigen advertentie van zou maken: weg met wegwerpplastic, de keuze uit je eigen steen, wat er precies in de fles zit, de handbeschilderde Vlinderlijn, en een cadeau dat al ingepakt in een koker aankomt.",
+  "product_zin": "Dezelfde Queen of Water",
+  "product": {
+    "naam": "Queen of Water",
+    "tekst": "Dezelfde glazen fles met kristallen, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N03",
+      "titel": "Zeg vaarwel tegen wegwerpplastic.",
+      "invalshoek": "probleem → oplossing",
+      "vraag": "Hoe drink ik meer water zonder steeds plastic flesjes te kopen?",
+      "waarom": "Jullie eigen productpagina zegt het al: zeg vaarwel tegen wegwerpplastic. Dat herkent iedereen, ook wie nog nooit van kristallen in een fles heeft gehoord. De advertentie begint bij dat probleem en laat dan jullie echte foto zien van de fles in de macramé bag, met in één zin waar hij van gemaakt is en waar hij overal mee naartoe kan."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N07",
+      "titel": "Welke steen past bij jou?",
+      "invalshoek": "varianten",
+      "vraag": "Welke van die flessen is nou voor mij?",
+      "waarom": "Kiezen is leuk, zolang je ziet waaruit. Deze advertentie zet vier varianten naast elkaar met jullie eigen productfoto's en prijzen (rozenkwarts €34,95, obsidiaan en groene aventurijn €44,95, alle kristallen €119,95) en verwijst wie twijfelt naar jullie Kristal Quiz."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N14",
+      "titel": "Wat zit er in de fles?",
+      "invalshoek": "kenmerken",
+      "vraag": "Is dit gewoon een mooie fles, of is hij ook goed gemaakt?",
+      "waarom": "Wie geïnteresseerd is, wil weten waar hij voor betaalt. Vier feiten van jullie eigen site op een rij naast de fles: borosilicaatglas, roestvrijstalen BPA-vrije doppen, 200 gram echte kristallen in een afgesloten dubbele bodem en de luxe koker. Geen beloftes over wat het water doet, alleen wat erin zit."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N06",
+      "titel": "Iedere dop is uniek.",
+      "invalshoek": "de maker",
+      "vraag": "Heeft straks iedereen dezelfde fles als ik?",
+      "waarom": "De Vlinderlijn is jullie meest bijzondere product, maar staat nu alleen in de webshop. Deze advertentie laat vier van de handbeschilderde doppen groot zien en noemt de maker, kunstenares Nicôle Coffe. Dat maakt de prijs van €64,95 meteen logisch: je koopt een stuk dat niemand anders heeft."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Ingepakt geleverd, direct klaar om te geven.",
+      "invalshoek": "seizoen/cadeau",
+      "vraag": "Kan ik dit zo cadeau doen, zonder zelf in te pakken?",
+      "waarom": "Voor wie al aan iemand denkt. Jullie belofte 'liefdevol verpakt, direct klaar om te geven' wordt de kop, met de echte foto van fles en koker. Daaronder wat er in de doos zit, het Message in a Bottle-kaartje van €3 voor een eigen wens, en de prijs vanaf €34,95."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Hoe de Queen of Water begon",
+      "kop": "Hoe een zoektocht naar beter water begon in Den Haag.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers in Elenoors eigen woorden: hoe haar zoektocht naar water begon, hoe daar de Queen of Water uit ontstond, en waar je op kunt rekenen.",
+      "punten": [
+        "Ontstaan aan het Noordeinde in Den Haag",
+        "200 gram echte kristallen per fles",
+        "Geleverd in een luxe koker"
+      ]
+    },
+    {
+      "ref": "RE02",
+      "type": "Productspotlight",
+      "onderwerp": "Van elke vlinderdop maar één",
+      "kop": "Een vlinder op je fles, en van elke dop maar één.",
+      "tekst": "Een mail over de limited edition Vlinderlijn: wie de doppen beschildert, welke vier er nog zijn en met welke kristallen.",
+      "punten": [
+        "Handbeschilderd door Nicôle Coffe",
+        "Iedere dop is uniek",
+        "€64,95 per fles"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
