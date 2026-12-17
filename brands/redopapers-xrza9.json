@@ -1,0 +1,89 @@
+{
+ "v": 8,
+ "slug": "redopapers-xrza9",
+ "merk": "Redopapers",
+ "domein": "redopapers.com",
+ "lead_id": "2026-12-17-redopapers.com",
+ "accent": "#0045ab",
+ "kop": "Vijf advertenties voor Redopapers, klaar om te testen.",
+ "kop_kort": "Van festivalbanner tot agenda, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Redopapers, sinds 2015 maken jullie planners en notitieboeken van misprints, restpapier en oude reclamedoeken, met de hand in Antwerpen. Elke cover is een unieke uitsnijding, de agenda 2027 komt in 25 covers, en een vol notitieboek krijgt gewoon een nieuw binnenwerk. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Redopapers te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 16 advertenties, vooral rond de agenda 2027, 10% korting op de cadeausets en het gratis cadeauzakje. Wie in Nederland zoekt op een planner voor 2027, ziet onder andere Planjeweek.nl (zeker 40 advertenties tegelijk) en New Moon Change (2). Wat jullie hebben en ik niet terugzag in jullie advertenties: waar een cover vandaan komt (een festivalpodium, een museum), dat je kunt kiezen uit 25 covers, en dat je cover meegaat met een refill.",
+ "product_zin": "Dezelfde Redopapers",
+ "product": {
+  "naam": "Redopapers planners en notitieboeken",
+  "tekst": "Dezelfde winkel, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N09",
+   "titel": "Deze cover hing eerst boven een festivalpodium.",
+   "invalshoek": "transparantie over herkomst",
+   "vraag": "Waar komt dit eigenlijk vandaan?",
+   "waarom": "Het sterkste aan Redopapers is wat je niet meteen ziet: de cover van de Reiziger-set is gesneden uit de podiumbanner van Sunset festival. Zodra je dat weet, kijk je anders naar een notitieboek, en dat is precies waar een eerste advertentie voor is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Nog altijd alles op papier? Wij ook.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Wie nog een papieren agenda gebruikt, voelt zich hier meteen aangesproken. De weekpagina van de agenda 2027 laat zien wat je koopt, met de prijs erbij."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke cover wordt jouw 2027?",
+   "invalshoek": "keuze uit het assortiment",
+   "vraag": "Welke kies ik?",
+   "waarom": "De agenda 2027 bestaat in 25 covers, van Rock Herk tot M Leuven. Vier ervan naast elkaar maakt kiezen leuk, en wie al aan het kiezen is, is al bijna aan het bestellen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Vol? Je cover gaat gewoon mee.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat als hij vol is?",
+   "waarom": "Een notitieboek van €29,80 voelt duurder dan een gewoon schrift, tot je ziet dat de cover blijft en je voor €18,80 een nieuw binnenwerk schuift: 144 pagina's, bullet, lined of blanco. Dat haalt de prijsvraag weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Een cadeau voor wie alles opschrijft.",
+   "invalshoek": "seizoen/cadeau",
+   "vraag": "Wat geef ik met kerst?",
+   "waarom": "Vlak voor kerst zoeken mensen een cadeau. De vijf cadeausets, nu vanaf €29,25 met zero-waste cadeauzakje en gratis verzending in BE en NL vanaf €50, maken de keuze makkelijk."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE03",
+   "type": "Keuzehulp",
+   "onderwerp": "Welke planner past bij jou?",
+   "kop": "Welke planner past bij jou?",
+   "tekst": "Een kleine keuzehulp: de agenda, de week-, maand- en familieplanner naast elkaar, met voor wie ze zijn en wat ze kosten.",
+   "punten": [
+    "Agenda 2027, €34,50",
+    "Week-, maand- en familieplanner vanaf €19,80",
+    "Voor 12.00 uur besteld, de volgende werkdag verzonden"
+   ]
+  },
+  {
+   "ref": "RE06",
+   "type": "Cadeaumail",
+   "onderwerp": "Voor de reiziger, de nostalgicus en de planner",
+   "kop": "Voor de reiziger, de nostalgicus en de planner.",
+   "tekst": "De vijf zero-waste cadeausets, elk voor een ander type, met de prijzen van nu en het cadeauzakje.",
+   "punten": [
+    "Vijf sets, nu vanaf €29,25",
+    "Met de hand gemaakt in Antwerpen",
+    "Verpakt in een zero-waste cadeauzakje"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
