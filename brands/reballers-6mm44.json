@@ -1,0 +1,81 @@
+{
+  "v": 8,
+  "slug": "reballers-6mm44",
+  "merk": "Reballers",
+  "domein": "reballers.nl",
+  "lead_id": "2026-12-17-reballers.nl",
+  "accent": "#E4002B",
+  "kop": "Vijf advertenties voor Reballers, klaar om te testen.",
+  "kop_kort": "Gear waar je niet meer aan denkt, vijf keer verteld.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Reballers, jullie zijn begonnen op het veld, met een ergernis die elke speler kent: scheenbeschermers die zakken en tape die na tien minuten loslaat. Wat me opviel: sinds 2023 al meer dan 5.000 bestellingen in 23 landen, een 4,3 op Trustpilot, en jullie eigen fotoshoot op het veld die laat zien hoe de built-in shinpads echt zitten. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Reballers te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait bij jullie in Nederland nu 1 advertentie, over gripsokken voor padel. Wie in Nederland naar gripsokken en scheenbeschermers zoekt, ziet ook BeStable (16 advertenties tegelijk), FitSockr (10) en GXOX (8). Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: het probleem van zakkende scheenbeschermers, de speler die met lage sokken speelt, jullie reviews en 5.000+ bestellingen, de keuze tussen mini en built-in, en de 1+1 actie van nu.",
+  "product_zin": "Dezelfde Reballers gear",
+  "product": {
+    "naam": "Built-in en mini shinpads",
+    "tekst": "Dezelfde gear, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N03",
+      "titel": "Scheenbeschermers die zakken? Niet meer.",
+      "invalshoek": "probleem → oplossing",
+      "vraag": "Lost dit mijn ergernis op het veld op?",
+      "waarom": "Elke speler kent het: scheenbeschermers die zakken. Deze advertentie begint bij die ergernis en laat met jullie eigen foto van het veld zien dat de built-in shinpads, met sleeve en anti-slip strip in één, het oplossen."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N01",
+      "titel": "Speel jij met lage sokken?",
+      "invalshoek": "iemand zoals ik",
+      "vraag": "Is dit voor iemand zoals ik?",
+      "waarom": "Een vraag waarin de speler zichzelf herkent laat sneller stoppen dan een productnaam. Jullie mini shinpads van 8x5 cm zijn gemaakt voor de lage-sokkenstijl, en de foto in de hand laat meteen zien hoe klein ze zijn."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N12",
+      "titel": "Nooit zulke goede scheenbeschermers gehad.",
+      "invalshoek": "bewijs",
+      "vraag": "Zijn andere spelers er echt tevreden over?",
+      "waarom": "Wie twijfelt, wil horen wat andere spelers vinden. Een echte review van jullie site, met de 4,3 op Trustpilot, 5.000+ bestellingen en 23 landen eronder, doet meer dan welke belofte ook."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N13",
+      "titel": "Mini of built-in?",
+      "invalshoek": "vergelijken",
+      "vraag": "Welke past bij hoe ik speel?",
+      "waarom": "Twee soorten scheenbeschermers kan ook twijfel geven. Naast elkaar, met maten, prijs en jullie eigen advies voor wie veel duels speelt, wordt kiezen makkelijk en klikt iemand door naar de juiste."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N18",
+      "titel": "1+1 gratis op alle producten.",
+      "invalshoek": "een goede deal",
+      "vraag": "Waarom nu bestellen?",
+      "waarom": "Voor wie al bijna klaar is om te bestellen. De feestdagen sale van jullie site, met morgen in huis en 30 dagen om te ruilen, haalt de laatste reden om te wachten weg."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE05",
+      "type": "Welkomstmail",
+      "onderwerp": "Welkom bij de Reballers (10% korting erin)",
+      "kop": "Welkom bij de Reballers.",
+      "tekst": "De eerste mail na een aanmelding: het verhaal van het veld, de 10% korting op de eerste bestelling en de drie producten waar de meeste spelers mee beginnen.",
+      "punten": ["Het verhaal in drie zinnen", "10% korting op de eerste bestelling", "Built-in, mini shinpads en gripsokken"]
+    },
+    {
+      "ref": "RE02",
+      "type": "Productspotlight",
+      "onderwerp": "Uitgelicht: de Pro gripsokken",
+      "kop": "Pro gripsokken. Grip in je schoen.",
+      "tekst": "Eén product uitgelicht: de grip, het comfort, de look en waarvoor je ze gebruikt, van voetbal tot padel, met de prijs en de maten.",
+      "punten": ["Cirkelvormig grip-patroon", "Ook voor padel en tennis", "Maten S, M en L"]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
