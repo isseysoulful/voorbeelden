@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "kusterug-pjwdv",
+  "merk": "KusTerug",
+  "domein": "kusterug.nl",
+  "lead_id": "2026-12-17-kusterug.nl",
+  "accent": "#EA4F80",
+  "kop": "Vijf advertenties voor KusTerug, klaar om te testen.",
+  "kop_kort": "Eén naam erop, vijf redenen om te bestellen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team KusTerug, een cadeau met een naam erop is zo'n product dat je meteen snapt: het voelt persoonlijk zonder dat de gever er lang over hoeft na te denken. Wat me opviel: jullie naambordjes voor de voordeur komen met een gratis digitale proefdruk, jullie versturen alles gratis in Nederland én België, en er gingen al 20.478 klanten voor. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor KusTerug te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 15 advertenties, vooral rond kerstcadeaus vanaf €19,75 met een kortingscode. Wie in Nederland naar een naambordje of gepersonaliseerd cadeau zoekt, ziet ook Topdoek.nl (ruim 150 advertenties tegelijk, bijna allemaal 2+1 gratis en kortingen) en een paar kleinere naambordjesmerken zoals Maison Sign en Label2X. Wat jullie hebben en zij niet, en waar ik telkens een eigen advertentie van zou maken: het gevoel van je eigen naam op de deur, het antwoord op 'wat geef je iemand die alles al heeft', de gratis proefdruk vooraf, 20.478 klanten met een 4,7 op Trustpilot, en gratis verzending naar Nederland én België.",
+  "product_zin": "Dezelfde KusTerug naamcadeaus",
+  "product": {
+    "naam": "KusTerug naamcadeaus",
+    "tekst": "Dezelfde naamcadeaus, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Thuiskomen begint bij je eigen naam op de deur.",
+      "invalshoek": "het gevoel",
+      "vraag": "Hoe maak ik mijn nieuwe huis echt van ons?",
+      "waarom": "Een naambordje koop je niet om de functie, maar om het gevoel dat je thuiskomt. Deze advertentie begint bij een echte voordeur met jullie bord ernaast en noemt pas daarna de gratis digitale proefdruk. Zo spreek je mensen aan die net verhuisd zijn of dat binnenkort gaan."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N05",
+      "titel": "Wat geef je iemand die alles al heeft?",
+      "invalshoek": "zoekvraag → antwoord",
+      "vraag": "Wat geef ik opa, oma of iemand die alles al heeft?",
+      "waarom": "Dat is precies de vraag waar mensen mee rondlopen rond verjaardagen en feestdagen. Deze advertentie stelt hem hardop en geeft drie antwoorden uit jullie eigen assortiment, met echte foto's en prijzen: de borrelplank met naam (€21,95), het wijnkistje met eigen gravure (€26,45) en het dienblad (€29,95)."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Eerst zien, dan pas maken.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Wat als het bord er in het echt anders uitziet dan ik dacht?",
+      "waarom": "Bij een naambord van €120 tot €160 is de grootste twijfel of het mooi wordt. Jullie gratis digitale proefdruk haalt die twijfel weg, maar staat nu alleen in de productnaam. Deze advertentie maakt er drie stappen van, met jullie eigen ontwerpen erbij: model kiezen, namen doorgeven, eerst de proefdruk zien."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N12",
+      "titel": "20.478 klanten gingen je voor.",
+      "invalshoek": "bewijs",
+      "vraag": "Kan ik deze webshop vertrouwen met een persoonlijk cadeau?",
+      "waarom": "Wie twijfelt tussen een paar gravurewinkels, kiest de winkel die het al vaak goed heeft gedaan. Het getal van jullie eigen homepage, sinds 2015 en een 4,7 uit 5 op Trustpilot, met twee echte foto's van gegraveerd werk. Groot en simpel, zodat het in één keer blijft hangen."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Persoonlijk cadeau, zonder gedoe.",
+      "invalshoek": "zekerheid",
+      "vraag": "Wat kost de verzending, en wat als ik een vraag heb?",
+      "waarom": "Voor wie al iets in gedachten heeft en bijna bestelt. Drie dingen die jullie op de site beloven op een rij: gratis verzending in Nederland én België, betalen met iDEAL, Bancontact of Klarna achteraf, en snel antwoord via WhatsApp. Met het wijnkistje als voorbeeld van een cadeau dat klaar is om te geven."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE01",
+      "type": "Merkverhaal",
+      "onderwerp": "Hoe het begon met één naam in een sieraad",
+      "kop": "Hoe twee vrouwen begonnen met één naam in een sieraad.",
+      "tekst": "Een welkomstmail voor nieuwe inschrijvers: hoe Kus Terug! in 2015 begon met gegraveerde sieraden, hoe het assortiment groeide naar naamborden, borrelplanken en kraamcadeaus, en waar jullie op letten.",
+      "punten": [
+        "Sinds 1 november 2015",
+        "Alleen hoogwaardige Nederlandse leveranciers",
+        "Iedere week nieuwe producten"
+      ]
+    },
+    {
+      "ref": "RE04",
+      "type": "Cadeaugids",
+      "onderwerp": "Een cadeau met naam voor iedereen aan tafel",
+      "kop": "Een cadeau met naam voor iedereen aan tafel.",
+      "tekst": "Een cadeaugids per persoon: voor oma, voor opa of papa, voor een feestje en voor een nieuw huis, elk met prijs en allemaal met eigen gravure.",
+      "punten": [
+        "Borrelplank met naam €21,95",
+        "Naambordje met gratis digitale proefdruk",
+        "Gratis verzending in Nederland en België"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
