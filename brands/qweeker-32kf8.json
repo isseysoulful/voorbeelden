@@ -1,0 +1,89 @@
+{
+  "v": 8,
+  "slug": "qweeker-32kf8",
+  "merk": "Qweeker",
+  "domein": "qweeker.nl",
+  "lead_id": "2026-12-17-qweeker.nl",
+  "accent": "#36573B",
+  "kop": "Vijf advertenties voor Qweeker, klaar om te testen.",
+  "kop_kort": "Vijf redenen om je haag bij de kweker te kopen.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Qweeker, jullie hebben iets wat een tuincentrum nooit kan zeggen: elke haagplant komt van jullie eigen kwekerij in Zundert, waar de familie al drie generaties kweekt. Wat me opviel: op jullie over-ons-pagina staat een foto uit 1984 van de hele vriendengroep op een gele bus, na een dag samen planten. Daarnaast de MPS-A+ score, 80% minder gewasbescherming in twintig jaar en een 9,4 van klanten. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Qweeker te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu zo'n 17 advertenties, onder meer 'Voor een haag om van te houden', 'Supersnel geleverd, vers gerooid én topkwaliteit' en de top 5 planten voor vogels. Wie in Nederland haagplanten zoekt, ziet ook Tuinplantenwinkel.nl (22 actieve advertenties, plantseizoen en kluit of blote wortel), Garmundo (14, onder meer 'Het hele jaar een groene haag') en HaagplantDirect (1, 'Klaar met inkijk?'). Wat niemand laat zien is wie er achter de planten zit. Precies daar zitten jullie sterkste verhalen, en waar ik telkens een eigen advertentie van zou maken: de familiekwekerij sinds de jaren tachtig, het probleem van pottenkijkers, hoe een plant bij jullie groeit van zaadje tot haag, de milieuscore en de zekerheid van rechtstreeks van de kweker.",
+  "product_zin": "Dezelfde haagplanten van Qweeker",
+  "product": {
+    "naam": "Haagplanten van Qweeker",
+    "tekst": "Dezelfde planten, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 2, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Zo werd er bij ons geplant: met de hele vriendengroep.",
+      "invalshoek": "de makers",
+      "vraag": "Wie kweekt mijn planten eigenlijk?",
+      "waarom": "Jullie eigen foto uit 1984, met de vriendengroep op een gele bus na een dag planten, vertelt in één beeld wat een webshop met haagplanten zelden kan: hier zit een familie achter die al drie generaties op dezelfde zandgrond in Zundert kweekt. Mensen scrollen door voor zo'n beeld, en onthouden daarna de naam."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N03",
+      "titel": "Altijd pottenkijkers in je tuin?",
+      "invalshoek": "probleem → oplossing",
+      "vraag": "Hoe krijg ik meer privacy in mijn tuin?",
+      "waarom": "Bijna niemand zoekt een 'Fagus sylvatica', wel een oplossing voor inkijk. Deze advertentie begint bij dat probleem en geeft meteen jullie antwoord: de groene beuk, heel het jaar blikdicht, met blote wortel vanaf €0,99. Jullie site zegt het zelf al: houd alle pottenkijkers voor altijd buiten."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Van zaadje tot jouw haag.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Wat is het verschil tussen blote wortel, kluit en pot?",
+      "waarom": "Wie twijfelt tussen blote wortel, kluit of pot, haakt vaak af. Deze advertentie laat met jullie eigen kwekerijfoto's zien hoe een plant bij jullie groeit, van zaad of stekje tot pot, en legt zo in één beeld uit welke vorm wat is en waarom de prijzen verschillen."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N09",
+      "titel": "De hoogst haalbare milieuscore. Zonder grote beloftes.",
+      "invalshoek": "transparantie",
+      "vraag": "Hoe duurzaam zijn deze planten gekweekt?",
+      "waarom": "MPS-A+ is de hoogste score binnen MPS-ABC, en in twintig jaar ging het gebruik van gewasbescherming met meer dan 80% omlaag. Jullie zeggen er eerlijk bij dat volledig biologisch nog niet overal kan. Juist die eerlijkheid maakt het geloofwaardig voor mensen die een natuurlijke tuin willen."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Rechtstreeks van de kwekerij naar je voordeur.",
+      "invalshoek": "zekerheid",
+      "vraag": "Komen levende planten wel goed aan?",
+      "waarom": "Planten online kopen voelt spannend: komen ze wel goed aan? Deze advertentie neemt die twijfel weg met wat al op jullie site staat: pas op het laatste moment ingepakt met extra water, duidelijke verzendkosten, gratis afhalen in Zundert, een 9,4 van klanten en snel antwoord via WhatsApp."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE02",
+      "type": "Productspotlight",
+      "onderwerp": "De haagplant die iedereen kiest (en waarom)",
+      "kop": "De groene beuk: onze meest gekozen haagplant.",
+      "tekst": "Een mail over één plant: de groene beuk, met de prijs met blote wortel en in pot, en waarom wortelgoed alleen van oktober tot en met maart geleverd wordt.",
+      "punten": [
+        "Inheems en heel het jaar blikdicht",
+        "Blote wortel vanaf €0,99, in pot vanaf €4,18",
+        "Wortelgoed: alleen van oktober tot en met maart"
+      ]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Blote wortel, kluit of pot? Zo kies je",
+      "kop": "Blote wortel, met kluit of in pot? Zo kies je.",
+      "tekst": "Een korte gids op basis van jullie eigen blog: de voor- en nadelen van de drie vormen, met de haagliguster als voorbeeld en een uitnodiging om via WhatsApp of mail te vragen.",
+      "punten": [
+        "Blote wortel: goedkoopst, okt t/m mrt",
+        "Kluit: breder, voor een dichtere haag",
+        "Pot: de sterkste plant om aan te planten"
+      ]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
