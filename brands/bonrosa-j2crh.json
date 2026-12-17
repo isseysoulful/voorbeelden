@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "bonrosa-j2crh",
+ "merk": "Bonrosa",
+ "domein": "bonrosa.nl",
+ "lead_id": "2026-12-17-bonrosa.nl",
+ "accent": "#810942",
+ "kop": "Vijf advertenties voor Bonrosa, klaar om te testen.",
+ "kop_kort": "Zijden boeketten, vijf redenen om te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en teksten van bonrosa.nl.",
+ "noot": "Hoi team Bonrosa, jullie maken zijden boeketten die niemand van echt onderscheidt, met de hand gebonden in Almelo door hetzelfde team dat elke dag verse boeketten bindt. Daarbij een 10 op WebwinkelKeur, een abonnement met elk seizoen een nieuw boeket vanaf € 29,95 per maand, en Sabrina die vaak eerst een foto stuurt voordat een boeket de deur uitgaat. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Bonrosa te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 16 advertenties: tot 44% korting op zijden boeketten als kerstcadeau, een gratis vaas bij je kerstboeket, blijvende bloemen, de kunstplanten-catalogus en een herinnering om je bestelling af te maken. Wie in Nederland advertenties over zijden bloemen ziet, ziet daarnaast onder andere Bloom & Wolf (minstens 25 advertenties), Blooming Good (minstens 7) en Chique-Living (minstens 4). Wat jullie hebben en ik niet terugzag in jullie advertenties: Sabrina en het atelier in Almelo, de rekensom van jullie eigen site (ruim € 600 per jaar aan verse bloemen tegenover één keer kopen), het abonnement en jullie 10 op WebwinkelKeur.",
+ "product_zin": "Dezelfde zijden boeketten",
+ "product": {
+  "naam": "Bonrosa zijden boeketten",
+  "tekst": "Dezelfde zijden boeketten, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Zijden boeketten die niemand van echt onderscheidt.", "invalshoek": "het gevoel", "vraag": "Ziet een zijden boeket er niet nep uit?", "waarom": "De grootste drempel bij zijden bloemen is het idee van 'kunstbloemen'. Jullie eigen zin pakt dat meteen aan, met een van jullie mooiste studiofoto's en de belofte die erachter zit: kant-en-klaar, zonder water, en jaren mooi."},
+  {"fase": "TOF", "ref": "N13", "titel": "Ruim € 600 per jaar aan verse bloemen?", "invalshoek": "vergelijken", "vraag": "Is een zijden boeket het geld waard?", "waarom": "Een boeket van € 80 tot € 120 voelt duur, tot je het naast verse bloemen legt. De rekensom staat al op jullie site: een vers plukboeket om de twee weken kost ruim € 600 per jaar, een zijden boeket koop je één keer."},
+  {"fase": "MOF", "ref": "N06", "titel": "Geen fabriek. Een bloemenwinkel in Almelo.", "invalshoek": "de maker", "vraag": "Wie maakt mijn boeket eigenlijk?", "waarom": "Online lijken zijden boeketten op elkaar. Sabrina aan het werk in het atelier, sinds 2011, maakt het verschil zichtbaar met grote webshops: hetzelfde team dat elke dag verse boeketten bindt, maakt ook de zijden."},
+  {"fase": "MOF", "ref": "N15", "titel": "Elk seizoen een nieuw boeket.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt het abonnement?", "waarom": "Het abonnement is een sterk product dat ik niet terugzag in jullie advertenties. In drie stappen en drie prijzen laat de advertentie zien hoe het werkt: maat kiezen, kleuren doorgeven, vier keer per jaar een nieuw boeket."},
+  {"fase": "BOF", "ref": "N17", "titel": "10 op WebwinkelKeur.", "invalshoek": "zekerheid", "vraag": "Kan ik Bonrosa vertrouwen met een cadeau?", "waarom": "Voor wie al aan het kijken is: jullie 10 op WebwinkelKeur, een echte review van Esther, 14 dagen bedenktijd met geld terug en het gratis kaartje zonder prijs in het pakket, samen op één kaart."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Van drie winkels naar één winkel en een webshop", "kop": "Van drie winkels naar één winkel en een webshop.", "tekst": "Het verhaal van Sabrina en Bonrosa, van de eerste bloemenwinkel in 2011 tot het atelier in Almelo dat nu door heel Nederland levert, persoonlijk gebleven.", "punten": ["2011: eerste winkel in Almelo", "Verse bloemen zelf ingekocht op de veiling", "Vaak eerst een foto voordat je boeket verstuurd wordt"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welk zijden boeket past bij jouw interieur?", "kop": "Welk zijden boeket past bij jouw interieur?", "tekst": "Een kleine gids met vier boeketten uit de collectie, van kleurrijk tot zacht, elk in de vaas waar ze het mooist in staan, en de uitnodiging om te appen bij twijfel.", "punten": ["Kleur in huis: Autumn Glamourdale", "Warm en diep: Autumn Bordeaux", "Zacht en luchtig: LOT"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
