@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "meatandgo-93xvx",
+ "merk": "Meat & Go",
+ "domein": "meatandgo.nl",
+ "lead_id": "2026-12-17-meatandgo.nl",
+ "accent": "#8F2424",
+ "kop": "Vijf advertenties voor Meat & Go, klaar om te testen.",
+ "kop_kort": "Rundvlees uit Dodewaard, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Meat & Go, jullie rundvlees komt van jullie eigen boerderij in Dodewaard, wordt kleinschalig geslacht bij een lokale zelfslachtende slager, en klanten kunnen zelf een vleesbox samenstellen, laten bezorgen, afhalen of langskomen in de zelfbedieningswinkel aan de Bonegraafseweg. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Meat & Go te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu 5 advertenties, vooral over de kerstdinerpakketten en de Mega Boerderijbox met prijs, en één over het rundvlees van jullie boerderij. Wie in Nederland advertenties over vleespakketten en boerderijvlees ziet, ziet daarnaast onder andere Veehandel Rosenbaum (2 advertenties), Slagerij van Raalte (1) en Rauws Hoevevlees (1). Wat jullie hebben en ik niet terugzag in jullie advertenties: de herkomst per soort vlees, de vleesbox die je zelf samenstelt, jullie 4,8 uit 5 en het proefpakket als makkelijke eerste bestelling.",
+ "product_zin": "Hetzelfde vlees van Meat & Go",
+ "product": {
+  "naam": "Vlees van Meat & Go uit Dodewaard",
+  "tekst": "Dezelfde boerderij, vijf verschillende redenen om bij jullie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Ons rundvlees heeft een adres.", "invalshoek": "de maker", "vraag": "Van wie koop ik eigenlijk mijn vlees?", "waarom": "Jullie eigen foto van een rund in de wei, met de belofte waar Meat & Go om draait: eigen runderen, met zorg grootgebracht in Dodewaard. Wie scrolt ziet eerst de boerderij en pas daarna het vlees."},
+  {"fase": "TOF", "ref": "N05", "titel": "Waar komt mijn vlees eigenlijk vandaan?", "invalshoek": "zoekvraag → antwoord", "vraag": "Weet ik wel waar mijn vlees vandaan komt?", "waarom": "De vraag die veel mensen zich stellen bij vlees, beantwoord per soort met jullie eigen woorden: rundvlees van de eigen boerderij, Black Angus van bij Leerdam, varken via dezelfde slager, kip van Nederlandse boeren."},
+  {"fase": "MOF", "ref": "N10", "titel": "Jouw vleesbox, door jou samengesteld.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt zo'n vleesbox?", "waarom": "Jullie boxsamensteller in drie stappen: personen en maaltijden kiezen, vlees uitzoeken met direct de prijs erbij, bezorgen of afhalen. Het haalt de drempel weg voor wie nog nooit vlees online bestelde."},
+  {"fase": "MOF", "ref": "N12", "titel": "Beoordeeld met een 4,8 uit 5.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Jullie score van 4,8 uit 5 naast de foto van jullie winkel in Dodewaard, en de belofte van jullie site: een familiebedrijf waar je gewoon een van hen aan de lijn krijgt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst proeven? Begin met het proefpakket.", "invalshoek": "zekerheid", "vraag": "Hoe probeer ik het zonder meteen veel te bestellen?", "waarom": "Voor wie al bijna bestelt: het proefpakket voor €39 met jullie droge worst erbij, plus zelf je bezorgdag kiezen of afhalen in Dodewaard. Een kleine eerste stap die alle twijfel wegneemt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Goed vlees. Dicht bij de boer.", "kop": "Goed vlees. Dicht bij de boer.", "tekst": "Het verhaal van de boerderij in Dodewaard: eigen runderen, kleinschalig geslacht bij een lokale slager, en een familie die overal zelf bij is. Met de zelfbedieningswinkel als uitnodiging.", "punten": ["Eigen runderen aan de Bonegraafseweg", "Kleinschalig geslacht bij een lokale slager", "Winkel open ma t/m za, 07:00–23:00"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke steak past bij jouw avond?", "kop": "Welke steak past bij jouw avond?", "tekst": "Een kleine steakgids met vier favorieten naast elkaar, in de woorden van jullie eigen productpagina's.", "punten": ["Ribeye: rijk gemarmerd en sappig", "Black Angus entrecote met vetrand", "Biefstuk van de haas en T-bone"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
