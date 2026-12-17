@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "toshifarm-mvqfm",
+ "merk": "ToshiFarm",
+ "domein": "toshifarm.com",
+ "lead_id": "2026-12-17-toshifarm.nl",
+ "accent": "#E7431D",
+ "kop": "Vijf advertenties voor ToshiFarm, klaar om te testen.",
+ "kop_kort": "Paddenstoelen uit je eigen keuken, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team ToshiFarm, jullie maken paddenstoelen kweken zo makkelijk dat het in elke keuken past: een kant-en-klaar blok vol mycelium, een snede in de zak en na 2 à 3 weken oogsten. Met kweeksets van gele oesterzwam tot Lion's Mane voor €25 en een Lion's Mane kweekset die op 4,7 uit 48 beoordelingen staat, zitten er meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor ToshiFarm te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie nu 2 advertenties, met vooral de algemene boodschap 'Paddenstoelen kweken in je eigen huis? Heel eenvoudig!' en een advertentie voor de snack-paddenstoelen. Wie in Nederland advertenties over paddenstoelen kweken ziet, ziet daarnaast onder andere De Moestuinwinkel (minstens 7 advertenties over kweeksets), Fryslân Fungies (minstens 3) en De Paddenstoelenwinkel (minstens 2). Wat jullie hebben en ik niet terugzag in jullie advertenties: de verschillende soorten naast elkaar, jullie reviews, de kweekruimte achter de schermen en de kweekset als cadeau.",
+ "product_zin": "Dezelfde ToshiFarm-kweekset",
+ "product": {
+  "naam": "Paddenstoelen kweeksets van ToshiFarm",
+  "tekst": "Dezelfde kweeksets, vijf verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Kun je echt paddenstoelen kweken in je keuken?", "invalshoek": "zoekvraag → antwoord", "vraag": "Is dat niet moeilijk?", "waarom": "De twijfel die veel mensen hebben, met jullie eigen antwoord: een kant-en-klaar blok vol mycelium, een snede in de zak en na 2 à 3 weken oogsten. Met jullie gele oesterzwam groot in beeld."},
+  {"fase": "TOF", "ref": "N07", "titel": "Welke kweek je als eerste?", "invalshoek": "varianten", "vraag": "Welke soorten kan ik kweken?", "waarom": "Zes kweeksets naast elkaar, elk voor €25. Wie alleen aan champignons denkt, ziet meteen gele oesterzwam, Lion's Mane, shiitake en meer. Dat maakt nieuwsgierig."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,7 uit 48 beoordelingen.", "invalshoek": "bewijs", "vraag": "Werkt het echt?", "waarom": "De score van jullie Lion's Mane kweekset uit jullie eigen shop, met de omschrijving die jullie zelf geven: witte trossen met ijspegelachtige tanden en een smaak die lijkt op krabvlees."},
+  {"fase": "MOF", "ref": "N09", "titel": "Voordat een blok bij jou staat.", "invalshoek": "transparantie", "vraag": "Wat krijg ik eigenlijk in huis?", "waarom": "Foto's uit de kweek in plaats van alleen productfoto's, met drie dingen van jullie site: dubbel getest broed, geen onnodige chemicaliën en een blok dat al gekoloniseerd is."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeau dat nog groeit.", "invalshoek": "seizoen/cadeau", "vraag": "Is het een goed cadeau, en komt het op tijd?", "waarom": "Voor wie nog een cadeau zoekt: de kweekset voor €25, op werkdagen voor 12:00 besteld vandaag verzonden en gratis verzending in de Benelux vanaf €15. Alles wat nog twijfel geeft, staat er in drie regels."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Het begon met oesterzwammen", "kop": "Het begon met oesterzwammen.", "tekst": "Het verhaal achter ToshiFarm, Japans voor UrbanFarm: van de eerste oesterzwammen en talloze experimenten tot een winkel, met de overtuiging dat iedereen paddenstoelen kan kweken.", "punten": ["Waar de naam ToshiFarm vandaan komt", "Kweken in een stadsappartement of achtertuin", "Dubbel getest broed, geen onnodige chemicaliën"]},
+  {"ref": "RE03", "type": "Kleine gids", "onderwerp": "Welke kweekset past bij jou?", "kop": "Welke kweekset past bij jou?", "tekst": "Een kleine gids door drie kweeksets, van snel resultaat met gele oesterzwam tot de bijzondere Lion's Mane en de aardse shiitake.", "punten": ["Gele oesterzwam: eerste oogst in 2 tot 3 weken", "Lion's Mane: smaak die lijkt op krabvlees", "Shiitake: meerdere oogsten van één blok"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
