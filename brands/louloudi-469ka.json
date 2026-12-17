@@ -1,0 +1,93 @@
+{
+ "v": 8,
+ "slug": "louloudi-469ka",
+ "merk": "louloúdi",
+ "domein": "louloudi.nl",
+ "lead_id": "2026-12-17-louloudi.nl",
+ "accent": "#121212",
+ "kop": "Vijf advertenties voor louloúdi, klaar om te testen.",
+ "kop_kort": "Handgemaakt in Gouda, vijf keer verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team louloúdi, Caroline kon al breien en haken toen ze 4 was, had in 2003 al een label in 4 landen, en maakt nu alles in jullie eigen studio in Gouda, met een industriële borduurmachine waarop een naam in zo'n 10 minuten klaar is. Daarbij het room-to-grow-principe, waardoor kleding minstens 2x langer meegaat. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor louloúdi te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 2 advertenties: de Frankie babyslofjes en een Instagram-post. Eerder dit jaar kwamen ook de gepersonaliseerde beanie en de Paul-jumpsuit voorbij. Wie zoekt op duurzame babykleding of babykleding met naam, ziet onder andere Lillemoon (zeker 30 advertenties tegelijk), Hello little you (2) en Kraam-cadeau.nl (2). Wat jullie hebben en ik niet terugzag in jullie advertenties: Carolines verhaal, room to grow, dat je in de studio op je naam kunt wachten, en de giftboxen als kraamcadeau.",
+ "product_zin": "Dezelfde louloúdi",
+ "product": {
+  "naam": "louloúdi babykleding",
+  "tekst": "Dezelfde winkel, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Breien en haken kon ze al toen ze 4 was.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Bij handgemaakte babykleding koop je ook de maker. Caroline die op haar 4e al breide en nu alles in haar eigen studio in Gouda maakt, met jullie foto van het gehaakte topje, geeft het merk meteen een gezicht."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Na een paar maanden alweer te klein?",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Waarom zou ik meer betalen voor babykleding?",
+   "waarom": "Elke ouder kent kleding die te klein is voordat hij versleten is. Room to grow is precies het antwoord daarop: groeiruimte in bijna elk ontwerp, zodat het minstens 2x langer meegaat. Dat maakt de prijs ook logisch."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke kleur? Welke naam?",
+   "invalshoek": "varianten",
+   "vraag": "Welke past bij ons kindje?",
+   "waarom": "Vier kleuren van de Fynn beanie, elk met een andere naam erop. Kiezen voelt als spelen, en de prijs van €26,95 staat er meteen bij."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt de naam erop.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt personaliseren?",
+   "waarom": "Wie twijfelt over een product met naam, wil weten hoe dat gaat. Drie stappen, met het eigen borduurwerk van de 'grote broer'-sweater en het feit dat je er in de studio gewoon op kunt wachten."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Altijd met iets op hun naam.",
+   "invalshoek": "seizoen/cadeau",
+   "vraag": "Wat geef ik als kraamcadeau?",
+   "waarom": "Voor wie een kraamcadeau zoekt: de giftboxen in drie maten, altijd met een gepersonaliseerd item. Met geld terug als je niet tevreden bent en gratis verzending vanaf €100 haal je de laatste twijfel weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Waarom ik stopte, en weer begon",
+   "kop": "Waarom ik na mijn eerste label stopte, en weer begon.",
+   "tekst": "Een brief in Carolines eigen stem: van Hip & Zo in 2003, via het gezin, naar louloúdi en de eigen studio in Gouda.",
+   "punten": [
+    "Hip & Zo werd binnen een jaar in 4 landen verkocht",
+    "Alles gemaakt in de eigen studio in Gouda",
+    "Kom kijken, dinsdag t/m zaterdag 10:00 tot 17:00"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Productspotlight",
+   "onderwerp": "Paul: linnen met een strik op de rug",
+   "kop": "Paul: linnen, baggy, met een strik op de rug.",
+   "tekst": "Een spotlight op de Paul jumpsuit: linnen dat ademt, een baggy pasvorm met groeiruimte en handgemaakt in Gouda.",
+   "punten": [
+    "Hoogwaardig linnen",
+    "Baggy pasvorm, langer te dragen",
+    "€49,95"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
