@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "animaux-yjexf",
+  "merk": "Animaux Troupeau",
+  "domein": "animauxtroupeau.com",
+  "lead_id": "2026-12-17-animauxtroupeau.com",
+  "accent": "#ED1F24",
+  "kop": "Vijf advertenties voor Animaux Troupeau, klaar om te testen.",
+  "kop_kort": "Van zee tot terras, vijf keer verteld.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Animaux Troupeau, sinds 2015 ontwerpen jullie zwemshorts voor het leven aan het water, en dat zie je: sneldrogende stof, 4-way stretch, twee waterbestendige ritszakken, en echte campagnefoto's van zee tot zwembad. Daarbij een 4,6 op Trustpilot, een LeoLeo-set voor vader en zoon en een klant die schrijft dat zijn eerste broek na 7 jaar nog prima is. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Animaux Troupeau te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 10 advertenties, vooral productcarrousels (Classic Stripes Blue, LeoLeo, Prugna Salento) en 'Ready for summer', 'Vandaag nog verzonden' en 'Premium, van binnen en buiten'. In badmode adverteert bijvoorbeeld Cabane Swimwear met 18 advertenties tegelijk. Wat jullie hebben en ik niet terugzag in jullie advertenties: de vader-en-zoonset, de klantreview over 7 jaar dragen, en het verschil dat de ritszakken en de sneldrogende stof maken op een gewone stranddag.",
+  "product_zin": "Dezelfde zwemshorts",
+  "product": {
+    "naam": "Animaux Troupeau zwemshorts",
+    "tekst": "Dezelfde collectie, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {"fase": "TOF", "ref": "N03", "titel": "Uit de zee, meteen door naar het terras.", "invalshoek": "probleem → oplossing", "vraag": "Waarom deze zwemshort en niet een andere?", "waarom": "Iedereen kent het: een natte, zware zwembroek als je na het zwemmen nog ergens wil zitten. Jullie eigen campagnefoto aan zee met de Oasis laat het antwoord zien: sneldrogende, stretchy stof, gemaakt voor het leven aan het water."},
+    {"fase": "TOF", "ref": "N11", "titel": "\"Ik wil precies dezelfde.\"", "invalshoek": "humor", "vraag": "Is dit iets voor ons?", "waarom": "Jullie foto van vader en zoon in dezelfde LeoLeo zegt meer dan elke productfoto. Met een knipoog en de prijs van de set (€ 120) erbij valt hij op in een feed vol losse broeken, en hij spreekt meteen ook moeders en partners aan die een cadeau zoeken."},
+    {"fase": "MOF", "ref": "N14", "titel": "Elk detail heeft een reden.", "invalshoek": "kenmerken op een rij", "vraag": "Waarom kost hij € 80?", "waarom": "Wie twijfelt tussen een zwemshort van € 20 en een van € 80 wil weten waar het verschil zit. Een close-up van de rits met de drie kenmerken van jullie site eronder (twee waterbestendige ritszakken, 4-way stretch, sneldrogende stof) maakt dat in één blik duidelijk."},
+    {"fase": "MOF", "ref": "N-klantquote", "titel": "\"De eerste die ik hier heb besteld ziet er na 7 jaar nog steeds prima uit.\"", "invalshoek": "bewijs", "vraag": "Gaat hij wel mee?", "waarom": "Premium beloven kan iedereen. Een echte klant die na 7 jaar nog steeds in zijn eerste broek zwemt, en jullie gemiddelde van 4,6 op Trustpilot, maken het geloofwaardig. Dat is precies het bewijs dat iemand nodig heeft die al op jullie site heeft rondgekeken."},
+    {"fase": "BOF", "ref": "N18", "titel": "Cadeau voor hem? 15% korting.", "invalshoek": "seizoen · cadeau", "vraag": "Waarom nu bestellen?", "waarom": "In december zoeken mensen een cadeau voor hem, en een zwemshort voor de volgende vakantie is er een die blijft. Jullie code CHRISTMAS15, gratis verzending vanaf € 50, vandaag verzonden bij bestelling voor 18:00 en 30 dagen retour halen de laatste drempel weg."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE02", "type": "Productspotlight", "onderwerp": "LeoLeo: onze luidste zwemshort", "kop": "LeoLeo. Onze luidste zwemshort.", "tekst": "Eén product groot in beeld met wat hem anders maakt, plus de vader-en-zoonset ernaast.", "punten": ["4-way stretch en sneldrogend", "Twee waterbestendige ritszakken", "Ook als set voor vader en zoon, € 120"]},
+    {"ref": "RE04", "type": "Cadeaugids", "onderwerp": "Cadeau voor hem, voor de zomer die komt", "kop": "Cadeau voor hem, voor de zomer die komt.", "tekst": "Vier cadeau-ideeën uit de collectie met prijs, en de kerstcode van de site erbij.", "punten": ["Van Classic Stripes tot vader & zoon", "15% korting met CHRISTMAS15", "Voor 18:00 besteld, vandaag verzonden"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
