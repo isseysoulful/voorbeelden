@@ -1,0 +1,81 @@
+{
+  "v": 8,
+  "slug": "verden-jr46p",
+  "merk": "Atelier Verden",
+  "domein": "atelierverden.com",
+  "lead_id": "2026-12-17-atelierverden.com",
+  "accent": "#83997F",
+  "kop": "Vijf advertenties voor Atelier Verden, klaar om te testen.",
+  "kop_kort": "Bloemen die blijven, vijf keer verteld.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Atelier Verden, jullie zijn in 2025 begonnen als moeder en dochter, met één doel: de meest realistische kunstbloemen op de markt. Wat me opviel: de fotoshoot in jullie atelier is zo goed dat je twee keer kijkt of het echte bloemen zijn, en de zin 'Je koopt het één keer, niet elke week' zegt meer dan een hele productpagina. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Atelier Verden te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 11 advertenties, vooral over de 25% korting op de kerstcollectie en over bloemen die blijven. Wie in Nederland naar zijden bloemen zoekt, ziet ook Bloom & Wolf en Blooming Good, met elk meer dan 100 advertenties tegelijk, en Sharon Flowers met 18. Wat jullie hebben en waar ik telkens een eigen advertentie van zou maken: het gevoel van een boeket dat niet verwelkt, het verhaal van moeder en dochter in het atelier in Den Haag, de vergelijking met elke week verse bloemen, hoe weinig onderhoud het vraagt, en de zekerheid van gratis verzending en 14 dagen retour.",
+  "product_zin": "Dezelfde boeketten van Atelier Verden",
+  "product": {
+    "naam": "Kunstbloemen en boeketten",
+    "tekst": "Dezelfde boeketten, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Nooit meer een verwelkt boeket.",
+      "invalshoek": "het gevoel",
+      "vraag": "Hoe zou het zijn als mijn bloemen gewoon mooi blijven?",
+      "waarom": "Iedereen kent het moment dat een vers boeket begint te hangen. Deze advertentie begint bij dat gevoel en laat met jullie eigen foto in een echt interieur zien hoe het eruitziet als dat moment nooit komt."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N06",
+      "titel": "Een moeder en dochter. Eén atelier in Den Haag.",
+      "invalshoek": "de maker",
+      "vraag": "Wie zit hierachter?",
+      "waarom": "Mensen kopen liever bij mensen dan bij een webshop. Het verhaal van Esmeralda en Rosalie en jullie eigen zin 'als het niet oprecht aanvoelt, verlaat het ons atelier niet' maakt van een kunstbloem een merk met een gezicht."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N13",
+      "titel": "Je koopt het één keer, niet elke week.",
+      "invalshoek": "vergelijken",
+      "vraag": "Waarom niet gewoon elke week verse bloemen?",
+      "waarom": "Wie twijfelt, vergelijkt met verse bloemen. Naast elkaar gezet, met jullie eigen zin als kop, wordt het verschil in één oogopslag duidelijk: geen water, niet verwelken en opfrissen met een paar stelen."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Zo blijft je boeket jaren mooi.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Hoeveel werk is het eigenlijk?",
+      "waarom": "Bij een boeket dat je voor jaren koopt, wil je weten dat het lang meegaat. Drie korte stappen uit jullie eigen verzorgingsadvies laten zien dat het bijna geen werk is, en dat je het kunt opfrissen in plaats van vervangen."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N17",
+      "titel": "Red Velvet. Gemaakt om te blijven.",
+      "invalshoek": "zekerheid",
+      "vraag": "Wat als het thuis toch tegenvalt?",
+      "waarom": "Voor wie al bijna besteld heeft. Eén boeket met prijs, gratis verzending vanaf €135, levering in 3 tot 5 werkdagen en 14 dagen retourrecht halen de laatste twijfel weg."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "RE07",
+      "type": "Welkomstmail",
+      "onderwerp": "Welkom in ons atelier (10% korting erin)",
+      "kop": "Fijn dat je er bent.",
+      "tekst": "De eerste mail na een aanmelding: het verhaal van moeder en dochter in het atelier aan het Lange Voorhout, de 10% korting op de eerste bestelling en drie boeketten uit de collectie.",
+      "punten": ["Het verhaal in een paar zinnen", "10% korting op de eerste bestelling", "Rouge Noir, Mist Valley en Peony Bouquet"]
+    },
+    {
+      "ref": "RE03",
+      "type": "Kleine gids",
+      "onderwerp": "Zo blijft je boeket jarenlang mooi",
+      "kop": "Zo blijft je boeket jarenlang mooi.",
+      "tekst": "Een korte verzorgingsgids voor wie net een boeket heeft: drie dingen die de kleuren mooi houden, plus de losse stelen om het boeket mee op te frissen.",
+      "punten": ["Binnen, uit direct zonlicht", "Af en toe afstoffen", "Opfrissen met losse stelen"]
+    }
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
