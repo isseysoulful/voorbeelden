@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "abura-4efxx",
+ "merk": "Abura Cosmetics",
+ "domein": "aburacosmetics.com",
+ "lead_id": "2026-12-17-aburacosmetics.com",
+ "accent": "#212326",
+ "kop": "Vijf advertenties voor Abura Cosmetics, klaar om te testen.",
+ "kop_kort": "Vijf geuren, vijf redenen om te kiezen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Abura, jullie verhaal begint bij twee mensen met twee totaal verschillende huidtypes en geen product dat voor allebei werkte. Daaruit kwamen vijf body oils met elk een eigen geur, van Autumn tot Desert Rose, vegan, cruelty free en PETA-gecertificeerd, en gezien in Vogue, Numéro, Women's Health en het KLM-magazine Holland Herald. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Abura te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 8 advertenties, vooral over de nieuwe Babylonian Oasis handzeep en handcrème, peptiden, en zachte huid zonder plakkerig gevoel. Wie in Nederland advertenties over lichaamsolie ziet, ziet daarnaast onder andere Oscire en TruAyur (elk minstens 6 advertenties). Wat jullie hebben en ik niet terugzag in jullie advertenties: jullie eigen ontstaansverhaal als duo, de vijf geuren naast elkaar, de vermeldingen in Vogue en Numéro, en de mini van 4 ml als eerste stap.",
+ "product_zin": "Dezelfde body oils",
+ "product": {
+  "naam": "Abura body oils",
+  "tekst": "Dezelfde body oils, vijf verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Eén druppel is genoeg.", "invalshoek": "product in gebruik", "vraag": "Is een body oil niet vet en plakkerig?", "waarom": "Jullie eigen zin over één druppel neemt de grootste twijfel over olie meteen weg. De foto laat het product in gebruik zien en de geur van sandelhout en ylang ylang maakt het concreet."},
+  {"fase": "TOF", "ref": "N01", "titel": "Twee mensen, twee huidtypes.", "invalshoek": "het verhaal van de makers", "vraag": "Wie zit erachter, en waarom zou ik dit merk vertrouwen?", "waarom": "Een klein merk wint vertrouwen met het verhaal erachter. Twee totaal verschillende huidtypes en geen product dat voor allebei werkte is herkenbaar voor iedereen die zelf zoekt naar iets dat past."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke geur ben jij?", "invalshoek": "varianten", "vraag": "Welke van de vijf past bij mij?", "waarom": "Wie Abura al kent, twijfelt vooral over de geur. Vijf flessen naast elkaar met hun geurnoten maken de keuze makkelijk, en de mini van 4 ml haalt het risico weg."},
+  {"fase": "MOF", "ref": "N14", "titel": "Gezien in Vogue, Numéro, Women's Health en Holland Herald.", "invalshoek": "bewijs en waarden", "vraag": "Is dit echt goed, of alleen mooi verpakt?", "waarom": "Bij huidverzorging wil je zeker weten dat het klopt. De vermeldingen in bekende bladen en jullie keurmerken (Cosmos Organic, vegan, cruelty free, PETA) beantwoorden dat zonder dat jullie zelf iets hoeven te beloven."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst proberen? Mini van 4 ml voor € 8,50.", "invalshoek": "de instap", "vraag": "Durf ik € 29,95 uit te geven aan een geur die ik nog niet ken?", "waarom": "Voor wie twijfelt: een kleine eerste stap, met gratis verzending, 30 dagen geld terug en het grote formaat nu voor € 29,95 in plaats van € 49,95."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom bij Abura. Zo is het begonnen.", "kop": "Welkom bij Abura. Zo is het begonnen.", "tekst": "Een welkomstmail met jullie eigen verhaal: twee huidtypes, geen product dat voor allebei werkte, en daarom zelf body oils gemaakt met ingrediënten uit Afrika en de Mediterranée.", "punten": ["Vegan, cruelty free en PETA-gecertificeerd", "Gratis verzending in de EU", "30 dagen geld-terug-garantie"]},
+  {"ref": "RE06", "type": "Cadeaumail", "onderwerp": "The perfect skincare gift, nu met korting", "kop": "The perfect skincare gift, nu met korting.", "tekst": "Een cadeaumail rond de tijdelijke actie: body oils voor € 29,95 in plaats van € 49,95, per geur, plus de Luxury Discovery Collection voor € 18.", "punten": ["Body oils € 29,95 in plaats van € 49,95", "Discovery Collection € 18", "Gratis verzending in de EU"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
