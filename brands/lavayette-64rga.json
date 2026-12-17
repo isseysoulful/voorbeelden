@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "lavayette-64rga",
+ "merk": "Lavayette",
+ "domein": "lavayette.nl",
+ "lead_id": "2026-12-17-lavayette.nl",
+ "accent": "#A9824A",
+ "kop": "Vijf advertenties voor Lavayette, klaar om te testen.",
+ "kop_kort": "Negen geuren, vijf keer anders verteld.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Lavayette, jullie maken parfum voor de was in negen geuren, elk met een eigen stemming, en sinds kort Fontaine de Paix, ontwikkeld in Grasse. Een 4,7 uit 714 beoordelingen, een geurvinder van negen vragen en een proefpakket met alle negen geuren: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Lavayette te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu zo'n 20 advertenties, vooral over de kerstsale (koop 2, koop 3+), bestellen vóór 20 december, de wasmachinetabletten, de drogerballen en de vraag welke geur jouw favoriet wordt. Wie naar wasparfum zoekt, ziet ook LAUN3 Wasparfum (zo'n 36 advertenties tegelijk), ONS Home (12) en De beste wasparfum (honderden varianten). Wat jullie hebben en ik niet terugzag in jullie advertenties: de negen stemmingen als keuzehulp, hoe simpel het gebruik is (5 tot 10 ml in het wasverzachtervak), jullie 4,7 uit 714 beoordelingen en het proefpakket met alle negen geuren.",
+ "product_zin": "Dezelfde Lavayette",
+ "product": {
+  "naam": "Lavayette wasparfum",
+  "tekst": "Hetzelfde product, vijf verschillende redenen om het te proberen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Parfum voor alles wat je elke dag draagt.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het als mijn was zo ruikt?", "waarom": "Wasparfum koop je om een gevoel: een trui of laken dat naar jouw geur ruikt. Jullie eigen foto van Jasmin Shades bij een zachte trui laat dat gevoel zien voordat er iets over het product gezegd wordt."},
+  {"fase": "TOF", "ref": "N07", "titel": "Negen stemmingen. Welke ben jij?", "invalshoek": "varianten", "vraag": "Welke geur past bij mij?", "waarom": "Negen geuren kan veel keuze lijken. Door ze als stemming te tonen (fris, kalm, warm, romantisch …) wordt kiezen een spelletje, en elke kijker herkent zichzelf in minstens één fles."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werkt wasparfum.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik dat eigenlijk?", "waarom": "Wie wasparfum niet kent, vraagt zich af of het lastig is. Drie stappen uit jullie eigen uitleg, met 5 tot 10 ml in het vakje voor wasverzachter, laten zien dat er niets verandert aan hun wasroutine."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,7 uit 714 beoordelingen.", "invalshoek": "bewijs", "vraag": "Is het echt zo goed?", "waarom": "Wie twijfelt, kijkt naar anderen. Jullie cijfers van de eigen site (4,7 uit 714 beoordelingen, 99% geverifieerd, 50.000+ klanten en de test met 'zeer goed') staan hier rustig onder elkaar, zonder schreeuwerige korting."},
+  {"fase": "BOF", "ref": "N18", "titel": "Alle negen proberen voor €19,95.", "invalshoek": "een goede deal", "vraag": "Hoe begin ik zonder een verkeerde geur te kopen?", "waarom": "De grootste drempel is de angst om de verkeerde geur te kiezen. Het proefpakket met alle negen geuren (9 × 25 ml, zo'n 30 wasbeurten) neemt die weg en is een logische eerste bestelling."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Welkom. Welke geur past bij jou?", "kop": "Welkom. Welke geur past bij jou?", "tekst": "Een welkomstmail die nieuwe inschrijvers de negen stemmingen laat zien en ze naar de geurvinder of het proefpakket stuurt.", "punten": ["Negen geuren als negen stemmingen", "Geurvinder: 9 vragen, 30 seconden", "Proefpakket met alle negen voor €19,95"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Een wasparfum, ontwikkeld in Grasse", "kop": "Een wasparfum, ontwikkeld in Grasse.", "tekst": "Een spotlight op Fontaine de Paix: het verhaal van de fontein rond Grasse en de geurnoten van Rigaud.", "punten": ["Ode aan het wasritueel rond Grasse", "Citrus, bergamot, patchouli, amber, vetiver", "Rigaud, 500 ml"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
