@@ -1,0 +1,32 @@
+{
+ "v": 8,
+ "slug": "legpack-8w6g3",
+ "merk": "Legpack",
+ "domein": "legpack.nl",
+ "lead_id": "2026-12-17-legpack.nl",
+ "accent": "#F0A500",
+ "kop": "Vijf advertenties voor Legpack, klaar om te testen.",
+ "kop_kort": "Rol hem, draag hem, in vijf advertenties.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Legpack, het idee begon bij Joep op een stoffige weg in Vietnam, en inmiddels rollen Legpacks van Seoul tot Chiang Mai. Sinds oktober is er ook de Cabin, 55 bij 35 bij 20 centimeter, zelf getest bij de gates. Rugzak en koffer in één, een tweeling uit Den Haag erachter en klanten die er met vier tegelijk mee door Thailand reizen: daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Legpack te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 5 advertenties, allemaal rond het kerstcadeau ('Het originele kerstcadeau', 'Het cadeau dat meegaat op reis'). Wie in Nederland advertenties over handbagage-rugzakken ziet, ziet daarnaast onder andere Zolira (ongeveer 60 actieve advertenties) en GearGlow (ongeveer 66). Wat jullie hebben en ik niet terugzag in jullie advertenties: het verhaal van Joep en Kamiel, de handbagagematen van de Cabin, en jullie reviews.",
+ "product_zin": "Dezelfde Legpack",
+ "product": {
+  "naam": "Legpack Cabin en Ruim",
+  "tekst": "Dezelfde rugzak met wieltjes, vijf verschillende redenen om hem te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Ben jij die zware backpack helemaal zat?", "invalshoek": "probleem → oplossing", "vraag": "Waarom zou ik geen gewone backpack of koffer nemen?", "waarom": "Jullie eigen openingsvraag raakt meteen het probleem. Twee van jullie eigen foto's laten de oplossing zien zonder uitleg: rollen in het park, dragen bij de tempel."},
+  {"fase": "TOF", "ref": "N06", "titel": "Waarom moet ik kiezen tussen een koffer en backpack?", "invalshoek": "de makers", "vraag": "Wie zit hierachter, en waarom bestaat dit?", "waarom": "Joeps vraag uit Hanoi is het hele merk in één zin. Met de foto van de tweeling wordt Legpack een verhaal van twee reizigers, niet zomaar een tas uit een webshop."},
+  {"fase": "MOF", "ref": "N05", "titel": "Past een rugzak met wieltjes als handbagage?", "invalshoek": "zoekvraag → antwoord", "vraag": "Mag dit mee de cabine in?", "waarom": "Dat is de vraag die iedereen heeft voordat ze een Cabin kopen. Het antwoord met jullie eigen maten, 39 liter en 3,2 kilo, haalt de twijfel weg."},
+  {"fase": "MOF", "ref": "N12", "titel": "4 legpacks besteld voor een rondreis door Thailand.", "invalshoek": "bewijs", "vraag": "Bevalt hij echt, ook op een lange reis?", "waarom": "Een echte klantreview met jullie Trustpilot-score en WebwinkelKeur ernaast. Reizigers geloven andere reizigers sneller dan een merk."},
+  {"fase": "BOF", "ref": "N18", "titel": "Jouw Legpack, plus twee cadeaus.", "invalshoek": "een goede deal", "vraag": "Waarom zou ik nu bestellen?", "waarom": "Voor wie bijna koopt: de kerstprijs van de Cabin, de twee gratis cadeaus uit jullie cadeaumachine en gratis bezorging in 1 tot 3 werkdagen, op één beeld."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom! Wij zijn Joep en Kamiel", "kop": "Welkom! Wij zijn Joep en Kamiel.", "tekst": "Een welkomstmail waarin de tweeling zelf vertelt hoe Legpack begon in Vietnam, met de tijdlijn van prototype tot Cabin.", "punten": ["Het idee: Hanoi, november 2022", "Versie twee met TSA-slot en sterkere wieltjes", "Sinds oktober 2026 de Cabin als handbagage"]},
+  {"ref": "RE03", "type": "Keuzehulp", "onderwerp": "Cabin of Ruim: welke past bij jouw reis?", "kop": "Cabin of Ruim: welke past bij jouw reis?", "tekst": "Een keuzemail die de twee Legpacks naast elkaar zet: maten, liters, gewicht en kerstprijs, met de packing cubes als tip.", "punten": ["Cabin: 39 liter, handbagage", "Ruim: 50 liter, ruimbagage", "Packing cubes € 24,99"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-17"
+}
