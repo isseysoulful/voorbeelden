@@ -1,0 +1,32 @@
+{
+  "v": 8,
+  "slug": "kade171-nf2xk",
+  "merk": "Kade 171",
+  "domein": "kade171.nl",
+  "lead_id": "2026-12-17-kade171.nl",
+  "accent": "#C46A4A",
+  "kop": "Vijf advertenties voor Kade 171, klaar om te testen.",
+  "kop_kort": "Van gedekte tafel tot gratis retour, vijf keer verteld.",
+  "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+  "noot": "Hoi team Kade 171, jullie kiezen alleen servies dat jullie zelf graag op tafel zetten, met twee lijnen naast elkaar: stevig aardewerk voor elke dag en handgemaakt stoneware uit Portugal. Daarbij een 9,5 bij WebwinkelKeur, sets compleet per persoon en altijd gratis verzending. Daar zitten meer redenen in dan één advertentie kan vertellen. Ik heb er vijf advertenties en twee nieuwsbrieven omheen gemaakt, elk vanuit een andere reden om voor Kade 171 te kiezen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien bij jullie in Nederland nu 7 advertenties, vooral productcarrousels met 'Bekijk onze serviessets'. Wie in Nederland servies zoekt, ziet onder andere Pollmann & Servies.nl (9 advertenties tegelijk), Karakushome (4) en Bont & Blue (4). Wat jullie hebben en ik niet terugzag in jullie advertenties: het verschil tussen Essentials en Premium, jullie 9,5 bij WebwinkelKeur, en de zekerheid van gratis verzending, 30 dagen retour en gratis vervanging bij schade.",
+  "product_zin": "Hetzelfde servies",
+  "product": {
+    "naam": "Kade 171 serviessets",
+    "tekst": "Dezelfde winkel, vijf verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [1, 4, 5],
+  "advertenties": [
+    {"fase": "TOF", "ref": "N02", "titel": "De borden zijn leeg. Niemand staat op.", "invalshoek": "het gevoel", "vraag": "Hoe voelt dit aan tafel?", "waarom": "Rond de feestdagen kopen mensen geen borden, ze kopen de avond waarop iedereen blijft zitten. Jullie eigen foto van de Luca-set aan een gedekte kersttafel laat dat moment zien, met de sets voor 6 of 8 personen eronder."},
+    {"fase": "TOF", "ref": "N01", "titel": "Je kookt altijd voor meer mensen dan er borden in de kast staan.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Wie vaak mensen te eten heeft, herkent zich meteen. Daarna komt het antwoord dat jullie al hebben: sets compleet per persoon, met dinerbord, ontbijtbord, diep bord, schaaltje en mok."},
+    {"fase": "MOF", "ref": "N13", "titel": "Elke dag, of iets bijzonders?", "invalshoek": "vergelijken", "vraag": "Welke lijn past bij mij?", "waarom": "Essentials vanaf € 109 en Premium vanaf € 304 naast elkaar maakt het prijsverschil logisch: aardewerk voor elke dag tegenover met de hand gedraaid stoneware uit Portugal. Wie aan het vergelijken is, kiest dan sneller."},
+    {"fase": "MOF", "ref": "N12", "titel": "9,5 uit 761 beoordelingen.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Servies bestel je niet elke week, dus mensen willen zeker weten dat het goed aankomt. Jullie 9,5 bij WebwinkelKeur en de 4,7 van de Luca jade-set zeggen dat sneller dan elke productfoto."},
+    {"fase": "BOF", "ref": "N17", "titel": "Probeer het gewoon op je eigen tafel.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt?", "waarom": "Breekbaar en niet goedkoop: dat is de laatste twijfel. Gratis verzending, zelf je leverdatum kiezen, 30 dagen gratis retour en gratis vervanging bij schade halen die twijfel weg, precies voor wie al bijna besteld heeft."}
+  ],
+  "nieuwsbrieven": [
+    {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Hoe drie vrienden uit Katwijk bij servies uitkwamen", "kop": "Het begon in 2020, bij de tafel.", "tekst": "Het verhaal achter de naam (de Prins Hendrikkade) en hoe jullie kiezen: als iets op jullie eigen tafel niet klopt, gaat het er niet in.", "punten": ["Drie vrienden uit Katwijk, sinds 2020", "Van aardewerk voor elke dag tot handgemaakt uit Portugal", "Uit eigen voorraad in Noordwijk"]},
+    {"ref": "RE03", "type": "Keuzehulp", "onderwerp": "Vind jouw servies in drie stappen", "kop": "Vind jouw servies in drie stappen.", "tekst": "Voor hoeveel personen, welke kleur en elke dag of iets bijzonders: de keuzehulp van de site als mail.", "punten": ["Sets compleet per persoon, voor 6 of 8", "Zeven kleuren, of alles door elkaar", "Essentials vanaf € 109, Premium vanaf € 304"]}
+  ],
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-17"
+}
