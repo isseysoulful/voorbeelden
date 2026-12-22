@@ -48,6 +48,7 @@ SA = ROOT / "assets" / "sa"
 
 def lane_cfg(name):
     lanes = json.loads((HERE / "lanes.json").read_text())
+    name = next((k for k, v in lanes.items() if isinstance(v, dict) and v.get("id") == name), name)
     if name not in lanes or name.startswith("_"):
         raise SystemExit(f"onbekende lane {name!r}; kies uit: " + ", ".join(k for k in lanes if not k.startswith("_")))
     cfg = dict(lanes["standaard"])
@@ -178,9 +179,12 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     steps = "".join(f'<li><span>{k}</span><strong>{e(fill(t))}</strong><p>{e(fill(p))}</p></li>' for k, (t, p) in enumerate(L["stappen"], 1))
     week = ""
     if L.get("week"):
-        week = ('<div class="wk9"><p class="wk9-kop">Zo kan een week eruitzien</p><ol role="list">'
+        week = ('<div class="wk9"><p class="wk9-kop">' + e(L.get("ritme_kop") or "Zo kan een week eruitzien") + f'</p><ol role="list" style="--k:{len(L["week"])}">'
                 + "".join(f'<li><span>{e(dg)}</span>{e(t)}</li>' for dg, t in L["week"])
                 + '</ol><p class="wk9-noot">Een voorbeeld, geen vast pakket. Wat werkt, doen we vaker.</p></div>')
+
+    if L.get("extra"):
+        week += f'<div class="extra9"><strong>{e(fill(L["extra"][0]))}</strong><p>{e(fill(L["extra"][1]))}</p></div>'
 
     # Prijsblok
     pk = P["pakketten"]

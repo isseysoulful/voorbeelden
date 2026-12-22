@@ -1,63 +1,231 @@
 {
-  "_uitleg": "Modules per acquisitielane voor v9-pagina's. 'standaard' is lane-neutraal; de andere lanes overschrijven alleen wat anders is. VOORLOPIG: wordt bijgewerkt zodra /mnt/project-files/sprint/ws2-3-icp-lanes/LANES.md er is.",
+  "_uitleg": "Modules per acquisitielane voor v9-pagina's, volgens /mnt/project-files/sprint/ws2-3-icp-lanes/LANES.md v1 (22-12-2026). 'standaard' is lane-neutraal; de andere lanes overschrijven alleen wat anders is. Lane kiezen met de sleutel (bv. niche) of het id (bv. L4).",
   "standaard": {
     "naam": "Standaard (e-commerce)",
     "reden": "te kopen",
     "nieuwsbrieven": true,
     "rekenvoorbeeld": "omzet",
-    "pakketten": ["meta", "essential", "growth"],
+    "pakketten": [
+      "meta",
+      "essential",
+      "growth"
+    ],
     "aanbevolen": "essential",
     "stappen": [
-      ["30 minuten bellen", "We kijken samen of het past bij {merk}. Geen verplichtingen."],
-      ["Eerste ronde live", "Deze advertenties, bijgeschaafd met jullie feedback, en de eerste nieuwsbrief."],
-      ["Elke week beter", "Nieuwe invalshoeken testen, budget naar wat werkt en een korte update van wat we zien."]
+      [
+        "30 minuten bellen",
+        "We kijken samen of het past bij {merk}. Geen verplichtingen."
+      ],
+      [
+        "Eerste ronde live",
+        "Deze advertenties, bijgeschaafd met jullie feedback, en de eerste nieuwsbrief."
+      ],
+      [
+        "Elke week beter",
+        "Nieuwe invalshoeken testen, budget naar wat werkt en een korte update van wat we zien."
+      ]
     ],
     "week": [
-      ["Ma", "Nieuwe advertenties live"], ["Di", "Meekijken"], ["Wo", "Bijsturen"], ["Do", "Nieuwsbrief verstuurd"], ["Vr", "Korte update"]
+      [
+        "Ma",
+        "Nieuwe advertenties live"
+      ],
+      [
+        "Di",
+        "Meekijken"
+      ],
+      [
+        "Wo",
+        "Bijsturen"
+      ],
+      [
+        "Do",
+        "Nieuwsbrief verstuurd"
+      ],
+      [
+        "Vr",
+        "Korte update"
+      ]
+    ],
+    "ritme_kop": "Zo kan een week eruitzien",
+    "extra": null
+  },
+  "mode": {
+    "id": "L1",
+    "naam": "Mode en lifestyle (tweede ronde, streng)",
+    "pakketten": [
+      "meta",
+      "essential",
+      "growth"
+    ],
+    "aanbevolen": "essential"
+  },
+  "beauty": {
+    "id": "L2",
+    "naam": "Beauty en verzorging (start 27-12)",
+    "pakketten": [
+      "email",
+      "essential",
+      "growth"
+    ],
+    "aanbevolen": "email",
+    "stappen": [
+      [
+        "30 minuten bellen",
+        "We kijken samen of het past bij {merk}. Geen verplichtingen."
+      ],
+      [
+        "Eerst de nieuwsbrief",
+        "Een vast ritme richting bestaande klanten, zodat ze op tijd opnieuw bestellen. Altijd in jullie eigen woorden."
+      ],
+      [
+        "Daarna advertenties",
+        "Deze advertenties, bijgeschaafd met jullie feedback, zodra de basis staat."
+      ]
     ]
   },
-  "mode": {"naam": "Mode en lifestyle", "pakketten": ["meta", "essential", "growth"]},
-  "beauty": {"naam": "Beauty en verzorging", "pakketten": ["meta", "essential", "growth"]},
-  "wonen": {"naam": "Wonen en interieur", "pakketten": ["meta", "essential", "growth"]},
-  "niche": {"naam": "Gevestigde niche-webshops", "pakketten": ["email", "essential", "growth"]},
+  "wonen": {
+    "id": "L3",
+    "naam": "Wonen en interieur (tweede ronde)",
+    "pakketten": [
+      "meta",
+      "essential",
+      "growth"
+    ],
+    "aanbevolen": "meta"
+  },
+  "niche": {
+    "id": "L4",
+    "naam": "Gevestigde niche-webshops (start 27-12)",
+    "pakketten": [
+      "meta",
+      "essential",
+      "growth"
+    ],
+    "aanbevolen": "essential",
+    "ritme_kop": "Zo kan een maand eruitzien",
+    "week": [
+      [
+        "Week 1",
+        "Nieuwe advertenties live, met een klein testbudget"
+      ],
+      [
+        "Week 2",
+        "Kijken wat werkt, de rest eruit"
+      ],
+      [
+        "Week 3",
+        "Nieuwsbrief: uitleg of gebruikstip"
+      ],
+      [
+        "Week 4",
+        "Kort verslag en het plan voor volgende maand"
+      ]
+    ]
+  },
   "retail": {
-    "naam": "Winkels met een kleine webshop",
-    "pakketten": ["essential", "growth", "maat"],
-    "aanbevolen": "growth",
+    "id": "L5",
+    "naam": "Winkels met een kleine webshop (start 27-12, kleine groep)",
+    "pakketten": [
+      "email",
+      "essential",
+      "maat"
+    ],
+    "aanbevolen": "essential",
     "stappen": [
-      ["30 minuten bellen", "We kijken samen naar winkel, webshop en wat {merk} online wil bereiken."],
-      ["Eerste ronde live", "Deze advertenties, bijgeschaafd met jullie feedback, voor de webshop en de winkel."],
-      ["Elke week beter", "Testen wat online verkoopt en wat mensen naar de winkel brengt, met een korte update."]
+      [
+        "30 minuten bellen",
+        "We kijken samen naar winkel, webshop en wat {merk} online wil bereiken."
+      ],
+      [
+        "Eerste ronde live",
+        "Advertenties rond jullie winkel en online, en een nieuwsbrief voor jullie winkelklanten."
+      ],
+      [
+        "Elke week beter",
+        "Testen wat online verkoopt en wat mensen naar de winkel brengt, met een korte update."
+      ]
+    ],
+    "extra": [
+      "Jullie winkelklanten zijn jullie beste lijst.",
+      "Wie in de winkel koopt, kent jullie al. Met een QR-code bij de kassa of op de bon komen ze op de nieuwsbrief, en dan kunnen ze ook online bestellen."
     ]
   },
   "diensten": {
-    "naam": "Premium lokale dienstverleners",
+    "naam": "Premium lokale dienstverleners (pilot, wacht op akkoord Issey)",
     "reden": "te boeken",
     "nieuwsbrieven": true,
     "rekenvoorbeeld": null,
-    "pakketten": ["meta", "email", "maat"],
+    "pakketten": [
+      "meta",
+      "essential",
+      "maat"
+    ],
     "aanbevolen": "meta",
     "stappen": [
-      ["30 minuten bellen", "We kijken samen of het past bij {merk} en hoeveel nieuwe afspraken jullie aankunnen."],
-      ["Eerste ronde live", "Deze advertenties in jullie regio, bijgeschaafd met jullie feedback."],
-      ["Elke week beter", "Budget naar wat afspraken oplevert, en een korte update van wat we zien."]
+      [
+        "30 minuten bellen",
+        "We kijken samen of het past bij {merk} en hoeveel nieuwe afspraken jullie aankunnen."
+      ],
+      [
+        "Eerste ronde live",
+        "Deze advertenties in jullie regio, bijgeschaafd met jullie feedback."
+      ],
+      [
+        "Elke week beter",
+        "Budget naar wat afspraken oplevert, en een korte update van wat we zien."
+      ]
     ],
     "week": [
-      ["Ma", "Nieuwe advertenties live"], ["Di", "Aanvragen bekijken"], ["Wo", "Bijsturen"], ["Do", "Nieuwsbrief naar klanten"], ["Vr", "Korte update"]
-    ]
+      [
+        "Ma",
+        "Nieuwe advertenties live"
+      ],
+      [
+        "Di",
+        "Aanvragen bekijken"
+      ],
+      [
+        "Wo",
+        "Bijsturen"
+      ],
+      [
+        "Do",
+        "Nieuwsbrief naar klanten"
+      ],
+      [
+        "Vr",
+        "Korte update"
+      ]
+    ],
+    "id": "L6"
   },
   "b2b": {
-    "naam": "B2B met waardevolle klantrelaties",
+    "naam": "B2B (geparkeerd: nog geen voorbeeldformaat)",
     "reden": "contact op te nemen",
     "nieuwsbrieven": true,
     "rekenvoorbeeld": null,
-    "pakketten": ["email", "meta", "maat"],
+    "pakketten": [
+      "email",
+      "meta",
+      "maat"
+    ],
     "aanbevolen": "maat",
     "stappen": [
-      ["30 minuten bellen", "We kijken samen naar jullie klanten, het verkoopproces en waar marketing kan helpen."],
-      ["Eerste ronde live", "Deze advertenties en de eerste nieuwsbrief voor bestaande en nieuwe klanten."],
-      ["Elke maand beter", "Testen wat aanvragen oplevert, en een korte update van wat we zien."]
+      [
+        "30 minuten bellen",
+        "We kijken samen naar jullie klanten, het verkoopproces en waar marketing kan helpen."
+      ],
+      [
+        "Eerste ronde live",
+        "Deze advertenties en de eerste nieuwsbrief voor bestaande en nieuwe klanten."
+      ],
+      [
+        "Elke maand beter",
+        "Testen wat aanvragen oplevert, en een korte update van wat we zien."
+      ]
     ],
-    "week": null
+    "week": null,
+    "id": "L7"
   }
 }
