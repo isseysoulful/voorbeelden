@@ -1,0 +1,311 @@
+{
+ "merk": "Voorbeeldmerk",
+ "domein": "voorbeeldmerk.nl",
+ "fonts": {
+  "kop": {
+   "family": "Poppins",
+   "files": {
+    "700": "poppins-latin-700-normal.woff2",
+    "600": "poppins-latin-600-normal.woff2"
+   }
+  },
+  "tekst": {
+   "family": "Poppins",
+   "files": {
+    "400": "poppins-latin-400-normal.woff2",
+    "500": "poppins-latin-500-normal.woff2",
+    "600": "poppins-latin-600-normal.woff2"
+   }
+  }
+ },
+ "kleuren": {
+  "ink": "#000000",
+  "bg": "#ffffff",
+  "licht": "#f1efe9",
+  "accent": "#f6af33",
+  "accent2": "#9fbbff",
+  "knop_bg": "#f6af33",
+  "knop_tekst": "#000000"
+ },
+ "knop": {
+  "radius": "999px"
+ },
+ "kop_stijl": {
+  "gewicht": 700,
+  "tracking": "-0.03em"
+ },
+ "logo": "logo.png",
+ "advertenties": [
+  {
+   "familie": "B",
+   "fase": "TOF",
+   "ref": "N03",
+   "foto": "strand.jpg",
+   "focus": "center 40%",
+   "kop": "Nooit meer steentjes in je schoen.",
+   "kopsize": 92,
+   "tekst": "De sleeve sluit over de rand van je schoen. Zand en vuil blijven buiten.",
+   "knop": "Bekijk de Product A",
+   "vlak": "#f1efe9"
+  },
+  {
+   "familie": "A",
+   "fase": "TOF",
+   "ref": "N02",
+   "foto": "h19.jpg",
+   "focus": "center 60%",
+   "tekstpositie": "onder",
+   "kop": "Gewoon blijven lopen.",
+   "kopsize": 104,
+   "tekst": "Merinowol, demping op de drukpunten en een naadloze teen."
+  },
+  {
+   "familie": "C",
+   "fase": "MOF",
+   "ref": "N14",
+   "foto": "sleeve.jpg",
+   "multiply": true,
+   "vlak": "#f1efe9",
+   "kop": "Vier dingen in <em>één sok.</em>",
+   "kopsize": 96,
+   "foto_y": 640,
+   "foto_h": 680,
+   "tekst": "Merinowol tegen koude en natte voeten. Een sleeve tegen vuil. Een naadloze teen. Demping waar je voet het zwaarst werkt.",
+   "knop": "Bekijk alle details"
+  },
+  {
+   "familie": "E",
+   "fase": "MOF",
+   "ref": "N12",
+   "foto": "sleeve-schoen.jpg",
+   "vlak": "#000000",
+   "vlak_tekst": "#ffffff",
+   "logo_licht": true,
+   "getal": "4,7",
+   "getalkleur": "#f6af33",
+   "kop": "uit 63 beoordelingen voor de Product A.",
+   "kopsize": 64,
+   "foto_y": 1060
+  },
+  {
+   "familie": "F",
+   "fase": "BOF",
+   "ref": "N17",
+   "foto": "h18.jpg",
+   "kop": "Voor je bestelt",
+   "knop": "Shop Voorbeeldmerk",
+   "regels": [
+    "Gratis verzending vanaf €40 in België en Nederland",
+    "Gratis waszakje bij elke Product A",
+    "Meer paren? De volumekorting gaat er bij de check-out vanzelf af"
+   ]
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "type": "welkom",
+   "modules": [
+    {
+     "type": "balk",
+     "tekst": "Gratis verzending vanaf €40 in België & Nederland"
+    },
+    {
+     "type": "header",
+     "h": 56
+    },
+    {
+     "type": "hero",
+     "over_foto": true,
+     "foto": "h18.jpg",
+     "h": 520,
+     "focus": "center 55%",
+     "kop": "Welkom bij Voorbeeldmerk.",
+     "zin": "Sokken voor wie naar buiten wil, wat het weer ook doet.",
+     "knop": "Vind jouw sok"
+    },
+    {
+     "type": "stappen",
+     "kop": "Welke sok past bij jou?",
+     "items": [
+      [
+       "Lage schoenen en vaste paden:",
+       "de Product B."
+      ],
+      [
+       "Zand, modder of klussen:",
+       "de Product A, met sleeve over je schoen."
+      ],
+      [
+       "Koud en nat:",
+       "de Product C, met badstof aan de binnenkant."
+      ]
+     ]
+    },
+    {
+     "type": "tegels",
+     "vlak": "#f1efe9",
+     "items": [
+      {
+       "groot": "4,7",
+       "klein": "uit 63 beoordelingen voor de Product A"
+      },
+      {
+       "groot": "Merino",
+       "klein": "warm in de winter, koel in de zomer"
+      },
+      {
+       "groot": "€40",
+       "klein": "en de verzending is gratis"
+      }
+     ]
+    },
+    {
+     "type": "fotoblok",
+     "foto": "h10.jpg",
+     "h": 340,
+     "tekst": "Gemaakt voor de modder, niet voor de bank.",
+     "pad": "28px 24px"
+    },
+    {
+     "type": "split",
+     "rechts": true,
+     "foto": "trail.jpg",
+     "kop": "Liever zonder sleeve?",
+     "tekst": "De Product B heeft dezelfde kwaliteit en hetzelfde comfort, maar geen sleeve.",
+     "knop": "Bekijk de Product B",
+     "vlak": "#f1efe9"
+    },
+    {
+     "type": "split",
+     "foto": "sleeve-schoen.jpg",
+     "kop": "Steentjes blijven buiten",
+     "tekst": "De sleeve van de Product A sluit over je schoen. Ideaal voor wandelen, tuinieren of klussen.",
+     "knop": "Bekijk de Product A",
+     "vlak": "#ffffff"
+    },
+    {
+     "type": "usp",
+     "items": [
+      "Gratis verzending vanaf €40",
+      "Gratis waszakje bij de Product A",
+      "Volumekorting bij meerdere paren"
+     ]
+    },
+    {
+     "type": "footer",
+     "categorieen": [
+      "Wandelsokken",
+      "Skisokken",
+      "Gripsokken",
+      "Cadeaukaart"
+     ],
+     "social": "Volg ons op Instagram @voorbeeldmerk",
+     "adres": "Voorbeeldmerk"
+    }
+   ]
+  },
+  {
+   "type": "collectie",
+   "modules": [
+    {
+     "type": "balk",
+     "tekst": "Volumekorting bij meerdere paren, automatisch bij de check-out"
+    },
+    {
+     "type": "header",
+     "h": 56
+    },
+    {
+     "type": "hero",
+     "foto": "hike-detail.jpg",
+     "h": 300,
+     "kop": "Vier sokken, vier soorten weer.",
+     "zin": "Van modderpad tot skipiste. Alle met merinowol.",
+     "knop": "Bekijk de collectie",
+     "vlak": "#ffffff"
+    },
+    {
+     "type": "producten",
+     "kop": "Kies je paar",
+     "vlak": "#f1efe9",
+     "knop": "Bekijk",
+     "items": [
+      {
+       "foto": "sleeve.jpg",
+       "fit": "contain",
+       "naam": "Product A",
+       "regel": "Met sleeve tegen vuil",
+       "prijs": "€34,99"
+      },
+      {
+       "foto": "trail.jpg",
+       "fit": "contain",
+       "naam": "Product B (2-pack)",
+       "regel": "Zelfde comfort, zonder sleeve",
+       "prijs": "€34,99"
+      },
+      {
+       "foto": "hike.jpg",
+       "fit": "contain",
+       "naam": "Product C (2-pack)",
+       "regel": "Badstof aan de binnenkant",
+       "prijs": "€34,99"
+      },
+      {
+       "foto": "h6.jpg",
+       "naam": "Product D (2-pack)",
+       "regel": "Voor op de piste",
+       "prijs": "€39,99"
+      }
+     ]
+    },
+    {
+     "type": "fotoblok",
+     "foto": "h19.jpg",
+     "h": 360,
+     "tekst": "Naadloze teen, demping op de drukpunten.",
+     "pad": "28px 24px"
+    },
+    {
+     "type": "tegels",
+     "kop": "Waarom merinowol",
+     "items": [
+      {
+       "groot": "Warm",
+       "klein": "ook als het koud en nat is"
+      },
+      {
+       "groot": "Koel",
+       "klein": "in de zomer, het ademt"
+      },
+      {
+       "groot": "Droog",
+       "klein": "voeten blijven droog"
+      }
+     ]
+    },
+    {
+     "type": "usp",
+     "items": [
+      "Gratis verzending vanaf €40",
+      "België en Nederland",
+      "Volumekorting bij meerdere paren"
+     ]
+    },
+    {
+     "type": "footer",
+     "categorieen": [
+      "Wandelsokken",
+      "Skisokken",
+      "Gripsokken",
+      "Cadeaukaart"
+     ],
+     "social": "Volg ons op Instagram @voorbeeldmerk",
+     "adres": "Voorbeeldmerk"
+    }
+   ]
+  }
+ ],
+ "logo_h": 96,
+ "_uitleg": "Voorbeeld van merk.json voor tools/v7/sjablonen/maak.py. Bestandsnamen zijn foto's en fonts in dezelfde werkmap. Elke advertentie: familie A-F (CREATIEF.md §4), fase, ref (N-code). Elk getal/quote moet ook in feiten.txt staan."
+}
