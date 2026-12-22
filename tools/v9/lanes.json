@@ -1,0 +1,63 @@
+{
+  "_uitleg": "Modules per acquisitielane voor v9-pagina's. 'standaard' is lane-neutraal; de andere lanes overschrijven alleen wat anders is. VOORLOPIG: wordt bijgewerkt zodra /mnt/project-files/sprint/ws2-3-icp-lanes/LANES.md er is.",
+  "standaard": {
+    "naam": "Standaard (e-commerce)",
+    "reden": "te kopen",
+    "nieuwsbrieven": true,
+    "rekenvoorbeeld": "omzet",
+    "pakketten": ["meta", "essential", "growth"],
+    "aanbevolen": "essential",
+    "stappen": [
+      ["30 minuten bellen", "We kijken samen of het past bij {merk}. Geen verplichtingen."],
+      ["Eerste ronde live", "Deze advertenties, bijgeschaafd met jullie feedback, en de eerste nieuwsbrief."],
+      ["Elke week beter", "Nieuwe invalshoeken testen, budget naar wat werkt en een korte update van wat we zien."]
+    ],
+    "week": [
+      ["Ma", "Nieuwe advertenties live"], ["Di", "Meekijken"], ["Wo", "Bijsturen"], ["Do", "Nieuwsbrief verstuurd"], ["Vr", "Korte update"]
+    ]
+  },
+  "mode": {"naam": "Mode en lifestyle", "pakketten": ["meta", "essential", "growth"]},
+  "beauty": {"naam": "Beauty en verzorging", "pakketten": ["meta", "essential", "growth"]},
+  "wonen": {"naam": "Wonen en interieur", "pakketten": ["meta", "essential", "growth"]},
+  "niche": {"naam": "Gevestigde niche-webshops", "pakketten": ["email", "essential", "growth"]},
+  "retail": {
+    "naam": "Winkels met een kleine webshop",
+    "pakketten": ["essential", "growth", "maat"],
+    "aanbevolen": "growth",
+    "stappen": [
+      ["30 minuten bellen", "We kijken samen naar winkel, webshop en wat {merk} online wil bereiken."],
+      ["Eerste ronde live", "Deze advertenties, bijgeschaafd met jullie feedback, voor de webshop en de winkel."],
+      ["Elke week beter", "Testen wat online verkoopt en wat mensen naar de winkel brengt, met een korte update."]
+    ]
+  },
+  "diensten": {
+    "naam": "Premium lokale dienstverleners",
+    "reden": "te boeken",
+    "nieuwsbrieven": true,
+    "rekenvoorbeeld": null,
+    "pakketten": ["meta", "email", "maat"],
+    "aanbevolen": "meta",
+    "stappen": [
+      ["30 minuten bellen", "We kijken samen of het past bij {merk} en hoeveel nieuwe afspraken jullie aankunnen."],
+      ["Eerste ronde live", "Deze advertenties in jullie regio, bijgeschaafd met jullie feedback."],
+      ["Elke week beter", "Budget naar wat afspraken oplevert, en een korte update van wat we zien."]
+    ],
+    "week": [
+      ["Ma", "Nieuwe advertenties live"], ["Di", "Aanvragen bekijken"], ["Wo", "Bijsturen"], ["Do", "Nieuwsbrief naar klanten"], ["Vr", "Korte update"]
+    ]
+  },
+  "b2b": {
+    "naam": "B2B met waardevolle klantrelaties",
+    "reden": "contact op te nemen",
+    "nieuwsbrieven": true,
+    "rekenvoorbeeld": null,
+    "pakketten": ["email", "meta", "maat"],
+    "aanbevolen": "maat",
+    "stappen": [
+      ["30 minuten bellen", "We kijken samen naar jullie klanten, het verkoopproces en waar marketing kan helpen."],
+      ["Eerste ronde live", "Deze advertenties en de eerste nieuwsbrief voor bestaande en nieuwe klanten."],
+      ["Elke maand beter", "Testen wat aanvragen oplevert, en een korte update van wat we zien."]
+    ],
+    "week": null
+  }
+}

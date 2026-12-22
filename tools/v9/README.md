@@ -1,0 +1,34 @@
+# v9-voorbeeldpagina's (CONCEPT, 22-12-2026)
+
+Nog niet in gebruik. v8 (`tools/v8/README.md`) blijft de standaard tot Issey v9 goedkeurt. Al verstuurde pagina's nooit opnieuw bouwen.
+
+v9 = v8 (zelfde JSON, beelden, huisstijl, hero, advertenties, WhatsApp-noot, Gmail-inbox, afsluiter) plus:
+
+| Wat | Waarom |
+|---|---|
+| "In het kort" direct onder de hero: waarom dit merk, wat we maakten, de kans, de volgende stap | De lezer moet binnen één scherm snappen waarom hij de mail kreeg en wat de vervolgstap is |
+| "Zo werken we samen": drie stappen + de week als één regel | v8 had stappen, week en diensten in drie secties die hetzelfde vertelden |
+| Prijsblok in twee varianten (`--prijzen=zichtbaar` / `aanvraag`) | Om te testen of zichtbare prijzen meer of minder gesprekken opleveren |
+| Rekenvoorbeeld met instelbare, zichtbare aanname (1,5 / 2 / 3 euro omzet per euro budget), budget + vergoeding = investering, en "omzet is geen winst" | v8 noemde "2 tot 3 keer het budget" als gemiddelde zonder bron |
+| "Wie maakt dit?": Issey's achtergrond (alleen wat Issey zelf aangaf), geen logo's of reviews | Vertrouwen: wie zit erachter |
+| Webp naast jpg, advertenties 3+ lazy | Mobiel ±55% minder data (Tokkenspel: 1,9 MB → 0,86 MB) |
+| Modules per lane (`lanes.json`) | Andere stappen, pakketten en rekenvoorbeeld per branche |
+| Dienstenpillen weg | Niet nodig naast het prijsblok |
+
+## Gebruik
+```
+python3 tools/v9/build_page.py <slug> [--prijzen=zichtbaar|aanvraag] [--lane=standaard] [--json=pad] [--out=v9.html]
+```
+- Standaard schrijft hij `<slug>/v9.html` (staat in .gitignore). `--out=index.html` alleen voor een nieuwe pagina.
+- Maakt `img/*.webp` naast de bestaande jpg's (die horen bij een nieuwe pagina in de commit).
+- Laadt `assets/v8.css` + `assets/v9.css` en `assets/v8.js` + `assets/v9.js`. v8-bestanden niet aanpassen: dat verandert ook alle live v8-pagina's.
+
+## Nieuwe JSON-velden (optioneel)
+- `lane`: sleutel uit `lanes.json` (standaard, mode, beauty, wonen, niche, retail, diensten, b2b).
+- `waarom_jullie`: één zin, alleen controleerbare feiten (reviews, herkomst, wat ze uniek maakt), zoals in de noot.
+- `kans`: één zin over wat we zagen (bv. wat ontbreekt in hun huidige advertenties). Geen beloftes, geen verzonnen cijfers.
+- `prijzen`: `zichtbaar` of `aanvraag`.
+Ontbreekt `waarom_jullie` of `kans`, dan valt die regel weg en waarschuwt het script.
+
+## Pakketten
+`pakketten.json` is een kopie van het concept in `/mnt/project-files/sprint/ws8-pricing/PACKAGES.md` (nog niet goedgekeurd). Prijzen veranderen alleen daar en dan hier.

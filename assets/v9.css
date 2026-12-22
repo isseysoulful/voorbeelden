@@ -1,0 +1,83 @@
+/* v9 (concept 12-2026): aanvulling op v8.css. Alleen v9-pagina's laden dit; v8.css blijft ongewijzigd.
+   Zelfde huisstijl: schreefloos, geen hoofdletters, geen badges. */
+picture{display:contents}
+
+/* in het kort, direct onder de hero */
+.kort-sec{padding:clamp(40px,6vw,72px) 0 0}
+.kort-kop{font-size:15px;letter-spacing:-.01em;font-weight:500;color:var(--muted);max-width:none;margin:0 auto 14px;max-width:1000px}
+.kort{margin:0 auto;max-width:1000px;display:grid;border-top:1px solid var(--line)}
+.kort>div{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.kort dt{font-weight:500;font-size:16px;letter-spacing:-.02em;color:var(--ink)}
+.kort dd{margin:0;color:var(--muted);font-size:16px;max-width:62ch}
+@media (min-width:800px){.kort>div{grid-template-columns:220px 1fr;gap:24px;padding:20px 0}}
+
+/* samenwerken: week als één regel onder de stappen */
+.wk9{max-width:1000px;margin:clamp(28px,4vw,44px) auto 0;text-align:left}
+.wk9-kop{margin:0 0 12px;font-size:15px;font-weight:500;color:var(--ink)}
+.wk9 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink)}
+.wk9 li{padding:12px 10px 0 0;font-size:14px;line-height:1.35;color:var(--muted)}
+.wk9 li span{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+.wk9-noot{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
+@media (max-width:599px){.wk9 ol{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink)}.wk9 li{padding:6px 0 6px 14px;display:flex;gap:10px}.wk9 li span{margin:0;min-width:24px}}
+
+/* prijzen zichtbaar */
+.pks{list-style:none;margin:clamp(36px,4vw,52px) auto 0;padding:0;max-width:1000px;display:grid;gap:12px;text-align:left}
+@media (min-width:800px){.pks{grid-template-columns:repeat(3,1fr)}}
+.pk{background:var(--soft);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.pk-rec{background:var(--night);color:#fff}
+.pk-naam{margin:0;font-weight:500;font-size:18px;letter-spacing:-.03em;display:flex;flex-direction:column;gap:2px}
+.pk-naam em{font-style:normal;font-weight:400;font-size:13.5px;color:var(--muted-d)}
+.pk-prijs{margin:18px 0 0;font-size:clamp(34px,3.6vw,44px);letter-spacing:-.05em;line-height:1}
+.pk-prijs small{font-size:15px;letter-spacing:-.01em;color:var(--muted)}
+.pk-rec .pk-prijs small,.pk-rec .pk-tekst,.pk-rec li{color:var(--muted-d)}
+.pk-tekst{margin:12px 0 0;font-size:15.5px;color:var(--muted)}
+.pk ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:8px;font-size:15px;color:var(--text)}
+.pk-rec ul{border-color:var(--line-d)}
+.pk li{padding-left:22px;position:relative}
+.pk li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:6px;border-left:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(-45deg);opacity:.7}
+.pk-voet{margin:18px auto 0;max-width:62ch;font-size:13.5px;color:var(--muted)}
+
+/* prijs op aanvraag */
+.pk-aanvraag{max-width:1000px;margin:0 auto;background:var(--soft);border-radius:var(--r);padding:clamp(28px,4vw,48px);display:grid;gap:24px}
+.pk-aanvraag h2{font-size:clamp(30px,3.6vw,44px)}
+.pk-lijst{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pk-lijst li{color:var(--muted);font-size:15.5px}
+.pk-lijst b{display:block;color:var(--ink);font-weight:500;font-size:17px;letter-spacing:-.02em}
+.pk-aanvraag .cta-row{margin-top:0}
+@media (min-width:860px){.pk-aanvraag{grid-template-columns:1.1fr 1fr;align-items:start}}
+
+/* rekenvoorbeeld met zichtbare aanname */
+.calc9{max-width:1000px;margin:0 auto;background:var(--night);color:#fff;border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;gap:26px}
+@media (min-width:800px){.calc9{grid-template-columns:1.1fr 1fr;align-items:center}}
+.calc9 h3{font-size:24px;letter-spacing:-.035em}
+.calc9-sub{margin:8px 0 0;color:var(--muted-d);font-size:14.5px;max-width:44ch}
+.calc9 label[for]{display:flex;justify-content:space-between;margin-top:18px;font-size:14.5px;color:var(--muted-d)}
+.calc9 output{color:#fff;font-weight:500}
+.calc9 input[type=range]{width:100%;margin:12px 0 0;accent-color:var(--yellow)}
+.c9-roas{border:0;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14.5px;color:var(--muted-d)}
+.c9-roas legend{padding:0;margin-bottom:8px;float:left;width:100%}
+.c9-roas label{position:relative}
+.c9-roas input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.c9-roas span{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line-d);color:#fff}
+.c9-roas input:checked+span{background:#fff;color:var(--ink)}
+.c9-roas input:focus-visible+span{outline:2px solid var(--yellow);outline-offset:2px}
+.calc9-out>span{display:block;font-size:15px;color:var(--muted-d)}
+.calc9-out strong{display:block;margin-top:6px;font-size:clamp(42px,5vw,60px);font-weight:400;letter-spacing:-.05em;line-height:1;color:var(--yellow)}
+.calc9-out dl{margin:18px 0 0;display:grid;gap:6px;font-size:14.5px}
+.calc9-out dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line-d);padding-top:6px}
+.calc9-out dt{color:var(--muted-d)}.calc9-out dd{margin:0}
+.calc9-out em{display:block;margin-top:12px;font-style:normal;font-size:12.5px;color:rgba(255,255,255,.55);line-height:1.45}
+
+/* over Issey */
+.over{max-width:1000px;margin:0 auto;display:grid;gap:22px;align-items:start}
+.over .me-photo{width:88px;height:88px;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:var(--soft);color:var(--ink);font-weight:500;font-size:22px}
+.over h2{font-size:clamp(28px,3.2vw,40px)}
+.over p{margin:14px 0 0;color:var(--muted);max-width:60ch}
+@media (min-width:800px){.over{grid-template-columns:120px 1fr}.over .me-photo{width:112px;height:112px}}
+/* prijzen op mobiel: swipen in plaats van drie kaarten onder elkaar */
+@media (max-width:799px){
+  .pks{grid-auto-flow:column;grid-auto-columns:min(82vw,330px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-left:calc(-1 * var(--gut));margin-right:calc(-1 * var(--gut));padding:0 var(--gut) 6px;scroll-padding:0 var(--gut)}
+  .pks::-webkit-scrollbar{display:none}
+  .pk{scroll-snap-align:start}
+}
+.pk-aanvraag .cta-row{margin-top:26px}
