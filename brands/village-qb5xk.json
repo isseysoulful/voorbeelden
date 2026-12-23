@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "village-qb5xk",
+"merk": "The Village Coffee",
+"domein": "thevillagecoffee.nl",
+"lead_id": "SP-thevillagecoffee.nl",
+"lane": "retail",
+"prijzen": "zichtbaar",
+"accent": "#c25a06",
+"kop": "Zes advertenties voor The Village Coffee, klaar om te testen.",
+"kop_kort": "Sinds 2015 eigen branderij, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team The Village, een eigen branderij met een Probat uit 1955, twee plekken aan de Voorstraat en een op het Science Park, en koffies waarbij de boer gewoon op de productpagina staat: dat verhaal kennen vooral de mensen die al bij jullie aan de bar hebben gestaan. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen uit de webshop. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde koffie als aan jullie bar",
+"product": {"naam": "The Village Coffee", "tekst": "Dezelfde koffie die jullie in de Voorstraat en op het Science Park schenken, zes verschillende redenen om een zak mee naar huis te nemen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van The Village Coffee zelf (gezocht op 23-12-2026). De webshop verkoopt al jullie koffies in vier maten, gemalen of als hele bonen, en er is een maandelijkse nieuwsbrief over nieuwe koffie, merch en events.",
+"waarom_jullie": "Een eigen branderij sinds 2015 op een Probat UG-15 uit 1955, drie plekken in Utrecht en koffies van This Side Up, Sucafina, Primavera en Nordic Approach.",
+"kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van jullie zelf, terwijl de webshop alle koffies al in vier maten en gemalen voor elke zetmethode verkoopt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "1955. Zo oud is onze koffiebrander.", "invalshoek": "de maker", "vraag": "Wie brandt deze koffie eigenlijk?", "waarom": "Eén groot jaartal over jullie eigen foto van een cupping: sinds 2015 branden jullie in Utrecht op een Probat UG-15 uit 1955. Een getal dat blijft hangen en meteen vertelt dat hier vakmensen zitten."},
+{"fase": "TOF", "ref": "N02", "titel": "Op weg naar huis even langs.", "invalshoek": "het gevoel", "vraag": "Neem ik nog iets mee naar huis?", "waarom": "Een groot woord achter jullie zak Outsider, met de zin van jullie eigen homepage: neem onderweg naar huis een zak Outsider of Renegade mee. Of bestel hem online."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat zit er in Renegade?", "invalshoek": "transparantie", "vraag": "Wat proef ik eigenlijk?", "waarom": "Jullie zak Renegade met handgeschreven pijltjes naar wat er op de productpagina staat: half Fazenda Fronteira uit Brazilië, half Los Coles uit Guatemala, een body als chocolademelk en zachte fruitzoetheid, vanaf €8,25."},
+{"fase": "MOF", "ref": "N05", "titel": "Filter of espresso? Allebei.", "invalshoek": "zoekvraag", "vraag": "Werkt deze koffie met mijn apparaat?", "waarom": "Twee cirkels met in het midden de Decaf Colombia Tumbaga, die jullie zowel voor filter als espresso verkopen, met de smaaknotities en de prijs. Een vraag die mensen zich in de winkel ook stellen."},
+{"fase": "BOF", "ref": "N07", "titel": "Drie zakken, drie smaken.", "invalshoek": "varianten", "vraag": "Welke koffie neem ik?", "waarom": "Jullie winkelfoto met drie zakken eronder op een rij: Outsider, Renegade en Ethiopia Chelchele, elk met de echte vanafprijs, en de vier maten van 250 gram tot 2,5 kilo."},
+{"fase": "BOF", "ref": "N10", "titel": "Geen molen? Wij malen hem.", "invalshoek": "alles-in-één", "vraag": "Kan ik dit thuis wel zetten zonder molen?", "waarom": "Een doorgestreepte zin die laat stoppen met scrollen, met het antwoord eronder: elke koffie gemalen voor espresso, filter, French press of moka, of als hele bonen. Zo valt het laatste bezwaar weg."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Uit de branderij", "onderwerp": "Gebrand op een Probat uit 1955", "kop": "Gebrand op een Probat uit 1955.", "tekst": "Een mail die opent met een grote kop over jullie branderij, dan vier koffies met prijs, de bar aan de Voorstraat met openingstijden en drie getallen over jullie zelf.", "punten": ["Vier koffies met vanafprijs", "Proef hem eerst aan de bar", "1955, 3 plekken, 4 keer per jaar een nieuwe Outsider"]},
+{"ref": "M05", "type": "Momenten", "onderwerp": "Waar drink jij de jouwe?", "kop": "Waar drink jij de jouwe?", "tekst": "Een mail per moment: vroeg aan de Voorstraat, tussendoor op het Science Park, ontbijt of lunch op 44 en thuis met een zak Outsider. Daarna waar de koffie vandaan komt en hoe je kiest.", "punten": ["Vier momenten met jullie eigen foto's", "Jullie vier inkoopadressen", "Zetmethode, maling en maat in drie stappen"]}
+],
+"refs": {"ads": ["P13", "P19", "P01", "P17", "P23", "P11"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
