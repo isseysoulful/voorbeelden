@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "bronckhorst-7udt9",
+ "merk": "De Bronckhorst Hoeve",
+ "domein": "bronckhorsthoeve.nl",
+ "lead_id": "SP-bronckhorsthoeve.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#a99561",
+ "kop": "Zes advertenties voor De Bronckhorst Hoeve, klaar om te testen.",
+ "kop_kort": "Jullie hoeve, jullie foto's, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van bronckhorsthoeve.nl.",
+ "noot": "Hoi team De Bronckhorst Hoeve, een herenboerderij uit 1872, vijf ruimtes van 30 tot 300 gasten en een Winter Wedding Deal die tot en met maart loopt. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hoeve",
+ "product": {
+  "naam": "Winter weddings, vijf ruimtes en een open dag voor bruidsparen",
+  "tekst": "Dezelfde hoeve, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen advertenties van De Bronckhorst Hoeve zelf. Jullie naam komt alleen voor in advertenties van locaties.nl en een makelaar.",
+ "waarom_jullie": "Een gerestaureerde herenboerderij uit 1872 tussen Arnhem en Apeldoorn, al tien jaar open, met vijf ruimtes, 10 hotelkamers, een team van dertig mensen en 109 Google-recensies.",
+ "kans": "Jullie hebben een Winter Wedding Deal tot en met maart en open dagen voor bruidsparen, maar daar draaien nu geen eigen advertenties voor. En op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl bruidsparen vaak maanden vooruit kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ja zeggen als het vriest.", "invalshoek": "het gevoel", "vraag": "Kan trouwen in de winter ook mooi zijn?",
+   "waarom": "Jullie eigen header van de winter wedding-pagina over het hele beeld, met alleen een korte kop en jullie logo. Het gevoel eerst: vuurtafels, sfeerlichtjes en een herenboerderij uit 1872."},
+  {"fase": "TOF", "ref": "N06", "titel": "Tien jaar geleden: een lege agenda.", "invalshoek": "de makers", "vraag": "Wie zitten erachter?",
+   "waarom": "Anja en Eric in een Instagram-post, met het verhaal uit jullie jubileumblog: begonnen met een grote verbouwing en een lege agenda, nu een team van dertig mensen. Mensen boeken bij mensen."},
+  {"fase": "MOF", "ref": "N05", "titel": "Jullie vragen, bij ons.", "invalshoek": "vraag en antwoord", "vraag": "Kan alles op één plek?",
+   "waarom": "De vier vragen die elk bruidspaar heeft, met jullie antwoord ernaast en de dronefoto van een ceremonie in de boomgaard: het ja-woord in de tuin, dansen in de Paardenstal, slapen in de 10 hotelkamers en in de winter de open haard in de Bronckgaerd."},
+  {"fase": "MOF", "ref": "N14", "titel": "Vijf ruimtes. Kies je maat.", "invalshoek": "kenmerken", "vraag": "Past ons gezelschap?",
+   "waarom": "Jullie vijf ruimtes als meters, met het maximale aantal gasten van jullie homepage (70 tot 300), en dat er samen plek is voor 400 gasten. Zo ziet iedereen in één blik of het past, van vergadering tot bruiloft."},
+  {"fase": "BOF", "ref": "N18", "titel": "Winter wedding, alles geregeld.", "invalshoek": "een goede deal", "vraag": "Wat kost het?",
+   "waarom": "Een prijskaartje met jullie eigen Winter Wedding Deal: all-in € 6.999 voor 30 daggasten en 100 avondgasten, van november tot en met maart. Een echte actie van de site, geen verzonnen korting."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst zien, dan beslissen.", "invalshoek": "zekerheid", "vraag": "Kunnen we eerst komen kijken?",
+   "waarom": "Een melding op het vergrendelscherm voor jullie open dag voor bruidsparen op zaterdag 30 januari, van 11:00 tot 16:00, en dat een eigen afspraak altijd kan. Een kleine stap voor wie nog twijfelt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Gelegenheden", "onderwerp": "Wat gaan jullie vieren?", "kop": "Wat gaan jullie vieren?",
+   "tekst": "Een mail met een kaart per gelegenheid: trouwen, een bedrijfsfeest of een dag vergaderen, elk met een eigen foto en een echt feit. Daaronder de hoeve in drie getallen, een Google-review en de Bronckgaerd.",
+   "punten": ["Trouwen, zakelijk en vergaderen", "109 Google-recensies", "Winter Wedding Deal in de balk"]},
+  {"ref": "M03", "type": "Wat gasten zeggen", "onderwerp": "Tien jaar De Bronckhorst Hoeve", "kop": "Tien jaar De Bronckhorst Hoeve.",
+   "tekst": "Het verhaal van Anja en Eric, drie Google-reviews als handgeschreven notities, hun eigen woorden over beleving en de volgende open dag voor bruidsparen.",
+   "punten": ["Drie echte reviews", "Zo begin je in drie stappen", "Open dag 30 januari"]}
+ ],
+ "refs": {"ads": ["P33", "P08", "P16", "P04", "P24", "P05"], "mails": ["M06", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
