@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "sparck-nhzfq",
+ "merk": "SPARCK sportsclub",
+ "domein": "sparcksportsclub.nl",
+ "lead_id": "SP-sparcksportsclub.nl",
+ "lane": "fitness",
+ "accent": "#ebff00",
+ "kop": "Zes advertenties voor SPARCK sportsclub, klaar om te testen.",
+ "kop_kort": "De vetste sportschool van Eindhoven, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die nog twijfelen over een proeftraining en voor wie net begonnen is, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team SPARCK, jullie hebben iets wat een gewone sportschool niet heeft: geen open gym, altijd een trainer erbij, groepen van maximaal 16 en meer dan 175 groepslessen per week, in een sporthal op Landgoed Eikenburg. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Groepslessen en Personal Training bij SPARCK in Eindhoven",
+  "tekst": "Dezelfde club, zes verschillende redenen om een proeftraining aan te vragen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu een paar advertenties voor de groepslessen, HYROX en pilates, naast vacatures. Een aanmelding voor een nieuwsbrief en reviews van leden zag ik niet op de site.",
+ "waarom_jullie": "Tien jaar SPARCK, 20 trainers, meer dan 175 groepslessen per week in groepen van maximaal 16, een official HYROX Training Club en een Yoga & Pilates studio op Landgoed Eikenburg.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die laten zien hoe een eerste training gaat, en een nieuwsbrief voor wie net een proeftraining deed, kunnen die voornemens naar een membership brengen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P35",
+   "titel": "Rocky style. 45 minuten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Is dat iets voor mij?",
+   "waarom": "Jullie eigen woorden van de boks-pagina groot op jullie geel, met een foto van een bokszaktraining die het beeld in piept: max. 16 per groep, handschoenen te leen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P06",
+   "titel": "Voor of na je werk.",
+   "invalshoek": "voor wie",
+   "vraag": "Past dat in mijn week?",
+   "waarom": "Een maandag uit jullie rooster als dagschema, van HYROX I om 7.00 tot HYROX II om 20.30, onder jullie foto van een StrongHER-training."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P16",
+   "titel": "Geen open gym. Wel een trainer.",
+   "invalshoek": "vergelijken",
+   "vraag": "Waarom niet gewoon een goedkope gym?",
+   "waarom": "Zelf uitzoeken tegenover SPARCK: altijd een trainer erbij, max. 16 per groep en elke dag een andere training, met jullie foto van een bokstrainer en zijn groep."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P10",
+   "titel": "Zo begin je bij SPARCK.",
+   "invalshoek": "hoe werkt het",
+   "vraag": "Hoe gaat zo'n eerste keer?",
+   "waarom": "Drie plakbriefjes op jullie foto uit de Yoga & Pilates studio: gratis proeftraining aanvragen, 45 minuten meetrainen, membership kiezen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P24",
+   "titel": "Onbeperkt groepslessen. Elke week.",
+   "invalshoek": "aanbod",
+   "vraag": "Wat kost het?",
+   "waarom": "Een prijskaartje op jullie foto uit de club: Unlimited Year €65 per 4 weken, 175+ groepslessen per week, of Flex voor €75."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P11",
+   "titel": "Eerst betalen, proberen.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet bevalt?",
+   "waarom": "Betalen doorgestreept, proberen in jullie geel: de eerste training is gratis en Flex zeg je per 4 weken op."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Welkom en je eerste week",
+   "onderwerp": "Welkom bij SPARCK",
+   "kop": "Welkom bij SPARCK.",
+   "tekst": "Een welkomstmail met je eerste week in 3 stappen, vier soorten trainingen en de plek op het landgoed.",
+   "punten": [
+    "Je eerste week in 3 stappen",
+    "HYROX, StrongHER, boksen en yoga",
+    "Gratis parkeren voor de deur"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Nieuw jaar, nieuwe training",
+   "onderwerp": "Wat train jij deze week?",
+   "kop": "Nieuw jaar, nieuwe training.",
+   "tekst": "Een seizoensmail met de lessen als tegels, SPARCK in cijfers en yoga buiten op het landgoed.",
+   "punten": [
+    "Vier soorten lessen met rooster-knop",
+    "175+ groepslessen per week",
+    "Memberships in één strook"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P35",
+   "P06",
+   "P16",
+   "P10",
+   "P24",
+   "P11"
+  ],
+  "mails": [
+   "M01",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

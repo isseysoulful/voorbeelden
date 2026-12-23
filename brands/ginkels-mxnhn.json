@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "ginkels-mxnhn",
+ "merk": "Ginkel's Cosmetics",
+ "domein": "ginkels.nl",
+ "lead_id": "SP-ginkels.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#4f5f54",
+ "kop": "Zes advertenties voor Ginkel's Cosmetics, klaar om te testen.",
+ "kop_kort": "Salonproducten uit eigen lab, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor schoonheidssalons, pedicures en spa's, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Ginkel's Cosmetics, sinds 1984 maken jullie professionele cosmetica in een eigen lab, voor salons, pedicurepraktijken en spa's, zonder contracten of minimale afname. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, gericht op salons, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde salonproducten",
+ "product": {
+  "naam": "Professionele cosmetica voor salons",
+  "tekst": "Dezelfde producten uit jullie eigen lab, zes verschillende redenen om een zakelijk account aan te vragen of opnieuw te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  2,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu twee advertenties van Ginkel's, allebei uit december en allebei voor een zakelijk account. Voor salons die al klant zijn zag ik niets, terwijl jullie zelf schrijven dat veel salons al jarenlang met jullie producten werken. Jullie nieuwsbrief belooft wekelijks praktische tips; dat is precies de plek voor zo'n tweede spoor.",
+ "waarom_jullie": "Sinds 1984 eigen lab en productie in Nederland, eerlijke inkoopprijzen zonder contracten of minimale afname, en vóór 12:00 besteld is dezelfde dag verzonden.",
+ "kans": "Jullie klanten vertellen het zelf op de site: na 20 jaar nog blij met de kwaliteit, en producten die ze nu ook in de salon doorverkopen. Dat zijn verhalen voor advertenties en mails aan salons, naast de werving van nieuwe accounts.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Bestel wat je nodig hebt. Meer niet.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Zit ik dan vast aan een groothandel?",
+   "waarom": "Drie plakbriefjes rond de Vitamine E box met wat jullie zelf beloven: geen contracten, geen minimale afname en geen dure startpakketten. Dat haalt de grootste drempel voor een nieuwe salon weg."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "20 jaar",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Hebben andere salons hier ervaring mee?",
+   "waarom": "Eén groot getal uit een echte klantquote van jullie site, van Beautysalon de Waterlelie, over jullie Argan-producten op hun eigen sfeerfoto. Een collega overtuigt een salon sneller dan een leverancier."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waarom ons eigen lab telt",
+   "invalshoek": "transparantie",
+   "vraag": "Wat zit er eigenlijk in?",
+   "waarom": "Een notitie met vier dingen van jullie site: alles in eigen huis, weten welke werkstoffen erin zitten, het lab in het noorden en kritisch op verpakking. Dat is jullie verschil met een gewone groothandel."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Drie stappen naar je eerste bestelling.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe begin ik?",
+   "waarom": "Drie meldingen op een telefoon: zakelijk aanmelden, bestellen tegen inkoopprijzen en advies per telefoon of app. Precies het pad waar jullie huidige advertenties naartoe sturen, nu uitgelegd."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Alles voor de 50+ huid in één box.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat krijg ik voor mijn geld?",
+   "waarom": "Handgeschreven pijlen naar wat er in de Argan Professional Box zit, met de prijs van jullie homepage. Zo ziet een salon in één keer wat de box is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Morgen vandaag verzonden.",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe snel heb ik het in huis?",
+   "waarom": "Een doorgestreept woord voor jullie belofte: op werkdagen vóór 12:00 besteld, dezelfde dag verzonden. Voor een salon die bijna door haar voorraad heen is, is dat de reden om nu te bestellen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Merkverhaal",
+   "onderwerp": "Sinds 1984 uit ons eigen lab",
+   "kop": "Sinds 1984 uit ons eigen lab.",
+   "tekst": "Een mail die opent met jullie verhaal in grote letters, daarna de vier professionele boxen met hun prijzen, een klantquote en waarom jullie inkoopprijzen eerlijk zijn.",
+   "punten": [
+    "Argan, Aloë Vera, Vitamine E en Men Care met prijs",
+    "Quote van Beautysalon de Waterlelie",
+    "Eigen lab, geen contracten, gratis verzending vanaf €100 excl. btw"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Assortimentsmail",
+   "onderwerp": "Wat heb je deze week nodig?",
+   "kop": "Eén leverancier voor je hele behandelkamer.",
+   "tekst": "Een mail per moment in de salon: gezicht, voeten, spa en doorverkoop, elk met een echt product, plus een klant die jullie producten nu ook doorverkoopt.",
+   "punten": [
+    "Face Care, Foot Care Crème, Sugar Body Scrub en de Spa & Wellness Giftset",
+    "Quote van Wellnessmassage Prinsenbeek",
+    "Vóór 12:00 besteld, eigen lab en persoonlijk advies"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P10",
+   "P13",
+   "P09",
+   "P05",
+   "P01",
+   "P11"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

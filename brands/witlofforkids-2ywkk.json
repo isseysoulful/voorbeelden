@@ -1,0 +1,48 @@
+{
+"v": 9,
+"slug": "witlofforkids-2ywkk",
+"merk": "Witlof for kids",
+"domein": "witlofforkids.com",
+"lead_id": "SP-witlofforkids.com",
+"lane": "wonen",
+"prijzen": "zichtbaar",
+"accent": "#8a5a36",
+"kop": "Zes advertenties voor Witlof for kids, klaar om te testen.",
+"kop_kort": "Tuck-Inn in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team Witlof for kids, jullie Tuck-Inn beddengoed met elastiek aan de hoeken won de Baby Innovation Award en de Internationale Consumer Award, en klanten geven jullie een 9,4 uit 496 beoordelingen op Kiyoh. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde beddengoed",
+"product": {
+"naam": "Tuck-Inn beddengoed",
+"tekst": "Hetzelfde beddengoed, zes verschillende redenen om het te kiezen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 32 advertenties van Witlof for kids. De laatste startten op 12 mei 2026 met koppen als 'Bekijk de collectie' en 'Shop nu', en sindsdien draait er geen.",
+"waarom_jullie": "Twee moeders begonnen Witlof for kids; jullie Tuck-Inn beddengoed met elastiek aan de hoeken won twee awards en is gemaakt in Europa van OEKO-TEX 100 gecertificeerde materialen.",
+"kans": "In de advertentiebibliotheek van Meta staan 32 advertenties van Witlof for kids, maar sinds 12 mei 2026 is er geen nieuwe bijgekomen; de nieuwe Soft Wings en Little Doodle collecties en jullie 9,4 op Kiyoh hebben nog geen eigen advertentie.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Ingestopt blijft ingestopt.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik ander beddengoed nemen?",
+ "waarom": "Het moment waar het om draait: een kind dat lekker ligt en blijft liggen. Jullie eigen foto van het peuterbed over het hele beeld, met alleen een korte kop over wat Tuck-Inn doet."},
+{"fase": "TOF", "ref": "N08", "titel": "Nieuw: Soft Wings", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?",
+ "waarom": "De nieuwe print verdient een eigen advertentie. Eén groot woord, de winterslaapzak los ervoor, en jullie eigen omschrijving van de vogeltjes en stipjes met de prijs."},
+{"fase": "MOF", "ref": "N14", "titel": "Zo blijft het dekbed waar het hoort.", "invalshoek": "kenmerken", "vraag": "Wat is Tuck-Inn precies?",
+ "waarom": "Wie Tuck-Inn niet kent, snapt het niet uit een collectiefoto. Handgeschreven pijltjes wijzen het aan: elastiek aan de hoeken, strak om het matrasje, OEKO-TEX 100 en gemaakt in Europa."},
+{"fase": "MOF", "ref": "N12", "titel": "9,4 uit 496 beoordelingen", "invalshoek": "bewijs", "vraag": "Is het echt zo goed?",
+ "waarom": "Jullie Kiyoh-score als blikvanger, met een echte review van Annelies uit Putten die precies zegt wat Tuck-Inn belooft: mooi en makkelijk op te maken."},
+{"fase": "BOF", "ref": "N17", "titel": "Goed om te weten voor je bestelt", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt?",
+ "waarom": "Een notitie zoals een ouder hem zelf zou maken: gratis verzending vanaf €60, op voorraad binnen 48 uur bij DHL, 14 dagen retour en minimaal 6 maanden garantie. Allemaal van jullie servicepagina's."},
+{"fase": "BOF", "ref": "N07", "titel": "Kies je kleur.", "invalshoek": "varianten", "vraag": "Welke past bij onze kamer?",
+ "waarom": "De Tuck-Inn ledikantdeken in vier kleuren tussen de woorden (Warm Grey staat in de tekst), met de echte prijs van €59,99. Wie al twijfelt, hoeft alleen nog een kleur te kiezen."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Merkverhaal", "onderwerp": "Bedacht door 2 moeders", "kop": "Bedacht door 2 moeders, voor jouw kindje.",
+ "tekst": "Een welkomstmail met jullie verhaal, waar jullie op letten in drie cirkels (OEKO-TEX 100, gemaakt in Europa, samen met ouders), hoe Tuck-Inn werkt in drie stappen, een echte review en vier favorieten met prijs.",
+ "punten": ["Waar we op letten, in drie cirkels", "Zo werkt Tuck-Inn", "Vier favorieten met prijs"]},
+{"ref": "M05", "type": "Collectie per moment", "onderwerp": "Van de eerste nacht tot het peuterbed", "kop": "Van de eerste nacht tot het peuterbed.",
+ "tekst": "Een productmail per bedje: wrapper voor de eerste weken, wiegdeken, ledikantdeken en dekbedovertrek, elk met prijs. Daarna jullie 9,4, de 98% die jullie aanbeveelt en de twee awards, en de nieuwe Soft Wings print.",
+ "punten": ["Vier bedjes, vier producten", "9,4, 98% en twee awards", "Nieuw: Soft Wings"]}
+],
+"refs": {"ads": ["P33", "P19", "P01", "P13", "P09", "P34"], "mails": ["M04", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

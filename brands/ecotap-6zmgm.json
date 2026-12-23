@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "ecotap-6zmgm",
+ "merk": "Ecotap water",
+ "domein": "ecotapwater.nl",
+ "lead_id": "SP-ecotapwater.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#0083b0",
+ "kop": "Zes advertenties voor Ecotap water, klaar om te testen.",
+ "kop_kort": "Water van de tap, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor restaurants, hotels, kantoren en evenementen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Ecotap water, jullie maken van kraanwater gefilterd plat en bruisend tafelwater, met een tapzuil op maat, flessen die jullie in eigen huis graveren en 24/7 service in één abonnement. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich op horecazaken en kantoren richten, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tap",
+ "product": {
+  "naam": "Ecotap water voor horeca en kantoor",
+  "tekst": "Dezelfde tapkraan, hetzelfde abonnement, zes verschillende redenen voor een restaurant of kantoor om over te stappen van flessen water. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 20 advertenties van Ecotap water, allemaal vacatures (monteur, service technicus, graveren). Een advertentie voor restaurants, hotels of kantoren zag ik niet, terwijl jullie site elke branche een eigen pagina en een contactformulier geeft.",
+ "waarom_jullie": "Een all-in abonnement zonder investering, tapzuilen op maat in zes varianten, flessen die jullie in eigen huis graveren, 24/7 service en per abonnement 36.000 liter drinkwater per jaar voor Kenia.",
+ "kans": "Jullie gebruiken Meta nu om monteurs te vinden, niet om nieuwe zaken te bereiken. Met klantverhalen van onder meer Blauw en Ster Gastrobar op de site ligt het materiaal voor zulke advertenties er al.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Plat of bruisend. Gewoon van de tap.", "invalshoek": "het gevoel", "vraag": "Hoe ziet dat eruit op mijn bar?",
+   "waarom": "Drie boogvensters met jullie eigen foto's: de tapzuil op de bar, een gegraveerde fles en de tap met flessen klaar voor de zaal. Eerst het beeld, de uitleg komt later."},
+  {"fase": "TOF", "ref": "N03", "titel": "Koop geen flessen water meer.", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik overstappen?",
+   "waarom": "Een omgekeerde kop met jullie RVS-tapzuil ernaast, en de voorwaarde in jullie eigen woorden: inkoop, opslag, koeling en afvoer. Daar herkent elke horecaondernemer zich in."},
+  {"fase": "MOF", "ref": "N01", "titel": "Vraag het een klant.", "invalshoek": "iemand zoals ik", "vraag": "Werkt het echt bij een zaak als de mijne?",
+   "waarom": "Een Instagram-post met de quote van Ster Gastrobar van jullie site, letterlijk overgenomen. Een collega-ondernemer die zegt dat het geld bespaart, overtuigt meer dan wij."},
+  {"fase": "MOF", "ref": "N13", "titel": "Flessen of de tap", "invalshoek": "vergelijken", "vraag": "Wat scheelt het mij?",
+   "waarom": "Links alles wat flessen water kosten aan werk en ruimte, rechts jullie messing tap, met de besparing die jullie zelf noemen. Eerlijk vergelijken, zonder een merk bij naam."},
+  {"fase": "BOF", "ref": "N10", "titel": "Dit zit in je abonnement", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies voor mijn maandbedrag?",
+   "waarom": "Het abonnement als etiket: tapkraan op maat, zes varianten, flessen met je logo, kaartjes, twee keer per jaar een nieuw filter, 24/7 service en geen investering. Alles van jullie site, op één label."},
+  {"fase": "BOF", "ref": "N17", "titel": "24/7 service. Zonder extra kosten.", "invalshoek": "zekerheid", "vraag": "Wat als er iets kapotgaat?",
+   "waarom": "Jullie tapzuil met lijntjes naar wat er geregeld is: op maat gemaakt, plat en bruisend, een nieuw filter twee keer per jaar. Dat neemt de zorg weg die een drukke ondernemer heeft bij een nieuwe leverancier."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom in cirkels", "onderwerp": "Tafelwater van je eigen tap", "kop": "Tafelwater van je eigen tap.",
+   "tekst": "Een welkomstmail die in drie cirkels laat zien wat je krijgt: de tapkraan op maat, je eigen gegraveerde fles en de kaartjes voor je gasten, met een klantquote en het Kenia-verhaal.",
+   "punten": ["Tapkraan, fles en kaartjes in drie cirkels", "Quote van Groene Lantaarn", "36.000 liter per jaar voor Kenia"]},
+  {"ref": "M10", "type": "Iconen en tapzuilen", "onderwerp": "Welke tap past bij jouw bar?", "kop": "Welke tap past bij jouw bar?",
+   "tekst": "Een mail met een rij iconen (CO2-neutraal, gegraveerd, 24/7 service, herbruikbaar), vier van de zes tapzuilen en de lemonades die je met het bruiswater maakt.",
+   "punten": ["Vier tapzuilen naast elkaar", "Lemonades en mocktails met bruiswater", "5.400.000 liter naar Kenia in 6 jaar"]}
+ ],
+ "refs": {"ads": ["P22", "P12", "P08", "P16", "P27", "P02"], "mails": ["M04", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

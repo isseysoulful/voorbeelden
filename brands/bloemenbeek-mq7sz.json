@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "bloemenbeek-mq7sz",
+ "merk": "De Bloemenbeek",
+ "domein": "bloemenbeek.nl",
+ "lead_id": "SP-bloemenbeek.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#152850",
+ "kop": "Zes advertenties voor De Bloemenbeek, klaar om te testen.",
+ "kop_kort": "Een landhuis, een ster, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team De Bloemenbeek, een landhuishotel met 58 kamers, al 15 jaar onafgebroken een Michelinster, een spa met binnenzwembad en kruiden uit de eigen greenhouse. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde landhuis",
+ "product": {
+  "naam": "Het restaurant, de spa, de kamers en de arrangementen",
+  "tekst": "Hetzelfde landhuis, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan eerdere advertenties van jullie eigen pagina, onder meer voor Kerst & Sylvester, maar op dit moment loopt er niets.",
+ "waarom_jullie": "Een familiebedrijf dat sinds 1966 uitgroeide tot landhuishotel met 58 kamers, een restaurant met sinds 2011 een Michelinster en 16/20 bij Gault & Millau, en een spa met verwarmd binnenzwembad.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: meer dan tien arrangementen, waaronder al een Valentijnsarrangement voor februari, spa-behandelingen die ook zonder overnachting te boeken zijn en een officiële trouwlocatie. Er is al een nieuwsbriefaanmelding op de homepage, dus een vaste nieuwsbrief kan meteen naar mensen die zich al aanmeldden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "15 jaar onafgebroken een Michelinster, midden in Twente.", "invalshoek": "de makers", "vraag": "Wie staat er in de keuken?", "waarom": "Eén groot getal op jullie donkerblauw: 15 jaar onafgebroken een Michelinster. Daaronder jullie foto uit de greenhouse en de namen van Michel van Riswijk en Vincent Goris."},
+  {"fase": "TOF", "ref": "N02", "titel": "Je badjas ligt al klaar.", "invalshoek": "het gevoel", "vraag": "Waarom hier een nachtje weg?", "waarom": "Jullie foto van het binnenzwembad met drie handgeschreven briefjes: verwarmd binnenzwembad, sauna binnen en buiten, stoombad en koud dompelbad."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waarom De Bloemenbeek", "invalshoek": "transparantie", "vraag": "Wat maakt dit hotel anders?", "waarom": "Een notitie op jullie terras met vier feiten van de site: Michelinster sinds 2011, groente uit de eigen greenhouse, de spa en kamers met terras of balkon."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo verloopt je dag bij ons.", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet een verblijf eruit?", "waarom": "Drie meldingen op het scherm, als een dag in het hotel: welkom in De Lutte, de spa is open tot 19.00 uur en vanavond aan tafel met kruiden uit eigen tuin."},
+  {"fase": "BOF", "ref": "N16", "titel": "Valentijn al geregeld?", "invalshoek": "seizoen", "vraag": "Wat doen we met Valentijn?", "waarom": "Het Valentijnsarrangement dat al op jullie site staat, met pijltjes naar wat erin zit: Cocktail of Love bij ontvangst, het menu 'La Passion' en late check-out tot 17:00."},
+  {"fase": "BOF", "ref": "N18", "titel": "Welk arrangement past bij jou?", "invalshoek": "keuzehulp", "vraag": "Welk arrangement kies ik?", "waarom": "Drie wensen met een pijl naar het arrangement dat erbij hoort: Rust, Ruimte & Allure, Beauty, Relax & Verwen en Wie jarig is trakteert."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Arrangementen", "onderwerp": "Twente, maar dan op z'n mooist", "kop": "Twente, maar dan op z'n mooist.", "tekst": "Een mail die opent met een grote kop en jullie terras, daarna vier arrangementen als menukaart, de greenhouse en de spa.", "punten": ["Vier arrangementen als menukaart", "Groente uit de eigen greenhouse", "Spa-behandelingen ook los te boeken"]},
+  {"ref": "M05", "type": "Verblijf", "onderwerp": "Een verblijf in vier momenten", "kop": "Een verblijf in vier momenten.", "tekst": "Een dag in De Bloemenbeek in vier momenten (middag, avond, nacht, ochtend), met een facial zonder overnachting en trouwen als extra.", "punten": ["Je dag in vier momenten", "Facial ook zonder overnachting", "Trouwen in de binnentuin"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

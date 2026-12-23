@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "dutchwood-g53s8",
+"merk": "DutchWood",
+"domein": "dutchwood.nl",
+"lead_id": "SP-dutchwood.nl",
+"lane": "wonen",
+"prijzen": "zichtbaar",
+"accent": "#8a7d72",
+"kop": "Zes advertenties voor DutchWood, klaar om te testen.",
+"kop_kort": "Van loungeset tot hoekbank: zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team DutchWood, jullie maken sinds 2005 houten meubels in Groot-Ammers, met kussens uit jullie eigen atelier. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond jullie loungebanken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde loungebanken",
+"product": {"naam": "Loungebanken van steigerhout en Douglas hout", "tekst": "Dezelfde banken, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 13 advertenties van DutchWood, de laatste uit november 2026 voor de Plantenbak Douglas. Een reeks die de loungebanken stap voor stap laat zien, van eerste kennismaking tot de twijfel vlak voor de aankoop, zag ik er niet tussen. Een aanmelding voor een nieuwsbrief vond ik niet op de site.",
+"waarom_jullie": "DutchWood ontwerpt en maakt sinds 2005 houten meubels voor binnen en buiten, met een klein team in Nederland. Kussens komen uit het eigen atelier, bezorgen en monteren doen jullie zelf, en er is een showroom in Groot-Ammers.",
+"kans": "Jullie hebben alles al in huis voor advertenties: echte prijzen en sets, levertijd van 1 tot 4 weken, gratis bezorgen en monteren vanaf € 500, en foto's van de banken buiten in de tuin.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Nog even blijven zitten.", "invalshoek": "het gevoel", "vraag": "Hoe voelt dat op een zomeravond?", "waarom": "Jullie foto van de Douglas Hoekbank XL in de tuin, met één rustige zin. Sfeer in plaats van specificaties, voor wie DutchWood nog niet kent."},
+{"fase": "TOF", "ref": "N03", "titel": "Waar laat je iedereen?", "invalshoek": "het probleem", "vraag": "Past de hele familie op het terras?", "waarom": "De U-Bank XXL met de drie momenten die jullie zelf noemen: familiebijeenkomsten, grote gezelschappen en de benen omhoog. Een herkenbare vraag voor wie vaak bezoek heeft."},
+{"fase": "MOF", "ref": "N10", "titel": "Alles voor je terras in één keer.", "invalshoek": "de set", "vraag": "Wat zit er allemaal in?", "waarom": "De Blok Loungeset met bank, twee stoelen en twee kubussen los uitgelegd, en de setprijs van € 1.350 in plaats van € 1.810. Zo ziet iemand meteen wat de set oplevert."},
+{"fase": "MOF", "ref": "N14", "titel": "Douglas hout en dikke kussens.", "invalshoek": "het materiaal", "vraag": "Waar betaal ik voor?", "waarom": "De Douglas Hoekbank XL met vier aanwijzingen: Douglas hout, 16 cm koudschuim, Sunbrella-stof en het eigen atelier. Kwaliteit die je pas ziet als iemand hem aanwijst."},
+{"fase": "BOF", "ref": "N17", "titel": "Twijfel? Bij ons.", "invalshoek": "zekerheid", "vraag": "Hoe komt zo'n bank bij mij thuis?", "waarom": "De twijfels naast jullie antwoorden: gratis bezorgen en monteren vanaf € 500 en een levertijd van 1 tot 4 weken. Voor wie bijna besluit maar opziet tegen het gedoe."},
+{"fase": "BOF", "ref": "N18", "titel": "Complete set, extra voordelig.", "invalshoek": "de aanbieding", "vraag": "Waarom nu?", "waarom": "De Hoekbank XXL met kussens als prijskaartje: € 1.900, normaal € 3.290, inclusief hocker, kubus, bezorging en montage. Een concrete reden om nu te kiezen."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Materialen", "onderwerp": "Waar jullie bank van gemaakt is", "kop": "Steigerhout, Douglas en Sunbrella.", "tekst": "Een mail over de materialen: steigerhout met een tweede leven, Douglas hout, Sunbrella-stof en kussens uit het eigen atelier, met de stappen van plank tot bank.", "punten": ["Vier materialen uitgelegd", "Van steigerplank tot bank", "Gratis bezorgen en monteren vanaf € 500"]},
+{"ref": "M07", "type": "Loungekaart", "onderwerp": "De loungekaart van DutchWood", "kop": "De loungekaart.", "tekst": "Een overzicht als menukaart: vier banken met prijs, de Kloostertafel erbij en een foto van de Hoekbank XXL buiten.", "punten": ["Vier banken met prijs", "Kloostertafel van 100 tot 300 cm", "Levertijd 1 tot 4 weken"]}
+],
+"refs": {"ads": ["P33", "P06", "P23", "P02", "P16", "P24"], "mails": ["M04", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

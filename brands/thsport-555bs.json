@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "thsport-555bs",
+ "merk": "TH Sport & Fitness",
+ "domein": "thsportenfitness.nl",
+ "lead_id": "SP-thsportenfitness.nl",
+ "lane": "fitness",
+ "prijzen": "zichtbaar",
+ "accent": "#9a5f3e",
+ "kop": "Zes advertenties voor TH Sport & Fitness, klaar om te testen.",
+ "kop_kort": "Sporten bij TH, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Voorhout en Sassenheim die in januari willen beginnen en voor wie al eens kwam proberen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team TH Sport & Fitness, bij jullie zit er veel in één abonnement: een persoonlijk schema, EGYM, groepslessen en de sauna na afloop, en sinds dit jaar ook de Boutique in Sassenheim. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Sporten bij TH Sport & Fitness in Voorhout en Sassenheim",
+  "tekst": "Dezelfde club, zes verschillende redenen om te beginnen of te blijven. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie dit jaar steeds batches waarin één kop vaak herhaald wordt, zoals \"Gratis proefweek\". Reviews van leden zag ik nergens op de site of in de advertenties.",
+ "waarom_jullie": "Twee locaties (Voorhout en de Boutique in Sassenheim), een persoonlijk trainingsschema bij het abonnement, EGYM in 30 minuten, sauna en Turks stoombad, en vanaf januari reformer pilates on demand.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die per reden laten zien wat er in het abonnement zit, en een nieuwsbrief voor wie de proefweek deed, kunnen die interesse naar een abonnement brengen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P12",
+   "titel": "Wacht niet op 1 januari.",
+   "invalshoek": "nu beginnen",
+   "vraag": "Waarom zou ik niet tot januari wachten?",
+   "waarom": "Een grote kop naast jullie foto van een trainer die begeleidt, met de gratis proefweek als eerste stap en drie dingen die bij jullie standaard zijn."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P06",
+   "titel": "Na je training: sauna, stoombad, massagestoel.",
+   "invalshoek": "beleving",
+   "vraag": "Wat krijg ik meer dan een sportschool?",
+   "waarom": "Schakelaars zoals op je telefoon, over jullie foto van de massagestoel: aparte sauna's, Turks stoombad en de massagestoel bij Platinum en Diamond."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P16",
+   "titel": "Herkenbaar? Zo lossen wij het op.",
+   "invalshoek": "bezwaar wegnemen",
+   "vraag": "Heb ik daar wel tijd voor?",
+   "waarom": "Drie bekende bezwaren links, jullie antwoord rechts: EGYM in 30 minuten, een schema dat bij je abonnement hoort en small group van 45 minuten. Onder jullie eigen EGYM-foto."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P02",
+   "titel": "8 slimme toestellen. Eén circuit.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt EGYM eigenlijk?",
+   "waarom": "Lijntjes naar de onderdelen op jullie foto van de EGYM-studio: stelt zich in via je polsband, een complete training binnen 30 minuten."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P18",
+   "titel": "Twee locaties. Eén abonnement.",
+   "invalshoek": "waarde",
+   "vraag": "Welk abonnement past bij mij?",
+   "waarom": "Jullie teamfoto als puzzelstuk: met Diamond sport je in Voorhout en Sassenheim, vanaf € 76,50 per maand."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P10",
+   "titel": "Je eerste week bij ons",
+   "invalshoek": "drempel verlagen",
+   "vraag": "Hoe begin ik?",
+   "waarom": "Plakbriefjes rond jullie foto van een intake: een week gratis, een schema op maat en ook de groepslessen, met de knop naar de proefweek."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Wat er in je abonnement zit",
+   "onderwerp": "Wat er allemaal in je abonnement zit",
+   "kop": "Wat er allemaal in je abonnement zit.",
+   "tekst": "Een mail met een rij iconen (schema, EGYM, wellness, yoga), daarna de proefweek, de BenFit-app en de Boutique in Sassenheim.",
+   "punten": [
+    "Persoonlijk schema inbegrepen",
+    "Gratis proefweek",
+    "Ook in Sassenheim"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Sportaanbod als raster",
+   "onderwerp": "Kies hoe jij traint",
+   "kop": "Kies hoe jij traint.",
+   "tekst": "Een mail die het aanbod als raster laat zien (EGYM, PowerZone, small group, sportlounge) en Diamond in drie tegels.",
+   "punten": [
+    "EGYM, PowerZone en small group",
+    "Diamond: twee locaties",
+    "Reformer pilates vanaf januari 2027"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P12",
+   "P06",
+   "P16",
+   "P02",
+   "P18",
+   "P10"
+  ],
+  "mails": [
+   "M10",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

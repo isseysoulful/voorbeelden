@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "raadhuis-ekh4m",
+ "merk": "'t Raadhuis Parket & Interieur",
+ "domein": "raadhuisparket.nl",
+ "lead_id": "SP-raadhuisparket.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#42362C",
+ "kop": "Zes advertenties voor 't Raadhuis Parket, klaar om te testen.",
+ "kop_kort": "'t Raadhuis Parket, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Alphen en Leiden die aan een nieuwe houten vloer denken, gemaakt met jullie eigen projectfoto's en de informatie van jullie site.",
+ "noot": "Hoi team 't Raadhuis, sinds 2009 in Alphen aan den Rijn en sinds 2011 ook in een monument in Leiden: twee showrooms vol houten vloeren, van planken tot visgraat en Hongaarse punt. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die zich oriënteren op een nieuwe vloer, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vloeren",
+ "product": {
+  "naam": "Een houten vloer van 't Raadhuis uit Alphen aan den Rijn en Leiden",
+  "tekst": "Dezelfde showrooms en dezelfde projecten, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar een paar advertenties van jullie, maar op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Twee eigen showrooms, een team van gespecialiseerde parketteurs, officieel dealer van Bauwerk Parkett en CBW-erkend, en projecten van Overveen tot Oegstgeest die laten zien wat er met hout kan.",
+ "kans": "Een nieuwe vloer kies je niet in één avond. Advertenties rond Alphen en Leiden richting een showroombezoek, en een nieuwsbrief voor wie nog twijfelt tussen planken en visgraat, houden 't Raadhuis in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Zo mooi als de natuur zelf.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wil ik echt hout in huis?",
+   "waarom": "Jullie eigen zin van de homepage over een volle projectfoto van een lichte eiken vloer, met 'Haal de natuur in huis' onderaan."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Van PVC naar échte houten vloer.",
+   "invalshoek": "voor en na",
+   "vraag": "Kan mijn huidige vloer eruit?",
+   "waarom": "Het project in Alphen waar een PVC-vloer plaatsmaakte voor een gerookte Eiken Duo-plank, met de zin van de klant: geen plastic meer op de vloer maar écht hout."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Parket op vloerverwarming?",
+   "invalshoek": "de twijfel wegnemen",
+   "vraag": "Kan dat wel met vloerverwarming?",
+   "waarom": "Het grootste bezwaar als vraag, met jullie eigen antwoord groot in beeld: ruim 80% van de collectie kan op vloerverwarming of vloerkoeling."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Visgraat, blok of Hongaarse punt.",
+   "invalshoek": "kiezen",
+   "vraag": "Welk patroon past bij mijn huis?",
+   "waarom": "Een projectfoto met vier tegels eronder (planken, visgraat, Hongaarse punt, blokpatroon), zodat iemand al kiest voor hij binnenkomt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Van oude vloer tot nieuwe trap.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Moet ik alles zelf regelen?",
+   "waarom": "Jullie totaaloplossing als voortgangsbalk: oude vloer eruit, nieuwe vloer gelegd, trap bekleed, klaar. Met een projectfoto van een beklede trap."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Twee showrooms om het hout te zien.",
+   "invalshoek": "langskomen",
+   "vraag": "Waar kan ik het zien en voelen?",
+   "waarom": "Alphen en Leiden naast elkaar, met adres en openingsdagen van jullie site en Bauwerk-dealer en CBW-erkend als zekerheid eronder."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Van advies tot oplevering",
+   "onderwerp": "Een houten vloer, van advies tot oplevering",
+   "kop": "Een houten vloer, van advies tot oplevering.",
+   "tekst": "Een mail met de werkwijze in drie stappen (advies, leggen, afwerken), vier projecten uit het portfolio (Overveen, Voorschoten, Leiden centrum, Alphen), het antwoord op vloerverwarming en de twee showrooms.",
+   "punten": [
+    "Werkwijze in drie stappen",
+    "Vier projecten uit jullie regio",
+    "Ruim 80% kan op vloerverwarming"
+   ]
+  },
+  {
+   "ref": "M07",
+   "type": "Patronen",
+   "onderwerp": "Welk patroon past bij uw huis?",
+   "kop": "Welk patroon past bij uw huis?",
+   "tekst": "Een mail die vijf legwijzen uitlegt, met een projectfoto per patroon, drie feiten over 't Raadhuis en een uitnodiging voor de showroom in Leiden.",
+   "punten": [
+    "Vijf legwijzen uitgelegd",
+    "Leiden: traditionele patronen",
+    "Team van parketteurs"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P20",
+   "P09",
+   "P13",
+   "P23",
+   "P04",
+   "P15"
+  ],
+  "mails": [
+   "M01",
+   "M07"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

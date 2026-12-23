@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "krullenclub-xhmr8",
+ "merk": "Krullenclub",
+ "domein": "krullenclub.nl",
+ "lead_id": "SP-krullenclub.nl",
+ "lane": "beauty",
+ "prijzen": "zichtbaar",
+ "accent": "#633636",
+ "kop": "Zes advertenties voor de Krullenclub, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor de Krullenclub.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team Krullenclub, jullie knippen krullen droog, krul voor krul, en maken met Amira je eigen CG-proof producten, zoals de nieuwe Extreme Curl Hold Gel. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's en jullie eigen woorden, van het verhaal van Batoel tot een cadeaubon voor de salon. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Krullenkapper met een eigen CG-proof productlijn",
+ "product": {
+  "naam": "Amira Extreme Curl Hold Gel, Curl Volume Foam, Curly Hair serum/oil en de cadeaubon",
+  "tekst": "Dezelfde salon en dezelfde producten, zes verschillende redenen om te kopen of te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar 23 advertenties van Krullenclub en Krullenclub Twente, bijna allemaal voor de salon. Jullie eigen Amira-lijn kwam er één keer in voor (de gel, in mei). Op krullenclub.nl kun je je niet inschrijven voor een nieuwsbrief, en amirabeautycare.nl toont nu een foutmelding in plaats van een site.",
+ "waarom_jullie": "De Krullenclub knipt sinds 2016 krullen krul voor krul, heeft salons in Delfzijl en Groningen en een eigen CG-proof productlijn, Amira.",
+ "kans": "Jullie advertenties gaan bijna alleen over afspraken in de salon; de eigen productlijn en de webshop komen er nauwelijks in voor, en er is nog geen nieuwsbrief om klanten na hun bezoek vast te houden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "3 jaar", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Het verhaal van Batoel in één getal: na het relaxen duurde het 3 jaar voor haar natuurlijke krullen terug waren. Met haar eigen woorden en haar foto van jullie site. Mensen boeken bij een persoon, niet bij een logo."},
+  {"fase": "TOF", "ref": "N08", "titel": "Nieuw: de Extreme Curl Hold Gel.", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?",
+   "waarom": "Jullie eigen foto van de potjes over het hele beeld, met alleen een kop en het logo. De gel staat als nieuw op jullie homepage en dat is in een feed genoeg om te stoppen met scrollen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo gebruik je de Curl Volume Foam.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik het?",
+   "waarom": "Vier plakbriefjes met de gebruiksaanwijzing van jullie productpagina, rond jullie foto van de foam in de hand. Voor mensen die al kijken en willen weten of het makkelijk is."},
+  {"fase": "MOF", "ref": "N09", "titel": "8 soorten pure oliën in één serum.", "invalshoek": "transparantie", "vraag": "Wat zit erin?",
+   "waarom": "Handgeschreven pijltjes naar de oliën uit jullie ingrediëntenlijst, op jullie foto van het Amira Curly Hair serum. Alleen wat er op de site staat, geen beloftes over resultaat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo makkelijk bestel je bij de Krullenclub.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt?",
+   "waarom": "Een schema met wat jullie leveringspagina belooft: gratis verzending vanaf €50, 14 dagen bedenktijd en binnen 3 werkdagen verstuurd. Dat haalt de laatste twijfel weg."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef een cadeaubon van de Krullenclub.", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand met krullen?",
+   "waarom": "Drie bogen met jullie salonfoto's en de cadeaubon van €25 tot €150, te gebruiken voor producten of een behandeling. Werkt voor de webshop en de salon tegelijk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Merkverhaal", "onderwerp": "Jouw krullen op de eerste plek", "kop": "Jouw krullen op de eerste plek.",
+   "tekst": "Een mail die opent met een grote kop en jullie salonfoto, daarna vier Amira-producten met prijs, het verhaal van Batoel en drie feiten over de Krullenclub.",
+   "punten": ["Vier producten uit de salon met prijs", "Het verhaal van Batoel", "Sinds 2016, gel voor 2A tot 4C, CG"]},
+  {"ref": "M05", "type": "Routine in momenten", "onderwerp": "Je krullenroutine in vier momenten", "kop": "Je krullenroutine in vier momenten",
+   "tekst": "Een mail die per moment laat zien welk product je gebruikt, van het masker op wasdag tot het serum elke dag, met een uitnodiging voor advies in de salon en de cadeaubon.",
+   "punten": ["Masker, foam, gel en serum per moment", "Advies op maat in de salon", "Cadeaubon van €25 tot €150"]}
+ ],
+ "refs": {"ads": ["P13", "P33", "P10", "P01", "P17", "P22"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
