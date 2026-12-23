@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "namaste-zubqc",
+ "merk": "Namasté Studio's",
+ "domein": "namastestudios.nl",
+ "lead_id": "SP-namastestudios.nl",
+ "lane": "fitness",
+ "prijzen": "zichtbaar",
+ "accent": "#583b1f",
+ "kop": "Zes advertenties voor Namasté Studio's, klaar om te testen.",
+ "kop_kort": "Namasté in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Leiden en Voorhout die willen beginnen met yoga, pilates of Reformer, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Namasté, jullie begonnen in 2016 in Leiden, geven inmiddels meer dan 80 lessen per week in Leiden en Voorhout en openen begin 2027 een vijfde studio met Reformer in hartje Leiden. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde studio's",
+ "product": {
+  "naam": "Yoga, Mat Pilates, Reformer en Strength in Leiden en Voorhout",
+  "tekst": "Dezelfde studio's, zes verschillende redenen om een eerste les te boeken of terug te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: op jullie site vond ik geen plek om je in te schrijven voor een nieuwsbrief, en wie nu een Winterkaart van zes weken koopt krijgt op de site geen vervolgstap naar een abonnement te zien.",
+ "waarom_jullie": "Sinds 2016 in Leiden, een pakhuis en een oude boekdrukkerij aan de Oude Rijn, sinds 2021 een monumentale bollenkwekerij in Voorhout, meer dan 80 lessen per week en een team van ruim tien docenten.",
+ "kans": "Januari is de maand waarin mensen willen beginnen, en de vijfde studio met Reformer in Leiden opent begin 2027. Advertenties rond Leiden en Voorhout naar de proefles en een nieuwsbrief die Winterkaart-houders naar een abonnement begeleidt kunnen die maanden goed benutten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Reformer komt naar hartje Leiden.", "invalshoek": "nieuw", "vraag": "Kan ik ook in Leiden Reformer doen?",
+   "waarom": "Jullie eigen foto uit de Reformer-studio, vol beeld, met het nieuws van jullie site: begin 2027 opent de vijfde studio, met Reformer en Strength in Leiden. Wie in Leiden woont hoort het zo als eerste, en kan in Voorhout al beginnen."},
+  {"fase": "TOF", "ref": "N01", "titel": "Alsof je een interieurmagazine binnenstapt.", "invalshoek": "iemand zoals ik", "vraag": "Is Reformer iets voor mij?",
+   "waarom": "De woorden van R., die op jullie Reformer-pagina staan, onder jullie foto van een docent met een deelnemer. Een eerste keer Reformer in de woorden van iemand die het net deed, zonder dat wij er iets aan toevoegen."},
+  {"fase": "MOF", "ref": "N10", "titel": "Meer dan 80 lessen per week, in Leiden en Voorhout.", "invalshoek": "alles-in-één", "vraag": "Past het in mijn week?",
+   "waarom": "Eén groot getal van jullie homepage met drie eigen foto's eronder. Wie twijfelt of het in een drukke week past, ziet meteen hoeveel keuze er is en dat je met een lidmaatschap tussen de locaties wisselt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Yoga in een oude bollenkwekerij.", "invalshoek": "de plek", "vraag": "Hoe is het daar?",
+   "waarom": "Jullie foto van de studio in Voorhout met handgeschreven pijlen naar wat de site erover vertelt: thee of limonade voor of na de les en het monumentale pand. Onderaan het praktische: gratis parkeren en bus 57 vanaf Leiden CS."},
+  {"fase": "BOF", "ref": "N18", "titel": "Vijf keer Reformer, sokken erbij.", "invalshoek": "instapaanbod", "vraag": "Hoe begin ik zonder meteen lid te worden?",
+   "waarom": "Jullie aanbod van de Reformer-pagina op briefjes rond een eigen foto: 5 lessen voor €125, grip sokken gratis, en voor beginners de les Reformer Basics. Een eerlijke eerste stap voor wie wil proberen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst voelen of het past? Kom proberen.", "invalshoek": "zekerheid", "vraag": "Wat als het niets voor mij is?",
+   "waarom": "De proefles voor €18 als prijskaart, met wat jullie site belooft: online reserveren, matten liggen klaar en kosteloos annuleren tot 24 uur vooraf. Onder de kaart jullie studio in Leiden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Welkom bij Namasté", "onderwerp": "Wat past bij jou?", "kop": "Feel at home, zeven dagen per week.",
+   "tekst": "Een welkomstmail voor nieuwe bezoekers met vier lesvormen als momenten (Yin en Restorative, Reformer en Strength, de Run Club, zwangerschapsyoga), hoe je je eerste les boekt, de woorden van R. en de studio aan de Oude Rijn.",
+   "punten": ["Vier lesvormen, elk met een eigen foto", "In drie stappen je eerste les boeken", "Meer dan 80 lessen per week in Leiden en Voorhout"]},
+  {"ref": "M10", "type": "Reformer voor beginners", "onderwerp": "Nieuw op de Reformer?", "kop": "Nieuw op de Reformer?",
+   "tekst": "Een mail voor wie Reformer wil proberen: kleine groepen, elk niveau, meer dan zes docenten, het aanbod van 5 lessen voor €125 naast de proefles, het verschil tussen Reformer en Strength en de studio in Voorhout.",
+   "punten": ["5 Reformer-lessen voor €125, grip sokken gratis", "Reformer of Strength: het verschil", "Gratis parkeren en bus 57 vanaf Leiden CS"]}
+ ],
+ "refs": {"ads": ["P20", "Q01", "P13", "P01", "P10", "P12"], "mails": ["M05", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
