@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "bliek-gmera",
+ "merk": "Bliek Meesterbakkers",
+ "domein": "bliekmeesterbakkers.nl",
+ "lead_id": "SP-bliekmeesterbakkers.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#9B7C4B",
+ "kop": "Zes advertenties voor Bliek Meesterbakkers, klaar om te testen.",
+ "kop_kort": "Bolus, brood en banket uit Middelburg, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Bliek Meesterbakkers, ruim 90 jaar bakkers, een bolus die jullie trots noemen, een eigen glutenvrije bakkerij en een webshop waar je tot 12:30 uur voor morgen bestelt: daar zitten veel meer advertenties in dan een oliebollenactie. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Zeeuwse bolus, brood, banket en glutenvrij uit eigen bakkerij in Middelburg, met winkels in Zeeland en een webshop",
+ "product": {
+  "naam": "Bliek Meesterbakkers",
+  "tekst": "Dezelfde bolus, hetzelfde gebak en glutenvrije brood als in jullie winkels, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 24-12-2026 elf advertenties van Bliek Meesterbakkers, vooral over de oliebollen drive in Middelburg op 30 en 31 december en een paar naar de webshop. Over de bolus, het glutenvrije assortiment of de spaarkaart ging er geen.",
+ "waarom_jullie": "Een familiebakkerij die ruim 90 jaar geleden in Veere begon, met een IFS-certificaat, een aparte gecertificeerde glutenvrije bakkerij en een bolus die al meerdere keren als beste van Zeeland werd uitgeroepen.",
+ "kans": "Jullie advertenties draaien vooral om de oliebollen drive, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl de bolus, het glutenvrije assortiment en de spaarkaart juist klanten laten terugkomen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Wat haalt u met oud en nieuw?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat haal ik met oud en nieuw?", "waarom": "Dit of dat in twee helften: berlinerbol tegenover appelbeignet, elk met de echte prijs per vier. Een vraag die iedereen eind december stelt, met jullie antwoord erbij."},
+  {"fase": "TOF", "ref": "N02", "titel": "Smeuïg, stroperig en echt Zeeuws.", "invalshoek": "het gevoel", "vraag": "Waar haal ik een echte Zeeuwse bolus?", "waarom": "Een groot woord BOLUS achter een stapel van jullie bolussen, in jullie eigen goudbruin. In één blik zie je waar Bliek om bekend staat."},
+  {"fase": "MOF", "ref": "N09", "titel": "Glutenvrij, en toch een echte boluscake.", "invalshoek": "transparantie", "vraag": "Kan ik hier glutenvrij terecht?", "waarom": "Handgeschreven pijlen rond jullie glutenvrije boluscake: uit de aparte glutenvrije bakkerij, sinds 2016, en de prijs in de webshop. Voor een groep die vaak niet weet dat jullie dit hebben."},
+  {"fase": "MOF", "ref": "N14", "titel": "Bolus én boterkoek.", "invalshoek": "kenmerken", "vraag": "Wat maakt dit anders?", "waarom": "Een Venn-diagram met bolus en boterkoek, en in het midden jullie bolus boterkoek met de prijs. Een product dat twee Zeeuwse klassiekers in één laat zien."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vandaag voor 12:30 besteld, morgen klaar.", "invalshoek": "zekerheid", "vraag": "Wanneer heb ik het?", "waarom": "Tompouce, kersttaart en moorkop in drie bogen, met de echte besteltijd uit jullie webshop. Zo weet wie twijfelt meteen dat het morgen al kan."},
+  {"fase": "BOF", "ref": "N18", "titel": "Spaar voor gratis gebak.", "invalshoek": "een goede deal", "vraag": "Wat levert vaker bestellen op?", "waarom": "Een kop met jullie boterkoek, boluscake en bolussen tussen de woorden, en de regels van de spaarkaart eronder: bij elke 6 euro een sticker."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "De Zeeuwse verleiding", "kop": "Bolus, oud en nieuw en de spaarkaart", "tekst": "Een productmail in kleurblokken: drie bolusproducten met prijs, de appelbeignets en oliebollen voor oud en nieuw, de spaarkaart, vier producten uit de webshop en Bliek in drie cijfers.", "punten": ["Drie kleurblokken met stickers", "Bolus, oud en nieuw en sparen", "Bliek in drie cijfers"]},
+  {"ref": "M02", "type": "Redactionele lange mail", "onderwerp": "Al ruim 90 jaar uw bakker", "kop": "Het verhaal achter de bakkerij", "tekst": "Een verhalende mail met per onderwerp een eigen foto: de bolus, de glutenvrije bakkerij, oud en nieuw en de spaarkaart, wisselend links en rechts.", "punten": ["Vier korte verhalen", "Van Veere naar Middelburg", "Acties met de echte voorwaarden"]}
+ ],
+ "refs": {"ads": ["P15", "P19", "P01", "P17", "P22", "P34"], "mails": ["M09", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
