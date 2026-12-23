@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "fysiek-dx94y",
+ "merk": "Fysiek Health Club",
+ "domein": "fysiekhealthclub.com",
+ "lead_id": "SP-fysiekhealthclub.com",
+ "lane": "fitness",
+ "accent": "#47704c",
+ "kop": "Zes advertenties voor Fysiek Health Club, klaar om te testen.",
+ "kop_kort": "Fysiek Health Club in Utrecht, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Utrecht die in januari met een personal trainer willen beginnen en voor wie net een proefles deed, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Fysiek Health Club, wat opvalt op jullie site is hoe duidelijk jullie zijn: geen pasje en succes ermee, maar een eigen hoofdtrainer, fysio en voeding onder één dak, op drie plekken in Utrecht. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Fysiek Health Club op drie locaties in Utrecht",
+  "tekst": "Dezelfde club, zes verschillende redenen om een gratis proefles te plannen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 13 actieve advertenties van jullie, waarvan tien met dezelfde titel die sinds februari 2025 lopen. Een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een boutique personal training- en fysiotherapieclub met drie locaties in Utrecht, een eigen hoofdtrainer per lid, geen inschrijfkosten en een 5,0 uit 128 reviews.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Nieuwe advertenties rond de gratis proefles en de lidmaatschappen, plus een welkomstmail na de proefles, kunnen de advertenties die er sinds februari 2025 staan aanvullen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P11",
+   "titel": "Jaren contributie betalen",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie eigen tegengeluid tegen de massale ketens, doorgestreept op jullie donkerblauw, met de eigen hoofdtrainer als antwoord en jullie foto uit de St. Jacobsstraat eronder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P19",
+   "titel": "Een prettige sfeer, zonder machismo",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Waarom hier trainen?",
+   "waarom": "Een echte review van jullie site als kop over een volle coachingsfoto, met Utrecht groot in beeld: zo klinkt jullie club in de woorden van een lid."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P28",
+   "titel": "Trainer, fysio en voeding onder één dak",
+   "invalshoek": "transparantie",
+   "vraag": "Wat maakt het anders?",
+   "waarom": "Drie banen in jullie merkkleuren, elk met een eigen foto: personal training, fysiotherapie en voeding, en dat een deel van de trainers ook fysio is."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P05",
+   "titel": "Zo gaat je gratis proefles",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe begin ik?",
+   "waarom": "De proefles van een uur als drie meldingen boven jullie lounge met de groene muur: kennismaking, korte training, gesprek over de vervolgstappen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P27",
+   "titel": "Personal training per 4 weken",
+   "invalshoek": "varianten",
+   "vraag": "Wat kost het?",
+   "waarom": "Jullie drie lidmaatschappen met vanafprijzen als etiket over de deadliftfoto, met geen inschrijfkosten en vrij trainen eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P10",
+   "titel": "De proefles is gratis",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niks voor me is?",
+   "waarom": "Plakbriefjes rond jullie kennismakingsfoto: geen inschrijfkosten, 5,0 uit 128 reviews, duo-korting en koffie na je training."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Welkom na de proefles",
+   "onderwerp": "Welkom bij Fysiek Health Club",
+   "kop": "Welkom bij Fysiek Health Club.",
+   "tekst": "Een welkomstmail met de proefles in drie stappen, alles wat onder één dak zit en de drie locaties.",
+   "punten": [
+    "Kennismaken, korte training, gesprek",
+    "Personal training, fysio, voeding, hardloopanalyse",
+    "St. Jacobsstraat, Sartreweg en Westerkade"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Lidmaatschappen",
+   "onderwerp": "Welk lidmaatschap past bij jou?",
+   "kop": "Welk lidmaatschap past bij jou?",
+   "tekst": "Een mail met de vier manieren om te trainen, Fysiek in cijfers en een quote van een lid.",
+   "punten": [
+    "Flexible, Consistent, Devoted en Duo",
+    "3 locaties, 5,0 uit 128 reviews",
+    "Vanaf €164,– per 4 weken, geen inschrijfkosten"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P19",
+   "P28",
+   "P05",
+   "P27",
+   "P10"
+  ],
+  "mails": [
+   "M01",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
