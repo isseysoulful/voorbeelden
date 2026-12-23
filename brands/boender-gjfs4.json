@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "boender-gjfs4",
+ "merk": "Bakkerij Boender",
+ "domein": "bakkerijboender.nl",
+ "lead_id": "SP-bakkerijboender.nl",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#004b93",
+ "kop": "Zes advertenties voor Bakkerij Boender, klaar om te testen.",
+ "kop_kort": "Brood en banket uit Oud-Beijerland, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Bakkerij Boender, elke nacht vers bakken, acht eigen winkels, een webshop die bezorgt en een prijzenkast vol van de BakkersVakWedstrijden: dat is een verhaal dat in een advertentie meteen klopt. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Brood, banket en gebak uit eigen nachtbakkerij, met acht winkels en een webshop die bezorgt",
+ "product": {
+  "naam": "Bakkerij Boender",
+  "tekst": "Hetzelfde brood en banket als in jullie acht winkels, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23-12-2026 tien advertenties van Bakkerij Boender: vier over de prijzen voor de oliebollen en de amandelletter, twee over 2+1 gratis tijgerbrood, een over de spaarkaart en drie met de titel \"Bestel online\". Over het gebak, de tompouce of het bezorgen ging er geen.",
+ "waarom_jullie": "Een eigen bakkerij in Oud-Beijerland die elke nacht bakt, acht winkels in de Hoeksche Waard en Dordrecht, en prijzen bij de BakkersVakWedstrijden, zoals de eerste prijs voor de tompouce in 2025.",
+ "kans": "Jullie advertenties draaien vooral om prijzen en acties, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl acht winkels met een spaarkaart juist veel vaste klanten hebben.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Elke nacht opnieuw gebakken.", "invalshoek": "het gevoel", "vraag": "Waar haal ik vers brood en banket?", "waarom": "Een enorm woord VERS achter jullie tompouce luxe, in jullie eigen blauw. In één blik zie je wat jullie maken en dat het elke nacht opnieuw gebeurt."},
+  {"fase": "TOF", "ref": "N06", "titel": "Bekroond in Heerenveen.", "invalshoek": "de maker", "vraag": "Wie bakt dit eigenlijk?", "waarom": "Jullie eigen bakkers met de beker en een plaat amandelletters, over het hele beeld. De prijzen van 2026 vertellen het verhaal, de mensen erachter maken het geloofwaardig."},
+  {"fase": "MOF", "ref": "N07", "titel": "Tompouce, Bossche bol, gevulde koek.", "invalshoek": "varianten", "vraag": "Wat hebben ze allemaal?", "waarom": "Een kop waarin jullie gebak tussen de woorden staat, met de echte prijs eronder. Voor wie jullie kent van het brood en nog niet van het gebak."},
+  {"fase": "MOF", "ref": "N09", "titel": "Acht winkels, één eigen bakkerij.", "invalshoek": "transparantie", "vraag": "Is dit echt ambachtelijk?", "waarom": "Jullie team met de prijzen bovenaan, drie broden uit de webshop met prijs eronder, en waar het gebakken wordt: aan de Aston Martinlaan in Oud-Beijerland."},
+  {"fase": "BOF", "ref": "N18", "titel": "Maandag t/m donderdag: brood 2+1 gratis.", "invalshoek": "een goede deal", "vraag": "Wanneer is het voordelig?", "waarom": "Jullie vaste broodactie als prijskaartje tussen wit, bruin en volkoren, met de regels erbij: ook in de mix, vooraf bestellen en ophalen zonder wachten."},
+  {"fase": "BOF", "ref": "N17", "titel": "Ophalen of bezorgen?", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik mijn bestelling?", "waarom": "Een Instagram-vraagsticker tussen jullie gebak: ophalen zonder wachten of laten bezorgen, boven 40 euro zonder bezorgkosten. Zo haal je de laatste twijfel weg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Vers van de nacht", "kop": "Gebak, oliebollen en de spaarkaart", "tekst": "Een productmail in kleurblokken: drie gebakjes met prijs, de bekroonde oliebollen, de spaarkaart voor een schuimtaartje, vier producten uit de webshop en Boender in drie cijfers.", "punten": ["Drie kleurblokken met stickers", "Gebak, oliebollen en sparen", "Boender in drie cijfers"]},
+  {"ref": "M02", "type": "Redactionele lange mail", "onderwerp": "Vakmanschap dat je proeft", "kop": "Het verhaal achter de bakkerij", "tekst": "Een verhalende mail met per onderwerp een eigen foto: de prijzen in Heerenveen, de tompouce van de eerste prijs, de broodactie en de spaarkaart, wisselend links en rechts.", "punten": ["Vier korte verhalen", "Jullie eigen bakkers in beeld", "Acties met de echte voorwaarden"]}
+ ],
+ "refs": {"ads": ["P19", "P33", "P34", "P23", "P24", "P07"], "mails": ["M09", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
