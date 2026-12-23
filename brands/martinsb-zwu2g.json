@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "martinsb-zwu2g",
+"merk": "Martin SB",
+"domein": "martinsb.com",
+"lead_id": "SP-martinsb.com",
+"lane": "niche",
+"prijzen": "zichtbaar",
+"accent": "#2b2670",
+"kop": "Zes advertenties voor Martin SB, klaar om te testen.",
+"kop_kort": "35 jaar karperaas, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Martin SB, sinds 1991 karperaas maken, de hele productie in eigen beheer en dit jaar 35 jaar: dat is een verhaal dat je niet vaak ziet. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde Classic Range",
+"product": {"naam": "Classic Range boilies", "tekst": "Hetzelfde aas, zes verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar 10 advertenties van jullie, van februari tot begin augustus. Sinds 5 augustus is er geen nieuwe bijgekomen, ook niet rond 35 jaar Martin SB en de jubileumzak.",
+"waarom_jullie": "Karperaas sinds 1991, de hele productie in eigen beheer en volgens jullie eigen site ruim 100.000 tevreden klanten.",
+"kans": "Jullie laatste Meta-advertentie startte op 5 augustus 2026 (gecontroleerd op 23 december); het jubileum van 35 jaar staat alleen als product in de shop, niet in een campagne.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Je volgende run begint bij het aas.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik ander aas proberen?", "waarom": "Een echte vangstfoto van jullie Instagram, met een laadbalk waarin de zak boilies naar vol schuift: het gevoel van wachten op de volgende run."},
+{"fase": "TOF", "ref": "N03", "titel": "Ken je dit?", "invalshoek": "probleem en oplossing", "vraag": "Welk aas houdt het een hele sessie vol?", "waarom": "Drie ergernissen die elke karpervisser kent naast de Classic Range Garlic, die volgens jullie site stevig blijft tijdens lange sessies en PVA-vriendelijk is."},
+{"fase": "MOF", "ref": "N09", "titel": "Van onze keuken naar jouw stek.", "invalshoek": "transparantie", "vraag": "Wie maakt dit aas eigenlijk?", "waarom": "Vier tegels met wat jullie over-ons-pagina zegt: sinds 1991, productie in eigen beheer, verse ingrediënten en strenge kwaliteitscontroles."},
+{"fase": "MOF", "ref": "N15", "titel": "Eén fles, twee manieren.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik Super Smog?", "waarom": "De fles Super Smog Garlic met handgeschreven pijltjes: als dip of als soak, PVA-vriendelijk, met de prijs van €11,99."},
+{"fase": "BOF", "ref": "N16", "titel": "35 jaar Martin SB.", "invalshoek": "jubileum", "vraag": "Is er nu iets speciaals te halen?", "waarom": "De jubileumzak Roasted Nut die het beeld in piept: 3 kilo voor de prijs van 2,5 kg, €21,95, en op is op, zoals op jullie productpagina."},
+{"fase": "BOF", "ref": "N10", "titel": "Eén smaak, van voer tot haak.", "invalshoek": "alles in één", "vraag": "Wat heb ik nodig voor een hele sessie?", "waarom": "Garlic zit in 7 producten. Links wat je voert, rechts wat aan de haak gaat, met de echte prijzen uit de shop."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "Productmail", "onderwerp": "Zes smaken, één keuken", "kop": "Zes smaken, één keuken.", "tekst": "Een productmail als menukaart: de boilies per smaak met prijs, daarna het haakaas en de liquids om je sessie af te maken.", "punten": ["Het menu: Roasted Nut, Garlic, Monster Crab en Krill", "Pop-ups, wafters, Super Smog en Boost iT", "Vers, voor iedere portemonnee, PVA-vriendelijk"]},
+{"ref": "M09", "type": "Welkomstmail", "onderwerp": "Welkom aan de waterkant", "kop": "Welkom aan de waterkant.", "tekst": "De eerste mail na aanmelding, in kleurblokken met stickers: het verhaal sinds 1991, drie getallen, zo stel je je sessie samen en de jubileumzak.", "punten": ["Ons verhaal: alles in eigen beheer", "Zo stel je je sessie samen in drie stappen", "De jubileumzak: op is op"]}
+],
+"refs": {"ads": ["P04", "P16", "P29", "P01", "P35", "P32"], "mails": ["M07", "M09"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
