@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "burningheart-xysvj",
+ "merk": "Sportschool Burning Heart",
+ "domein": "burning-heart.nl",
+ "lead_id": "SP-burning-heart.nl",
+ "lane": "fitness",
+ "accent": "#bb302c",
+ "kop": "Zes advertenties voor Sportschool Burning Heart, klaar om te testen.",
+ "kop_kort": "Burning Heart in Hilversum, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Hilversum en het Gooi die in januari willen beginnen met sporten, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Burning Heart, wat opvalt op jullie site is hoeveel er onder één dak zit: 2600 m² op drie etages, meer dan 80 lesuren per week, de Iron Room en de sauna bij elk abonnement. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool",
+ "product": {
+  "naam": "Sportschool Burning Heart aan de Franciscusweg in Hilversum",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefweek aan te vragen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren op Meta in golven, met acties zoals de gratis proefweek. Een aanmelding voor een nieuwsbrief zag ik niet op de site, dus wie de proefweek doet en nog twijfelt hoort daarna niets meer.",
+ "waarom_jullie": "Een familiesportschool sinds 2008 met 2600 m² op drie etages, meer dan 80 lesuren per week, een 700 m² Iron Room, een eigen HYROX Box en een 4,9 uit 104 reviews.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die elk een andere reden laten zien, plus een mail na de proefweek met lessen en abonnementen, kunnen van een proefweek vaker een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Gewoon sporten? One gym, one fam.", "invalshoek": "het gevoel", "vraag": "Waarom hier sporten?",
+   "waarom": "Jullie paarse fitnessfoto over het hele beeld, met \"gewoon sporten\" doorgestreept en jullie eigen motto in handschrift eronder."},
+  {"fase": "TOF", "ref": "P03", "titel": "Zet je januari aan", "invalshoek": "probleem en oplossing", "vraag": "Is dit iets voor mij?",
+   "waarom": "Schakelaars zoals op je telefoon: hetzelfde rondje uit, meer dan 80 lesuren, lessen zonder reserveren en de sauna aan, met jullie kickboksfoto eronder."},
+  {"fase": "MOF", "ref": "P08", "titel": "4,9 uit 104 reviews", "invalshoek": "bewijs", "vraag": "Klopt het wat ze zeggen?",
+   "waarom": "Een echte review van jullie reviewpagina in een Instagram-post van @burningheartgym, met jullie bokstraining als foto."},
+  {"fase": "MOF", "ref": "P02", "titel": "In de Iron Room", "invalshoek": "transparantie", "vraag": "Wat staat er precies?",
+   "waarom": "Lijntjes over jullie foto van de Iron Room: 700 m², Nautilus en Hammer Strength, dumbbells van 1 tot 60 kg en 24/7 open."},
+  {"fase": "BOF", "ref": "P24", "titel": "Wat past bij jou?", "invalshoek": "varianten", "vraag": "Wat kost het?",
+   "waarom": "Een prijskaartje over jullie fitnessfoto met de echte abonnementen: vanaf € 54,50 per maand, Vigor, Iron en Apex."},
+  {"fase": "BOF", "ref": "P12", "titel": "Neem geen abonnement, tenzij", "invalshoek": "zekerheid", "vraag": "Wat als het niks voor me is?",
+   "waarom": "Eerst een gratis proefweek, en daarna maandelijks opzegbaar, sauna inbegrepen, spullen te leen en niet reserveren."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Na de proefweek", "onderwerp": "Kies je les voor januari", "kop": "Kies je les voor januari.",
+   "tekst": "Een mail voor wie de proefweek doet: vier lessen om mee te beginnen, de sauna erna en een review van een lid.",
+   "punten": ["Kickboksen, HYROX, Yoga & stretching, Zaktraining", "Sauna inbegrepen bij elk sportschool abonnement", "365 dagen geopend, maandelijks opzegbaar"]},
+  {"ref": "M10", "type": "Abonnementen", "onderwerp": "2600 m² om te trainen", "kop": "2600 m² om te trainen.",
+   "tekst": "Een mail die de abonnementen naast elkaar zet, met de gratis proefweek en jullie cijfers.",
+   "punten": ["Vigor, Iron, Signature en Apex met prijs", "Gratis proefweek, vrij langskomen", "700 m² Iron Room, 400 m² HYROX Box"]}
+ ],
+ "refs": {"ads": ["P11", "P03", "P08", "P02", "P24", "P12"], "mails": ["M05", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
