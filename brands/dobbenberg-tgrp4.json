@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "dobbenberg-tgrp4",
+ "merk": "Dobbenberg",
+ "domein": "dobbenberg.nl",
+ "lead_id": "SP-dobbenberg.nl",
+ "lane": "verbouw",
+ "accent": "#06426d",
+ "kop": "Zes advertenties voor Dobbenberg, klaar om te testen.",
+ "kop_kort": "Dobbenberg, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Apeldoorn en omgeving die aan nieuwe kozijnen, rolluiken of zonwering denken, gemaakt met foto's en informatie van uw eigen site.",
+ "noot": "Hoi team Dobbenberg, meer dan 49 jaar familiebedrijf, een showroom aan de Kayersdijk sinds 1988 en altijd gratis inmeten. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan nieuwe kozijnen of zonwering denken, met foto's uit uw eigen fotoshoot. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Kozijnen, zonwering en raamdecoratie van Dobbenberg",
+  "tekst": "Dezelfde showroom aan de Kayersdijk en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan ongeveer dertig advertenties van u uit 2026, gestart in februari, juni, september en november, bijna allemaal met dezelfde kop over de specialist uit Apeldoorn en de showroom. Op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Meer dan 49 jaar familiebedrijf, een showroom aan de Kayersdijk 89 sinds 1988 waar u gewoon kunt binnenlopen, altijd gratis inmeten voor de offerte en montage door eigen vakmensen. Kunststof kozijnen zijn KOMO-gecertificeerd met inbraakwerendheidsklasse RC2.",
+ "kans": "Nieuwe kozijnen of rolluiken kies je niet in één avond. Advertenties in de regio die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie zich oriënteert, houden Dobbenberg in beeld tot iemand gaat kiezen. Nu herhalen uw advertenties bijna allemaal dezelfde kop.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Al meer dan 49 jaar in Apeldoorn.", "invalshoek": "het verhaal", "vraag": "Wie zijn die mensen achter Dobbenberg?", "waarom": "Drie bogen met uw eigen foto's: het team, de bus met Alles op maat! en de showroom. De leeftijd van het familiebedrijf staat groot in beeld, de knop vraagt om langs te komen."},
+  {"fase": "TOF", "ref": "N03", "titel": "Thuis last van warmte, kou of geluid?", "invalshoek": "probleem en oplossing", "vraag": "Helpen rolluiken echt tegen warmte en geluid?", "waarom": "Vier dingen waar mensen thuis last van hebben, tegenover rolluiken op maat. De tekst komt van uw rolluikenpagina: koel in de zomer, warm in de winter, minder geluid en inkijk."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo gaat het bij ons.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, van showroom tot montage?", "waarom": "Drie stappen op briefjes bij een adviesfoto uit uw showroom: binnenlopen, gratis inmeten bij u thuis en vakkundige montage. Wie twijfelt, ziet dat alles bij één bedrijf blijft."},
+  {"fase": "MOF", "ref": "N14", "titel": "Kunststof kozijnen zonder onderhoud.", "invalshoek": "het product", "vraag": "Wat krijg ik precies met kunststof kozijnen?", "waarom": "De kozijnen in uw showroom met vier labels van uw eigen productpagina: KOMO-gecertificeerd, inbraakwerend RC2, houtnerfstructuur en isolerend en onderhoudsarm."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst meten, dan pas de offerte.", "invalshoek": "zekerheid", "vraag": "Krijg ik een offerte zonder verrassingen?", "waarom": "Een label bij een foto van kleurstalen kiezen: gratis inmeten, de situatie bekijken, dan pas de offerte en montage zonder verrassingen achteraf, zoals uw site het belooft."},
+  {"fase": "BOF", "ref": "N10", "titel": "Kom gewoon binnenwandelen.", "invalshoek": "de volgende stap", "vraag": "Moet ik een afspraak maken?", "waarom": "Uw showroom over het hele beeld met drie labels: kozijnen vergelijken, kleuren en materialen en koffie staat klaar. Met het adres en de openingstijden, want binnenlopen mag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Welkom", "onderwerp": "Zo komt uw nieuwe kozijn erin", "kop": "Zo komt uw nieuwe kozijn erin.", "tekst": "Een welkomstmail die in vier stappen laat zien hoe het gaat, van de showroom tot het samen controleren van het eindresultaat, met het familiebedrijf van Jeroen, Ilse en Jayla.", "punten": ["Vier stappen van showroom tot montage", "Het familiebedrijf achter Dobbenberg", "Gratis inmeten voor de offerte"]},
+  {"ref": "M11", "type": "Seizoen", "onderwerp": "Koel in de zomer, warm in de winter", "kop": "Koel in de zomer, warm in de winter.", "tekst": "Een mail voor wie zich oriënteert: rolluiken, zonwering, kunststof kozijnen en raamdecoratie als tegels, een foto uit de showroom en een knop voor een prijsindicatie.", "punten": ["Vier producten als tegels", "Uit de showroom", "Vraag een prijsindicatie aan"]}
+ ],
+ "refs": {"ads": ["P22", "P16", "P10", "P02", "P24", "P01"], "mails": ["M05", "M11"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
