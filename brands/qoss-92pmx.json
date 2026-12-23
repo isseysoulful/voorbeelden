@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "qoss-92pmx",
+ "merk": "QOSS",
+ "domein": "qoss.nl",
+ "lead_id": "SP-qoss.nl",
+ "lane": "mode",
+ "prijzen": "aanvraag",
+ "accent": "#746d66",
+ "kop": "Zes advertenties voor QOSS, klaar om te testen.",
+ "kop_kort": "Geboren op Kos, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team QOSS, sieraden die jullie zelf ontwerpen en met de hand in Nederland maken, speciaal op maat van de klant, met een verhaal dat begint op Kos: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sieraden van QOSS",
+ "product": {
+  "naam": "Armband LYNN",
+  "tekst": "Dezelfde sieraden, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta adverteren vooral verkooppunten met QOSS, zoals Jane & Ginger en Cadeauwinkel De Gouden Pauw. Op qoss.nl zag ik geen inschrijving voor een nieuwsbrief, terwijl er net een nieuwe Sparkling collectie online staat.",
+ "waarom_jullie": "Zelf ontworpen en met de hand gemaakt in Nederland sinds 2014, elk sieraad speciaal op maat gemaakt, met verkooppunten en een eigen webshop in drie talen.",
+ "kans": "Verkooppunten adverteren al met QOSS; met eigen advertenties en een nieuwsbrief kan QOSS zelf het verhaal van Kos, de maat en de kleurkeuze vertellen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Deze winter mag best sprankelen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat is er nieuw bij QOSS?",
+   "waarom": "Jullie eigen sfeerfoto van de Sparkling collectie over het hele beeld, met alleen een korte kop en het logo. Geen kaartje, het beeld doet het werk."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Geboren op Kos, gemaakt in Nederland.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit er achter dit merk?",
+   "waarom": "Het woord KOS groot achter armband LYNN: het verhaal van jullie over-pagina in één woord. Zelf ontworpen, met de hand gemaakt, sinds 2014."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Dit zit er in LYNN.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar is het van gemaakt?",
+   "waarom": "De productinformatie van LYNN als een etiket: buffelleer, tien carré settings, cabochons van 7x7mm in 16 kleuren, nikkelvrij metaal. Een knipoog, en alle feiten komen van jullie productpagina."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "LYNN in 16 kleuren.",
+   "invalshoek": "varianten",
+   "vraag": "Kan ik mijn eigen kleur kiezen?",
+   "waarom": "Een Instagram-poll op jullie eigen foto: welke kleur kies jij? Nodigt uit om mee te doen en laat zien dat je zelf kiest, leer in taupe of vintage zwart."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Drie armbanden, één set.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat past bij elkaar?",
+   "waarom": "De look van SET KAYLEE met de drie armbanden eronder op een rij: KAYLEE, LYNN en DOREEN, met de setprijs van de site. Helpt kiezen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Twijfel je over je maat?",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als hij niet past?",
+   "waarom": "Een tabel met vinkjes: op maat gemaakt, ruilen voor een andere maat of kleur, een kleine reparatie voor € 2,50 en verzending in Nederland voor € 3,95. Alles wat jullie al regelen, op één plek."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M02",
+   "type": "Redactionele mail",
+   "onderwerp": "Stoer, puur en met de hand gemaakt",
+   "kop": "Stoer, puur en met de hand gemaakt.",
+   "tekst": "Een mail als een magazine: drie genummerde hoofdstukken over Kos, de carré, ovale en 6mm series en de heren, met producten en echte prijzen.",
+   "punten": [
+    "Het verhaal van Kos in drie hoofdstukken",
+    "Producten uit de carré serie met prijs",
+    "Speciaal voor jou gemaakt, ruilen en reparatie"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Een ode aan Kos",
+   "kop": "Een ode aan Kos.",
+   "tekst": "Een brief met jullie eigen woorden van de over-pagina, daarna de nieuwe Sparkling collectie en hoe je je maat vindt.",
+   "punten": [
+    "Jullie eigen verhaal, letterlijk",
+    "De Sparkling collectie met prijzen",
+    "Zo vind je je maat in drie stappen"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P19",
+   "P27",
+   "P07",
+   "P23",
+   "P14"
+  ],
+  "mails": [
+   "M02",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
