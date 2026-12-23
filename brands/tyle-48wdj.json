@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "tyle-48wdj",
+ "merk": "Ty-Le",
+ "domein": "ty-le.nl",
+ "lead_id": "2026-12-23-ty-le.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#857516",
+ "kop": "Zes advertenties voor Ty-Le, klaar om te testen.",
+ "kop_kort": "Meer loempia's op de horecakaart, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor cateraars, restaurants, kwalitaria's en lounge bars, gemaakt met jullie eigen foto's en de informatie van ty-le.nl.",
+ "noot": "Hoi team Ty-Le, jullie rollen sinds 1981 Vietnamese loempia's met de hand en leveren door heel Nederland, van marktkoopman tot groothandel. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor horecaondernemers die hun snackkaart willen uitbreiden, met jullie eigen foto's en productgegevens. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde loempia's en dezelfde keuken",
+ "product": {
+  "naam": "Ty-Le voor de horeca",
+  "tekst": "Dezelfde loempia's, springrolls en kippasteitjes, zes verschillende redenen voor een horecazaak om een account aan te maken of contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van Ty-Le. Op de site staat geen inschrijving voor een nieuwsbrief en geen link naar sociale media. Jullie site vertelt wel veel: het verhaal vanaf Koninginnedag 1981, twaalf producten met gewicht en frituurtijd, nieuwe springroll-smaken en eigen receptuur in een neutrale verpakking.",
+ "waarom_jullie": "Jullie zijn een familiebedrijf dat sinds 1981 Aziatische snacks maakt, met de hand gerold, met nieuwe springroll-smaken speciaal voor de horeca en de mogelijkheid van eigen receptuur.",
+ "kans": "Er draaien geen advertenties en er is geen nieuwsbrief. Juist bij vaste afnemers als cateraars en kwalitaria's helpt een nieuwsbrief over nieuwe smaken, en advertenties brengen nieuwe horecazaken naar jullie bestelaccount.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Zelf rollen? Frituren.", "invalshoek": "probleem en oplossing", "vraag": "Moet ik loempia's zelf maken?", "waarom": "Snijden en vullen doorgestreept: dat werk doen jullie al met de hand in Den Hoorn. Bij de horecazaak blijft alleen circa 9 minuten frituren op 180°C over. Met jullie eigen foto van loempia's op een bananenblad."},
+  {"fase": "TOF", "ref": "N08", "titel": "Nieuwe smaken voor de horeca.", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?", "waarom": "Jullie site meldt nieuwe springroll-smaken speciaal voor de horeca. Drie ervan op een rij onder jullie hoofdfoto: Peking met eend, KimChiGo (pittig en vegan) en Döner Crunch."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van vriezer tot bord.", "invalshoek": "hoe het werkt", "vraag": "Hoeveel werk is het in de keuken?", "waarom": "De vier stappen als focusmodi op een telefoon: uit de vriezer (-18°C), de frituur in (180°C), circa 9 minuten, op het bord. Over jullie eigen loempiafoto."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat erin zit, staat erop.", "invalshoek": "transparantie", "vraag": "Wat zit er precies in?", "waarom": "De Kipkerrie Loempia als etiket: 50% kipdijvlees, 50% groenten, flensje 40 gram en vulling 80 gram, frituurtijd en inhoud per doos. Alle cijfers komen van jullie productpagina."},
+  {"fase": "BOF", "ref": "N10", "titel": "In één doos.", "invalshoek": "alles in één", "vraag": "Wat krijg ik per doos?", "waarom": "Jullie doos Vietnamese loempia's met wat erin zit: +/- 200 stuks van 65 gram, diepgevroren, circa 9 minuten frituren. De knop gaat naar het aanmaken van een account, want prijzen staan achter de login."},
+  {"fase": "BOF", "ref": "N07", "titel": "Welke komt op uw kaart?", "invalshoek": "varianten", "vraag": "Welke maat past bij mijn zaak?", "waarom": "Drie producten als meldingen op een vergrendelscherm: Kiploempia Speciaal (120 gram), Kippastei (150 gram) en Vegetarische Loempia (65 gram), elk met de inhoud per doos. De klok toont -18°C, de bewaartemperatuur."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Collectie", "onderwerp": "De SpringRolls van Ty-Le", "kop": "De SpringRolls van Ty-Le.", "tekst": "Een mail over de springrolls: jullie hoofdfoto, vier smaken in tegels (Peking, KimChiGo, Chicken-Thigh en Veggie) met de knop naar de login voor prijzen, en een blok over eigen receptuur in een neutrale verpakking.", "punten": ["Vier springroll-smaken", "Eigen receptuur", "Levert door heel Nederland"]},
+  {"ref": "M01", "type": "Stappen", "onderwerp": "Van vriezer tot bord in drie stappen", "kop": "Van vriezer tot bord in drie stappen.", "tekst": "Een mail voor de keuken: bewaren, frituren en serveren, daarna drie kaarten met gewicht, frituurtijd en inhoud per doos van de Vietnamese Kiploempia, de Kiploempia Speciaal en de Kippastei. Onderaan het verhaal van Koninginnedag 1981.", "punten": ["Drie stappen", "Frituurtijd per product", "Het verhaal sinds 1981"]}
+ ],
+ "refs": {"ads": ["P11", "P23", "P06", "P27", "P16", "P05"], "mails": ["M12", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
