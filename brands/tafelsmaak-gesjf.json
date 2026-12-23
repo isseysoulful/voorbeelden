@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "tafelsmaak-gesjf",
+"merk": "Tafelsmaak",
+"domein": "tafelsmaak.nl",
+"lead_id": "SP-tafelsmaak.nl",
+"lane": "wonen",
+"prijzen": "aanvraag",
+"accent": "#f18313",
+"kop": "Zes advertenties voor Tafelsmaak, klaar om te testen.",
+"kop_kort": "Eén werkplaats, drie broers, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi Joep, Rick en Bart, een eigen hout- en staalwerkplaats in Groningen, meer dan 5.250 meubels sinds 2015 en een team waarin collega's hun vak leren: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde tafels op maat",
+"product": {"naam": "Meubels op maat", "tekst": "Dezelfde tafels en kasten, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 41 advertenties van Tafelsmaak sinds maart 2025, waarvan er nu 9 lopen. Vier daarvan dragen de kop 'Klanten geven ons een 9.8!' en zijn in juli aangemaakt. Een tafel op maat koop je niet in een avond. Op de site vond ik geen nieuwsbrief, terwijl juist die mensen die nog twijfelen warm houdt.",
+"waarom_jullie": "Sinds 2015 maken drie broers tafels, kasten en keukens op maat in een eigen hout- en staalwerkplaats in Groningen, met een 5/5 uit 163 Google-reviews.",
+"kans": "Jullie advertenties lopen in golven en herhalen vaak dezelfde reviewboodschap, en op de site vond ik geen nieuwsbriefinschrijving voor mensen die nog twijfelen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N05", "titel": "Ovaal, rond of recht?", "invalshoek": "zoekvraag", "vraag": "Welke tafelvorm past bij onze eetkamer?", "waarom": "De vraag die bijna iedereen zich stelt voordat hij een tafel kiest, beantwoord met drie echte tafels uit jullie collectie: Preferito, Tulipano en Magnifico."},
+{"fase": "TOF", "ref": "N03", "titel": "Een kast die nét niet past?", "invalshoek": "probleem en oplossing", "vraag": "Kan dit ook precies op maat?", "waarom": "Iedereen kent de kast die net niet past. Kast Prego, 11,25 meter van muur tot muur, laat zonder veel woorden zien wat maatwerk oplost."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo komt jouw tafel er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, een meubel laten maken?", "waarom": "Maatwerk voelt groot. Jullie eigen werkwijze, van gratis kennismaking tot ontwerp en offerte binnen 3 werkdagen, maakt de eerste stap klein."},
+{"fase": "MOF", "ref": "N13", "titel": "Niet de standaardmaat. Jouw maat.", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een kast uit de winkel?", "waarom": "Twee schakelaars, zonder een concurrent te noemen: de catalogusmaat uit, jullie kast Infinito van vloer tot plafond aan."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst praten. Dan pas kiezen.", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Voor wie twijfelt: het adviesgesprek is gratis, in de showroom, thuis of online, en binnen 3 werkdagen ligt er een ontwerp met offerte."},
+{"fase": "BOF", "ref": "N12", "titel": "Drie broers, sinds 2015.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen met zo'n aankoop?", "waarom": "Vier feiten in één beeld: 5/5 uit 163 reviews, meer dan 5.250 meubels, 2 jaar garantie en een eigen werkplaats in Groningen."}
+],
+"nieuwsbrieven": [
+{"ref": "M03", "type": "Klanten aan het woord", "onderwerp": "Een tafel om aan te leven", "kop": "Een tafel om aan te leven.", "tekst": "Een mail voor mensen die een offerte aanvroegen maar nog twijfelen: echte Google-reviews naast de tafels, de drie broers en een uitnodiging voor de showroom.", "punten": ["Drie echte reviews naast de tafels", "Joep, Rick en Bart en de werkplaats", "Uitnodiging voor de showroom in Groningen"]},
+{"ref": "M04", "type": "Materialen", "onderwerp": "Hout en staal onder één dak", "kop": "Hout en staal onder één dak.", "tekst": "Een mail over waar jullie meubels van gemaakt zijn: massief eiken, oud eiken, cortenstaal en berkenmultiplex, met vier meubels en de werkwijze in drie stappen.", "punten": ["Vier materialen in cirkels", "Vier meubels uit die materialen", "Zo werkt het, in drie stappen"]}
+],
+"refs": {"ads": ["P28", "P26", "P06", "P03", "P15", "P29"], "mails": ["M03", "M04"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
