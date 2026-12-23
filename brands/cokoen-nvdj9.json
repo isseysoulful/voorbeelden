@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "cokoen-nvdj9",
+ "merk": "Cokoen",
+ "domein": "cokoen.nl",
+ "lead_id": "SP-cokoen.nl",
+ "lane": "verbouw",
+ "accent": "#8C6339",
+ "kop": "Zes advertenties voor Cokoen, klaar om te testen.",
+ "kop_kort": "Cokoen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Eindhoven die aan een keuken of interieur op maat denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi Koen, Cokoen maakt sinds 2006 keukens en interieur op maat in Eindhoven, met een eigen werkplaats, een eigen spuiterij en eigen monteurs. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een keuken op maat denken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde werkplaats",
+ "product": {
+  "naam": "Keukens en interieur op maat, gemaakt in Eindhoven",
+  "tekst": "Dezelfde werkplaats en hetzelfde team, zes verschillende redenen om een adviesgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van Cokoen nu twee advertenties, allebei voor vacatures (\"Kom werken bij Cokoen\"). Advertenties voor mensen die een keuken of interieur zoeken zag ik niet, en op de site staat geen aanmelding voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 2006 in Eindhoven, een eigen werkplaats met CNC-machine, een eigen spuiterij, eigen monteurs zonder onderaannemers, een 3D-ontwerp op een groot scherm en een showroom die in RTL 4 Buitengewoon Wonen te zien was.",
+ "kans": "Een keuken op maat koop je één keer en je oriënteert je er maanden op. Advertenties die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie nog twijfelt, houden jullie in beeld tot iemand een adviesgesprek plant. Jullie projectfoto's, het 3D-ontwerp naast de echte keuken en de 50% korting op het ontwerp zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2006 maken we elke keuken zelf, in Eindhoven.", "invalshoek": "de maker", "vraag": "Wie maakt mijn keuken eigenlijk?", "waarom": "Jullie werkplaats met de CNC-machine als beeld, met het jaartal groot in beeld en wat er onder één dak zit: werkplaats, spuiterij en eigen monteurs."},
+  {"fase": "TOF", "ref": "N02", "titel": "Het verschil zie je pas als je ervoor staat.", "invalshoek": "het gevoel", "vraag": "Waarom maatwerk en geen standaardkeuken?", "waarom": "De koperen bedieningsknoppen van jullie homepage, met de details die jullie zelf noemen als plakbriefjes eromheen: de dunne rand, de greeploze fronten, de naad die je bijna niet ziet."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo maken we jouw keuken.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, een keuken op maat?", "waarom": "Jullie werkwijze als notitie op de telefoon: koffie in de showroom, 2D-tekening en moodboard, 3D op een groot scherm, maken en plaatsen. Met de keuken in Herpt eronder."},
+  {"fase": "MOF", "ref": "N12", "titel": "Denkt echt met je mee.", "invalshoek": "bewijs", "vraag": "Zijn andere klanten tevreden?", "waarom": "Twee echte Google-reviews als meldingen op de foto van een ontwerper aan het 3D-scherm, met de zin die het meest over jullie zegt als kop."},
+  {"fase": "BOF", "ref": "N18", "titel": "50% korting op je ontwerp als wij het maken.", "invalshoek": "een goede deal", "vraag": "Betaal ik voor een ontwerp dat ik misschien niet laat maken?", "waarom": "De korting op de ontwerpkosten die op jullie site staat, met handgeschreven pijltjes naar wat je terugziet in de keuken in Eindhoven: de spuiterij, de strak ingebouwde apparatuur en de CNC-machine."},
+  {"fase": "BOF", "ref": "N17", "titel": "Kom kijken aan de Hooge Zijde.", "invalshoek": "zekerheid", "vraag": "Kan ik eerst kijken voordat ik iets beslis?", "waarom": "Drie redenen om langs te komen, elk met een foto: materialen voelen, je 3D-ontwerp op het grote scherm zien en doordeweeks gewoon binnenlopen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Werkwijze", "onderwerp": "Eerst in 3D. Dan in je huis.", "kop": "Eerst in 3D. Dan in je huis.", "tekst": "Een mail voor wie een keuken op maat overweegt: het 3D-ontwerp naast de echte keuken in Herpt, de vier stappen, de spuiterij, de CNC-machine en een echte review.", "punten": ["3D naast echt", "De vier stappen", "Een echte review"]},
+  {"ref": "M05", "type": "Showroom", "onderwerp": "Het begint met een kop koffie", "kop": "Het begint met een kop koffie.", "tekst": "Een uitnodiging voor de showroom aan de Hooge Zijde: de openingstijden, vier dingen die jullie maken met een eigen project erbij, en het team van ontwerpers en makers.", "punten": ["Openingstijden", "Keuken tot zakelijk", "Het team"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
