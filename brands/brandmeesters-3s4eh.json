@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "brandmeesters-3s4eh",
+"merk": "Brandmeesters",
+"domein": "brandmeesters.nl",
+"lead_id": "SP-brandmeesters.nl",
+"lane": "b2b",
+"prijzen": "zichtbaar",
+"accent": "#B0713B",
+"kop": "Zes advertenties voor Brandmeesters, klaar om te testen.",
+"kop_kort": "Vers gebrande koffie voor de zaak, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven voor horeca en kantoren, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Brandmeesters, sinds 1994 branden jullie verse koffiebonen, sinds 2007 in jullie eigen micro-branderij in Boesingheliede, en jullie koffie is te proeven bij horeca in het hele land. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, vooral voor horeca en kantoren, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde vers gebrande koffie",
+"product": {"naam": "Brandmeesters voor de zaak", "tekst": "Dezelfde koffie, zes verschillende redenen om een proeverij of proefpakket aan te vragen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu 7 actieve advertenties van Brandmeesters, allemaal voor thuisdrinkers (cadeaus voor koffieliefhebbers, verse koffie gratis bezorgd, proef het verschil). Op jullie site staat voor horeca en kantoren een gratis proefpakket en een proefplaatsing van een machine, maar daar zag ik geen advertentie voor.",
+"waarom_jullie": "Sinds 1994 verse koffiebonen, sinds 2007 slowroast gebrand door Tom en Farkas in jullie eigen micro-branderij, en te proeven bij horeca in het hele land.",
+"kans": "Jullie hebben twee accountmanagers en een gratis proefpakket voor horeca en kantoren, maar de huidige Meta-advertenties richten zich alleen op thuisdrinkers.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Tijd voor betere koffie op het werk.", "invalshoek": "probleem en oplossing", "vraag": "Kan de koffie bij ons op kantoor niet beter?", "waarom": "Twee schakelaars over jullie eigen latte-foto: de lauwe kan uit, vers gebrande bonen aan. Herkenbaar voor elke kantoormanager en meteen duidelijk wat jullie leveren."},
+{"fase": "TOF", "ref": "N06", "titel": "Langzaam gebrand door Tom & Farkas.", "invalshoek": "de maker", "vraag": "Wie maakt deze koffie eigenlijk?", "waarom": "Drie boogvensters met de brander, de bonen en een espresso uit jullie eigen foto's. Laat zien dat er echte branders achter zitten, met jullie eigen zin: en dat proef je."},
+{"fase": "MOF", "ref": "N09", "titel": "Onze eerste melange: Aficionado.", "invalshoek": "transparantie", "vraag": "Wat zit er in die koffie?", "waarom": "Jullie eerste melange groot voor één woord uit jullie eigen omschrijving, met de herkomst van het etiket: Indonesië, Costa Rica en India."},
+{"fase": "MOF", "ref": "N05", "titel": "Goede koffie regelen voor de zaak?", "invalshoek": "zoekvraag en antwoord", "vraag": "Hoe regel ik goede koffie voor mijn zaak?", "waarom": "Een notitie met de stappen die op jullie horecapagina staan: Roemer of Daan bellen, een proeverij, een proefplaatsing en barista-training, met jullie machinewand als foto."},
+{"fase": "BOF", "ref": "N18", "titel": "Eerst proeven, dan beslissen.", "invalshoek": "een goede deal", "vraag": "Kan ik het eerst uitproberen?", "waarom": "Jullie gratis proefpakket voor horeca en kantoren als duidelijk aanbod, met een zak Equîto die het beeld in kijkt."},
+{"fase": "BOF", "ref": "N10", "titel": "Zullen we eens andere koffie proberen?", "invalshoek": "alles in één", "vraag": "Wat zit er in een proefpakket?", "waarom": "Een zin die op elke werkvloer valt, met het Proefpakket Blends uit de webshop: drie blends en een proefkaartje voor €35,40."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Welkomstmail", "onderwerp": "Welkom bij Brandmeesters", "kop": "Welkom bij Brandmeesters.", "tekst": "De eerste mail voor een nieuwe zakelijke klant: wat jullie naast koffie leveren, hoe de samenwerking loopt, en Daan met zijn eigen koffiekeuze als vast aanspreekpunt.", "punten": ["Koffie, machines en barista-training", "Proeverij, proefplaatsing en training in drie stappen", "Jullie melanges met prijs per 350 gram"]},
+{"ref": "M12", "type": "Seizoensmail", "onderwerp": "De winter in een kop", "kop": "De winter in een kop.", "tekst": "Een mail voor de webshop rond de Wintermelange, met tegels voor proefpakketten, workshops, apparatuur en het abonnement.", "punten": ["Wintermelange als opening", "Vier categorieën met elk een knop", "1994, 2007 en 2012 als jullie verhaal in cijfers"]}
+],
+"refs": {"ads": ["P03", "P22", "P19", "P09", "P35", "P30"], "mails": ["M04", "M12"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
