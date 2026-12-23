@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "ajournal-eypej",
+ "merk": "A-Journal",
+ "domein": "a-journal.nl",
+ "lead_id": "SP-a-journal.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#2A67E0",
+ "kop": "Zes advertenties voor A-Journal, klaar om te testen.",
+ "kop_kort": "Meer winkels voor A-Journal, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor winkels die A-Journal in hun schap willen, gemaakt met jullie eigen foto's en de informatie van jullie wholesalesite.",
+ "noot": "Hoi team A-Journal, jullie zijn in 2017 begonnen met één dagboek en worden nu verkocht door onafhankelijke winkels in heel Europa. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich richten op winkeliers die nog geen verkooppunt zijn, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie",
+ "product": {
+  "naam": "A-Journal wholesale",
+  "tekst": "Dezelfde agenda's, planners en kalenders, zes verschillende redenen voor een winkelier om een wholesale-account aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: ik vond geen eigen advertenties van A-Journal in de bibliotheek van Meta, wel resellers die met jullie producten adverteren. Jullie wholesalesite legt het inkopen helder uit: verpakt per 6, minimaal € 100 excl. btw en nabestellen in één klik.",
+ "waarom_jullie": "In 2017 begonnen met één dagboek, nu een eigen collectie agenda's, planners en kalenders, ontworpen in Rotterdam en verkocht door onafhankelijke winkels in heel Europa.",
+ "kans": "Jullie wholesalesite heeft alles om nieuwe winkels binnen te halen, maar ik zag geen advertenties die winkeliers erheen sturen en geen nieuwsbrief voor bestaande verkooppunten. Advertenties naar papier-, boek- en cadeauwinkels en een nieuwsbrief voor winkels die al bij jullie inkopen houden de collectie 2027 in beeld.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Het begon in 2017 met één dagboek.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Jullie eigen foto van de A4 en A6 Flow Blauw op een kast, in een wit kader op jullie bordeauxrood. Het verhaal van Marina en Marjolein in één zin, voor winkeliers die graag weten bij wie ze inkopen."},
+  {"fase": "TOF", "ref": "N02", "titel": "Less screens, more paper.", "invalshoek": "het gevoel", "vraag": "Past dit bij mijn winkel?",
+   "waarom": "Jullie eigen slogan, met de A4 My Journal Agenda 2027 vrijstaand voor een groot woord PAPIER op jullie blauw. Een beeld dat een winkelier herkent als iets wat zijn klanten zoeken."},
+  {"fase": "MOF", "ref": "N09", "titel": "Makkelijk inkopen.", "invalshoek": "hoe het werkt", "vraag": "Hoe bestel ik bij ze?",
+   "waarom": "Jullie inkoopvoorwaarden als etiket: verpakt per 6, minimaal € 100 excl. btw, zelfde werkdag verzonden, nabestellen in één klik en productfoto's via de beeldbank."},
+  {"fase": "MOF", "ref": "N12", "titel": "Klanten van onze webshop geven een 9,6.", "invalshoek": "bewijs", "vraag": "Verkoopt het wel?",
+   "waarom": "Jullie foto van de A4 agenda in een Instagram-kader van @ajournalofficial, met de 9,6 uit 22 beoordelingen op WebwinkelKeur en de winkels in heel Europa die jullie al verkopen."},
+  {"fase": "BOF", "ref": "N07", "titel": "Agenda, planner, kalender voor je schap.", "invalshoek": "varianten", "vraag": "Wat kan ik inkopen?",
+   "waarom": "Drie vrijstaande producten uit de collectie 2027 tussen de woorden, met jullie A3 kalender eronder. Inkoopprijzen zie je pas na goedkeuring, dus de advertentie stuurt naar de aanvraag."},
+  {"fase": "BOF", "ref": "N18", "titel": "Bij € 100 ben je binnen.", "invalshoek": "een lage drempel", "vraag": "Hoeveel moet ik minimaal afnemen?",
+   "waarom": "Een laadbalk die vol loopt tot jullie minimumbestelling van € 100 excl. btw, met de persoonlijke beoordeling van elke aanvraag en een knop naar het aanvraagformulier."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Collectie 2027 voor je winkel", "kop": "Collectie 2027 voor je winkel.",
+   "tekst": "Een mail voor winkels die al bij jullie inkopen: vier producten uit de collectie 2027 als menukaart met de webshopprijs, een sfeerfoto van de familieplanner en de kleine artikelen voor bij de kassa.",
+   "punten": ["Vier producten uit 2027", "Webshopprijs als richtpunt", "Kleine artikelen voor de kassa"]},
+  {"ref": "M02", "type": "Redactioneel", "onderwerp": "Zo staat A-Journal in je winkel", "kop": "Zo staat A-Journal in je winkel.",
+   "tekst": "Drie producten, drie plekken in de winkel: de Monthly Journal bij de agenda's, de A3 kalender aan de muur en de gesprekskaarten als cadeau, daarna in drie stappen hoe je verkooppunt wordt.",
+   "punten": ["Drie plekken in de winkel", "Eigen foto's", "In 3 stappen verkooppunt"]}
+ ],
+ "refs": {"ads": ["P21", "P19", "P27", "P08", "P34", "P04"], "mails": ["M07", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
