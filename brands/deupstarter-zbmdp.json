@@ -1,0 +1,118 @@
+{
+"v": 9,
+"slug": "deupstarter-zbmdp",
+"merk": "De Upstarter",
+"domein": "deupstarter.nl",
+"lead_id": "SP-deupstarter.nl",
+"lane": "opleidingen",
+"accent": "#ee704c",
+"kop": "Zes advertenties voor De Upstarter, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de trainers en uit de les, jullie opleidingen, startdata en prijzen van jullie site.",
+"noot": "Hoi team De Upstarter, jullie leiden sinds 2014 coaches en therapeuten op in Amsterdam Noord, CRKBO-geregistreerd en met meer dan 2000 alumni. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de nieuwe groepen van januari en februari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Holistisch coach en de andere opleidingen",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+3,
+6
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan negen advertenties van jullie, vooral met de startdatum als titel. Op de homepage staat bij Holistisch coach nog \"Start: 21 nov\", terwijl de opleidingspagina en de advertenties 17 januari noemen.",
+"waarom_jullie": "Een opleider sinds 2014 met zes opleidingen voor coaches en therapeuten, CRKBO-geregistreerd, met vaste startdata, een eigen trainer per opleiding en meer dan 2000 alumni.",
+"kans": "Drie opleidingen starten eind januari en de Systeem therapeut op 26 februari. Met advertenties per opleiding en een paar opvolgmails voor wie de brochure aanvraagt, kan die interesse vaker een plek in de groep worden.",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N02",
+"titel": "Mensen helpen, als vak",
+"invalshoek": "het gevoel",
+"vraag": "Kan ik hier mijn werk van maken?",
+"waarom": "Jullie eigen zin \"maak van je liefde voor mensen je vak\" als doorgestreepte kop over een lesfoto, met sinds 2014 en CRKBO eronder."
+},
+{
+"fase": "TOF",
+"ref": "N06",
+"titel": "Les van mensen uit het vak",
+"invalshoek": "de maker",
+"vraag": "Wie geeft de les?",
+"waarom": "Een Instagram-post van de_upstarter met Mariëtte Ruggenberg: relatie- en systeemtherapeut, oprichter en zelf trainer."
+},
+{
+"fase": "MOF",
+"ref": "N07",
+"titel": "Welke opleiding past bij jou?",
+"invalshoek": "varianten",
+"vraag": "Welke opleiding kies ik?",
+"waarom": "Een keuzeschema: wat je wilt doen, met pijlen naar de opleiding die erbij past, de startdatum en de prijs."
+},
+{
+"fase": "MOF",
+"ref": "N09",
+"titel": "Zo leer je het vak",
+"invalshoek": "transparantie",
+"vraag": "Hoe ziet de opleiding eruit?",
+"waarom": "Handgeschreven aantekeningen over een lesfoto: zes live trainingsdagen, maandelijkse intervisie, vegan lunch en Amsterdam Noord."
+},
+{
+"fase": "BOF",
+"ref": "N16",
+"titel": "Begin niet in januari, tenzij...",
+"invalshoek": "het moment",
+"vraag": "Is dit het juiste moment?",
+"waarom": "Een omgekeerde kop met de voorwaarde eronder: de nieuwe groep Holistisch coach op 17 januari 2027 en aanmelden tot twee weken ervoor."
+},
+{
+"fase": "BOF",
+"ref": "N17",
+"titel": "2000+ alumni gingen je voor",
+"invalshoek": "zekerheid",
+"vraag": "Durf ik het aan?",
+"waarom": "Het aantal alumni groot in beeld, met de prijzen per opleiding en de uitnodiging voor een gratis adviesgesprek."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M11",
+"type": "Kennismaakmail",
+"onderwerp": "Maak van je liefde voor mensen je vak",
+"kop": "Maak van je liefde voor mensen je vak",
+"tekst": "Een mail die opent met jullie eigen kop en daarna de vier opleidingen die in januari en februari starten, met datum en prijs.",
+"punten": [
+"Vier nieuwe groepen met prijs",
+"De Upstarter in het kort",
+"Lesdagen in Amsterdam Noord"
+]
+},
+{
+"ref": "M05",
+"type": "Opvolgmail na de brochure",
+"onderwerp": "Zo word je coach",
+"kop": "Zo word je coach",
+"tekst": "Een mail die de Holistisch coach opleiding in vier stappen laat zien, van adviesgesprek tot certificaat, met de trainers erbij.",
+"punten": [
+"Vier stappen naar je certificaat",
+"Je trainers in beeld",
+"Systeem therapeut als vervolg"
+]
+}
+],
+"refs": {
+"ads": [
+"P11",
+"P08",
+"P17",
+"P01",
+"P12",
+"P13"
+],
+"mails": [
+"M11",
+"M05"
+]
+},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
