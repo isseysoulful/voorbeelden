@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "vloerenhof-7d6xa",
+ "merk": "Het Vloerenhof",
+ "domein": "hetvloerenhof.nl",
+ "lead_id": "SP-hetvloerenhof.nl",
+ "lane": "verbouw",
+ "accent": "#3F5A48",
+ "kop": "Zes advertenties voor Het Vloerenhof, klaar om te testen.",
+ "kop_kort": "Het Vloerenhof, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Enschede en omgeving die aan een nieuwe vloer denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Het Vloerenhof, jullie showroom aan de Kuipersdijk staat vol gietvloeren, PVC en tegels uit Italië, en op de homepage staan 5 sterren uit 160+ reviews. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe vloer denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Gietvloeren, PVC en tegelvloeren, van advies tot leggen",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  2,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait Het Vloerenhof nu advertenties met \"Vrijblijvend kop koffie\", en daarvoor steeds dezelfde boodschap \"Van A tot Z ontzorgd\". Op de site zag ik geen aanmelding voor een nieuwsbrief.",
+ "waarom_jullie": "Een eigen showroom in Enschede met gietvloeren, meer dan 150 PVC-stalen en keramische tegels uit Italië, gerund door oprichters Nick en Mike, met een gratis adviesgesprek, gratis inmeten en 5 sterren uit 160+ reviews op de homepage.",
+ "kans": "Een nieuwe vloer koop je zelden en je oriënteert je er lang op. Advertenties die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie nog twijfelt, houden jullie in beeld tot iemand een adviesgesprek plant. Jullie projectfoto's, de reviews en de showroom zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N13",
+   "titel": "Een vloer kies je niet van een scherm.",
+   "invalshoek": "vergelijken",
+   "vraag": "Waarom zou ik naar een showroom gaan?",
+   "waarom": "Een eenvoudige tabel: in jullie showroom zie en voel je de vloer, krijg je advies aan tafel en houd je meer dan 150 PVC-stalen vast. Alleen online kan dat niet. Met een foto van jullie stalenwand eronder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Naden. Voegen. Gewoon één vloer.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat is er zo fijn aan een gietvloer?",
+   "waarom": "Twee woorden doorgestreept en één handgeschreven belofte, boven een van jullie gietvloeren. In één zin wat jullie zelf zeggen: strak, onderhoudsvriendelijk en goed met vloerverwarming."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt jouw nieuwe vloer er.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat in zijn werk?",
+   "waarom": "Vier plakbriefjes rond een foto van jullie showroom: adviesgesprek, voorstel, gratis inmeten en vakkundig leggen. Precies jullie eigen stappen van de over-ons-pagina."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Blij met het eindresultaat!",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn andere klanten tevreden?",
+   "waarom": "Twee echte Google-reviews van jullie site als meldingen op een foto van een door jullie gelegde gietvloer, met de kop uit de review van Tessa."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "De showroom: wat je er vindt.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat kan ik daar eigenlijk zien?",
+   "waarom": "Alles wat in jullie showroom staat als een etiket: 150+ PVC-stalen, gietvloeren en tegels uit Italië, trapbekleding, gordijnen en wandbekleding, en koffie met vrijblijvend advies."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Lijstje voor januari.",
+   "invalshoek": "het juiste moment",
+   "vraag": "Wanneer kan ik langskomen?",
+   "waarom": "Een notitie zoals op je telefoon: de showroom is weer open op dinsdag 5 januari, een adviesgesprek kun je nu al aanvragen, en inmeten is gratis. Voor wie in de feestdagen aan een nieuwe vloer denkt."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Werkwijze",
+   "onderwerp": "Je nieuwe vloer, in vier stappen",
+   "kop": "Je nieuwe vloer, in vier stappen.",
+   "tekst": "Een mail voor wie een nieuwe vloer overweegt: de vier stappen van adviesgesprek tot leggen, de showroom, een gietvloer in de badkamer en een echte review.",
+   "punten": [
+    "De vier stappen",
+    "Gietvloer in de badkamer",
+    "Een echte review"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Showroom",
+   "onderwerp": "Welke vloer past bij jouw huis?",
+   "kop": "Welke vloer past bij jouw huis?",
+   "tekst": "Een uitnodiging voor de showroom na de feestdagen: vier vloeren uit jullie eigen projecten, de stalen, gordijnen en wandbekleding, en de openingstijden.",
+   "punten": [
+    "Vier eigen projecten",
+    "Meer dan 150 stalen",
+    "Openingstijden"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P14",
+   "P11",
+   "P10",
+   "P05",
+   "P27",
+   "P09"
+  ],
+  "mails": [
+   "M01",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
