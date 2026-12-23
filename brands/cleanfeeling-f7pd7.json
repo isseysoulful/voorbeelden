@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "cleanfeeling-f7pd7",
+ "merk": "Clean Feeling",
+ "domein": "cleanfeeling.nl",
+ "lead_id": "SP-cleanfeeling.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#4E2E7D",
+ "kop": "Zes advertenties voor Clean Feeling, klaar om te testen.",
+ "kop_kort": "Bedrukte servetten voor de horeca, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor restaurants, hotels en cateraars, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Clean Feeling, sinds maart 2015 leveren jullie bedrukte servetten en tafelaankleding, inmiddels aan meer dan 1.000 vaste klanten in de Benelux. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, vooral voor horecaondernemers, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bedrukte servetten",
+ "product": {
+  "naam": "Clean Feeling voor de horeca",
+  "tekst": "Dezelfde servetten en tafelaankleding, zes verschillende redenen om een drukproef of advies aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu 9 actieve advertenties van Clean Feeling, en bij 4 daarvan staat www.fb.com als linktitel in plaats van een eigen pagina. Op de site zag ik geen aanmelding voor een nieuwsbrief, terwijl jullie meer dan 1.000 vaste klanten hebben.",
+ "waarom_jullie": "Sinds 2015 bedrukte servetten en tafelaankleding voor horeca, hotels en cateraars, met een digitale drukproef vooraf, een eigen magazijn en meer dan 1.000 vaste klanten in de Benelux.",
+ "kans": "Jullie hebben meer dan 1.000 vaste klanten die steeds opnieuw bestellen, maar op de site zag ik geen nieuwsbrief om die klanten tussen twee bestellingen door te bereiken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Gewoon een servet. Uw visitekaartje.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Waarom zou ik meer betalen voor een bedrukt servet?",
+   "waarom": "Het woord servet doorgestreept en vervangen door visitekaartje, boven jullie eigen foto van het Castello-servet. Dat is precies wat jullie zelf zeggen: het logo is het hele bezoek zichtbaar."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Snel gedekt, direct verzorgd.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe ziet mijn tafel er netjes uit zonder extra werk?",
+   "waarom": "Alleen jullie foto van een Pocket-Napkin met bestek over het hele beeld, met de kop eroverheen. Laat in één blik zien waarom dit tijd scheelt bij het indekken."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat zit er in een goed servet?",
+   "invalshoek": "transparantie",
+   "vraag": "Welk servet past bij mijn zaak?",
+   "waarom": "Een etiket als een voedingswaardetabel: materialen, formaten, opdruk en keurmerken van jullie eigen site. Een horecaondernemer ziet in één keer wat er kan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Alles voor de gedekte tafel.",
+   "invalshoek": "alles in één",
+   "vraag": "Kan ik niet alles bij één leverancier halen?",
+   "waarom": "Een gedekte tafel met daaronder servetten, Pocket-Napkins, druppelvangers en verfrissingsdoekjes op een rij. Laat zien dat jullie veel meer leveren dan alleen servetten."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Laat niets drukken, tenzij u het eerst ziet.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als de opdruk tegenvalt?",
+   "waarom": "Een omgekeerde kop die eindigt bij jullie digitale drukproef vooraf. Dat neemt de grootste twijfel bij een eerste bestelling weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N15",
+   "titel": "Zo komt uw logo op tafel.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe bestel ik dit?",
+   "waarom": "Drie briefjes rond een gedekte tafel: logo sturen, drukproef, levering. Met de knop Bel John, zoals op jullie eigen site."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Clean Feeling",
+   "kop": "Welkom bij Clean Feeling.",
+   "tekst": "De eerste mail voor een nieuwe zakelijke klant: wat jullie leveren voor elk moment aan tafel, hoe de samenwerking loopt, en John met zijn eigen woorden.",
+   "punten": [
+    "Servetten, Pocket-Napkins, druppelvangers en doekjes per moment",
+    "Advies, drukproef en levering in drie stappen",
+    "2015, 1.000+ vaste klanten en de showroom in Utrecht"
+   ]
+  },
+  {
+   "ref": "M11",
+   "type": "Productmail",
+   "onderwerp": "Uw logo op elke tafel",
+   "kop": "Uw logo op elke tafel.",
+   "tekst": "Een mail voor bestaande klanten die nog een ander servet kunnen proberen: Airlaid, Bio-Spanlin, Pocket-Napkins en bamboe, met formaten en de showroom.",
+   "punten": [
+    "Vier servetsoorten met elk een knop",
+    "Veelgebruikte formaten op een rij",
+    "Duurzame keuzes en een bezoek aan de showroom"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P33",
+   "P27",
+   "P23",
+   "P12",
+   "P10"
+  ],
+  "mails": [
+   "M05",
+   "M11"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
