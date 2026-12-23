@@ -1,6 +1,6 @@
-# v9-voorbeeldpagina's (CONCEPT, 22-12-2026)
+# v9-voorbeeldpagina's (standaard voor nieuwe pagina's vanaf 23-12-2026)
 
-Nog niet in gebruik. v8 (`tools/v8/README.md`) blijft de standaard tot Issey v9 goedkeurt. Al verstuurde pagina's nooit opnieuw bouwen.
+Issey gaf 23-12 akkoord om met v9 te produceren. Al verstuurde pagina's nooit opnieuw bouwen.
 
 v9 = v8 (zelfde JSON, beelden, huisstijl, hero, advertenties, WhatsApp-noot, Gmail-inbox, afsluiter) plus:
 
