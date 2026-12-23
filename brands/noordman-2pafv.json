@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "noordman-2pafv",
+ "merk": "Noordman Wonen",
+ "domein": "noordmanwonen.nl",
+ "lead_id": "SP-noordmanwonen.nl",
+ "lane": "verbouw",
+ "prijzen": "zichtbaar",
+ "accent": "#319461",
+ "kop": "Zes advertenties voor Noordman Wonen, klaar om te testen.",
+ "kop_kort": "Noordman Wonen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Zwolle die hun huis willen aanpakken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Noordman Wonen, sinds 1988 vloeren, raamdecoratie, behang en zonwering vanuit jullie showroom in Hattem. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuw interieur denken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Vloeren, raamdecoratie en interieuradvies van Noordman Wonen uit Hattem",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta zijn jullie recente advertenties allemaal dezelfde test van een minuut. Jullie projecten, de inspiratiesessie die nu tijdelijk gratis is en jullie Google-reviews zag ik er niet in terug, en op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een familiebedrijf sinds 1988, één showroom voor vloeren, raamdecoratie, behang en zonwering, drie eigen interieurontwerpers en een 4.8 uit 85 Google-reviews.",
+ "kans": "Een nieuw interieur kies je niet in één avond. Advertenties in de regio Zwolle richting een inspiratiesessie, en een nieuwsbrief voor wie nog twijfelt, houden Noordman Wonen in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Thuiskomen begint bij wat je ziet.", "invalshoek": "het gevoel", "vraag": "Hoe maak ik van mijn huis echt een thuis?", "waarom": "Drie boogvensters met jullie eigen foto's: een gang met visgraatvloer, een keuken met jaloezie en een vouwgordijn bij een kast op maat. Eronder dat alles uit één showroom in Hattem komt."},
+  {"fase": "TOF", "ref": "N12", "titel": "Licht dat zacht binnenkomt.", "invalshoek": "laten zien", "vraag": "Hoe ziet dat eruit bij iemand thuis?", "waarom": "Jullie project in Berkum als Instagram-post: lichtdoorlatende gordijnen met vlinderplooi, samen met interieurontwerper Charlotte Wienen. Een echt huis zegt meer dan een productfoto."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van eerste idee tot montage.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, als ik bij jullie begin?", "waarom": "De vijf stappen van jullie interieuradvies als lijst op de telefoon, met de inspiratiesessie van ongeveer 1,5 uur uitgelicht. Zo weet iemand vooraf precies wat er gebeurt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Dit zit er in een compleet interieur.", "invalshoek": "wat je krijgt", "vraag": "Kan ik daar alles tegelijk regelen?", "waarom": "Jullie assortiment als etiket: vloeren, raamdecoratie, trapbekleding, behang, zonwering en kasten op maat. Eén adres en één team voor advies, inmeten en montage."},
+  {"fase": "BOF", "ref": "N18", "titel": "Inspiratiesessie met stijldocument.", "invalshoek": "een goede deal", "vraag": "Is er nu een reden om een afspraak te maken?", "waarom": "De €199 doorgestreept, met in handschrift dat de sessie nu tijdelijk gratis is, precies zoals het op jullie site staat. Eronder: je zit nergens aan vast."},
+  {"fase": "BOF", "ref": "N06", "titel": "4.8 uit 85 reviews op Google.", "invalshoek": "wat anderen zeggen", "vraag": "Zijn andere mensen tevreden?", "waarom": "Twee echte Google-reviews van jullie site als meldingen op een telefoon, letterlijk overgenomen: alle tijd voor je wensen, en twee dagen na het leggen nog even bellen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom", "onderwerp": "Welkom bij Noordman Wonen", "kop": "Welkom bij Noordman Wonen.", "tekst": "Een welkomstmail met drie projecten en een handgeschreven notitie erbij, de vijf stappen van jullie interieuradvies en een review over de tijd die jullie nemen.", "punten": ["Projecten in Berkum en De Tippe", "Zo werken we in 5 stappen", "Jullie showroom in Hattem"]},
+  {"ref": "M04", "type": "Januari", "onderwerp": "Plannen voor je huis in het nieuwe jaar?", "kop": "Plannen voor je huis in het nieuwe jaar?", "tekst": "Een januarimail met vloeren, raamdecoratie en trapbekleding in cirkels, de inspiratiesessie die nu tijdelijk gratis is en een greep uit jullie werk.", "punten": ["Waar we in thuis zijn", "Inspiratiesessie tijdelijk gratis", "Het team in de showroom"]}
+ ],
+ "refs": {"ads": ["P22", "P08", "P06", "P27", "P13", "P05"], "mails": ["M03", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
