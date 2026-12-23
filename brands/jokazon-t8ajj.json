@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "jokazon-t8ajj",
+ "merk": "Jokazon Zonwering & Rolluiken",
+ "domein": "jokazon.nl",
+ "lead_id": "SP-jokazon.nl",
+ "lane": "verbouw",
+ "accent": "#c24c00",
+ "kop": "Zes advertenties voor Jokazon, klaar om te testen.",
+ "kop_kort": "Jokazon, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Noord-Nederland die aan rolluiken, screens, een zonnescherm of markiezen denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Jokazon, sinds 1971 zonwering en rolluiken in Noord-Nederland, begonnen met jaloezieën in Ter Apel en nu met een nieuwe showroom in Emmen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die hun huis aanpakken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vakmensen",
+ "product": {
+  "naam": "Rolluiken, screens, zonneschermen en markiezen van Jokazon",
+  "tekst": "Dezelfde eigen monteurs en dezelfde showroom, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan vijf advertenties van jullie sinds 2024, de nieuwste van 21 december over een gratis offerte. Op de site vond ik geen inschrijving voor een nieuwsbrief en geen reviews.",
+ "waarom_jullie": "Sinds 1971 in zonwering en rolluiken, advies, inmeten, montage en garantie uit één hand met eigen monteurs, een eigen merk (Veranda-screen) en rolluiken op zonne-energie zonder kabel door de muur.",
+ "kans": "Rolluiken of screens koop je niet in één avond, en veel mensen oriënteren zich in de winter al op het voorjaar. Advertenties in de regio richting een showroombezoek of offerte, en een nieuwsbrief voor wie nog twijfelt, houden Jokazon in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Zunne te fel?",
+   "invalshoek": "herkenning",
+   "vraag": "Hoe houd ik de zon buiten zonder het zicht kwijt te raken?",
+   "waarom": "Jullie eigen kop van de homepage, groot over een foto van een zipscreen met zonnescherm. Eronder dat alles op maat is en uit één hand komt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Elektrisch rolluik, zonder stroomkabel door de muur.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Moet er voor een elektrisch rolluik geboord worden?",
+   "waarom": "Een som als tekening: zon plus rolluik is een blij gezicht. Het zonnepaneel laadt de accu op met daglicht, dus geen gaten door muren of kozijnen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Rolluik met Solar of met een kabel?",
+   "invalshoek": "vergelijken",
+   "vraag": "Wat is het verschil met een gewoon elektrisch rolluik?",
+   "waarom": "Een eerlijke tabel: waar Solar wint (geen gat, werkt op daglicht) en waar beide hetzelfde doen. Met de Somfy-garantie van 7 jaar eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "SolarZipScreen, van dichtbij.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat maakt een zipscreen windvast?",
+   "waarom": "Vier fototegels uit jullie eigen projecten: rits aan beide zijden, glasvezeldoek, meer dan 40 doekkleuren en 100% draadloos op zonne-energie."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Voel de doeken, test de bediening.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Waar kan ik het in het echt zien?",
+   "waarom": "De nieuwe showroom in Emmen in een fotokader, met wat je daar krijgt en wanneer: zaterdag op afspraak. De knop gaat naar jullie afspraakformulier."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Sinds 1971.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik ze vertrouwen met deze aankoop?",
+   "waarom": "Markiezen die vanaf de rand het beeld in schuiven, met wat zekerheid geeft: 7 jaar fabrieksgarantie van Somfy, eigen monteurs en een vrijblijvende offerte."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Welkom",
+   "onderwerp": "Van advies tot garantie",
+   "kop": "Van advies tot garantie.",
+   "tekst": "Een welkomstmail die jullie werkwijze in vier stappen laat zien, met eigen projectfoto's, het assortiment en het verhaal sinds 1971.",
+   "punten": [
+    "Zo werken we in 4 stappen",
+    "Ons assortiment",
+    "Begonnen in Ter Apel"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Winter",
+   "onderwerp": "Klaar voor de winter",
+   "kop": "Klaar voor de winter.",
+   "tekst": "Een seizoensmail: rolluiken die isoleren en verduisteren, screens die blad, sneeuw en regen buiten houden, en de showroom in Emmen.",
+   "punten": [
+    "Voor binnen en buiten",
+    "Isolatieklasse 5",
+    "Kom kijken in Emmen"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P30",
+   "P26",
+   "P14",
+   "P29",
+   "P21",
+   "P35"
+  ],
+  "mails": [
+   "M01",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
