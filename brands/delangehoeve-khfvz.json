@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "delangehoeve-khfvz",
+ "merk": "De Lange Hoeve",
+ "domein": "delangehoeve.nl",
+ "lead_id": "SP-delangehoeve.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#706655",
+ "kop": "Zes advertenties voor De Lange Hoeve, klaar om te testen.",
+ "kop_kort": "Boerderijkaas uit Genderen, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team De Lange Hoeve, kaas van de melk van jullie eigen 300 koeien, een kaasmeester die al 40 jaar bij jullie werkt en een eigen kaas- en streekwinkel in Genderen: dat is een verhaal dat in een advertentie meteen klopt. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Boerderijkaas uit eigen kaasmakerij, met een winkel en webshop",
+ "product": {
+  "naam": "De Lange Hoeve",
+  "tekst": "Dezelfde kazen als in de winkel aan de Kleibergsestraat, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23-12-2026 drie advertenties van De Lange Hoeve, alle drie met dezelfde algemene titel. Over de kazen zelf, de gepersonaliseerde kaas of de winkel ging geen van de drie.",
+ "waarom_jullie": "Sinds 1968 een familiebedrijf in Genderen, 300 melkkoeien met veel weidegang, de melk gaat direct naar de eigen kaasmakerij en kaasmeester Arno werkt er al 40 jaar.",
+ "kans": "De drie advertenties die nu lopen hebben dezelfde algemene titel, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl winkel en webshop juist klanten hebben die terugkomen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Vers van de wei, vol van smaak.", "invalshoek": "het gevoel", "vraag": "Hoe smaakt kaas van de boerderij?", "waarom": "Een groot woord VERS achter jullie jonge boerderijkaas, met jullie eigen zin eronder. Eén product, één gevoel, op jullie donkere kleur en in jullie eigen letter."},
+  {"fase": "TOF", "ref": "N06", "titel": "Elke dag kaas van eigen melk.", "invalshoek": "de maker", "vraag": "Wie maakt deze kaas?", "waarom": "Jullie kaasmakers in de kaaskelder over het hele beeld, met een vraagsticker zoals in Instagram Stories. Mensen kopen kaas graag van de mensen die hem maken."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo maken wij onze kaas", "invalshoek": "hoe het werkt", "vraag": "Wat maakt deze kaas anders?", "waarom": "Een notitie op een telefoonscherm met wat jullie zelf vertellen: 300 koeien met veel weidegang, de melk direct naar de kaasmakerij, Arno al 40 jaar kaasmeester, te koop in winkel en webshop."},
+  {"fase": "MOF", "ref": "N14", "titel": "Noten Melange Boerderijkaas", "invalshoek": "kenmerken", "vraag": "Wat zit er in deze kaas?", "waarom": "Eén uitgeknipte kaas met handgeschreven aantekeningen en pijltjes, en de prijs uit de webshop. Laat zien wat er in één stuk kaas zit."},
+  {"fase": "BOF", "ref": "N16", "titel": "Je logo op een hele kaas.", "invalshoek": "cadeau", "vraag": "Wat geef ik relaties of bij een jubileum?", "waarom": "Een Venn-diagram met de gepersonaliseerde kaas in het midden: voor relaties en voor een jubileum, met de echte prijs. Een cadeau dat bedrijven het hele jaar zoeken."},
+  {"fase": "BOF", "ref": "N02", "titel": "Kom kijken, ruiken en vooral proeven.", "invalshoek": "langskomen", "vraag": "Kan ik ook gewoon langskomen?", "waarom": "Drie boogvensters met de winkel, kaas op de plank en de kaasmakerij, met jullie eigen uitnodiging en de openingstijden. Voor iedereen in de buurt die nog nooit binnen was."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Redactionele mail", "onderwerp": "Van onze koeien naar je plank", "kop": "Van onze koeien naar je plank", "tekst": "Een verhalende mail in hoofdstukken: de familie, de boerderij sinds 1968, de kaasmakerij met Arno, vier kazen uit de kaaskelder met prijs, een echte review van jullie site en de kaaskelder.", "punten": ["Het verhaal in hoofdstukken", "Vier kazen met prijs", "Een echte review van jullie site"]},
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Je logo op een hele kaas", "kop": "Kaas, cadeau en relatiegeschenk", "tekst": "Een productmail in kleurblokken: kazen van jong tot truffel, de gepersonaliseerde kaas, het Kaaspakket Trio, vier producten voor op de plank en De Lange Hoeve in drie cijfers.", "punten": ["Drie kleurblokken met stickers", "Gepersonaliseerde kaas en Kaaspakket Trio", "De Lange Hoeve in drie cijfers"]}
+ ],
+ "refs": {"ads": ["P19", "P07", "P09", "P01", "P17", "P22"], "mails": ["M02", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
