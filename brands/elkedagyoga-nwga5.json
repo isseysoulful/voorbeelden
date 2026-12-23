@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "elkedagyoga-nwga5",
+ "merk": "Elke dag yoga",
+ "domein": "elkedagyoga.nl",
+ "lead_id": "SP-elkedagyoga.nl",
+ "lane": "fitness",
+ "accent": "#3d7537",
+ "kop": "Zes advertenties voor Elke dag yoga, klaar om te testen.",
+ "kop_kort": "Yoga in kleine groepen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die twijfelen of yoga iets voor hen is en voor wie net begonnen is, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Elke dag yoga, wat opvalt op jullie site is hoe laagdrempelig het is: maximaal 12 deelnemers, lessen van 75 minuten, alle props liggen klaar en je hoeft niets te kunnen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's van de touwenmuur en de studio's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde yogastudio",
+ "product": {
+  "naam": "Elke dag yoga in Castellum en Lemelerberg",
+  "tekst": "Dezelfde yogastudio, zes verschillende redenen om een proefles te boeken of te beginnen met 30 dagen onbeperkt. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren al op Meta, vooral met de startactie van €49. Een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds 2009 in Alphen aan den Rijn, twee studio's met ruim 40 lessen per week, dertien docenten, de Iyengar-methode met touwenmuur en een 4,9 op Google.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die de drempel weghalen (je hoeft niet lenig te zijn, alles ligt klaar) en een nieuwsbrief voor wie net begint, kunnen van die 30 dagen een vaste leskaart of een abonnement maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Ik ben niet lenig genoeg. Hoeft ook niet.", "invalshoek": "het probleem", "vraag": "Is yoga wel iets voor mij?", "waarom": "De gedachte die mensen tegenhoudt doorgestreept, met jullie eigen foto van een omkering aan de touwenmuur."},
+  {"fase": "TOF", "ref": "P13", "titel": "75 minuten. Geen gehaast.", "invalshoek": "het gevoel", "vraag": "Hoe voelt een les?", "waarom": "Het grote getal 75 als blikvanger: een volledige les met eindontspanning en thee na afloop, met drie foto's uit jullie studio."},
+  {"fase": "MOF", "ref": "P10", "titel": "Beginnerscursus: zes zondagen, vanaf de basis", "invalshoek": "hoe werkt het", "vraag": "Hoe begin ik goed?", "waarom": "De beginnerscursus op plakbriefjes rond de foto van Siebren: maximaal 8 deelnemers, elke week dezelfde docent, ook de touwenmuur."},
+  {"fase": "MOF", "ref": "P09", "titel": "Zo gaat je eerste les", "invalshoek": "transparantie", "vraag": "Wat moet ik meenemen?", "waarom": "Een notitie in de stijl van je telefoon: props liggen klaar, maximaal 12 deelnemers, 75 minuten en gratis parkeren, met de studio Lemelerberg."},
+  {"fase": "BOF", "ref": "P01", "titel": "30 dagen onbeperkt yoga voor €49", "invalshoek": "een goede deal", "vraag": "Wat kost beginnen?", "waarom": "Jullie startactie op een volle foto met drie labels: ruim 40 lessen per week, twee studio's plus online en geen inschrijfgeld."},
+  {"fase": "BOF", "ref": "P05", "titel": "Na je 30 dagen beslis je zelf", "invalshoek": "zekerheid", "vraag": "Zit ik dan ergens aan vast?", "waarom": "Drie meldingen op een vergrendelscherm: leskaart of abonnement, geen inschrijfgeld en kosteloos annuleren tot 2 uur vooraf."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Nieuw bij yoga", "onderwerp": "Nieuw bij yoga? Zo begin je", "kop": "Nieuw bij yoga?", "tekst": "Een mail voor beginners met vier manieren om te starten, Elke dag yoga in het kort en uitleg over de touwenmuur.", "punten": ["Proefles, 30 dagen, startprogramma of cursus", "Sinds 2009, 2 studio's, 4,9 op Google", "Wat is die touwenmuur?"]},
+  {"ref": "M05", "type": "Welke les past bij jou", "onderwerp": "Een week bij Elke dag yoga", "kop": "Een week bij Elke dag yoga.", "tekst": "Een mail die vier docenten en hun lesvorm voorstelt, met een quote van een deelnemer en de twee studio's.", "punten": ["Iyengar, Hatha, meditatie, zwanger", "Een echte quote van Annette", "Castellum en Lemelerberg"]}
+ ],
+ "refs": {"ads": ["P11","P13","P10","P09","P01","P05"], "mails": ["M11","M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
