@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "tinge-gmrnj",
+"merk": "Tinge",
+"domein": "tinge.be",
+"lead_id": "SP-tinge.be",
+"lane": "beauty",
+"prijzen": "aanvraag",
+"accent": "#7a6a52",
+"kop": "Zes advertenties voor Tinge, klaar om te testen.",
+"kop_kort": "Zes redenen om Tinge te proberen.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi Ann, skincare die door apothekers wordt geformuleerd en in Antwerpen wordt gemaakt met aqua purificata: dat verhaal verdient meer dan een advertentie in december. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde routine",
+"product": {"naam": "Natuurlijke skincare en routines", "tekst": "Dezelfde producten, zes verschillende redenen om ze te proberen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: jullie nieuwste advertentie in de advertentiebibliotheek van Meta startte op 10 december, voor de giftsets, en vandaag staat er niets actief. Jullie routines staan steeds aan 10% korting en elke routine komt na een paar weken terug in de badkamer. Dat is precies het verhaal dat ook na de feestdagen doorloopt.",
+"waarom_jullie": "Tinge wordt sinds 2018 geformuleerd door apothekers en geproduceerd in Antwerpen, met aqua purificata en op zonne-energie, en is verkrijgbaar via apotheken in heel België.",
+"kans": "In de advertentiebibliotheek van Meta stond op 23 december geen enkele actieve advertentie van Tinge, en de routines (steeds aan 10% korting) en de nieuwe Self Tanning Drops kwamen er dit jaar nog weinig in terug.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Geformuleerd door apothekers. Gemaakt in Antwerpen.", "invalshoek": "de makers", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Ann en Gunther in drie bogen, met een dagcrème ertussen. Voor wie Tinge nog niet kent is dit het sterkste wat jullie hebben: apothekers, Antwerpen en een eigen productie."},
+{"fase": "TOF", "ref": "N08", "titel": "Zelfbruiner zonder de typische geur.", "invalshoek": "nieuw", "vraag": "Is er een zelfbruiner die niet zo ruikt?", "waarom": "De Self Tanning Drops staan met een NEW-label in jullie shop. Eén herkenbaar probleem in de kop en het flesje in een kader op een waterbeeld, omdat aqua purificata jullie verhaal is."},
+{"fase": "MOF", "ref": "N15", "titel": "Eén routine voor overdag en 's nachts.", "invalshoek": "hoe het werkt", "vraag": "Wat gebruik ik wanneer?", "waarom": "Twee helften, overdag en 's nachts, met jullie eigen producten. Zo snapt iemand in één blik hoe de Day & Night Routine werkt, zonder een enkele claim die jullie zelf niet maken."},
+{"fase": "MOF", "ref": "N09", "titel": "Gemaakt met ultra zuiver water.", "invalshoek": "transparantie", "vraag": "Waarom zou ik dit kiezen boven een ander merk?", "waarom": "Aqua purificata, het water dat apothekers ook gebruiken, is iets wat weinig merken kunnen zeggen. De kop met jullie producten tussen de woorden maakt dat verhaal speels in plaats van technisch."},
+{"fase": "BOF", "ref": "N18", "titel": "Je hele routine, met 10% korting.", "invalshoek": "een goede deal", "vraag": "Wat kost het als ik alles neem?", "waarom": "Jullie routines staan steeds aan 10% korting. Een prijskaartje aan de Day & Night Routine met de echte prijs maakt die actie concreet voor wie al twijfelt."},
+{"fase": "BOF", "ref": "N16", "titel": "Een cadeau voor haar, hem of jezelf.", "invalshoek": "cadeau", "vraag": "Wat geef ik als ik niet weet wat ze gebruikt?", "waarom": "Jullie eigen zin over de cadeaubon (voor haar, voor hem of gewoon voor jezelf) als lijstje, met de echte actie: voor 45 € een cadeaubon die 50 € waard is."}
+],
+"nieuwsbrieven": [
+{"ref": "M01", "type": "Routine in stappen", "onderwerp": "Jouw routine in drie stappen", "kop": "Jouw routine in drie stappen.", "tekst": "Een mail voor nieuwe inschrijvers: de Day & Night Routine stap voor stap, waarom alles met aqua purificata wordt gemaakt en wat Tinge onderscheidt.", "punten": ["Reinigen, overdag, 's nachts", "Waarom aqua purificata", "Gemaakt in Antwerpen"]},
+{"ref": "M07", "type": "Menulijst", "onderwerp": "Welke routine past bij jou?", "kop": "Welke routine past bij jou?", "tekst": "Een productmail als menukaart: vier routines met echte prijzen, vier producten om los te proberen en de cadeaubon.", "punten": ["Vier routines naast elkaar", "Self Tanning Drops en serum", "De cadeaubon van 45 €"]}
+],
+"refs": {"ads": ["P22", "P21", "P32", "P34", "P24", "P16"], "mails": ["M01", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
