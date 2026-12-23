@@ -4,22 +4,22 @@
 Wat v9 toevoegt aan v8 (zelfde JSON, zelfde beelden, zelfde huisstijl):
 - "In het kort" direct onder de hero: waarom dit merk, wat we maakten, de kans, de volgende stap.
 - "Zo werken we samen": de drie stappen en de week in één sectie (v8 had twee secties en een dienstenblok).
-- Prijsblok in twee varianten: prijzen zichtbaar (pakketten uit tools/v9/pakketten.json) of prijs op aanvraag.
+- Prijsblok met alleen vanafprijzen (e-mail en advertenties, uit tools/v9/pakketten.json); keuze Issey 23-12-2026.
 - Rekenvoorbeeld met de aanname zichtbaar en instelbaar, duidelijk als rekenvoorbeeld gelabeld, geen garantie.
 - Kort blok over Issey (alleen wat Issey zelf over zijn achtergrond aangaf, geen logo's of reviews).
 - Lichtere beelden: webp naast de jpg's, advertenties 2+ lazy, kleine versie op mobiel.
 - Modules per lane uit tools/v9/lanes.json (standaard = lane-neutraal).
 
 Gebruik:
-  python3 tools/v9/build_page.py <slug> [--prijzen=zichtbaar|aanvraag] [--lane=standaard] [--json=pad] [--out=bestandsnaam]
-  Standaard: --prijzen=aanvraag, lane uit JSON-veld "lane" of "standaard", uitvoer <slug>/v9.html (niet committen).
+  python3 tools/v9/build_page.py <slug> [--lane=standaard] [--json=pad] [--out=bestandsnaam]
+  Standaard: lane uit JSON-veld "lane" of "standaard", uitvoer <slug>/v9.html (niet committen).
   --out=index.html alleen voor een NIEUWE pagina, nooit voor een pagina die al verstuurd is.
 
 Extra (optionele) JSON-velden bovenop v7/v8:
   "lane":          een sleutel uit lanes.json
   "waarom_jullie": één zin, waarom dit merk gekozen is (alleen controleerbare feiten, bv. uit de noot)
   "kans":          één zin, de commerciële kans die we zagen (geen beloftes, geen verzonnen cijfers)
-  "prijzen":       "zichtbaar" of "aanvraag" (overschrijft de standaard, niet de vlag)
+Het oude veld "prijzen" en de vlag --prijzen (zichtbaar/aanvraag) worden genegeerd: elke nieuwe pagina krijgt vanafprijzen.
 Ontbreekt waarom_jullie of kans, dan valt die regel weg (we verzinnen niets).
 """
 import html, json, re, sys
@@ -97,8 +97,9 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     images(slug)
 
     L = lane_cfg(lane or d.get("lane") or "standaard")
-    prijzen = prijzen or d.get("prijzen") or "aanvraag"
-    assert prijzen in ("zichtbaar", "aanvraag"), "prijzen: zichtbaar of aanvraag"
+    if (prijzen or d.get("prijzen") or "vanaf") != "vanaf":
+        print(f"let op {slug}: prijsvariant {prijzen or d.get('prijzen')!r} vervalt, elke nieuwe pagina toont vanafprijzen", file=sys.stderr)
+    prijzen = "vanaf"
     P = json.loads((HERE / "pakketten.json").read_text())
 
     merk, url, accent = d["merk"], f"{BASE}/{slug}/", d.get("accent", "#0B0B0C")
@@ -226,36 +227,22 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
         week += f'<div class="extra9"><strong>{e(fill(L["extra"][0]))}</strong><p>{e(fill(L["extra"][1]))}</p></div>'
 
     # Prijsblok
+    # Alleen vanafprijzen (Issey, 23-12-2026): geen pakketkaarten, exacte prijs na het gesprek
     pk = P["pakketten"]
-    if prijzen == "zichtbaar":
-        cards_p = ""
-        for key in L["pakketten"]:
-            p = pk[key]
-            rec = key == L.get("aanbevolen")
-            pts = "".join(f"<li>{e(x)}</li>" for x in p["punten"])
-            per = "" if p["fee"] is None else '<small> per maand</small>'
-            cards_p += (f'<li class="pk{" pk-rec" if rec else ""}"><p class="pk-naam">{e(p["naam"])}{"<em>Past vaak goed bij een start</em>" if rec else ""}</p>'
-                        f'<p class="pk-prijs">{e(p["prijs"])}{per}</p><p class="pk-tekst">{e(p["tekst"])}</p><ul role="list">{pts}</ul></li>')
-        prijs_html = f'''<section class="sec prijs-sec" id="prijzen" data-variant="zichtbaar"><div class="wrap center">
-<h2>Wat het kost.</h2>
-<p class="lead">Vaste maandprijzen, maandelijks opzegbaar bij de kleinere pakketten. In het gesprek kiezen we samen wat past bij {e(merk)}.</p>
-<ul class="pks" role="list">{cards_p}</ul>
-<p class="pk-voet">{e(P["voetnoot"])} Losse projecten, zoals het opzetten van automatische mails, apart en vooraf afgesproken.</p>
-</div></section>'''
-    else:
-        prijs_html = f'''<section class="sec prijs-sec" id="prijzen" data-variant="aanvraag"><div class="wrap">
+    prijs_html = f'''<section class="sec prijs-sec" id="prijzen" data-variant="vanaf"><div class="wrap">
 <div class="pk-aanvraag"><div><h2>Wat het kost.</h2>
 <p class="lead">Een vaste maandprijs, afgestemd op wat {e(merk)} nodig heeft. Na het gesprek krijgen jullie een voorstel op papier, met precies wat we doen en wat het kost.</p>
 <div class="cta-row"><a class="btn btn-ink" href="{MEET}">Vraag een voorstel aan</a></div></div>
-<ul class="pk-lijst" role="list"><li><b>Vaste prijs per maand</b>Geen uurtje-factuurtje, geen verrassingen achteraf.</li>
-<li><b>Advertentiebudget apart</b>Dat betalen jullie zelf rechtstreeks aan Meta. Wij zitten er nooit tussen.</li>
+<ul class="pk-lijst" role="list"><li><b>Nieuwsbrieven {e(pk["email"]["prijs"])} per maand</b>{e(pk["email"]["tekst"])}</li>
+<li><b>Advertenties {e(pk["meta"]["prijs"])} per maand</b>{e(pk["meta"]["tekst"])}</li>
 <li><b>Klein beginnen kan</b>Eerst advertenties of eerst e-mail, en uitbreiden als het werkt.</li></ul></div>
+<p class="pk-voet center">{e(P["voetnoot"])}</p>
 </div></section>'''
 
     # Rekenvoorbeeld (alleen e-commerce-lanes)
     calc_html = ""
     if L.get("rekenvoorbeeld") == "omzet":
-        fee = next((pk[k]["fee"] for k in L["pakketten"] if k in ("meta", "essential", "growth", "scale")), None) if prijzen == "zichtbaar" else None
+        fee = pk["meta"]["fee"]  # het rekenvoorbeeld gaat over advertenties
         calc_html = f'''<section class="calc-sec"><div class="wrap"><div class="calc9" id="rekenvoorbeeld" data-fee="{fee or ""}">
 <div><h3>Rekenvoorbeeld</h3><p class="calc9-sub">Schuif met het budget en kies een aanname. Geen belofte: wat het echt oplevert, verschilt per merk en zien we pas na een paar weken testen.</p>
 <label for="c9-budget">Advertentiebudget per dag <output id="c9-budget-v">€50</output></label>
@@ -380,7 +367,7 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
 '''
     out = ROOT / slug / outname
     out.write_text(page)
-    print("ok", url + outname, f"(lane {lane or d.get('lane') or 'standaard'}, prijzen {prijzen})")
+    print("ok", url + outname, f"(lane {lane or d.get('lane') or 'standaard'})")
     return out
 
 
