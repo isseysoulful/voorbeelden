@@ -87,7 +87,10 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     ads = d["advertenties"]
     assert all(a["fase"] in FASE for a in ads), "fase moet TOF/MOF/BOF zijn"
     if (ROOT / slug / "src" / "ad1.png").exists():
-        from build_page import imgs  # tools/v7/build_page.py
+        import importlib.util as _ilu  # load tools/v7/build_page.py by path (a plain import finds v8's build_page first)
+        _spec = _ilu.spec_from_file_location("v7_build_page", ROOT / "tools" / "v7" / "build_page.py")
+        _m = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_m)
+        imgs = _m.imgs
         imgs(slug, d)
     assert (ROOT / slug / "img" / "ad1.jpg").exists(), f"geen beelden in {slug}/img/"
     images(slug)
