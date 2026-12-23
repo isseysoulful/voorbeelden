@@ -118,7 +118,7 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     mails = [m for k, m in enumerate(d.get("nieuwsbrieven", [])[:2]) if (img / ("mail.jpg" if k == 0 else "mail2.jpg")).exists()] if L["nieuwsbrieven"] else []
     n_mail = len(mails)
     extra = (" en " + TELWOORD.get(n_mail, str(n_mail)).lower() + (" nieuwsbrief" if n_mail == 1 else " nieuwsbrieven")) if n_mail else ""
-    gemaakt = f"{tw} advertenties{extra}, gemaakt met jullie eigen foto's en productinformatie."
+    gemaakt = f"{tw} advertenties{extra}, gemaakt met " + L.get("bron", "jullie eigen foto's en productinformatie") + "."
     intro = gemaakt + " Niets hiervan is gepubliceerd."
     ini = e(merk[:1].upper())
     fill = lambda s: s.replace("{merk}", merk)
@@ -158,6 +158,7 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
         "MOF": ("Mensen die jullie al eens zagen, maar twijfelen.", "Doel: hun vragen beantwoorden."),
         "BOF": ("Mensen die bijna bestellen.", "Doel: het laatste duwtje, zonder risico."),
     }
+    FASE_UITLEG.update({f: tuple(v) for f, v in (L.get("fase_uitleg") or {}).items()})  # dienstenlanes: boeken/aanvragen i.p.v. bestellen
     stappen_fl, idx = "", 0
     for k, f in enumerate(("TOF", "MOF", "BOF"), 1):
         ga = [(i, a) for i, a in enumerate(ads, 1) if a["fase"] == f]
@@ -174,7 +175,7 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
                        f'<p class="fl-wie">{e(fill(wie))}</p><p class="fl-doel">{e(doel)}</p><ul class="fl-ads" role="list">{items}</ul></li>')
     funnel_html = f'''<section class="sec fl-sec" id="invalshoeken"><div class="wrap">
 <div class="center"><h2>Waarom vijf verschillende advertenties?</h2>
-<p class="lead">Niet iedereen koopt om dezelfde reden, en niet iedereen is meteen klaar om te kopen. Elke advertentie heeft daarom een eigen invalshoek: de reden waarom iemand koopt. En elke stap, van eerste blik tot bestelling, krijgt zijn eigen advertenties.</p></div>
+<p class="lead">{e(L.get("invalshoek_lead") or "Niet iedereen koopt om dezelfde reden, en niet iedereen is meteen klaar om te kopen. Elke advertentie heeft daarom een eigen invalshoek: de reden waarom iemand koopt. En elke stap, van eerste blik tot bestelling, krijgt zijn eigen advertenties.")}</p></div>
 <ol class="fl" role="list">{stappen_fl}</ol>
 <p class="fl-end">We testen de invalshoeken naast elkaar. Na een paar dagen zie je welke het meest oplevert. Daar maken we er meer van, en wat niet werkt, gaat eruit.</p>
 </div></section>'''.replace("Waarom vijf", "Waarom " + tw.lower())
