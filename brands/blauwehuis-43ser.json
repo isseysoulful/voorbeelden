@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "blauwehuis-43ser",
+ "merk": "Het Blauwe Huis",
+ "domein": "hetblauwehuis.nl",
+ "lead_id": "SP-hetblauwehuis.nl",
+ "lane": "niche",
+ "accent": "#1B396B",
+ "kop": "Zes advertenties voor Het Blauwe Huis, klaar om te testen.",
+ "kop_kort": "Kruiden uit Ruinerwold, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Het Blauwe Huis, sinds 1976 kruiden telen, drogen, mengen en verpakken op jullie boerderij in Ruinerwold: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van de chai tot de cadeaukaart. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kruiden van Het Blauwe Huis",
+ "product": {
+  "naam": "De kruiden van Het Blauwe Huis",
+  "tekst": "Dezelfde boerderij en dezelfde webshop, zes verschillende redenen om bij jullie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan op dit moment achttien advertenties van jullie, vooral met rijen oliën, keukenkruiden en theekruiden.",
+ "waarom_jullie": "Een van de eerste biodynamische kruidenbedrijven van Nederland, met tien hectare eigen land in Ruinerwold, waar jullie de kruiden zelf drogen, mengen en verpakken.",
+ "kans": "Jullie advertenties laten vooral productrijen zien. Hoe een zakje thee bij jullie ontstaat, wat er wel en niet in zit en dat er cadeaukaarten zijn, kwam ik er minder in tegen. En op de site zag ik nog geen klantreviews.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Even niks. Alleen thee.", "invalshoek": "het gevoel", "vraag": "Waar word ik even rustig van?", "waarom": "Geen product voorop maar het moment: jullie eigen foto van een theemengsel met de theepot, met als enige feit dat de mengsels grof gesneden zijn en op jullie boerderij gemengd en verpakt."},
+  {"fase": "TOF", "ref": "N03", "titel": "Lees het etiket van je chai eens.", "invalshoek": "probleem en oplossing", "vraag": "Wat zit er eigenlijk in mijn thee?", "waarom": "Een etiket als blikvanger: zwarte thee, gember, kaneel, kardemom en engelwortel van eigen teelt, geen aroma's en geen smaakversterkers. Precies wat jullie zelf op de productpagina zeggen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Gedroogd, gemengd en verpakt in Ruinerwold.", "invalshoek": "transparantie", "vraag": "Waar komt het vandaan?", "waarom": "Drie bogen met jullie eigen foto's van het land, de pluk en de thee. Eronder dat jullie een deel zelf telen op tien hectare, en dat al jullie eigen teelt Demeter gecertificeerd is."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke wordt jouw vaste thee?", "invalshoek": "varianten", "vraag": "Welke smaak past bij mij?", "waarom": "Jullie sfeerfoto met vier theemengsels eronder, met naam en echte prijs: Chai, Earl grey, Rozengroen en Jasmijn."},
+  {"fase": "BOF", "ref": "N16", "titel": "Nog een cadeau nodig?", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand die alles al heeft?", "waarom": "Een hangtag met jullie cadeaukaart, vanaf € 18, thuis af te drukken of naar een vriend te sturen. Op jullie foto van de rozenpluk."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo komt je bestelling bij je.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het?", "waarom": "Twee routes in één beeld: thuisbezorgd, gratis vanaf € 50 en meestal binnen 3 werkdagen verstuurd, of gratis ophalen in Ruinerwold op donderdag en vrijdag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Merkverhaal", "onderwerp": "Wij bestaan 50 jaar", "kop": "Wij bestaan 50 jaar.", "tekst": "Een mail over 50 jaar kruiden uit Ruinerwold, met de vier productgroepen in cirkels en Het Blauwe Huis in drie getallen.", "punten": ["Sinds 1976 in Ruinerwold", "Vier productgroepen", "1976, 10 ha, 100% biologisch"]},
+  {"ref": "M03", "type": "Productmail", "onderwerp": "Thee voor de koude dagen", "kop": "Thee voor de koude dagen.", "tekst": "Een mail met drie theemengsels en bij elk een handgeschreven notitie, zoals hoe je de chai als chai latte zet.", "punten": ["Chai, Earl grey en Rozengroen", "Notities van de productpagina", "Wortel, blad, bloem en zaad"]}
+ ],
+ "refs": {"ads": ["P33", "P27", "P22", "P23", "P24", "P17"], "mails": ["M04", "M03"]},
+ "ai_sfeer": false,
+ "prijzen": "zichtbaar",
+ "gemaakt": "2026-12-23"
+}
