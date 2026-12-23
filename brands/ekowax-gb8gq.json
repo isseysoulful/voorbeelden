@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "ekowax-gb8gq",
+"merk": "Ekowax",
+"domein": "ekowax.nl",
+"lead_id": "SP-ekowax.nl",
+"lane": "niche",
+"prijzen": "aanvraag",
+"accent": "#3ca6e5",
+"kop": "Zes advertenties voor Ekowax, klaar om te testen.",
+"kop_kort": "Schoon zonder water, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi Sjirk, een 9,5 uit 1.454 reviews op WebwinkelKeur, dealers van Drenthe tot Murcia en dit jaar voor het eerst op de Caravan Salon in Düsseldorf: dat is een sterk verhaal voor een product dat je eigenlijk even moet zien werken. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde Wassen Zonder Water",
+"product": {"naam": "Wassen Zonder Water", "tekst": "Hetzelfde product, zes verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan sinds april 2025 8 advertenties van Ekowax, de laatste gestart op 16 december. Wassen zonder water is een product dat mensen eerst moeten snappen; uitleg, bewijs en een duidelijk aanbod in vaste advertenties en een nieuwsbrief maken daar het verschil.",
+"waarom_jullie": "Een 9,5 uit 1.454 reviews op WebwinkelKeur, dealers in Nederland en België en een eigen lijn die reinigt, polijst en beschermt in één handeling.",
+"kans": "Op de productpagina van Wassen Zonder Water staan nog geen beoordelingen, terwijl jullie op WebwinkelKeur 1.454 reviews hebben; en buiten de checkout zag ik geen aanmelding voor de nieuwsbrief.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Schoon zonder emmer of slang.", "invalshoek": "probleem en oplossing", "vraag": "Kan ik mijn camper schoonmaken zonder slang en emmers?", "waarom": "Jullie eigen belofte op plakbriefjes rond de fles: geen emmers, geen natte doeken, geen strepen. Het probleem herkent iedereen met een camper of auto meteen."},
+{"fase": "TOF", "ref": "N05", "titel": "Wassen zonder water, hoe werkt dat?", "invalshoek": "zoekvraag en antwoord", "vraag": "Werkt wassen zonder water echt?", "waarom": "De vraag die mensen zelf stellen als kop, met de gebruiksaanwijzing van jullie site als lijntjes naar de starterset."},
+{"fase": "MOF", "ref": "N12", "titel": "Klanten geven ons een 9,5.", "invalshoek": "bewijs", "vraag": "Wat vinden andere klanten ervan?", "waarom": "De 9,5 uit 1.454 reviews op WebwinkelKeur groot in beeld, met een echte review van B de Vries over hoeveel werk het scheelt."},
+{"fase": "MOF", "ref": "N10", "titel": "Dit zit in de giftset.", "invalshoek": "alles in één", "vraag": "Wat krijg ik precies voor mijn geld?", "waarom": "De vier onderdelen van de Wassen Zonder Water Giftset in tegels rond de tas, met de feestmaandprijs van €40,50."},
+{"fase": "BOF", "ref": "N17", "titel": "Voor 15.00 uur besteld?", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het in huis?", "waarom": "Twee schakelaars: dagen wachten uit, morgen in huis aan. Daaronder 14 dagen retour en gratis verzenden vanaf €35, zoals op jullie site."},
+{"fase": "BOF", "ref": "N16", "titel": "Een cadeau voor wie alles al heeft.", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand met een camper of een mooie auto?", "waarom": "Een Venn-diagram met jullie bestseller, de XXL Luxury Set, in het midden, en de feestmaandprijs van €53,96."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkomstmail", "onderwerp": "Schoon zonder water", "kop": "Schoon zonder water.", "tekst": "De eerste mail na aanmelding: wat Wassen Zonder Water doet, in drie stappen uitgelegd, met de vier producten om mee te beginnen en een echte review.", "punten": ["Morgen in huis, 14 dagen retour, 9,5 op WebwinkelKeur", "Zo was je zonder water in drie stappen", "Vier producten om mee te beginnen"]},
+{"ref": "M05", "type": "Cadeaumail", "onderwerp": "Een cadeau dat iedereen gebruikt", "kop": "Een cadeau dat iedereen gebruikt.", "tekst": "Een mail voor de feestmaand: per persoon de juiste giftset, met de actieprijzen die nu op de site staan en de XXL Luxury Set als bestseller.", "punten": ["Vier giftsets per persoon gekozen", "Feestmaand actie: giftsets -10%", "Onze bestseller: XXL Luxury Set"]}
+],
+"refs": {"ads": ["P10", "P02", "P13", "P29", "P03", "P17"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
