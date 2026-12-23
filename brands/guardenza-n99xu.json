@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "guardenza-n99xu",
+ "merk": "Guardenza",
+ "domein": "guardenza.com",
+ "lead_id": "SP-guardenza.com",
+ "lane": "beauty",
+ "prijzen": "zichtbaar",
+ "accent": "#b85a3c",
+ "kop": "Zes advertenties voor Guardenza, klaar om te testen.",
+ "kop_kort": "Zes redenen om voor Guardenza te kiezen.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team Guardenza, een Nederlands merk dat sinds 2016 baard- en scheerverzorging met de hand maakt, in kleine batches, met een 9,2 bij WebwinkelKeur: dat verhaal leent zich goed voor januari. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Natuurlijke baardverzorging",
+ "product": {
+  "naam": "Baardolie, baardboter en sets",
+  "tekst": "Dezelfde producten, zes verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie alleen advertenties die gestart zijn op 9 tot 11 december 2025, vooral over de sale. Nieuwere vond ik niet. Baardolie en baardboter raken op en worden opnieuw besteld, en met Repeat & Save hebben jullie daar al een abonnement voor.",
+ "waarom_jullie": "Guardenza maakt sinds 2016 natuurlijke baard- en scheerverzorging met de hand, in kleine batches, en scoort een 9,2 uit 648 beoordelingen bij WebwinkelKeur.",
+ "kans": "Jullie laatste Meta-advertenties gingen over de sale van december 2025; advertenties over het gebruik, de ingrediënten en Repeat & Save zag ik niet.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Baardjeuk? Een paar druppels.", "invalshoek": "probleem en oplossing", "vraag": "Wat doe ik tegen baardjeuk?",
+   "waarom": "Het probleem dat elke baarddrager kent, met jullie eigen foto van baardolie in gebruik en drie briefjes met wat jullie productpagina zelf zegt: 4-6 druppels, niet vettig, koud geperst."},
+  {"fase": "TOF", "ref": "N02", "titel": "Je baard in topconditie.", "invalshoek": "het gevoel", "vraag": "Waarom baardolie?",
+   "waarom": "Een groot woord achter het flesje Baardolie Original, in jullie terracotta. Rustig, herkenbaar en direct het product in beeld."},
+  {"fase": "MOF", "ref": "N14", "titel": "Wat zit er in je baardolie?", "invalshoek": "kenmerken", "vraag": "Wat zit erin?",
+   "waarom": "Jullie productfoto met handgeschreven pijltjes naar de ingrediënten en werkwijze van jullie site: koud geperst, argan, jojoba en druivenpit, nooit getest op dieren."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,2 uit 648 beoordelingen.", "invalshoek": "bewijs", "vraag": "Is het de moeite waard?",
+   "waarom": "Jullie score bij WebwinkelKeur als groot getal, met een echte review van Bas over de Baardolie Original en een foto uit jullie eigen shoot."},
+  {"fase": "BOF", "ref": "N16", "titel": "Cadeau voor hem.", "invalshoek": "cadeau", "vraag": "Wat geef ik cadeau?",
+   "waarom": "Een notitie zoals op een telefoon met drie sets en hun prijzen van jullie site, plus het gratis cadeau vanaf 40 euro."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vanavond besteld, morgen in de badkamer.", "invalshoek": "zekerheid", "vraag": "Wanneer heb ik het?",
+   "waarom": "Twee meldingen op een vergrendelscherm: vóór 23:45 besteld is morgen in huis, en Repeat & Save met 15% op herhaalleveringen, op te zeggen wanneer je wilt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Welkom bij Guardenza", "kop": "Superior men's care.",
+   "tekst": "Een welkomstmail met jullie eigen slogan als grote kop, de drie stappen voor baardolie, jullie score en Repeat & Save.",
+   "punten": ["Zo gebruik je baardolie", "9,2 bij WebwinkelKeur", "Repeat & Save uitgelegd"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Je baardroutine in vier momenten", "kop": "Je baardroutine in vier momenten.",
+   "tekst": "Een productmail rond vier momenten: onder de douche, na het douchen, stylen en lijnen bijwerken, met de sets eronder.",
+   "punten": ["Van douche tot shavette", "Drie sets met prijs", "Gratis cadeau vanaf 40 euro"]}
+ ],
+ "refs": {"ads": ["P10", "P19", "P01", "P13", "P09", "P05"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "hoekschebr-fe2kn",
+ "merk": "Hoeksche Branders",
+ "domein": "hoekschebranders.nl",
+ "lead_id": "SP-hoekschebranders.nl",
+ "lane": "niche",
+ "prijzen": "aanvraag",
+ "accent": "#9B5A3F",
+ "kop": "Zes advertenties voor Hoeksche Branders, klaar om te testen.",
+ "kop_kort": "Vers gebrand in Heinenoord, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Hoeksche Branders, een eigen branderij in Heinenoord die meerdere keren per week vers brandt, een winkel, 14 verkooppunten in de Hoeksche Waard en een 4,8 uit 188 reviews op Trustpilot: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vers gebrande koffie van Hoeksche Branders",
+ "product": {
+  "naam": "De koffie van Hoeksche Branders",
+  "tekst": "Dezelfde koffie, zes verschillende redenen om hem te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van een eigen Hoeksche Branders-pagina in Nederland.",
+ "waarom_jullie": "Een koffiebranderij uit Heinenoord die meerdere keren per week vers brandt op een Giesen-brander, een eigen winkel heeft, in 14 winkels in de Hoeksche Waard ligt en op Trustpilot een 4,8 haalt uit 188 reviews.",
+ "kans": "Op Meta zag ik geen advertenties van jullie eigen pagina en op de site vond ik geen aanmelding voor een nieuwsbrief, terwijl jullie koffie op abonnement verkopen (elke week tot elke 8 weken) en klanten dus vaker terugkomen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Meerdere keren per week vers gebrand.", "invalshoek": "de maker", "vraag": "Wie brandt deze koffie?", "waarom": "Jullie eigen foto van de brander in een wit kader, met wat jullie zelf zeggen: niet de grootste koffiepartner willen zijn, wel degene die je graag terug ziet komen."},
+  {"fase": "TOF", "ref": "N02", "titel": "Van de brander zo in je kopje.", "invalshoek": "het gevoel", "vraag": "Waarom vers gebrande bonen?", "waarom": "Eén groot woord, VERS, met de House Blend ervoor: Brazilië en Ethiopië, melk chocolade en mokka, vanaf € 11,95."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,8 uit 188 reviews op Trustpilot.", "invalshoek": "bewijs", "vraag": "Is het echt zo lekker?", "waarom": "Jullie eigen foto met een kop koffie, het echte Trustpilot-cijfer en een letterlijke review: lekkere koffie, eerlijke prijzen en goede service."},
+  {"fase": "MOF", "ref": "N07", "titel": "Mild, vol of krachtig?", "invalshoek": "varianten", "vraag": "Welke koffie past bij mij?", "waarom": "Drie banen met drie smaken en hun echte prijzen: Brazilië Yellow Bourbon en Hoeksche Blend #1 vanaf € 11,50, House Blend vanaf € 11,95."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef een goed bakkie cadeau.", "invalshoek": "cadeau", "vraag": "Wat geef ik een koffieliefhebber?", "waarom": "Een cadeaulabel op jullie eigen foto: cadeaubon vanaf € 10, digitaal of per post, of het koffie cadeaupakket voor € 36,75."},
+  {"fase": "BOF", "ref": "N17", "titel": "Nooit meer zonder verse bonen.", "invalshoek": "zekerheid", "vraag": "Hoe zit het met bestellen en leveren?", "waarom": "Vers gebrand en vanzelf in huis, met wat er echt geldt: een abonnement van elke week tot elke 8 weken, gratis verzenden vanaf € 65 en 14 dagen bedenktijd."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkomstmail", "onderwerp": "Welkom bij Hoeksche Branders", "kop": "Welkom bij Hoeksche Branders", "tekst": "Een welkomstmail met jullie eigen werkwijze in drie stappen (selecteren, branden, afstemmen), vier koffies om mee te beginnen en een echte Trustpilot-review.", "punten": ["Van boon tot kop in drie stappen", "Vier koffies met echte prijzen", "4,8 uit 188 reviews op Trustpilot"]},
+  {"ref": "M08", "type": "Productmail", "onderwerp": "Geen Arabica. Geen Robusta. Dit is Excelsa.", "kop": "Geen Arabica. Geen Robusta. Dit is Excelsa.", "tekst": "Een korte brief over de Mooleh Manay uit India, met proefpakketten, koffie op abonnement en de cadeaubon.", "punten": ["Brief van het team over Excelsa", "Proefpakketten en cadeaupakket", "Abonnement: jij kiest het ritme"]}
+ ],
+ "refs": {"ads": ["P21", "P19", "P13", "P28", "P24", "P17"], "mails": ["M01", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "maiwe-khq9s",
+"merk": "Maiwe",
+"domein": "maiweskin.com",
+"lead_id": "SP-maiweskin.com",
+"lane": "beauty",
+"prijzen": "zichtbaar",
+"accent": "#8e1218",
+"kop": "Zes advertenties voor Maiwe, klaar om te testen.",
+"kop_kort": "Zes redenen om Maiwe te proberen.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+"noot": "Hoi team Maiwe, wilde rozenbottel die in Chili geoogst en koudgeperst wordt, ontwikkeld in Turnhout en verstuurd vanuit jullie lab in Antwerpen: dat verhaal werkt ook na de feestdagen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde rozenbottel",
+"product": {"naam": "Huidverzorging met wilde rozenbottel", "tekst": "Dezelfde producten, zes verschillende redenen om ze te proberen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu 12 actieve advertenties van jullie, de nieuwste gestart op 14 december, vooral over cadeaus. De koppen wisselen tussen Engels en Nederlands. Een serum, cleanser of crème raakt op en komt terug in de badkamer: dat verhaal loopt ook in januari door.",
+"waarom_jullie": "Maiwe is opgericht door bio-ingenieur Maayke, werkt met wilde rozenbottel uit Chili en heeft 4,8 uit 286 reviews op de Rosehip Oil Serum.",
+"kans": "De 12 actieve advertenties van 23 december gaan vooral over cadeaus, met koppen die wisselen tussen Engels en Nederlands; over de routine en de herkomst van de rozenbottel zag ik er geen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Van wilde rozen in Chili tot je wastafel.", "invalshoek": "de maker", "vraag": "Wie zit hierachter?", "waarom": "Drie bogen met jullie eigen beelden van de oogst, de zaden en het meer, en Maayke's verhaal in één zin: een bio-ingenieur die een oplossing zocht voor haar eigen reactieve huid."},
+{"fase": "TOF", "ref": "N02", "titel": "Zonder parfum. 100% natuurlijk.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mijn huid?", "waarom": "Jullie eigen Nederlandse advertentiezin op een foto over het hele beeld, alleen kop en logo. Het beeld doet het werk in de feed."},
+{"fase": "MOF", "ref": "N09", "titel": "Waar natuur en wetenschap elkaar raken.", "invalshoek": "transparantie", "vraag": "Waarom deze serum en niet een andere?", "waarom": "Jullie zeggen zelf dat Maiwe op het snijvlak van natuur en wetenschap zit. Twee cirkels met de rozenbottel en de bio-ingenieur, de serum in het midden, en de keten van Chili naar Turnhout eronder."},
+{"fase": "MOF", "ref": "N15", "titel": "Je routine, ochtend en avond.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik het?", "waarom": "De stappen uit jullie productgids als focusmodi op een telefoon: reinigen, hydrateren, serum, beschermen. Met de skin quiz als volgende stap voor wie twijfelt."},
+{"fase": "BOF", "ref": "N18", "titel": "Alles proberen voor je kiest.", "invalshoek": "een goede deal", "vraag": "Waar begin ik?", "waarom": "De Discovery Set staat nu voor 99 euro in plaats van 154 euro, met acht reisformaten. Een prijskaartje maakt dat concreet."},
+{"fase": "BOF", "ref": "N17", "titel": "Twijfel je nog?", "invalshoek": "zekerheid", "vraag": "Wat als het niet past?", "waarom": "De drie vragen die iemand vlak voor het afrekenen heeft, met jullie eigen antwoorden: de skin quiz, levering in 1-2 werkdagen en retourkosten die jullie betalen."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Ingrediënten in cirkels", "onderwerp": "Van een meer in Chili naar Antwerpen", "kop": "Van een meer in Chili naar Antwerpen.", "tekst": "Een merkverhaal-mail: waar de naam vandaan komt, wat er in elk flesje zit van oogst tot zaad, twee producten en het Maiwe Lab.", "punten": ["Lake Maiwe en de wilde rozenbottel", "Van oogst tot serum in vier cirkels", "Het lab in Antwerpen"]},
+{"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Welkom bij Maiwe", "kop": "Welkom bij Maiwe.", "tekst": "Een welkomstmail voor wie zich via de site of de skin quiz inschrijft: levering, retour en de basis van de routine, met de Discovery Set om alles te proberen.", "punten": ["Vier redenen in één rij", "De basis van je routine", "De Discovery Set"]}
+],
+"refs": {"ads": ["P22", "P33", "P17", "P06", "P24", "P16"], "mails": ["M04", "M10"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

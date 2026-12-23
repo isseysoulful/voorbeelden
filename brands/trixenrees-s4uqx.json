@@ -1,0 +1,50 @@
+{
+ "v": 9,
+ "slug": "trixenrees-s4uqx",
+ "merk": "TrixenRees",
+ "domein": "trixenrees.nl",
+ "lead_id": "SP-trixenrees.nl",
+ "lane": "mode",
+ "prijzen": "zichtbaar",
+ "accent": "#1d1d1b",
+ "kop": "Zes advertenties voor TrixenRees, klaar om te testen.",
+ "kop_kort": "Aankleden, of niet, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team TrixenRees, een Arnhems modelabel van Trix en Resi, ontworpen achter de naaimachine, in huis geverfd en sinds 2017 te koop in jullie winkel in het oude postkantoor in de 7 Straatjes: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie van TrixenRees",
+ "product": {
+  "naam": "Jassen, rokken, breigoed, sieraden en de kadobon",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van TrixenRees. Jullie verhaal en foto's staan wel op de site en op Instagram.",
+ "waarom_jullie": "Een eigen Arnhems modelabel van Trix Hoogveld en Resi van Kraaij, die al ruim dertig jaar samenwerken, met een winkel, atelier en kantoor onder één dak in de 7 Straatjes en een collectie die in huis wordt gewassen en geverfd.",
+ "kans": "Jullie hebben sterke eigen fotoshoots, een eigen verhaal over stof en kleur en een wekelijkse nieuwsbrief, maar op Meta zag ik geen advertenties; met zes invalshoeken en twee nieuwsbrieven komt dat verhaal ook bij mensen die de winkel nog niet kennen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Ruim dertig jaar samenwerken.", "invalshoek": "de maker", "vraag": "Wie zit er achter TrixenRees?",
+   "waarom": "Een vergrendelscherm om 11:00, het moment dat de winkel opengaat, met een bericht van Trix en Resi in hun eigen woorden: 'Stof inspireert ons meer dan een ontwerp op papier.' Op de achtergrond jullie eigen foto van de twee."},
+  {"fase": "TOF", "ref": "N02", "titel": "Aankleden, of niet.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?",
+   "waarom": "Een foto over het hele beeld met alleen jullie eigen zin over de collectie: je kunt het verder aankleden, of niet, charmant en comfortabel blijft het toch wel. Rustig, zoals de winkel."},
+  {"fase": "MOF", "ref": "N14", "titel": "BONNEKE: linnen jasje, zelf geverfd.", "invalshoek": "kenmerken", "vraag": "Wat maakt dit jasje € 339 waard?",
+   "waarom": "Het BONNEKE-jasje met lijntjes naar wat de productpagina zelf noemt: 100% linnen, katoenen voering, subtiele schoudervullingen en parelmoer knopen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in een TrixenRees zit.", "invalshoek": "transparantie", "vraag": "Hoe en waar wordt het gemaakt?",
+   "waarom": "Jullie werkwijze als etiket: eerst de ziel, dan de vorm, geschetst achter de naaimachine, gemaakt door jullie Portugese productiehuis en in huis gewassen en geverfd."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef de kadobon, zij kiest zelf.", "invalshoek": "cadeau", "vraag": "Wat geef ik als ik haar maat niet weet?",
+   "waarom": "Jullie feestelijk ingepakte kadobon met handgeschreven briefjes: zelf het bedrag kiezen, per post ook direct naar de ontvanger, met een kaartje erbij. Werkt ook rond Moederdag."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop deze jas niet,", "invalshoek": "zekerheid", "vraag": "En als hij niet past?",
+   "waarom": "Een omgekeerde kop bij de CILIA-jas: tenzij je hem eerst wilt voelen. Daaronder wat echt kan: passen in de winkel, dinsdag tot en met zaterdag, of binnen 14 dagen terugsturen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Van stof tot kleur", "onderwerp": "Eerst de ziel, dan de vorm",
+   "kop": "Van stof tot kleur, in vier stappen.",
+   "tekst": "Jullie werkwijze in vier stappen met eigen beelden, daarna drie stukken die in huis zijn geverfd, een zin van Trix en Resi en de winkel in het oude postkantoor.",
+   "punten": ["De stof, het model, de productie, de kleur", "MAAN rok, FLO bloes en BONNEKE jas", "Trix en Resi: 'We doen eigenlijk niets zoals het hoort. En toch klopt het.'"]},
+  {"ref": "M06", "type": "Zo draag je het", "onderwerp": "Drie stukken, zo draag je ze",
+   "kop": "Zo draag je het.",
+   "tekst": "Drie kaarten met hoe je de MAAN - FLIP rok, de POPPY sjaal en de PIN PEARL speld draagt, met jullie eigen woorden, daarna de breicollectie en jullie verhaal in drie tegels.",
+   "punten": ["Rok, sjaal en speld, elk met een draagtip van jullie site", "LOTUS vest, FLOWER vest en POPPY sjaal", "Ruim 30 jaar, sinds 2017 een winkel, 14 dagen retour"]}
+ ],
+ "refs": {"ads": ["P05", "P33", "P02", "P27", "P10", "P12"], "mails": ["M01", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

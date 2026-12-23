@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "gebo-junrw",
+ "merk": "Gebo Gelato",
+ "domein": "gebogelato.nl",
+ "lead_id": "SP-gebogelato.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#ba5105",
+ "kop": "Zes advertenties voor Gebo Gelato, klaar om te testen.",
+ "kop_kort": "Schepijs sinds 1950, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor ijssalons, restaurants en cateraars, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Gebo Gelato, jullie maken sinds 1950 ambachtelijk schepijs in Oud-Beijerland, leveren het twee keer per week met eigen diepvrieswagens en laten nieuwe klanten eerst proeven met een smaakbox. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich op ijssalons en horeca richten, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde schepijs",
+ "product": {
+  "naam": "Gebo Gelato schepijs voor ijssalon en horeca",
+  "tekst": "Hetzelfde ambachtelijke schepijs, zes verschillende redenen voor een ijssalon of restaurant om een smaakbox aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan twee advertenties van Gebo Gelato, gestart in januari en februari 2026, en daarna niets meer. Een nieuwsbriefaanmelding voor ijssalons en horeca vond ik niet op de site, terwijl jullie klanten elk seizoen opnieuw bestellen.",
+ "waarom_jullie": "Een familiebedrijf dat sinds 1950 schepijs maakt, met een eigen ijsfabriek in Oud-Beijerland, eigen diepvrieswagens die twee keer per week leveren, HACCP-certificering en een smaakbox waarmee een verkoper bij nieuwe klanten langskomt.",
+ "kans": "Jullie zetten in januari en februari al eens advertenties in, precies wanneer ijssalons hun seizoen voorbereiden. Met de nieuwe smaken en de smaakbox ligt er genoeg om dat dit jaar steviger te doen, en met een nieuwsbrief houd je vaste klanten tussen de bestellingen door warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Spekkoek Pandan. Nieuw voor je vitrine.", "invalshoek": "nieuw", "vraag": "Wat is er nieuw bij deze leverancier?",
+   "waarom": "Jullie eigen sfeerfoto van Spekkoek Pandan over het hele beeld, met de andere nieuwe smaken in één regel. Nieuwe smaken zijn voor een ijssalon een reden om te kijken, ook als ze al een leverancier hebben."},
+  {"fase": "TOF", "ref": "N06", "titel": "Schepijs van de familie Both, sinds 1950.", "invalshoek": "de maker", "vraag": "Wie maakt dit ijs?",
+   "waarom": "Drie boogvensters: Piet Both bij de ijskar, het ijs uit de machine en jullie bezorger bij de vriescellen. Het verhaal van jullie site in één beeld, van ijswinkel aan de Oostdijk tot eigen ijsfabriek."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo word je klant.", "invalshoek": "hoe het werkt", "vraag": "Hoe ga ik van proeven naar bestellen?",
+   "waarom": "Vier stappen als focusmodi op je telefoon: smaakbox, bakken kiezen, online bestellen, twee keer per week bezorgd. Zo ziet een ondernemer in één blik dat overstappen weinig moeite kost."},
+  {"fase": "MOF", "ref": "N07", "titel": "Deze moet je proeven.", "invalshoek": "varianten", "vraag": "Welke smaken zijn het proberen waard?",
+   "waarom": "Jullie eigen tip van de homepage in vier banen: Salted Caramel, Bloedsinaasappel, Yoghurt Amarena en Bosvruchten, met jullie productfoto's en of het roomijs of sorbet is."},
+  {"fase": "BOF", "ref": "N17", "titel": "Je ijs komt met onze eigen diepvrieswagen.", "invalshoek": "zekerheid", "vraag": "Kan ik erop rekenen dat het op tijd komt?",
+   "waarom": "Een vergrendelscherm met twee meldingen: de orderbevestiging en de diepvrieswagen die twee keer per week voor de deur staat. Leverzekerheid is voor een ijssalon in de zomer het belangrijkste."},
+  {"fase": "BOF", "ref": "N10", "titel": "Bestel nog geen ijs.", "invalshoek": "alles-in-één", "vraag": "Hoe weet ik of het bij mijn zaak past?",
+   "waarom": "Een omgekeerde kop die naar de smaakbox leidt: een verkoper komt langs met de populaire smaken, je geeft je voorkeur door en krijgt hulp bij de juiste bak. Proeven haalt de drempel weg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom met notities", "onderwerp": "Schepijs met historie, sinds 1950", "kop": "Schepijs met historie, sinds 1950.",
+   "tekst": "Een welkomstmail voor nieuwe zakelijke klanten met jullie drie favorieten van de homepage, handgeschreven notities erbij, de drie stappen om klant te worden en het verhaal van de familie Both.",
+   "punten": ["Salted Caramel, Bloedsinaasappel en Yoghurt Amarena", "In drie stappen klant", "Van ijswinkel tot ijsfabriek"]},
+  {"ref": "M07", "type": "Menukaart nieuwe smaken", "onderwerp": "Vijf nieuwe smaken voor je vitrine", "kop": "Vijf nieuwe smaken voor je vitrine.",
+   "tekst": "Een mail voor vaste klanten met de vijf nieuwe smaken als menukaart, met verpakking per smaak, tips voor de vitrine en welke bak bij welke vitrine past.",
+   "punten": ["Spekkoek Pandan, Yuzu, Popcorn, Cinnamon Rolls, Dubai Witte Choco", "Welke bak past bij jou?", "Advies: vitrine op -14°C"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P06", "P28", "P05", "P12"], "mails": ["M03", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
