@@ -383,11 +383,8 @@ def main(work: Path, klant: bool):
         firsts = [h.split()[0].lower() if h else "" for h in heads]
         if len(set(firsts)) < len(firsts) - 1:
             report.append(("WAARSCHUWING", "set", "koppen beginnen vaak met hetzelfde woord; maak de invalshoeken verschillender"))
-<<<<<<< HEAD
-=======
     if ads and len(ads) != 6:
         report.append(("WAARSCHUWING", "set", f"{len(ads)} advertenties; de standaard is 6 (2 TOF, 2 MOF, 2 BOF, Issey 23-12-2026)"))
->>>>>>> origin/main
     if len(mails) == 1:
         report.append(("FOUT", "set", "maar één nieuwsbrief; er horen er twee van verschillend type"))
     # overzichtsbeeld met kaders

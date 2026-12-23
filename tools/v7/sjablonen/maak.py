@@ -6,21 +6,14 @@ Gebruik: python3 tools/v7/sjablonen/maak.py <werkmap>/merk.json
   Voorbeeld van merk.json: tools/v7/sjablonen/voorbeeld-merk.json. Regels: tools/v7/CREATIEF.md.
 
 Lay-outfamilies (CREATIEF.md §4): A foto vol beeld + scrim, B foto boven + vlak onder, C uitgeknipt product op kleur,
-<<<<<<< HEAD
-D raster/vergelijking, E groot getal, F notitie (native). Alles valt binnen de Stories-veilige zone (y 250–1560).
-=======
 D raster/vergelijking, E groot getal, F notitie (native).
 Referentiepatronen (tools/v7/referenties/, P-codes): zet "patroon": "Pxx" bij een advertentie; sjablonen in patronen.py. Alles valt binnen de Stories-veilige zone (y 250–1560).
->>>>>>> origin/main
 De sjablonen zijn een startpunt: pas gerust per merk aan, maar laat qc.py daarna opnieuw draaien.
 """
 import json, sys, html
 from pathlib import Path
-<<<<<<< HEAD
-=======
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from patronen import PATRONEN, hand_css
->>>>>>> origin/main
 
 E = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -65,8 +58,6 @@ def punten(items, kleur="var(--accent)", size=34):
 
 
 def ad(spec, a):
-<<<<<<< HEAD
-=======
     if a.get("patroon"):
         if a["patroon"] not in PATRONEN:
             raise ValueError(f"patroon {a['patroon']} heeft nog geen sjabloon (zie patronen.py); bouw die advertentie zelf in HTML")
@@ -76,7 +67,6 @@ def ad(spec, a):
             body += f'<img src="{E(a["band"])}" style="position:absolute;left:0;top:{by}px;width:1080px;height:{1920-by}px;object-fit:cover;object-position:{a.get("band_focus","center")}">'
         return f"""<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>{base_css(spec, 1080, 1920)}\n{hand_css(spec)}</style></head>
 <body style="position:relative">{body}</body></html>"""
->>>>>>> origin/main
     fam = a["familie"]; k = spec["kleuren"]
     ky = 260 + spec.get("logo_h", 60) + 56   # kop begint onder het logo
     knop = f'<a class="btn" style="font-size:34px;padding:26px 46px">{E(a["knop"])}</a>' if a.get("knop") else ""
@@ -210,10 +200,6 @@ def m_footer(spec, m):
 <p style="font-size:13px;margin-top:18px">{m.get('social', '')}</p><p style="font-size:12px;opacity:.7;margin-top:10px;line-height:1.5">{m.get('adres', '')}<br>Je ontvangt deze mail omdat je je hebt aangemeld via {E(spec.get('domein', ''))}. <u>Afmelden</u></p></div>"""
 
 
-<<<<<<< HEAD
-MODULES = {"balk": m_balk, "header": m_header, "hero": m_hero, "producten": m_producten, "tegels": m_tegels, "stappen": m_stappen,
-           "quote": m_quote, "fotoblok": m_fotoblok, "split": m_split, "usp": m_usp, "footer": m_footer}
-=======
 # ---- modules voor de mailstructuren uit tools/v7/referenties (M03, M04, M05, M07, M10, M11) ----
 
 def m_notities(spec, m):
@@ -283,16 +269,11 @@ def m_grotekop(spec, m):
 MODULES = {"balk": m_balk, "header": m_header, "hero": m_hero, "producten": m_producten, "tegels": m_tegels, "stappen": m_stappen,
            "quote": m_quote, "fotoblok": m_fotoblok, "split": m_split, "usp": m_usp, "footer": m_footer,
            "notities": m_notities, "cirkels": m_cirkels, "momenten": m_momenten, "menu": m_menu, "iconen": m_iconen, "grotekop": m_grotekop}
->>>>>>> origin/main
 
 
 def mail(spec, m):
     body = "\n".join(MODULES[x["type"]](spec, x) for x in m["modules"])
-<<<<<<< HEAD
-    return f"""<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>{base_css(spec, 600)}</style></head><body>{body}</body></html>"""
-=======
     return f"""<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>{base_css(spec, 600)}\n{hand_css(spec)}</style></head><body>{body}</body></html>"""
->>>>>>> origin/main
 
 
 def main(path):
