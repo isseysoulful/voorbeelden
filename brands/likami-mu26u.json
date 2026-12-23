@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "likami-mu26u",
+ "merk": "Likami",
+ "domein": "likami.com",
+ "lead_id": "SP-likami.com",
+ "lane": "beauty",
+ "prijzen": "zichtbaar",
+ "accent": "#6f776e",
+ "kop": "Zes advertenties voor Likami, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor Likami.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team Likami, jullie maken eenvoudige, volledig natuurlijke huidverzorging voor vrouwen en mannen, met het 4-stappen programma als basis en de Facial Essential Oil Serum als favoriet van jaren. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's en jullie eigen woorden, van de Bio-Barrier Peeling Exfoliant tot de cadeauzakjes in kraftpapier. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Natuurlijke huidverzorging voor vrouwen en mannen",
+ "product": {
+  "naam": "Facial Essential Oil Serum, de Facial Care Kit, de Bio-Barrier Peeling Exfoliant, For the Night Ritualist en de Facial Intensive Hydrating Cream",
+  "tekst": "Hetzelfde assortiment, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 36 advertenties van Líkami, bijna elke maand een nieuwe actie; op 23 december liep er één, gestart op 1 december. De testimonials op likami.com zijn van 2021 tot 2023 en de productpagina's tonen geen reviews.",
+ "waarom_jullie": "Likami is een Belgisch huidverzorgingsmerk uit 2017 met een eigen Quadri Complex®, een uniseks lijn in vier stappen en verkooppunten zoals Clothilde in Aalst.",
+ "kans": "Jullie advertenties draaien per maandactie en er is één actieve advertentie; vaste advertenties per stap van de klantreis zouden ook tussen twee acties door blijven werken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een cadeautje voor je huid.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit willen?",
+   "waarom": "Jullie eigen foto van de Facial Essential Oil Serum in de hand, over het hele beeld, met de zin van jullie homepage. Rustig en warm, zodat hij in een drukke feed opvalt zonder te schreeuwen."},
+  {"fase": "TOF", "ref": "N03", "titel": "Skincare die eenvoudig is.", "invalshoek": "probleem en oplossing", "vraag": "Is dit iets voor mij?",
+   "waarom": "Het woord 'ingewikkeld' doorgestreept en met de hand vervangen door 'eenvoudig', zoals jullie zelf over je lijn schrijven. Spreekt mensen aan die geen tien potjes willen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Vier stappen, meer niet.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik het?",
+   "waarom": "De Facial Care Kit met vier briefjes, één per stap van jullie 4-stappen programma. Laat in één blik zien hoe de routine werkt en wat erin zit."},
+  {"fase": "MOF", "ref": "N09", "titel": "Melkzuurbacteriën, radijs en ceramide.", "invalshoek": "transparantie", "vraag": "Wat zit erin?",
+   "waarom": "De tube van de Bio-Barrier Peeling Exfoliant in een wit kader op jullie foto van de crème op de huid, met de drie actieve ingrediënten als kop. Voor kopers die eerst het etiket lezen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Voor wie van avondrituelen houdt.", "invalshoek": "cadeau", "vraag": "Wat geef ik cadeau?",
+   "waarom": "Een prijskaartje aan jullie foto van For the Night Ritualist: twee producten van 15 ml in het kraftpapieren zakje, voor €54."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop dit niet, tenzij je hem eerst wilt proberen.", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?",
+   "waarom": "Een omgekeerde kop bij de Facial Intensive Hydrating Cream, met jullie 14 dagen tevredenheidsgarantie, gratis verzending vanaf €45 en levering in 2-3 werkdagen. Haalt de laatste twijfel weg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom", "onderwerp": "Welkom bij Líkami", "kop": "Welkom bij Líkami",
+   "tekst": "Een welkomstmail met vier bestsellers, elk met een handgeschreven notitie uit jullie eigen productteksten, jullie verhaal met lokale boeren en de betekenis van de naam.",
+   "punten": ["Vier bestsellers met prijs en notitie", "Lokale boeren en het Quadri Complex®", "De herkomst van de naam Líkami"]},
+  {"ref": "M07", "type": "Cadeaus", "onderwerp": "Cadeaus in kraftpapier", "kop": "Cadeaus in kraftpapier",
+   "tekst": "Een cadeaumail als menukaart: de drie cadeauzakjes en de Facial Care Kit met inhoud en prijs, daarna het serum voor jezelf en de vier stappen van de kit.",
+   "punten": ["Drie duo's en de Facial Care Kit met prijs", "Het serum als cadeau voor jezelf", "De vier stappen uitgelegd"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P10", "P21", "P24", "P12"], "mails": ["M03", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

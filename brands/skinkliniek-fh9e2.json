@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "skinkliniek-fh9e2",
+ "merk": "Skin Kliniek",
+ "domein": "skinkliniek.nl",
+ "lead_id": "SP-skinkliniek.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#b76873",
+ "kop": "Zes advertenties voor Skin Kliniek, klaar om te testen.",
+ "kop_kort": "Jullie kliniek, jullie team, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van skinkliniek.nl.",
+ "noot": "Hoi team Skin Kliniek, een 5.0 uit 165 Google-beoordelingen, meer dan twintig jaar ervaring en een eigenaresse die zegt: wat niet werkt, zeggen we ook. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Gratis huidscan, behandelplan en transparante prijzen",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 23 advertenties van Skin kliniek, gestart tussen december 2025 en 30 januari 2026. Daarna zag ik geen nieuwe meer.",
+ "waarom_jullie": "Een huidtherapie- en laserkliniek in Utrecht met vijf geregistreerde huidtherapeuten, meer dan twintig jaar ervaring en op jullie site een 5.0 uit 165 Google-beoordelingen.",
+ "kans": "Jullie Meta-advertenties stopten eind januari, de verhuizing naar de Hertogswetering zag ik nog niet terug in advertenties, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl veel cliënten voor onderhoud terugkomen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Wat werkt, werkt. Wat niet werkt, zeggen we ook.", "invalshoek": "de makers", "vraag": "Wie behandelt mij?",
+   "waarom": "Jullie team in witte jassen voor het woord 'eerlijk', met de zin waarmee Annelijn op jullie over-ons-pagina haar aanpak beschrijft."},
+  {"fase": "TOF", "ref": "N03", "titel": "Zes huidproblemen, één eerlijk plan.", "invalshoek": "probleem en oplossing", "vraag": "Kunnen ze iets met mijn huid?",
+   "waarom": "Een vraagsticker zoals in Instagram Stories, over een laserbehandeling van jullie eigen fotoshoot. Drie van jullie zes huidproblemen als keuze: zo herkent iemand zijn eigen vraag."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eerst meten, dan pas behandelen.", "invalshoek": "hoe het werkt", "vraag": "Hoe begint het?",
+   "waarom": "Jullie VISIA-scan in het midden van twee cirkels: gratis huidscan en eerlijk advies. Daaronder de volgende stap van jullie eigen drie-stappenplan."},
+  {"fase": "MOF", "ref": "N14", "titel": "Je huid eerst in beeld.", "invalshoek": "kenmerken", "vraag": "Wat gebeurt er bij het consult?",
+   "waarom": "Jullie foto van de VISIA-scan met handgeschreven pijltjes: een geregistreerd huidtherapeut, de VISIA huidscan, en dat die bij elk consult gratis is."},
+  {"fase": "BOF", "ref": "N07", "titel": "Vooraf weten wat het kost.", "invalshoek": "varianten", "vraag": "Wat gaat het kosten?",
+   "waarom": "Drie behandelingen met de prijs van jullie tarievenpagina (peeling gelaat €85, IPL kin of neus €120, ontharen bovenlip €80) en jullie eigen belofte: transparante prijzen, zonder verrassingen achteraf."},
+  {"fase": "BOF", "ref": "N17", "titel": "Je eerste consult kost €0.", "invalshoek": "zekerheid", "vraag": "Wat als het niet bij me past?",
+   "waarom": "Linde over het hele beeld, alleen met de kop: het consult met digitale huidanalyse staat op jullie tarievenpagina voor €0, en de eerste behandeling kan direct."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Huidvraagmail", "onderwerp": "Welke huidvraag heb jij?", "kop": "Welke huidvraag heb jij?",
+   "tekst": "Een mail met een kaart per huidvraag (pigmentvlekken, roodheid, ongewenste haargroei), elk met de behandeling, een echte prijs en een knop, plus jullie Google-score en een review.",
+   "punten": ["Drie kaarten met prijs", "5.0 uit 165 beoordelingen", "Gratis VISIA huidscan"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Wat werkt, werkt", "kop": "Wat werkt, werkt.",
+   "tekst": "Het verhaal van Annelijn en het team in hun eigen woorden, de nieuwe kliniek aan de Hertogswetering en jullie drie stappen om te beginnen.",
+   "punten": ["Annelijn in eigen woorden", "Linde en Rebekka", "Nieuwe kliniek sinds 30 september"]}
+ ],
+ "refs": {"ads": ["P19", "P07", "P17", "P01", "P23", "P33"], "mails": ["M06", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

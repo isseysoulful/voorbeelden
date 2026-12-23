@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "smpl-j6xfd",
+ "merk": "SMPL",
+ "domein": "smplskincare.com",
+ "lead_id": "SP-smplskincare.com",
+ "lane": "beauty",
+ "prijzen": "zichtbaar",
+ "accent": "#5b6666",
+ "kop": "Zes advertenties voor SMPL, klaar om te testen.",
+ "kop_kort": "Zes redenen om voor SMPL te kiezen.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team SMPL, jullie maken 100% natuurlijke verzorging zonder synthetische parfum, en jullie 4-in-1 Wash is shampoo, douchegel en face wash in één. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's en jullie eigen woorden, van één fles in plaats van drie tot jullie Sample Set. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Natuurlijke, parfumvrije verzorging voor huid en haar",
+ "product": {
+  "naam": "4-in-1 Wash, Konjac Spons, Full Face Kit en Sample Set",
+  "tekst": "Dezelfde producten, zes verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 23 advertenties van jullie pagina, de nieuwste gestart op 22 november. Op 23 december draaide er geen enkele. Op de homepage tonen de sets weinig reviews (Dry Skin Duo 3, Full Face Kit 2), terwijl jullie er 470 hebben.",
+ "waarom_jullie": "SMPL maakt 100% natuurlijke verzorging zonder synthetische parfum of essentiële oliën, lokaal geproduceerd, scoort 4,82 uit 470 reviews en ligt bij 9 verkooppunten in Nederland, Berlijn en Ibiza.",
+ "kans": "Jullie Meta-advertenties staan sinds eind november stil; de sets op de homepage laten maar een paar van jullie 470 reviews zien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Shampoo. Douchegel. Face wash. Eén fles.", "invalshoek": "probleem en oplossing", "vraag": "Kan het met minder flessen?",
+   "waarom": "Drie flessen doorgestreept, één fles over: jullie 4-in-1 Wash op jullie eigen grijze achtergrond. Het idee van SMPL in één beeld, zonder uitleg."},
+  {"fase": "TOF", "ref": "N02", "titel": "Reinigen met een spons van konjacwortel.", "invalshoek": "het gevoel", "vraag": "Wat is dat groene ding?",
+   "waarom": "Jullie foto van een hand met de schuimende Konjac Spons over het hele beeld, met alleen een kop en het logo. Nieuwsgierig makend en meteen herkenbaar in een feed."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er niet in onze verzorging zit", "invalshoek": "transparantie", "vraag": "Wat zit erin?",
+   "waarom": "Een notitie zoals in de Notities-app met wat jullie site zelf zegt: geen synthetische parfum of essentiële oliën, geen microplastics of SLS, tubes van suikerriet, lokaal geproduceerd."},
+  {"fase": "MOF", "ref": "N15", "titel": "Reinigen, exfoliëren, voeden.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik het?",
+   "waarom": "Een routine in drie stappen met de Reinigingscrème, de Konjac Spons en het Boosting Serum, elk met de prijs van jullie site. Een uitleg-advertentie voor mensen die al kijken."},
+  {"fase": "BOF", "ref": "N18", "titel": "Je hele routine in één tas.", "invalshoek": "een goede deal", "vraag": "Wat kost het?",
+   "waarom": "Een hangtag op jullie foto van The Full Face Kit: €99 in plaats van €114, met de gratis toilettas t.w.v. €23 en gratis verzending vanaf €50."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop nog geen volle pot.", "invalshoek": "zekerheid", "vraag": "Past het bij mijn huid?",
+   "waarom": "Een omgekeerde kop voor wie twijfelt: probeer eerst de Sample Set voor €12, zonder verzendkosten en goed voor ongeveer 2 weken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Ingrediënten", "onderwerp": "Wat er wél in zit", "kop": "Use less, care more.",
+   "tekst": "Een merkmail met vier producten in grote cirkels, elk met de ingrediënten van jullie site, daaronder vier producten met prijs en een review van Titia.",
+   "punten": ["Vier producten met hun ingrediënten", "Productraster met prijzen", "Review van Titia"]},
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Fijn dat je er bent", "kop": "Fijn dat je er bent",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers met jullie 10% korting, een rij met vier iconen, de vier voordeelsets met prijs en jullie verhaal.",
+   "punten": ["Vier iconen: verzending, natuurlijk, parfumvrij, suikerriet", "Vier voordeelsets met prijs", "Jullie 4,82 uit 470 reviews"]}
+ ],
+ "refs": {"ads": ["P11", "P25", "P09", "P23", "P24", "P12"], "mails": ["M04", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
