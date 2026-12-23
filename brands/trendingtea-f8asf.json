@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "trendingtea-f8asf",
+"merk": "TrendingTea",
+"domein": "zakelijk.trendingtea.nl",
+"lead_id": "SP-trendingtea.nl",
+"lane": "b2b",
+"prijzen": "zichtbaar",
+"accent": "#A6CE72",
+"kop": "Zes advertenties voor TrendingTea, klaar om te testen.",
+"kop_kort": "Eerlijke thee op kantoor, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven voor zakelijke klanten, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team TrendingTea, sinds 2016 bouwen jullie aan een 100% eerlijke theeketen, jullie zijn B Corp, Fairtrade en biologisch gecertificeerd en stonden dit jaar in de top 3 van de Koning Willem I Prijs. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor kantoren en horeca, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde eerlijke thee",
+"product": {"naam": "TrendingTea op kantoor", "tekst": "Hetzelfde aanbod, zes verschillende redenen om een proefplaatsing aan te vragen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu 11 actieve advertenties van TrendingTea, gericht op bedrijven (een gratis proefplaatsing en een gratis theedisplay bij de eerste order). Op de zakelijke site en de webshop vond ik geen aanmelding voor een nieuwsbrief, terwijl kantoren en horeca hun theevoorraad steeds weer aanvullen.",
+"waarom_jullie": "Sinds 2016 een 100% eerlijke theeketen als missie, B Corp, Fairtrade en biologisch gecertificeerd, en dit jaar in de top 3 van de Koning Willem I Prijs.",
+"kans": "Jullie vaste zakelijke klanten bestellen steeds opnieuw, maar op zakelijk.trendingtea.nl en trendingtea.nl zag ik geen aanmelding voor een nieuwsbrief om ze tussen de orders door te bereiken.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Zet de theepauze op repeat.", "invalshoek": "het gevoel", "vraag": "Kan de theepauze op kantoor niet wat leuker?", "waarom": "Het pauzemoment als nummer in een muziekspeler, met jullie Green Tea Ginger Lemon als hoes. Valt op tussen gewone bedrijfsadvertenties en vertelt in één regel dat het om echte theeblaadjes gaat."},
+{"fase": "TOF", "ref": "N03", "titel": "Echte theeblaadjes. Geen gruis.", "invalshoek": "probleem en oplossing", "vraag": "Waarom smaakt de thee op kantoor zo flauw?", "waarom": "Jullie eigen punt dat gewone theezakjes meer gruis dan thee bevatten, met de hand aan jullie losse thee dispenser als bewijs."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo blijft de theekast vol.", "invalshoek": "hoe het werkt", "vraag": "Hoeveel gedoe is bijbestellen?", "waarom": "Bestellen, inpakken, leveren als focusmodi op de foto uit jullie magazijn: via webshop, mail, telefoon of WhatsApp, geleverd binnen 1-2 werkdagen, gratis vanaf €120."},
+{"fase": "MOF", "ref": "N14", "titel": "Een theehoek om trots op te zijn.", "invalshoek": "kenmerken", "vraag": "Hoe ziet het eruit bij ons?", "waarom": "Jullie display met lijntjes naar wat het bijzonder maakt: Fairtrade uit Sri Lanka, B Corp, losse thee of piramidezakjes."},
+{"fase": "BOF", "ref": "N17", "titel": "Koop geen kantoorthee.", "invalshoek": "zekerheid", "vraag": "Wat als het collega's niet bevalt?", "waarom": "Een omgekeerde kop met jullie echte drempelverlager: eerst gratis proeven op kantoor, met een gratis theedisplay in de offerte."},
+{"fase": "BOF", "ref": "N18", "titel": "9 tot 13 cent per glas thee.", "invalshoek": "een goede deal", "vraag": "Wat kost het per kopje?", "waarom": "De inkoopprijs per glas die op jullie site staat, groot in beeld, met de dispenserdisplay die van de rand het beeld in kijkt."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkomstmail", "onderwerp": "Welkom bij eerlijke thee", "kop": "Welkom bij eerlijke thee.", "tekst": "De eerste mail voor een nieuwe zakelijke klant: hoe bestellen werkt, wat ze van jullie kunnen verwachten en welke display bij hun ruimte past, met Niels en Roeland als afzender.", "punten": ["Levering in 1-2 werkdagen, Fairtrade, composteerbaar, B Corp", "Vier displays voor elke ruimte", "Wie zijn wij: sinds 2016 een eerlijke theeketen"]},
+{"ref": "M03", "type": "Klantenmail", "onderwerp": "Wat onze klanten drinken", "kop": "Wat onze klanten drinken.", "tekst": "Een mail voor bestaande klanten tussen twee orders door: drie echte klantquotes van jullie site naast de producten, jullie impact in cijfers en bijbestellen in drie stappen.", "punten": ["Drie klanten, drie favorieten", "80% minder verpakking met refill pouches", "Bijbestellen in drie stappen"]}
+],
+"refs": {"ads": ["P31", "P25", "P06", "P12", "P35", "P02"], "mails": ["M10", "M03"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
