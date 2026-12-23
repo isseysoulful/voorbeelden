@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "dutchcups-7hvjv",
+ "merk": "Dutch Cups",
+ "domein": "dutchcups.nl",
+ "lead_id": "SP-dutchcups.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#114388",
+ "kop": "Zes advertenties voor Dutch Cups, klaar om te testen.",
+ "kop_kort": "Herbruikbare glazen uit Lelystad, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor festivals, evenementen en horeca, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Dutch Cups, jullie maken al meer dan 30 jaar herbruikbare kunststof glazen, sinds 2023 in eigen productie in Lelystad, en wassen ze in jullie eigen spoelcentrum. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich op organisatoren en horecaondernemers richten, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde glazen",
+ "product": {
+  "naam": "Herbruikbare kunststof glazen en bekers van Dutch Cups",
+  "tekst": "Dezelfde herbruikbare glazen, zes verschillende redenen voor een organisator of horecazaak om monsters of een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie laatste advertenties in de advertentiebibliotheek van Meta waren gepromote Instagram-posts, de laatste van juni. Advertenties over monsters, bedrukken of de wasstraat vond ik niet, terwijl jullie daar op de site veel over vertellen.",
+ "waarom_jullie": "Al meer dan 30 jaar herbruikbare kunststof glazen, sinds 2023 zelf geproduceerd in Lelystad op een 24/7/50-ritme, met eigen wasstraten voor meer dan 20.000 bekers per uur en bedrukking vanaf de inhoud van één doos.",
+ "kans": "Jullie hebben gratis monsters, staffelprijzen en een full-service wasstraat, en schrijven er goede verhalen over (Oerrock, De Parade, 30 jaar Dutch Cups). Advertenties naar organisatoren en horeca en een nieuwsbrief voor bestaande klanten brengen dat bij de mensen die in het voorjaar hun seizoen plannen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Thuis gooi je je glas toch ook niet weg?", "invalshoek": "herkenning", "vraag": "Waarom zou ik overstappen op herbruikbaar?",
+   "waarom": "De vraag waarmee Dennis Valent volgens jullie eigen 30-jaar-verhaal Dutch Cups begon, als kop over jullie foto van proostende vrienden aan de bar. Herkenbaar voor iedereen die ooit een festivalterrein na afloop zag."},
+  {"fase": "TOF", "ref": "N02", "titel": "Eén glas, elke plek.", "invalshoek": "waar het past", "vraag": "Is dit iets voor mijn locatie?",
+   "waarom": "Een rij focusmodi zoals op een iPhone: festival, bar, sportcafé, discotheek. Precies de plekken die jullie homepage noemt, over jullie foto van een stapel bedrukte glazen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in een glas?", "invalshoek": "transparantie", "vraag": "Is dit goede kwaliteit?",
+   "waarom": "Een etiket zoals op een verpakking, met de feiten van jullie site: materiaal, gemaakt in Lelystad, 24/7/50, voedselveilig en BRC-gecertificeerd. Inkopers willen dit weten voordat ze bestellen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Jij schenkt. Wij doen de rest.", "invalshoek": "hoe het werkt", "vraag": "Wie maakt de bekers na afloop schoon?",
+   "waarom": "Een venndiagram: jullie maken en bedrukken, jullie halen op en wassen, de klant schenkt. Zo wordt de full service in één beeld duidelijk, met de 20.000 bekers per uur van jullie wasstraten."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen glazen op de gok.", "invalshoek": "zekerheid", "vraag": "Wat als het glas in het echt tegenvalt?",
+   "waarom": "Een omgekeerde kop met een voorwaarde: tenzij je ze eerst hebt vastgehouden. Daaronder jullie eigen aanbod van 2 gratis monsters per type. Dat haalt de drempel weg voor een grote bestelling."},
+  {"fase": "BOF", "ref": "N18", "titel": "Hoe meer bekers, hoe beter de prijs.", "invalshoek": "staffelprijs", "vraag": "Wat kost het per stuk?",
+   "waarom": "Een prijskaartje aan jullie Brass-koffiebeker met de prijs vanaf € 0,23 per stuk van jullie homepage, jullie staffelprijzen, franco vanaf €100 en vandaag verzonden bij bestelling voor 13:00."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Het begon met één festival", "kop": "Het begon met één festival.",
+   "tekst": "Een mail voor bestaande klanten met het verhaal van jullie site: de eerste test op het Bevrijdingsfestival Overijssel, het spoelcentrum, eigen productie. Daaronder de feiten in drie tegels, de wasstraat, de best verkochte glazen met prijs per stuk en de full service.",
+   "punten": ["110.000 besteld, 20.000 nodig", "Drie wasstraten in Lelystad", "Best verkochte glazen met prijs"]},
+  {"ref": "M12", "type": "Seizoen", "onderwerp": "Op tijd voor het nieuwe seizoen", "kop": "Op tijd voor het nieuwe seizoen.",
+   "tekst": "Een mail voor organisatoren die hun voorjaar plannen: de levertijd van bedrukte glazen (3 tot 8 weken), het assortiment per drankje, de drie druktechnieken met hun minimum en de gratis monsters.",
+   "punten": ["Levertijd bedrukt: 3 tot 8 weken", "Tampondruk vanaf 1 doos", "2 gratis monsters per type"]}
+ ],
+ "refs": {"ads": ["P30", "P06", "P27", "P17", "P12", "P24"], "mails": ["M08", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

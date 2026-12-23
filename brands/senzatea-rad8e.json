@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "senzatea-rad8e",
+ "merk": "Senza Tea",
+ "domein": "senzatea.nl",
+ "lead_id": "SP-senzatea.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#212121",
+ "kop": "Zes advertenties voor Senza Tea, klaar om te testen.",
+ "kop_kort": "Echte thee voor horeca en kantoor, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor horecazaken en kantoren, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Senza Tea, jullie maken al sinds 2015 losse thee makkelijk voor horeca en kantoren, met een eigen dispenser en een theepakkerij in Duivendrecht. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich op horecazaken en kantoren richten, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde thee",
+ "product": {
+  "naam": "Losse thee en het dispenserconcept van Senza Tea",
+  "tekst": "Dezelfde losse thee, zes verschillende redenen voor een horecazaak of kantoor om een proefpakket aan te vragen of over te stappen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van Senza Tea, terwijl jullie een proefpakket met advies op maat en een Business Portal met betalen op factuur hebben.",
+ "waarom_jullie": "Sinds 2015 losse thee voor horeca en kantoor, met een eigen dispenserconcept, een theepakkerij in Duivendrecht met werkplekken voor mensen met een afstand tot de arbeidsmarkt, en al 58 miljoen vervangen theezakjes.",
+ "kans": "Jullie hebben een proefpakket met advies op maat, 70% minder afval dan theezakjes en een groeiend salesteam. Advertenties naar horecaondernemers en office managers en een nieuwsbrief voor zakelijke klanten brengen dat bij de bedrijven die in januari hun inkoop voor het jaar op een rij zetten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Negen collega's, één missie.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Jullie eigen teamfoto in een wit kader op jullie greige huiskleur. De missie uit jullie verhaal eronder: losse thee de nieuwe standaard maken, met werkplekken voor mensen met een afstand tot de arbeidsmarkt."},
+  {"fase": "TOF", "ref": "N02", "titel": "Eén klik. Eén kop echte thee.", "invalshoek": "het gevoel", "vraag": "Hoe voelt dit in mijn zaak?",
+   "waarom": "Jullie foto van de dispenser in gebruik, over het hele beeld, zonder kaartje. Alleen jullie eigen belofte als kop, zodat het moment van gebruik het werk doet."},
+  {"fase": "MOF", "ref": "N05", "titel": "Niet met één klik.", "invalshoek": "zoekvraag en antwoord", "vraag": "Is losse thee niet te veel gedoe?",
+   "waarom": "Een Instagram-vraagsticker met het bezwaar dat een office manager heeft, boven jullie kantoorfoto. Het antwoord eronder komt van jullie site: de dispenser doseert één kop precies."},
+  {"fase": "MOF", "ref": "N13", "titel": "Je ziet het verschil al voordat je proeft.", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon theezakjes?",
+   "waarom": "Twee helften: theezakjes tegenover hele bladeren uit jullie koker. Fijngemalen tegenover hele bladeren, bloemen en fruit, en 70% minder afval, zoals op jullie site."},
+  {"fase": "BOF", "ref": "N17", "titel": "Proef het verschil.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het bij ons past?",
+   "waarom": "Jullie zakelijke sample box piept vanaf de rand het beeld in, met de drie stappen van jullie proefpakket: aanvragen, proeven, advies op maat. Dat haalt de drempel voor de eerste stap weg."},
+  {"fase": "BOF", "ref": "N07", "titel": "Losse thee vanaf € 8,50.", "invalshoek": "varianten", "vraag": "Wat kost het?",
+   "waarom": "De kop wisselt af met drie uitgeknipte kokers, met echte prijzen van Earl Grey, Forest Fruits en Masala Chai. Daaronder zakelijk bestellen en betalen op factuur."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Waarom we in 2014 begonnen", "kop": "Waarom we in 2014 begonnen.",
+   "tekst": "Een brief van het team: waarom jullie begonnen, de eerste dispenser in 2016 en Senza Tea 2.0, met de theepakkerij in Duivendrecht, drie feiten in tegels en vier klassiekers met prijs.",
+   "punten": ["Jullie eigen verhaal en teamfoto", "58 mln theezakjes vervangen", "4 klassiekers met prijs"]},
+  {"ref": "M02", "type": "Redactioneel", "onderwerp": "Echte thee, afgestemd op jouw locatie", "kop": "Echte thee, afgestemd op jouw locatie.",
+   "tekst": "Een magazine-achtige mail met een eigen sectie voor horeca en voor kantoor, de piramidezakjes, de drie stappen van het proefpakket en de giftsets.",
+   "punten": ["Horeca en kantoor apart", "Proefpakket in 3 stappen", "Giftsets met prijs"]}
+ ],
+ "refs": {"ads": ["P21", "P30", "P07", "P32", "P35", "P34"], "mails": ["M08", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

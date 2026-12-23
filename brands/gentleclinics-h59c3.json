@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "gentleclinics-h59c3",
+ "merk": "Gentle Clinics",
+ "domein": "gentleclinics.nl",
+ "lead_id": "SP-gentleclinics.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#585048",
+ "kop": "Zes advertenties voor Gentle Clinics, klaar om te testen.",
+ "kop_kort": "Jullie kliniek, jullie team, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van gentleclinics.nl.",
+ "noot": "Hoi team Gentle Clinics, twaalf skinspecialisten, een kliniek aan de kop van de Zuidas en een prijslijst die gewoon online staat. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Gratis huidadvies, de GentleMax Pro en een open prijslijst",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie in december de 'December-deal: 25% korting'. Daarvoor gingen jullie advertenties vooral over de methode van Gentle Clinics voor salons, niet over cliënten.",
+ "waarom_jullie": "Een huid- en laserclinic in Amsterdam, sinds 2017, met een team van 12 ervaren skinspecialisten, Mesoestetic Flagship Clinic en een eigen opleidingstak.",
+ "kans": "Jullie advertenties voor cliënten draaien nu op korting, terwijl de site sterke redenen zonder korting heeft: gratis huidadvies, de GentleMax Pro en donderdag open tot 21.00 uur. En op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl jullie een webshop en kuren hebben.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Huidzorg na je werk.", "invalshoek": "het gevoel", "vraag": "Past dit in mijn week?",
+   "waarom": "Een melding op het vergrendelscherm, over jullie eigen foto van de stenen wastafel: op donderdag zijn jullie open tot 21.00 uur. Zo wordt een behandeling iets voor na je werk."},
+  {"fase": "TOF", "ref": "N03", "titel": "Scheren. Harsen. Laseren.", "invalshoek": "probleem en oplossing", "vraag": "Ben ik dat scheren niet zat?",
+   "waarom": "Twee doorgestreepte woorden die iedereen herkent, en jullie antwoord in handschrift. Daaronder een cliënt bij jullie GentleMax Pro, die volgens jullie site ook dunne en fijne haartjes aankan."},
+  {"fase": "MOF", "ref": "N09", "titel": "12 skinspecialisten. Eén plan voor jouw huid.", "invalshoek": "transparantie", "vraag": "Wie zijn ze eigenlijk?",
+   "waarom": "Jullie pand aan het Hogelandplein over het hele beeld, met het getal van jullie homepage: een team van 12 ervaren skinspecialisten, huidtherapeuten en huidspecialisten."},
+  {"fase": "MOF", "ref": "N14", "titel": "Zo ziet een lasersessie eruit.", "invalshoek": "kenmerken", "vraag": "Wat gebeurt er in de behandelkamer?",
+   "waarom": "Jullie behandelfoto met handgeschreven pijltjes: samen een behandelplan, de GentleMax Pro laser en het koelsysteem dat de behandeling comfortabeler maakt. Dat haalt de spanning weg voor de eerste keer."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost een stralende huid?", "invalshoek": "varianten met prijs", "vraag": "Wat gaat het kosten?",
+   "waarom": "Jullie behandelingen als etiket, met de prijzen van jullie prijslijst (Hydrafacial Signature € 165, Glass Skin € 170, Huidscan Meitu € 35), en dat veel behandelingen vergoed kunnen worden."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst advies, dan pas een plan.", "invalshoek": "zekerheid", "vraag": "Wat als ik niet weet wat ik nodig heb?",
+   "waarom": "Een prijskaartje met 'Gratis' over een laserbehandeling van jullie site: huidadvies is geheel vrijblijvend en er is altijd eerst een intakegesprek. Een zachte stap voor wie twijfelt, zonder korting."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Behandelmail", "onderwerp": "Get a glass skin", "kop": "Get a glass skin.",
+   "tekst": "Een mail die opent met jullie eigen tagline en de Glass Skin behandeling, met vier andere behandelingen met prijs, jullie kliniek in drie getallen en het pand aan de Zuidas.",
+   "punten": ["Glass Skin € 170", "Vier behandelingen met prijs", "12 skinspecialisten sinds 2017"]},
+  {"ref": "M05", "type": "Eerste bezoek", "onderwerp": "Eerst kijken, dan behandelen", "kop": "Eerst kijken, dan behandelen.",
+   "tekst": "Van gratis huidadvies tot verzorging thuis in vier stappen, met een blok over vergoeding via NVH en ANBOS en jullie avondopening op donderdag.",
+   "punten": ["Vier stappen", "Vergoeding via NVH en ANBOS", "Donderdag tot 21.00 uur"]}
+ ],
+ "refs": {"ads": ["P05", "P11", "P13", "P01", "P27", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

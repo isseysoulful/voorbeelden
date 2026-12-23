@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "1everdieping-3gh9p",
+"merk": "De eerste verdieping opleidingen",
+"domein": "1e-verdieping.nl",
+"lead_id": "SP-1e-verdieping.nl",
+"lane": "opleidingen",
+"accent": "#781257",
+"kop": "Zes advertenties voor De eerste verdieping, klaar om te testen.",
+"kop_kort": "Van een dag proeven tot de start op 22 januari, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team De eerste verdieping, al ruim 20 jaar leiden jullie mensen op in NLP en systemisch werk, in twee eigen opleidingshuizen in Zoetermeer en Leusden. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die van de workshop NLP in 1 dag naar de start van de NLP Practitioner toe werken, met jullie eigen foto's, de opbouw van de opleiding en een Google-review. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "NLP Practitioner", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: wie wil kennismaken, kan voor €75 een workshop NLP in 1 dag doen en krijgt dat bedrag terug bij inschrijving voor de Practitioner. In de advertentiebibliotheek van Meta lopen nu 27 advertenties van jullie.",
+"waarom_jullie": "Een opleidingsinstituut dat sinds 2004 opleidt, met twee eigen opleidingshuizen, een vast team trainers, NRTO- en CRKBO-registratie en een 4,9 uit 144 Google-recensies.",
+"kans": "De workshop van €75 die je terugkrijgt, de vaste opbouw van 15 trainingsdagen en jullie 4,9 op Google zijn sterke redenen om in te stappen. Ik zag op de site geen aanmelding voor een nieuwsbrief, dus wie nog twijfelt, hoort na een bezoek niets meer van jullie.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Alles is mogelijk als je je thuisvoelt.", "invalshoek": "het gevoel", "vraag": "Voel ik me daar wel thuis?", "waarom": "Jullie eigen tagline groot in beeld, met het woord THUIS boven een foto van cursisten op de bank. Eronder de twee opleidingshuizen in Zoetermeer en Leusden."},
+{"fase": "TOF", "ref": "N04", "titel": "Ooit gedacht: waarom doe ik dit nou weer?", "invalshoek": "humor", "vraag": "Herken ik mezelf hierin?", "waarom": "Een Instagram-story met een poll, met de vraag van jullie homepage. Daarna de uitleg: daar gaat NLP over, en je kunt het ontdekken in een workshop van 1 dag."},
+{"fase": "MOF", "ref": "N09", "titel": "Dit krijg je voor €3.150", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies voor mijn geld?", "waarom": "De NLP Practitioner als lijst: 15 trainingsdagen in 5 blokken, de tijden, lunch, de digitale reader en btw-vrij betalen in 4 termijnen."},
+{"fase": "MOF", "ref": "N12", "titel": "Cursisten zeggen het zelf.", "invalshoek": "bewijs", "vraag": "Wat vinden anderen ervan?", "waarom": "Jullie 4,9 uit 144 Google-recensies groot in beeld, met de review van Hugo Altorf en een foto van een groep rond het vuur."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst een dag proeven?", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst uitproberen?", "waarom": "Een prijskaartje aan een foto van jullie trainers: workshop NLP in 1 dag voor €75, en dat bedrag krijg je terug als je daarna de Practitioner kiest."},
+{"fase": "BOF", "ref": "N16", "titel": "Begin je in januari, maart of mei?", "invalshoek": "startdatum", "vraag": "Wanneer kan ik beginnen?", "waarom": "Drie bogen met jullie opleidingshuizen en de startdata: 22 januari in Zoetermeer, 4 maart in Leusden en 13 mei in Zoetermeer."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Drie niveaus", "onderwerp": "Waar begin jij in 2027?", "kop": "Drie niveaus, één huis", "tekst": "Een mail voor wie zich oriënteert: de drie niveaus van eerste stap tot trainer of coach, de Practitioner in cijfers en een Google-review.", "punten": ["Niveau 1, 2 en 3 met de opleidingen per niveau", "15 trainingsdagen, 4,9 op Google, sinds 2004", "Start 22 januari in Zoetermeer"]},
+{"ref": "M11", "type": "Eerst een dag proeven", "onderwerp": "Eerst een dag proeven", "kop": "Eerst een dag proeven.", "tekst": "Een mail voor twijfelaars: zo werkt de workshop van €75 die je terugkrijgt, de startdata en de twee opleidingshuizen.", "punten": ["Workshop NLP in 1 dag, bedrag terug bij inschrijving", "Startdata januari, maart en mei", "Zoetermeer en Leusden"]}
+],
+"refs": {"ads": ["P19", "P07", "P06", "P13", "P24", "P22"], "mails": ["M04", "M11"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "duumaa-8th3t",
+ "merk": "Duumaa",
+ "domein": "duumaa.nl",
+ "lead_id": "SP-duumaa.nl",
+ "lane": "wonen",
+ "accent": "#b26e2d",
+ "kop": "Zes advertenties voor Duumaa, klaar om te testen.",
+ "kop_kort": "Tafels op maat uit Hoogeveen: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Duumaa, jullie maken tuintafels, eettafels, loungesets en keukens op maat in jullie eigen werkplaats in Hoogeveen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond die tafels, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tafels op maat",
+ "product": {
+  "naam": "Tafels op maat",
+  "tekst": "Dezelfde tafels, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu 9 actieve advertenties van Duumaa, vooral voor een gratis adviesgesprek, keukens en interieur op maat en productcarrousels met tuintafels. Jullie 9,9 uit 403 reviews en het eigen bezorg- en montageteam zag ik daarin niet terug. Een aanmelding voor een nieuwsbrief vond ik alleen bij het afrekenen.",
+ "waarom_jullie": "Robert en Pieter begonnen Duumaa in 2019 met tuintafels uit de achtertuin; nu maken jullie alles zelf in een eigen werkplaats in Hoogeveen, met meer dan 10 vakmensen, een showroom en een 9,9 uit 403 reviews.",
+ "kans": "Jullie hebben alles al in huis voor advertenties die verder gaan dan het product: een configurator met echte vanafprijzen, gratis bezorging en montage door een eigen team, 50% betalen bij levering, een showroom om te voelen en honderden lovende reviews.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Een tafel die precies past.", "invalshoek": "probleem en oplossing", "vraag": "Waarom past een standaardtafel net niet?", "waarom": "Een doorgestreept woord in jullie koperkleur: niet 'bijna', maar 'precies' passend. Daaronder jullie foto van een Iroko tuintafel met bankje en de zin dat je lengte, hout en onderstel zelf samenstelt."},
+  {"fase": "TOF", "ref": "N02", "titel": "Eén tafel voor elk moment.", "invalshoek": "het gevoel", "vraag": "Wanneer gebruik ik zo'n tafel?", "waarom": "Een lijstje zoals de focusmodi op een telefoon, over jullie foto van een Iroko tuintafel met bankjes. Het gaat over de momenten aan tafel, niet over specificaties."},
+  {"fase": "MOF", "ref": "N13", "titel": "Uit de winkel of Duumaa?", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een tafel uit de winkel?", "waarom": "Links wat mensen kennen van een kant-en-klare tafel, rechts jullie antwoord: zelf de maat kiezen, gratis bezorgd en gemonteerd, eerst voelen in de showroom. Zonder een andere winkel bij naam te noemen."},
+  {"fase": "MOF", "ref": "N12", "titel": "“Levering exact zoals afgesproken.”", "invalshoek": "bewijs", "vraag": "Komt het goed met de levering?", "waarom": "Twee meldingen op een telefoon, gebaseerd op wat een klant in een review schrijft: vooraf wordt er gebeld dat jullie met een half uurtje komen. Met de echte quote en jullie 9,9 uit 403 reviews."},
+  {"fase": "BOF", "ref": "N07", "titel": "Kies je hout.", "invalshoek": "varianten", "vraag": "Wat kost het ongeveer?", "waarom": "Plakbriefjes rond jullie foto van een tuintafel met stalen poten: Douglas vanaf € 645, Iroko vanaf € 995, met bankje vanaf € 1.545. Voor wie al bijna weet wat het wordt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Gratis bezorgd én gemonteerd.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt of lastig wordt?", "waarom": "Jullie tuintafel over de hele foto, met wat de twijfel wegneemt: bezorging en montage door jullie eigen team, en 50% pas betalen bij levering."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Keuzehulp", "onderwerp": "Welke tafel past bij jou?", "kop": "Welke tafel past bij jou?", "tekst": "Een mail met drie kaarten die elk een vraag beantwoorden: welke lengte, welk hout en wat te doen bij vlekken, met een knop naar jullie eigen uitleg. Daarna een klantreview en een uitnodiging voor een adviesgesprek.", "punten": ["Drie vragen, drie antwoorden", "Klantreview van de site", "Adviesgesprek voor maatwerk"]},
+  {"ref": "M12", "type": "Seizoen", "onderwerp": "Nu bestellen, straks buiten", "kop": "Nu bestellen, straks buiten.", "tekst": "Een voorjaarsmail met jullie levertijden, vier tegels per categorie (tuintafels, tafel met bankje, loungesets, eettafels) met vanafprijs en een blok over de showroom in Hoogeveen.", "punten": ["Vier categorieën met vanafprijs", "Levertijden van de site", "Showroom en werkplaats"]}
+ ],
+ "refs": {"ads": ["P11", "P06", "P16", "P05", "P10", "P33"], "mails": ["M06", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

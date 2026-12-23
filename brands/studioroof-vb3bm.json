@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "studioroof-vb3bm",
+"merk": "Studio ROOF",
+"domein": "studioroof.com",
+"lead_id": "SP-studioroof.com",
+"lane": "niche",
+"prijzen": "zichtbaar",
+"accent": "#ef2f24",
+"kop": "Zes advertenties voor Studio ROOF, klaar om te testen.",
+"kop_kort": "Van plat vel tot kunstwerk, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Studio ROOF, wanddecoratie en boeketten van gerecycled karton die je zelf in elkaar zet, al sinds 2005 vanuit Amsterdam: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde ontwerpen van Studio ROOF",
+"product": {"naam": "De ontwerpen van Studio ROOF", "tekst": "Dezelfde vlinders, kevers en boeketten, zes verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan vijf advertenties van Studio ROOF, allemaal gestart in november 2026 (Everlasting Flowers en Radiant Beetles). Op 23 december liep er geen enkele, midden in de cadeauweken.",
+"waarom_jullie": "Een Amsterdams familiebedrijf, in 2005 opgericht door Romy en Ilya, met een team van tien, twee eigen winkels in Amsterdam en ontwerpen van gerecycled karton en plantaardige inkt die in conceptstores en museumwinkels over de hele wereld liggen.",
+"kans": "De vijf Meta-advertenties van november liepen op 23 december niet meer, en op de site zag ik geen reviews, terwijl de producten uitleg vragen: je zet ze zelf in elkaar.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Mist je muur nog iets?", "invalshoek": "probleem en oplossing", "vraag": "Wat hang ik op die lege muur?", "waarom": "Jullie vlinders naast de staartklok, in de vorm van het ontbrekende puzzelstuk: de lege muur is het probleem, vlinders van € 10,95 per stuk het antwoord."},
+{"fase": "TOF", "ref": "N04", "titel": "Water geven hoeft niet.", "invalshoek": "humor", "vraag": "Waarom een bos van karton?", "waarom": "Een knipoog over jullie eigen foto van Klimt's Garden: een boeket dat nooit verwelkt, zoals jullie het zelf noemen, voor € 19,95."},
+{"fase": "MOF", "ref": "N10", "titel": "Wat er in de doos zit.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies?", "waarom": "Lijntjes naar wat er bij het Dutch Masters Bouquet zit: 2 vellen A4 karton, 24 onderdelen om uit te drukken, gerecycled karton met plantaardige inkt en 16 x 28 cm als hij staat."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo hang je hem op.", "invalshoek": "hoe het werkt", "vraag": "Is ophangen niet lastig?", "waarom": "Vier plakbriefjes rond de Azure Stag Beetle met jullie eigen ophanginstructie: in elkaar zetten, bevestigingsstuk in het sleutelgat, punaise in de muur, ophangen."},
+{"fase": "BOF", "ref": "N16", "titel": "Koop dit niet. Tenzij het een cadeau is.", "invalshoek": "cadeau", "vraag": "Is dit een goed cadeau?", "waarom": "Een omgekeerde kop met de pop-upkaart van € 9,95 (met envelop, wenskaart en een boeket om te bouwen) en de Studio ROOF-verrassing bij bestellingen boven € 70."},
+{"fase": "BOF", "ref": "N18", "titel": "Welkom bij Studio ROOF.", "invalshoek": "een goede deal", "vraag": "Wat kost mijn eerste bestelling?", "waarom": "Een etiket met wat er nu echt geldt: 10% korting via de nieuwsbrief, verzending € 5,95 en gratis vanaf € 60, 1-2 werkdagen en 14 dagen bedenktijd."}
+],
+"nieuwsbrieven": [
+{"ref": "M01", "type": "Welkomstmail", "onderwerp": "Welkom in onze kleurrijke wereld", "kop": "Welkom in onze kleurrijke wereld", "tekst": "De eerste mail na aanmelding: wie Studio ROOF is, de welkomstkorting, van plat vel tot kunstwerk in drie stappen en vier ontwerpen om mee te beginnen.", "punten": ["Van plat vel tot kunstwerk in drie stappen", "Vlinders, kevers, vogels en boeketten", "Sinds 2005, een boom per ontwerp"]},
+{"ref": "M06", "type": "Productmail", "onderwerp": "Een bos die nooit verwelkt", "kop": "Een bos die nooit verwelkt", "tekst": "Een mail met vier plekken in huis: aan de muur, in een vaas, op tafel en in de post, met de cadeaubonnen en de verrassing boven € 70.", "punten": ["Vier plekken voor Studio ROOF", "Van € 9,95 tot € 24,95", "Cadeaubonnen van € 10 tot € 75"]}
+],
+"refs": {"ads": ["P18", "P33", "P02", "P10", "P12", "P27"], "mails": ["M01", "M06"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

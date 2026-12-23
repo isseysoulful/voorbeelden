@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "zoetelief-9kdrp",
+ "merk": "Zoetelief",
+ "domein": "zoetelief.nl",
+ "lead_id": "2026-12-23-zoetelief.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#4a7c90",
+ "kop": "Zes advertenties voor Zoetelief, klaar om te testen.",
+ "kop_kort": "Meer versspecialisten voor Zoetelief, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor slagers, bakkers, vis-, kaas- en groentespecialisten en horeca, gemaakt met jullie eigen foto's en de informatie van zoetelief.nl.",
+ "noot": "Hoi team Zoetelief, jullie maken sinds 1891 bedrijfskleding voor de versbranche, in jullie eigen atelier in Amsterdam, en komen langs met 250 tot 300 modellen in de bus. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kleding uit het atelier",
+ "product": {
+  "naam": "Zoetelief voor versspecialisten",
+  "tekst": "Dezelfde blouses, sloven en jassen uit jullie atelier, zes verschillende redenen voor een slager, bakker of kaasspecialist om een bezoek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van Zoetelief. Jullie site vertelt wel veel: het eigen atelier sinds 1891, de bus met 250 tot 300 modellen, stofvoorbeelden per post en een prijs die meestal ter plekke wordt afgesproken. Er is een aanmelding voor de nieuwsbrief, Nieuws uit ons eigen atelier.",
+ "waarom_jullie": "Jullie maken sinds 1891 bedrijfskleding voor de versbranche in een eigen atelier in Amsterdam, inmiddels de vijfde generatie, en de eigenaar komt zelf langs.",
+ "kans": "Er draaien geen advertenties, terwijl de site per vak laat zien wat er is en een bezoek aanvragen al klaarstaat. Advertenties per vak en een nieuwsbrief aan bestaande zaken brengen die aanvraag dichterbij.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Gemaakt in Amsterdam.", "invalshoek": "merk", "vraag": "Wie is Zoetelief?",
+   "waarom": "Jullie eigen foto van het Amsterdamse wapen in het borduurraam, met in één zin wat jullie anders maakt: sinds 1891 geknipt en genaaid in een eigen atelier, niet uit een magazijn."},
+  {"fase": "TOF", "ref": "N15", "titel": "Kleding die bij je zaak past.", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies?",
+   "waarom": "Een blouse met sloof uit jullie collectie, met lijntjes naar wat jullie site belooft: gemaakt in het eigen atelier, logo erop als je wilt, stof die tegen honderd wasbeurten kan en zwart dat zwart blijft."},
+  {"fase": "MOF", "ref": "N13", "titel": "Meestal, of bij Zoetelief.", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een catalogus?",
+   "waarom": "Links wat jullie zelf noemen als de gewone gang van zaken (een doos met pasmaten, een lijstje, een foto vertrouwen), rechts jullie bus met 250 tot 300 modellen en de maat die jullie zelf opnemen."},
+  {"fase": "MOF", "ref": "N10", "titel": "Zo gaat het bij ons.", "invalshoek": "werkwijze", "vraag": "Hoe werkt het?",
+   "waarom": "Jullie vier stappen als rij op de telefoon, over de foto van de borduurmachines in het atelier: bellen of mailen, de bus komt, passen en meten, maken en leveren."},
+  {"fase": "BOF", "ref": "N16", "titel": "Bestel geen bedrijfskleding.", "invalshoek": "omgekeerde kop", "vraag": "Waarom zou ik eerst een bezoek willen?",
+   "waarom": "Een omgekeerde kop met een voorwaarde: tenzij je eerst de stof wilt voelen en je mensen wilt laten passen. Met drie dingen van jullie site: stofvoorbeelden per post, passen in de eigen zaak en een prijs die meestal ter plekke wordt afgesproken."},
+  {"fase": "BOF", "ref": "N17", "titel": "Wij komen naar jou.", "invalshoek": "drempel weg", "vraag": "Moet ik ergens heen?",
+   "waarom": "Jullie foto van het passen in de winkel als Instagram-post, met de vraag om een bezoek aan te vragen. Daarna is een jas erbij een telefoontje, want jullie hebben de maten in het systeem."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Al 135 jaar uit ons eigen atelier", "kop": "Al 135 jaar uit ons eigen atelier.",
+   "tekst": "Een mail die opent met jullie foto in het atelier, een zin van Henk, het knippen en naaien in Amsterdam en daarna de kleding per vak.",
+   "punten": ["Eigen atelier in Amsterdam", "Kleding per vak", "Logo geborduurd"]},
+  {"ref": "M04", "type": "Materialen", "onderwerp": "Zwart blijft zwart", "kop": "Zwart blijft zwart.",
+   "tekst": "Een mail over stof: bont geweven, geborduurd logo en stretch rugpand in drie cirkels, daarna jullie eigen wastips en de pasbus voor wie twijfelt.",
+   "punten": ["Stoffen uit Europa", "Wastips van jullie site", "Stofvoorbeelden per post"]}
+ ],
+ "refs": {"ads": ["P33", "P02", "P16", "P06", "P12", "P08"], "mails": ["M08", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

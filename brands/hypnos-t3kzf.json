@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "hypnos-t3kzf",
+"merk": "Academie Hypnos",
+"domein": "hypnos.nl",
+"lead_id": "SP-hypnos.nl",
+"lane": "opleidingen",
+"accent": "#0A9BA6",
+"kop": "Zes advertenties voor Academie Hypnos, klaar om te testen.",
+"kop_kort": "Van de eerste twijfel tot de start op 7 januari, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Academie Hypnos, al sinds 1997 leiden jullie hypnotherapeuten op, in jullie eigen pand in Voorthuizen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die van de eerste twijfel naar een oriëntatiegesprek en de start van jaar 1 op 7 januari werken, met jullie eigen foto's, het rooster en de ervaringen van oud-studenten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Opleiding Hypnotherapie en Psychosociale therapie", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: wie belangstelling heeft, kan via de site een oriëntatiegesprek aanvragen en wordt teruggebeld. In de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van jullie.",
+"waarom_jullie": "Een opleidingsinstituut dat sinds 1997 hypnotherapeuten opleidt, met een eigen pand in Voorthuizen, een vast team docenten, een vierjarige opleiding op hbo-niveau en een registeropleiding bij CPION.",
+"kans": "Jaar 1 start op 7 januari, het lesgeld is btw-vrij met PSBK erbij, en oud-studenten vertellen op jullie site hoe het was. Dat zijn sterke redenen om in te stappen. Wie de site bezoekt maar nog geen gesprek aanvraagt, kan met advertenties en een nieuwsbrief richting die startdatum worden meegenomen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N01", "titel": "Vanaf de eerste lesdag", "invalshoek": "iemand zoals ik", "vraag": "Voel ik me daar wel thuis?", "waarom": "De woorden van oud-student Manon Castricum groot door het beeld, over een foto van de huiskamer in jullie pand. Eronder: opleiding tot hypnotherapeut in Voorthuizen, sinds 1997."},
+{"fase": "TOF", "ref": "N05", "titel": "Is hypnotherapie zweverig?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is dit wel een serieus vak?", "waarom": "De vraag die veel mensen hebben, met als antwoord plakbriefjes: hbo-niveau, 240 EC, registeropleiding bij CPION en de woorden van oud-student Karien Geurts."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo begint jaar 1.", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet de eerste maand eruit?", "waarom": "Een telefoonscherm op donderdag 7 januari om 10:00: les 1 online met Dominique, de oefengroep, en de eerste lesdag in Voorthuizen op 28 januari."},
+{"fase": "MOF", "ref": "N14", "titel": "Wat je leert in jaar 1", "invalshoek": "kenmerken", "vraag": "Wat leer ik precies?", "waarom": "De onderwerpen uit jullie rooster als focuslijst over een foto van het leslokaal: inducties, gesprekstechnieken, regressie, geleide fantasie en persoonlijkheidsdelen."},
+{"fase": "BOF", "ref": "N03", "titel": "Je twijfel, en het antwoord", "invalshoek": "probleem en oplossing", "vraag": "Past dit wel bij mij?", "waarom": "Drie twijfels naast drie antwoorden van jullie site: hbo-niveau, zo'n drie lesdagen per maand, en vergoeding na inschrijving bij een beroepsvereniging. Met een knop naar het oriëntatiegesprek."},
+{"fase": "BOF", "ref": "N10", "titel": "PSBK apart betalen? Zit erin.", "invalshoek": "alles-in-één", "vraag": "Wat zit er in het lesgeld?", "waarom": "Doorgestreepte woorden en het antwoord in handschrift: jaar 1 kostte in 2025-2026 € 5.150, btw-vrij, met lesdagen, PSBK, lesmateriaal, toetsen en het diploma."}
+],
+"nieuwsbrieven": [
+{"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Van medisch bioloog tot hoofddocent", "kop": "Van medisch bioloog tot hoofddocent", "tekst": "Een mail voor wie zich oriënteert: het verhaal van Dominique Stokman, de overname van oprichter Barbelo Uijtenbogaardt en het pand in Voorthuizen.", "punten": ["Dominique leidt Academie Hypnos sinds 2018", "De woorden van oud-student Manon Castricum", "Jaar 1 start op 7 januari 2027"]},
+{"ref": "M12", "type": "Het jaaraanbod", "onderwerp": "Jouw opleidingsjaar 2027", "kop": "Kies je route", "tekst": "Een mail met het hele aanbod voor 2027: de volledige opleiding, de korte opleidingen voor zorgprofessionals en de cijfers in het kort.", "punten": ["Vier routes met hun prijs", "Sinds 1997, 240 EC, drie lessen per maand", "PSBK inbegrepen, betalen in twee termijnen"]}
+],
+"refs": {"ads": ["P20", "P10", "P05", "P06", "P16", "P11"], "mails": ["M12", "M08"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

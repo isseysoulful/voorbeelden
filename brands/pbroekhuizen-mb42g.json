@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "pbroekhuizen-mb42g",
+ "merk": "Parc Broekhuizen",
+ "domein": "parcbroekhuizen.nl",
+ "lead_id": "SP-parcbroekhuizen.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#8b6f4b",
+ "kop": "Zes advertenties voor Parc Broekhuizen, klaar om te testen.",
+ "kop_kort": "Een landgoed, een ster, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Parc Broekhuizen, een boutique hotel met 22 kamers en suites in een rijksmonument, Restaurant Voltaire met sinds 2018 een Michelinster, Bistro LOF en een biologische moestuin. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde landgoed",
+ "product": {
+  "naam": "De restaurants, de kamers, de arrangementen en de cadeaubon",
+  "tekst": "Hetzelfde landgoed, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar twee advertenties van jullie eigen pagina, waaronder een voor de kerstlunch in Voltaire, naast de advertenties van Quality Lodgings.",
+ "waarom_jullie": "Een gerestaureerde ridderhofstad op de Utrechtse Heuvelrug met 22 kamers en suites, Restaurant Voltaire met een Michelinster sinds 2018 en 16 punten bij Gault&Millau, Bistro LOF en een eigen biologische moestuin.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: zes arrangementen, van Dream & Dine Weekdays tot de Culinary Escape, een cadeaubon die thuis wordt bezorgd en drie trouwarrangementen. Er is al een nieuwsbriefaanmelding op de homepage, dus een vaste nieuwsbrief kan meteen naar mensen die zich al aanmeldden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2018 een Michelinster, midden op de Heuvelrug.", "invalshoek": "de maker", "vraag": "Wie staat er in de keuken?", "waarom": "Het woord Voltaire groot in jullie goudtint, met chef Falco Lens ervoor en zijn eigen zin over wat 's ochtends wordt geoogst."},
+  {"fase": "TOF", "ref": "N02", "titel": "Wakker worden met uitzicht over het Parc.", "invalshoek": "het gevoel", "vraag": "Waarom hier een nachtje weg?", "waarom": "Jullie foto van de Grand Suite als Instagram-post boven het besneeuwde landgoed: hemelbed, vrijstaand bad en badzout met lavendel uit de moestuin."},
+  {"fase": "MOF", "ref": "N10", "titel": "Twee nachten, twee keukens.", "invalshoek": "alles-in-een", "vraag": "Wat zit er in een arrangement?", "waarom": "De Culinary Escape als rij schermknoppen: een avond Bistro LOF, een avond Voltaire, twee nachten en twee keer ontbijt."},
+  {"fase": "MOF", "ref": "N13", "titel": "Een hotel met restaurant. Een culinair landgoed.", "invalshoek": "vergelijken", "vraag": "Wat maakt dit anders dan een hotel?", "waarom": "Een doorgestreepte zin op jullie donkere kleur, met de feiten die het verschil maken: de biologische moestuin, de bijen en twee restaurants op loopafstand."},
+  {"fase": "BOF", "ref": "N18", "titel": "Weekend al vol? Dream & Dine Weekdays.", "invalshoek": "een goede deal", "vraag": "Kan het ook doordeweeks?", "waarom": "Links de vraag, rechts het arrangement dat al op jullie site staat: overnachting en drie gangen in Voltaire op woensdag of donderdag, vanaf €380 voor twee."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een avond Bistro LOF cadeau geven.", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand die alles al heeft?", "waarom": "Een prijskaartje aan jullie foto van Bistro LOF: de cadeaubon voor het driegangen-verrassingsmenu voor twee, €115, bezorgd of op te halen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Arrangementen", "onderwerp": "Na het diner gewoon blijven slapen", "kop": "Na het diner gewoon blijven slapen.", "tekst": "Een mail met vier arrangementen als menukaart, van Dream & Dine Weekdays tot de Culinary Escape, met de moestuin en het terras aan de vijver.", "punten": ["Vier arrangementen als menukaart", "Badzout en honing uit eigen tuin", "Doordeweeks vanaf €380 voor twee"]},
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom op het landgoed", "kop": "Welkom op het landgoed.", "tekst": "Een welkomstmail met een rij van drie redenen, de kamers met hun vanafprijs, chef Falco Lens en het landgoed vanuit de lucht.", "punten": ["Michelinster, moestuin en cadeaubon in één rij", "Kamers met vanafprijs", "Chef Falco Lens"]}
+ ],
+ "refs": {"ads": ["P19", "P08", "P06", "P11", "P16", "P24"], "mails": ["M07", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

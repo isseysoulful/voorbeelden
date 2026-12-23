@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "termors-excz9",
+ "merk": "Ter Mors Wonen",
+ "domein": "termorswonen.nl",
+ "lead_id": "SP-termorswonen.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#ad850f",
+ "kop": "Zes advertenties voor Ter Mors Wonen, klaar om te testen.",
+ "kop_kort": "Ter Mors Wonen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Twente die aan een nieuwe vloer of nieuwe raambekleding denken, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Ter Mors Wonen, sinds 1999 een familiebedrijf in Albergen, met een showroom van 200 m² waar vloeren, raambekleding en zonwering onder één dak staan. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die hun huis opnieuw inrichten, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Vloeren, raambekleding en zonwering van Ter Mors Wonen uit Albergen",
+  "tekst": "Dezelfde showroom en dezelfde vakmensen, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu advertenties van jullie voor een showroomafspraak en PVC-vloeren, maar op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een familiebedrijf dat Martin en Anne ter Mors sinds 1999 runnen, een showroom van 200 m² met meer dan 400 stalen PVC en meer dan 500 stoffen, stalen die je mee naar huis neemt en plaatsing door eigen vakmensen.",
+ "kans": "Een nieuwe vloer en nieuwe raambekleding kies je niet in één avond. Advertenties in Twente richting een showroombezoek, en een nieuwsbrief voor wie nog twijfelt tussen visgraat en Hongaarse punt, houden Ter Mors Wonen in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N07", "titel": "Eén adres voor je vloer én je ramen.", "invalshoek": "alles onder één dak", "vraag": "Moet ik voor vloer en raambekleding naar twee zaken?", "waarom": "Vier eigen projectfoto's (PVC visgraat, vouwgordijn, plissé, duette) als kaarten naast elkaar, met de showroom van 200 m² in Albergen eronder. Wat jullie onderscheidt in één beeld."},
+  {"fase": "TOF", "ref": "N02", "titel": "Wij leggen het je graag uit.", "invalshoek": "de vakmensen", "vraag": "Wie helpt me kiezen?", "waarom": "Een volle foto van een eigen Weense-puntvloer met een rustige kop, en eronder wat jullie doen en hoe lang al: meer dan 25 jaar in Albergen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zien, voelen en vergelijken.", "invalshoek": "de showroom", "vraag": "Wat kan ik daar allemaal zien?", "waarom": "De showroomfoto met labels die wijzen naar wat er echt staat: meer dan 400 stalen PVC, ruim 200 stalen tapijt, meer dan 500 stoffen en de afdeling zonwering."},
+  {"fase": "MOF", "ref": "N13", "titel": "Welke kies jij?", "invalshoek": "kiezen", "vraag": "Visgraat of Hongaarse punt?", "waarom": "Een vraagsticker zoals in Instagram Stories met twee eigen vloeren naast elkaar, en jullie eigen antwoord op twijfel: neem beide stalen mee naar huis en bekijk ze bij je eigen licht."},
+  {"fase": "BOF", "ref": "N17", "titel": "Kom gewoon even binnenlopen.", "invalshoek": "langskomen", "vraag": "Moet ik een afspraak maken?", "waarom": "Martin en Anne in hun showroom, met briefjes eromheen: de openingstijden en dat je stalen mee naar huis neemt. Uit jullie eigen FAQ: je kunt gewoon binnenlopen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Zo werken wij.", "invalshoek": "zekerheid", "vraag": "Wat gebeurt er na mijn keuze?", "waarom": "Een notitie zoals in de Notities-app met jullie werkwijze: showroom, stalen mee, zelf inmeten, plaatsen door eigen vakmensen en één vast aanspreekpunt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Onder één dak", "onderwerp": "Vloer en ramen, op elkaar afgestemd", "kop": "Vloer en ramen, op elkaar afgestemd.", "tekst": "Een mail die opent met vloer en raambekleding onder één dak, vier eigen projecten, de woorden van Martin en Anne en de stoffenwand van de showroom.", "punten": ["Vier projecten met foto", "Quote van Martin en Anne", "Meer dan 500 stoffen"]},
+  {"ref": "M04", "type": "Kiezen", "onderwerp": "Welke vloer past bij jou?", "kop": "Welke vloer past bij jou?", "tekst": "Een mail met de vier legpatronen (visgraat, Hongaarse punt, Weense punt, Versailles), raambekleding op maat en Martin en Anne in de showroom.", "punten": ["Vier legpatronen", "Zelf inmeten en plaatsen", "Sinds 1999 samen eigenaar"]}
+ ],
+ "refs": {"ads": ["P23", "P33", "P02", "P07", "P10", "P09"], "mails": ["M11", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

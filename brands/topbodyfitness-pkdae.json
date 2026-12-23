@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "topbodyfitness-pkdae",
+ "merk": "Topbody Fitness",
+ "domein": "topbodyfitness.nl",
+ "lead_id": "SP-topbodyfitness.nl",
+ "lane": "fitness",
+ "accent": "#8a5a1f",
+ "kop": "Zes advertenties voor Topbody Fitness, klaar om te testen.",
+ "kop_kort": "Topbody Fitness in Almere, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Almere die willen beginnen met sporten en voor wie net lid is, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Topbody, wat opvalt op jullie site is hoeveel er bij een abonnement zit: alle groepslessen, Matrix-apparatuur, een team dat uitlegt hoe alles werkt en nu ook een eigen sauna voor dames en heren. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's van de club. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool",
+ "product": {
+  "naam": "Topbody Fitness aan de Middachtenlaan in Almere",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefweek aan te vragen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren al op Meta, bijna altijd met de gratis proefweek. Een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een club die Cindy en Omar samen runnen, met een team van vijf op de site, 162 Google-recensies, groepslessen van maandag tot en met zaterdag en sinds kort een eigen sauna voor dames en heren.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties met meer redenen dan alleen de proefweek, zoals de sauna, de begeleiding en de lidmaatschappen naast elkaar, plus een welkomstmail voor wie net lid is, kunnen van een proefweek een abonnement maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P07", "titel": "Na je training de warmte in", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?", "waarom": "Een poll-sticker zoals in Instagram Stories boven jullie foto van de nieuwe sauna: douchen en naar huis, of eerst de sauna in."},
+  {"fase": "TOF", "ref": "P16", "titel": "Opzien tegen de sportschool?", "invalshoek": "het probleem", "vraag": "Is dit iets voor mij?", "waarom": "Links drie twijfels van beginners, rechts jullie foto van een trainer met een lid: het team legt uit, groepslessen zitten erbij en Flex is maandelijks opzegbaar."},
+  {"fase": "MOF", "ref": "P06", "titel": "Zo werkt je gratis proefweek", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "De drie stappen van de proefweek als knoppen in focusmodus-stijl: formulier invullen, kennismaken, zeven dagen alles proberen."},
+  {"fase": "MOF", "ref": "P10", "titel": "Wat je vindt aan de Middachtenlaan", "invalshoek": "transparantie", "vraag": "Wat staat er precies?", "waarom": "Plakbriefjes rond jullie foto van de fitnessvloer: Matrix-apparatuur, open tot 22:00, groepslessen inbegrepen en een eigen sauna."},
+  {"fase": "BOF", "ref": "P11", "titel": "Eerst lid worden? Eerst een week gratis.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Een doorgestreepte vraag met het antwoord in handschrift, boven jullie foto van een sporter aan de lat pulldown."},
+  {"fase": "BOF", "ref": "P27", "titel": "Lidmaatschap vanaf € 34,95 per maand", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "De vijf lidmaatschappen met hun echte prijs op een etiket over jullie foto van de gevel, van Smart tot Family."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom nieuw lid", "onderwerp": "Welkom bij Topbody Fitness", "kop": "Welkom bij Topbody Fitness.", "tekst": "Een welkomstmail voor nieuwe leden met de eerste week in drie stappen, personal training, de sauna en de fitnessvloer.", "punten": ["Kennismaken, groepsles kiezen, ontspannen", "Personal training met intake", "Eigen sauna voor dames en heren"]},
+  {"ref": "M12", "type": "Seizoen", "onderwerp": "Je winter bij Topbody", "kop": "Je winter bij Topbody.", "tekst": "Een wintermail met vier tegels (groepslessen, fitness, personal training, sauna) en lessen uit het rooster.", "punten": ["Groepslessen inbegrepen", "Fitness vanaf € 34,95 per maand", "Elke dag een groepsles, behalve zondag"]}
+ ],
+ "refs": {"ads": ["P07","P16","P06","P10","P11","P27"], "mails": ["M01","M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

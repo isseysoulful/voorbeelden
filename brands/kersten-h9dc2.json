@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "kersten-h9dc2",
+"merk": "Therapeutisch Opleidingscentrum Kersten",
+"domein": "masserenleren.nl",
+"lead_id": "SP-masserenleren.nl",
+"lane": "opleidingen",
+"accent": "#8a0f4d",
+"kop": "Zes advertenties voor Therapeutisch Opleidingscentrum Kersten, klaar om te testen.",
+"kop_kort": "Van handen uit de mouwen tot wat er in een cursus zit, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen lesfoto's, jullie prijzen en de informatie van jullie site.",
+"noot": "Hoi team Kersten, jullie leiden sinds 2007 op in massage en complementaire therapie, met meer dan 7.000 cursisten en lessen in kleine groepen in Maastricht en Venlo. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond jullie cursussen en de opleiding Massagetherapeut, met jullie eigen lesfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde opleidingscentrum",
+"product": {
+"naam": "Massage-opleidingen en cursussen",
+"tekst": "Hetzelfde opleidingscentrum, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan sinds oktober ongeveer 86 advertenties van jullie, waarvan zo'n 25 met dezelfde kop 'Download Gratis: Massagepraktijk Brochure', en een reeks Black Friday-advertenties.",
+"waarom_jullie": "Sinds 2007 een eigen opleidingscentrum in Maastricht, CRKBO-geregistreerd en GRO-erkend, met meer dan 7.000 opgeleide cursisten en groepen van maximaal 10.",
+"kans": "Jullie adverteren al zelf en verzamelen brochure-aanvragen. Met meer verschillende advertenties per stap en een paar opvolgmails voor wie de brochure downloadt, kan die interesse vaker een inschrijving worden.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Handen uit de mouwen", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om dit te leren?", "waarom": "Jullie eigen lesfoto over het hele beeld met een woordgrap: hier oefen je op elkaar, onder begeleiding van de docent."},
+{"fase": "TOF", "ref": "N05", "titel": "Twijfel je nog?", "invalshoek": "de zoekvraag", "vraag": "Kan ik dit zonder vooropleiding en naast mijn werk?", "waarom": "De twijfels die bijna iedereen heeft, met jullie antwoord ernaast: geen vooropleiding nodig, per module starten en gespreid betalen."},
+{"fase": "MOF", "ref": "N09", "titel": "Erkend, en gewoon in Limburg", "invalshoek": "transparantie", "vraag": "Is dit een serieuze opleider?", "waarom": "Vier tegels met wat jullie zelf noemen: CRKBO, GRO, sinds 2007 en meer dan 7.000 cursisten, rond een foto van een geslaagde groep."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo word je massagetherapeut", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet de route naar het diploma eruit?", "waarom": "Drie boogfoto's uit jullie lessen met de route in drie stappen: Ontspanningsmassage, je modules kiezen, examen."},
+{"fase": "BOF", "ref": "N17", "titel": "Goed om te weten", "invalshoek": "zekerheid", "vraag": "Kan ik het betalen?", "waarom": "Plakbriefjes met wat de drempel verlaagt: per module betalen, 10% korting bij betaling in één keer, maximaal 10 per groep en een factuur op naam van je werkgever."},
+{"fase": "BOF", "ref": "N10", "titel": "Wat zit erin?", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "De cursus Voetreflexologie als etiket: 2 lesdagen, lestijden, groepsgrootte, wat er inbegrepen is en € 320."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "Cursusmail", "onderwerp": "Welke cursus past bij jou?", "kop": "Welke cursus past bij jou?", "tekst": "Een mail met drie cursussen om mee te beginnen als menukaart, met prijs en lesdagen, een ervaring van een cursist en wat er altijd inbegrepen is.", "punten": ["Drie cursussen met prijs", "Ervaring van Rianne", "Wat inbegrepen is"]},
+{"ref": "M10", "type": "Opvolgmail na de brochure", "onderwerp": "Fijn dat je de brochure hebt", "kop": "Fijn dat je de brochure hebt", "tekst": "Een opvolgmail voor wie de brochure downloadt: de opleiding Massagetherapeut in het kort, wie er lesgeeft en hoe je begint.", "punten": ["De opleiding in drie getallen", "Maddy en Elly stellen zich voor", "Zo begin je, in drie stappen"]}
+],
+"refs": {"ads": ["P33", "P16", "P29", "P22", "P10", "P27"], "mails": ["M07", "M10"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

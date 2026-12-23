@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "fortresort-np9bk",
+ "merk": "Fort Resort Beemster",
+ "domein": "fortresortbeemster.nl",
+ "lead_id": "SP-fortresortbeemster.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#796a5a",
+ "kop": "Zes advertenties voor Fort Resort Beemster, klaar om te testen.",
+ "kop_kort": "Een fort, een spa en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Fort Resort Beemster, sauna's, baden en een spa in een fort van de Stelling van Amsterdam, met kamers in de oude manschapslokalen en een hideaway op Klein Bali. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde fort",
+ "product": {
+  "naam": "De wellness, de rituelen, de kamers, de arrangementen en de cadeaubon",
+  "tekst": "Hetzelfde fort, zes verschillende redenen om te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat voor jullie eigen pagina één advertentie, uit maart 2026. Het fort komt wel voorbij in collectieve advertenties van Quality Lodgings, maar jullie eigen arrangementen, badenkaarten en cadeaubon zag ik er niet in terug.",
+ "waarom_jullie": "Een wellness resort in een fort van de Stelling van Amsterdam dat sinds 2012 hotel en spa is, dagelijks open van 9.45 tot 23.00 uur, met rituelen van eigen saunameesters, 17 kamers en suites waarvan je in badjas binnendoor naar de spa loopt, en een Poterne restaurant dat in de Michelin gids wordt aanbevolen.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: het Warm Winter Arrangement vanaf 324 euro voor twee, badenkaarten voor tien bezoeken, de badkledingdag op de eerste dinsdag van de maand en een cadeaubon die tien jaar geldig is. En er is al een nieuwsbrief-inschrijving voor arrangementen en last minutes.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Dresscode: badjas.", "invalshoek": "humor en herkenning", "vraag": "Wat is dit voor plek?", "waarom": "Jullie foto van twee gasten in badjas en handdoek, met een knipoog in de kop: in het fort loop je in badjas van je kamer naar de spa, dagelijks van 9.45 tot 23.00 uur."},
+  {"fase": "TOF", "ref": "N03", "titel": "Hoofd vol na de feestdagen?", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik gaan?", "waarom": "Een herkenbaar gevoel in januari, beantwoord met schakelaars uit jullie eigen aanbod: opgieting door de saunameester, klankschaalsessie en Fort kruidenthee bij de open haard."},
+  {"fase": "MOF", "ref": "N05", "titel": "Badkleding in de sauna? Op dinsdag mag het.", "invalshoek": "zoekvraag en antwoord", "vraag": "Moet ik bloot?", "waarom": "De vraag die nieuwe gasten vaak hebben, met het antwoord van jullie site: elke eerste dinsdag van de maand is badkledingdag. Eronder hamam, klankschalen en voet spa."},
+  {"fase": "MOF", "ref": "N14", "titel": "Een nacht in het fort, uitgeschreven.", "invalshoek": "kenmerken", "vraag": "Hoe slaap ik daar?", "waarom": "Een ingrediëntenlijst naast jullie foto van een luxe kamer: 17 kamers en suites, 40 m², handgemaakt Nilson bed, ontbijt met prosecco en binnendoor naar de spa."},
+  {"fase": "BOF", "ref": "N16", "titel": "Voor wie alles al heeft, behalve rust.", "invalshoek": "cadeau", "vraag": "Kan ik het cadeau geven?", "waarom": "Een label op jullie foto van de cadeaubon in de doos: vanaf 20 euro, tien jaar geldig en direct in je mailbox."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ga vanavond niet naar huis.", "invalshoek": "alles in één", "vraag": "Wat zit erin?", "waarom": "Het Warm Winter Arrangement in één beeld: een nacht, een dag wellness en verwenontbijt vanaf 324 euro voor twee, met de kruidenthee, de badjassen en de Kuusi Scrub om mee te nemen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Rituelen", "onderwerp": "Rituelen voor de donkere dagen", "kop": "Rituelen voor de donkere dagen.", "tekst": "Een mail met drie rituelen van de saunameesters als handgeschreven notities, daarna het wellness restaurant bij de open haard.", "punten": ["Opgieting, klankschalen en hamam", "Wellness restaurant zonder reservering", "Badkledingdag op de eerste dinsdag"]},
+  {"ref": "M10", "type": "Overnachten", "onderwerp": "Blijf slapen", "kop": "Blijf slapen.", "tekst": "Een mail voor wie al eens kwam: de vier soorten kamers naast elkaar, van de hideaway op Klein Bali tot de fortwachterswoning, met de cadeaubon als tweede optie.", "punten": ["Vier kamertypes op een rij", "Verwenontbijt met prosecco", "Cadeaubon tien jaar geldig"]}
+ ],
+ "refs": {"ads": ["P33", "P06", "P23", "P27", "P24", "P12"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
