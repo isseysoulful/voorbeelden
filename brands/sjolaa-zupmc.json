@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "sjolaa-zupmc",
+ "merk": "Sjolaa",
+ "domein": "sjolaa.be",
+ "lead_id": "SP-sjolaa.be",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#5b160c",
+ "kop": "Zes advertenties voor Sjolaa, klaar om te testen.",
+ "kop_kort": "Mechelse Maantjes, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Sjolaa, een stadssjokoladerij met een eigen streekproduct, de Mechelse Maantjes® naar de legende van de Maneblussers, een Gault&Millau-vermelding en workshops waar mensen zelf pralines maken: dat weten vooral de Mechelaars die al eens aan de Geerdegemvaart parkeerden. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Ambachtelijke pralines en Mechelse Maantjes uit Mechelen",
+ "product": {
+  "naam": "Sjolaa",
+  "tekst": "Dezelfde pralines en Maantjes als in de winkel in Mechelen, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan Sinterklaas-advertenties van Sjolaa die rond 16 november 2026 startten; op 23-12-2026 liep er geen enkele (gezocht op pagina-id 103773476301).",
+ "waarom_jullie": "Sinds 2007 de Mechelse stadssjokoladerij van Johan en Katrien, met een eigen streekproduct (Mechelse Maantjes®), eigen chocolade met 60% cacao in de pure, een Gault&Millau-vermelding, foto- en logopralines voor bedrijven en workshops voor groepen.",
+ "kans": "De Sinterklaas-advertenties zijn gestopt en ik zag niets voor kerst of het nieuwe jaar, terwijl jullie met Valentijn, Pasen en teambuildings in het voorjaar nog veel momenten hebben om Mechelaars naar de winkel en de workshops te halen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Het was geen brand. Het was de maan.",
+   "invalshoek": "herkenning",
+   "vraag": "Waarom heten ze Maantjes?",
+   "waarom": "Een groot oranje 1687 achter een vrijstaand Maantje op jullie bruin, met de legende van de Maneblussers in één zin. Elke Mechelaar kent het verhaal, dus het valt op in de feed en maakt nieuwsgierig naar het streekproduct."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Johan en Katrien, sinds 2007.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt mijn pralines?",
+   "waarom": "Jullie foto in Sjolaa-schort over het hele beeld, met alleen een kop en jullie eigen woorden: van mini-atelier thuis tot de Mechelse stadssjokoladerij. Een chocolatier kies je ook om de mensen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat zit er in een Sjolaa-praline?",
+   "invalshoek": "transparantie",
+   "vraag": "Wat maakt deze pralines anders?",
+   "waarom": "Een vrijstaande Sjolaa-praline met lijntjes naar wat jullie zelf vertellen: 60% cacao in de pure (standaard 52%), verse room en boter, koffie van de Kaffeffabrik en honing van Zoetgoud. Feiten in plaats van 'ambachtelijk'."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo maak je je eigen pralines.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt een workshop?",
+   "waarom": "Een workshopfoto met drie stappen als lijstje op een telefoonscherm: workshop kiezen in de webshop, bevestiging en herinnering per mail, schort aan en zelf pralines maken. Haalt de drempel weg voor teambuildings en vriendengroepen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Een stukje Mechelen cadeau.",
+   "invalshoek": "cadeau",
+   "vraag": "Wat geef ik iemand uit of in Mechelen?",
+   "waarom": "Een prijskaartje aan jullie Schuifdoos XL: 25 Mechelse Maantjes® voor € 16,50, met de legende achterop in het Nederlands en het Engels. Een cadeau dat alleen jullie hebben."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Online bestellen? Klaar in de winkel.",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe krijg ik mijn bestelling?",
+   "waarom": "Links hoe het werkt (betalen met Payconiq of kaart, een mail na 1 à 2 werkdagen, afhalen aan de rand van Mechelen met altijd parkeerplaats), rechts een praline en de fietskoerier in Mechelen voor € 9. Neemt de laatste vraag weg."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Sjolaa is een woord van Marte",
+   "kop": "Sjolaa is een woord van Marte",
+   "tekst": "Een welkomstmail als brief van Johan en Katrien: waar de naam vandaan komt, van mini-atelier tot winkel, vier producten uit het atelier, Sjolaa in drie cijfers en het ambacht.",
+   "punten": [
+    "Het verhaal achter de naam",
+    "Vier producten met prijs",
+    "Gault&Millau en lokale grondstoffen"
+   ]
+  },
+  {
+   "ref": "M07",
+   "type": "Menulijst",
+   "onderwerp": "Kies je doosje voor de feestdagen",
+   "kop": "Kies je doosje voor de feestdagen",
+   "tekst": "Een productmail als menukaart: de Mechelse Maantjes® in drie verpakkingen met prijs, bierpralines en pralines, een echte Google-review, de workshops en hoe afhalen werkt.",
+   "punten": [
+    "De kaart met prijzen",
+    "Een echte klantreview",
+    "Workshops en afhalen"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P19",
+   "P33",
+   "P02",
+   "P06",
+   "P24",
+   "P16"
+  ],
+  "mails": [
+   "M08",
+   "M07"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
