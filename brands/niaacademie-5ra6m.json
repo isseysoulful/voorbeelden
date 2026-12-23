@@ -1,0 +1,118 @@
+{
+"v": 9,
+"slug": "niaacademie-5ra6m",
+"merk": "NIA ACADEMIE",
+"domein": "nia-academie.nl",
+"lead_id": "SP-nia-academie.nl",
+"lane": "opleidingen",
+"accent": "#00756e",
+"kop": "Zes advertenties voor NIA ACADEMIE, klaar om te testen.",
+"kop_kort": "Van de eerste schets tot een proefles in januari, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's, de woorden van jullie studenten en de informatie van jullie site.",
+"noot": "Hoi team NIA ACADEMIE, jullie leiden interieurstylisten en interieurontwerpers op in zes steden, met docenten die zelf in de branche werken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond Fase 1, de start in maart en de gratis proeflessen in januari, met jullie eigen foto's en de woorden van jullie studenten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Fase 1",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+2,
+6
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu zestien advertenties van jullie, voor de proefles, de cursus Kleurplan, Trend & Concept XL en de interieuropleiding. Op de site kun je je aanmelden voor jullie nieuwsbrief.",
+"waarom_jullie": "Een NRTO-keurmerk en CRKBO-registratie, een opleiding in drie fases die eindigt met het NIA-diploma, zes leslocaties en docenten die allemaal in de interieurbranche werken.",
+"kans": "Jullie studenten zeggen dingen die twijfelaars over de streep kunnen trekken, zoals \"vakidioten voor de klas\" en \"kort maar krachtig\". Samen met de vaste proefles- en startdata kan dat in advertenties en mails de stap naar een proefles makkelijker maken.",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N02",
+"titel": "Eerst de hand, dan de muis.",
+"invalshoek": "het gevoel",
+"vraag": "Hoe leer ik ontwerpen?",
+"waarom": "Jullie schetsfoto over het hele beeld, met de keuze om eerst met de hand te leren tekenen op schaal, zonder ontwerpprogramma."
+},
+{
+"fase": "TOF",
+"ref": "N01",
+"titel": "Les van mensen uit de branche",
+"invalshoek": "iemand zoals ik",
+"vraag": "Is dit wel iets voor mij?",
+"waarom": "Sanne en Lisanne, die na Fase 1 hun eigen ontwerpstudio startten, in een fotolijst op jullie groen, met hun eigen woorden."
+},
+{
+"fase": "MOF",
+"ref": "N10",
+"titel": "Fase 1 in vijf modules",
+"invalshoek": "alles-in-één",
+"vraag": "Wat leer ik precies?",
+"waarom": "Vier tegels met de modules rond een lesfoto, en de vijfde module, de lesduur en de groepsgrootte eronder."
+},
+{
+"fase": "MOF",
+"ref": "N09",
+"titel": "Dit kun je na Fase 1",
+"invalshoek": "transparantie",
+"vraag": "Wat kan ik daarna?",
+"waarom": "Een uitgewerkte plattegrond met lijntjes naar wat je na Fase 1 kunt: op schaal tekenen, een vlekkenplan, een kleurplan en moodboards."
+},
+{
+"fase": "BOF",
+"ref": "N07",
+"titel": "Overdag of ’s avonds?",
+"invalshoek": "varianten",
+"vraag": "Past het naast mijn werk?",
+"waarom": "Dagopleiding en avondopleiding naast elkaar met jullie eigen lesruimtes, de lestijden, de prijs en de zes steden."
+},
+{
+"fase": "BOF",
+"ref": "N16",
+"titel": "Eerst proberen?",
+"invalshoek": "moment",
+"vraag": "Wanneer kan ik kennismaken?",
+"waarom": "De gratis proeflessen van januari als etiket, per stad met de datum, plus de online infosessie."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M07",
+"type": "De route naar het diploma",
+"onderwerp": "Je route naar het interieurvak",
+"kop": "Je route naar het interieurvak",
+"tekst": "Een mail als menukaart: Fase 1, Fase 2, Fase 3 en Business Interior Design, elk met een eigen foto, wat je leert en de prijs waar die op de site staat.",
+"punten": [
+"Drie fases en een vervolg op een rij",
+"De woorden van student Marieke Everhardus",
+"Zes leslocaties, 8-12 per groep, € 6.160 compleet"
+]
+},
+{
+"ref": "M03",
+"type": "Wat studenten zeggen",
+"onderwerp": "Van Fase 1 naar een eigen studio",
+"kop": "Van Fase 1 naar een eigen studio",
+"tekst": "Een mail met handgeschreven quotes van studenten naast jullie lesfoto's, het verhaal van Sanne en Lisanne en de drie stappen om te beginnen.",
+"punten": [
+"Drie studentquotes over Fase 1",
+"Sanne en Lisanne over waarom NIA",
+"Proefles, Fase 1, daarna Fase 2 en 3"
+]
+}
+],
+"refs": {
+"ads": [
+"P33",
+"P21",
+"P29",
+"P02",
+"P28",
+"P27"
+],
+"mails": [
+"M07",
+"M03"
+]
+},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
