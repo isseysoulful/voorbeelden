@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "beweegr-db5uv",
+ "merk": "BeweegR",
+ "domein": "beweegr.nl",
+ "lead_id": "SP-beweegr.nl",
+ "lane": "fitness",
+ "accent": "#c42537",
+ "kop": "Zes advertenties voor BeweegR, klaar om te testen.",
+ "kop_kort": "BeweegR in het Spoorpark, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Tilburg die in januari willen beginnen met sporten en voor wie net een proefles deed, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team BeweegR, wat opvalt op jullie site is dat begeleiding aan elke training vastzit: geen pasje en succes ermee, maar een trainer die meekijkt, binnen of buiten op jullie eigen terrein in het Spoorpark. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool",
+ "product": {
+  "naam": "BeweegR in het Spoorpark in Tilburg",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefles aan te vragen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: jullie advertenties op Meta gaan nu over fysiotherapie en personal training. Voor de groepslessen, HYROX en een lidmaatschap zag ik er geen, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een trainings- en zorgcentrum in het Spoorpark met dertien groepslessen in kleine groepen, een officiële HYROX-trainingsclub, ruim 3500 m² eigen terrein en fysiotherapeuten in hetzelfde gebouw.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties voor de groepslessen en HYROX met de gratis proefles en de prijzen per 4 weken, plus een welkomstmail na de proefles, kunnen naast de fysio- en PT-advertenties nieuwe leden opleveren.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P35",
+   "titel": "Train buiten",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom hier sporten?",
+   "waarom": "Jullie foto van de box jump op het eigen terrein piept het beeld in op een geel vlak: buiten trainen in het Spoorpark, altijd met een trainer erbij."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P16",
+   "titel": "Een pasje en succes ermee?",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Links de twijfels van wie opziet tegen een sportschool, rechts jullie foto uit de fitnessruimte en jullie eigen belofte: begeleiding zit aan elke training vast."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P06",
+   "titel": "Zo gaat je eerste keer",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe begin ik?",
+   "waarom": "Jullie drie eerste stappen als focusmodus-lijst over de foto van een intakegesprek: gesprek, kijken hoe je beweegt, een opbouw die past."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P05",
+   "titel": "Train voor je eerste HYROX",
+   "invalshoek": "transparantie",
+   "vraag": "Wat maakt het anders?",
+   "waarom": "Drie meldingen op een vergrendelscherm boven jullie sandbag-foto: officiële HYROX-trainingsclub, 8 x 1 km en 8 stations, trainers met fysio-achtergrond."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P27",
+   "titel": "Groupfitness per 4 weken",
+   "invalshoek": "varianten",
+   "vraag": "Wat kost het?",
+   "waarom": "Jullie tarieven als etiket over de foto van het sportterrein: 1x, 2x, 3x per week en onbeperkt, plus SeniorenFit, met de gratis eerste les eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P10",
+   "titel": "Je eerste les is gratis",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niks voor me is?",
+   "waarom": "Plakbriefjes rond jullie high-five-foto: binnen 24 uur contact, dertien groepslessen, gratis parkeren en koffie na je training."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Welkom na de proefles",
+   "onderwerp": "Welkom bij BeweegR",
+   "kop": "Welkom bij BeweegR.",
+   "tekst": "Een welkomstmail met je start in drie stappen, vier lessen om uit te kiezen en de fysio in hetzelfde gebouw.",
+   "punten": [
+    "Gesprek, meten, een opbouw die past",
+    "HYROX, Bootcamp, SeniorenFit, personal training",
+    "Fysio en training onder één dak"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Per doel",
+   "onderwerp": "Welke les past bij jouw doel?",
+   "kop": "Welke les past bij jouw doel?",
+   "tekst": "Een mail die de dertien groepslessen ordent op doel, met BeweegR in cijfers en de prijzen per 4 weken.",
+   "punten": [
+    "Conditie, sterker worden, HYROX, fit blijven",
+    "13 lessen, 3500 m² eigen terrein, 400+ tevreden klanten",
+    "Groupfitness vanaf € 49,25 per 4 weken"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P35",
+   "P16",
+   "P06",
+   "P05",
+   "P27",
+   "P10"
+  ],
+  "mails": [
+   "M01",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
