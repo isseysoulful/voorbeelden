@@ -88,6 +88,28 @@
    "foto_y": 1060
   },
   {
+   "familie": "D",
+   "fase": "BOF",
+   "ref": "N07",
+   "kop": "Welke past bij jou?",
+   "kopsize": 92,
+   "items": [
+    {
+     "foto": "sleeve.jpg",
+     "naam": "Product A",
+     "regel": "Met sleeve tegen vuil",
+     "prijs": "€ 24,95"
+    },
+    {
+     "foto": "h19.jpg",
+     "naam": "Product B",
+     "regel": "Zonder sleeve, extra dun",
+     "prijs": "€ 19,95"
+    }
+   ],
+   "knop": "Kies je paar"
+  },
+  {
    "familie": "F",
    "fase": "BOF",
    "ref": "N17",
@@ -307,5 +329,5 @@
   }
  ],
  "logo_h": 96,
- "_uitleg": "Voorbeeld van merk.json voor tools/v7/sjablonen/maak.py. Bestandsnamen zijn foto's en fonts in dezelfde werkmap. Elke advertentie: familie A-F (CREATIEF.md §4), fase, ref (N-code). Elk getal/quote moet ook in feiten.txt staan."
+ "_uitleg": "Voorbeeld van merk.json voor tools/v7/sjablonen/maak.py. Bestandsnamen zijn foto's en fonts in dezelfde werkmap. Zes advertenties, 2 TOF, 2 MOF, 2 BOF (Issey 23-12-2026). Elke advertentie: familie A-F (CREATIEF.md §4), fase, ref (N-code). Elk getal/quote moet ook in feiten.txt staan."
 }

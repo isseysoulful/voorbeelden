@@ -3,7 +3,7 @@
 Vervangt de oude referenties in Figma (bestand met de pagina "Referenties & templates": 3 referentie-ads, 2 sjablonen chat en tweedeling, en 4 losse refs). Sinds v7 (17-11-2026) maken de runs HTML en kijken ze daar niet meer naar; ze kozen uit een paar onthouden codes, waardoor sets op elkaar gingen lijken.
 
 - `catalogus.json`: 35 advertentie-patronen (P01–P35) en 12 nieuwsbrief-structuren (M01–M12), elk met idee, bouwhint en 1–5 voorbeeldlinks (pinimg, 736px).
-- `kies.py <slug>`: kiest 5 P-codes en 2 M-codes die de laatste 12 merken niet hadden (veld `refs` in `brands/<slug>.json`), max. 2 schermpatronen per set. `--zonder-cijfers` slaat P13/P32 over.
+- `kies.py <slug>`: kiest 6 P-codes (één per advertentie, 2·2·2) en 2 M-codes die de laatste 12 merken niet hadden (veld `refs` in `brands/<slug>.json`), max. 2 schermpatronen per set. `--zonder-cijfers` slaat P13/P32 over.
 - `pinterest.py <map> "zoekterm" ...`: verzamelt nieuwe pins met contactvellen voor de maandelijkse aanvulronde.
 
 ## Regels
@@ -11,7 +11,7 @@ Vervangt de oude referenties in Figma (bestand met de pagina "Referenties & temp
 1. Een P-code is de **vorm**; de invalshoek (N-code, `../CREATIEF.md` §3) kies je apart. Combineer vrij, bv. N13 Vergelijken in P15 Dit/dat of P14 Wij vs. zij.
 2. Neem uit een voorbeeld nooit tekst, cijfers, reviews, kortingen, merknamen of beelden over. Alles komt van de site van het merk (`feiten.txt`); productfoto's echt en onveranderd.
 3. Bekijk de voorbeeldlink voordat je bouwt (curl of browser); bouw de vorm na in HTML met de fonts, kleuren en foto's van het merk.
-4. Zet de gekozen codes in `brands/<slug>.json` als `"refs": {"ads": [...], "mails": [...]}` (zelfde volgorde als ad1–ad5, mail, mail2). Zonder dat veld kan `kies.py` niet rouleren.
+4. Zet de gekozen codes in `brands/<slug>.json` als `"refs": {"ads": [...], "mails": [...]}` (zelfde volgorde als ad1–ad6, mail, mail2). Zonder dat veld kan `kies.py` niet rouleren.
 5. Nieuwsbrief: de M-code is de ruggengraat; de vaste modules uit `CREATIEF.md` §7 (≥ 6 modules, productraster, bewijs, tweede fotoblok, USP, volledige footer) blijven verplicht.
 
 ## Aanvullen (maandelijks)

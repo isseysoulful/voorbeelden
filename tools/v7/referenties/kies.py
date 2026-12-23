@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kies per merk 5 advertentie-patronen (P-codes) en 2 nieuwsbrief-structuren (M-codes)
+"""Kies per merk 6 advertentie-patronen (2 TOF, 2 MOF, 2 BOF) (P-codes) en 2 nieuwsbrief-structuren (M-codes)
 uit tools/v7/referenties/catalogus.json, zodat opeenvolgende merken niet steeds
 dezelfde referenties krijgen.
 
@@ -22,6 +22,7 @@ REPO = os.path.abspath(os.path.join(HIER, '..', '..', '..'))
 UI = {"P03", "P04", "P05", "P06", "P07", "P08", "P09", "P31"}
 CIJFERS = {"P13", "P32"}
 VENSTER = 12
+AANTAL = 6  # Issey 23-12-2026: 2 per funnelstap
 
 
 def geschiedenis(slug):
@@ -68,7 +69,7 @@ def main():
             continue
         keuze.append(c)
         ui += c in UI
-        if len(keuze) == 5:
+        if len(keuze) == AANTAL:
             break
     mails = rangorde([g['code'] for g in cat['mails']], recent, 'mails', rnd)[:2]
     uit = {"ads": keuze, "mails": mails}

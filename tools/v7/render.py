@@ -2,7 +2,7 @@
 """Rendert advertenties en nieuwsbrieven uit HTML naar PNG (Chrome headless via Playwright).
 
 Gebruik: python3 tools/v7/render.py <werkmap> <slug-map>
-  <werkmap>/ad1.html … ad5.html  -> <slug-map>/src/ad1.png … (1080x1920)
+  <werkmap>/ad1.html … ad6.html  -> <slug-map>/src/ad1.png … (1080x1920)
   <werkmap>/mail.html, mail2.html -> <slug-map>/src/mail.png, mail2.png (600 breed, 2x, hele hoogte)
 Daarna maakt het <werkmap>/_controle.jpg: alle advertenties naast elkaar, om te bekijken.
 """

@@ -2,7 +2,7 @@
 
 Dit bestand is de bron voor WAT er gemaakt wordt en waar het aan moet voldoen. Het staat in de repo zodat elke productierun het kan lezen (de oude privédocs `outreach-v7.md` en `refs-catalogus.md` zijn voor de runs niet bereikbaar). Werkwijze en bestanden: `tools/v7/README.md`. Automatische controle: `tools/v7/qc.py`.
 
-Volgorde per merk: feiten verzamelen → 5 advertenties + 2 nieuwsbrieven in HTML → `qc.py` tot er 0 fouten zijn → `render.py` → zelf kijken met de checklist onderaan → pas dan de pagina.
+Volgorde per merk: feiten verzamelen → 6 advertenties + 2 nieuwsbrieven in HTML → `qc.py` tot er 0 fouten zijn → `render.py` → zelf kijken met de checklist onderaan → pas dan de pagina.
 
 ## 1. Eerlijkheid (harde regels, ook voor voorbeelden die niet live gaan)
 
@@ -14,13 +14,13 @@ Volgorde per merk: feiten verzamelen → 5 advertenties + 2 nieuwsbrieven in HTM
 - Productfoto's echt en onveranderd. Uitknippen (`cutout.py`) mag; kleur, vorm, label of verpakking aanpassen nooit. AI-beeld alleen voor een omgeving zonder product, max. 1 per merk, dan `"ai_sfeer": true` in de JSON. Twijfel je of een foto van het merk zelf AI is (te perfecte interieurs), gebruik dan liever een andere.
 - Nooit doen alsof het merk klant is of opdracht gaf.
 
-## 2. De set van vijf
+## 2. De set van zes
 
-- 2 TOF, 2 MOF, 1 BOF (in die volgorde), elk met een eigen invalshoek uit §3, elke code één keer per merk, niet dezelfde vijf codes als het vorige merk.
-- Minstens 4 verschillende lay-outfamilies uit §4 per set. Niet vijf keer "foto boven, wit kaartje met vinkjes onder" (dat gebeurde in de december-sets het vaakst).
+- 6 advertenties: 2 TOF, 2 MOF, 2 BOF (in die volgorde; Issey 23-12-2026: twee per stap, zodat geen stap van één advertentie afhangt). Elk met een eigen invalshoek uit §3, elke code één keer per merk, niet dezelfde codes als het vorige merk. De twee van een stap verschillen in invalshoek én vorm (bv. BOF: N17 Zekerheid + N16 Cadeau of N18 Deal, alleen als die echt bestaan; anders N10 Alles-in-één of N07 Varianten met echte prijzen).
+- Minstens 4 verschillende lay-outfamilies uit §4 per set. Niet zes keer "foto boven, wit kaartje met vinkjes onder" (dat gebeurde in de december-sets het vaakst).
 - Minstens 1 advertentie zonder kaartje of paneel: foto over het hele beeld met alleen kop en logo.
-- Koppen beginnen niet allemaal met hetzelfde woord of dezelfde vorm (niet vijf vragen).
-- Vorm per advertentie: draai `python3 tools/v7/referenties/kies.py <slug>` en bouw elke advertentie naar één van de vijf gekozen patronen (P-codes, zie `referenties/README.md`). Zet ze als `refs` in `brands/<slug>.json`, zodat het volgende merk andere krijgt.
+- Koppen beginnen niet allemaal met hetzelfde woord of dezelfde vorm (niet zes vragen).
+- Vorm per advertentie: draai `python3 tools/v7/referenties/kies.py <slug>` en bouw elke advertentie naar één van de zes gekozen patronen (P-codes, zie `referenties/README.md`). Zet ze als `refs` in `brands/<slug>.json`, zodat het volgende merk andere krijgt.
 
 ## 3. Invalshoeken (catalogus, gereconstrueerd uit 164 sets van december 2026)
 
@@ -97,5 +97,5 @@ Open `_controle.jpg`, `_qc.jpg` en beide mails en loop dit langs. Faalt iets en 
 4. Hiërarchie: één blikvanger, dan kop, dan de rest. Niets concurreert.
 5. Uitlijning en ruimte: alles op dezelfde marges, gelijke tussenruimtes, geen weeskinderen (één woord op een regel).
 6. Elk feit staat in feiten.txt met bron. Geen claim die het merk zelf niet maakt.
-7. Set: vijf echt verschillende ideeën en minstens vier lay-outs.
+7. Set: zes echt verschillende ideeën (twee per fase) en minstens vier lay-outs.
 8. Nieuwsbrieven: naast de benchmark gelegd, net zo rijk.
