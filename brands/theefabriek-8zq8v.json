@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "theefabriek-8zq8v",
+ "merk": "De Theefabriek",
+ "domein": "theefabriek.nl",
+ "lead_id": "SP-theefabriek.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#6f4161",
+ "kop": "Zes advertenties voor De Theefabriek, klaar om te testen.",
+ "kop_kort": "Een kerk vol thee, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team De Theefabriek, een kerk die jullie in 1990 voor één gulden kochten, Nederlands enige theemuseum en een webwinkel met meer dan 400 soorten losse thee: dat verhaal kennen vooral de mensen die al eens in Houwerzijl zijn geweest. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen uit de webwinkel. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "De theewinkel uit Houwerzijl, ook online",
+ "product": {
+  "naam": "De Theefabriek",
+  "tekst": "Dezelfde thee als in de theewinkel in de pastorie, zes verschillende redenen om online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van De Theefabriek zelf, alleen van anderen die jullie noemen (gezocht op 23-12-2026). De webwinkel verstuurt op werkdagen voor 13:00 besteld dezelfde dag, en museum en schenkerij zijn in december dicht, dus de webwinkel draagt nu alles.",
+ "waarom_jullie": "Sinds 1990 in een kerk in Houwerzijl, met Nederlands enige theemuseum, ruim 50.000 bezoekers per jaar en een webwinkel met meer dan 400 soorten losse thee, voor het overgrote deel biologisch.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van jullie zelf, terwijl jullie ruim 50.000 bezoekers per jaar ontvangen die na hun bezoek gewoon online thee kunnen bestellen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Deze kerk kostte één gulden.",
+   "invalshoek": "de maker",
+   "vraag": "Wat is De Theefabriek eigenlijk?",
+   "waarom": "Drie boogvensters met jullie eigen foto's van de kerk, het museum en de theeschenkerij, en het verhaal van jullie ontstaansgeschiedenis: het kerkpand werd gekocht voor één gulden en werd in 1990 De Theefabriek. Een opening die mensen doorvertellen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Losse thee. Vaste prik.",
+   "invalshoek": "het gevoel",
+   "vraag": "Heb ik zin in thee?",
+   "waarom": "Jullie eigen productfoto van Jasmin Dragon Pearls over het hele beeld, met een korte woordgrap en één regel: ruim 400 soorten, voor het overgrote deel biologisch. Geen kaartje, alleen thee."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat je bij ons vindt",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom zou ik hier bestellen?",
+   "waarom": "Een notitie zoals op je telefoon, met wat jullie zelf over de theewinkel zeggen: meer dan 400 soorten, grotendeels biologisch, van China tot Colombia, en eerst proeven met een monster van 8 gram."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke kleur wordt het?",
+   "invalshoek": "varianten",
+   "vraag": "Welke theepot past bij mij?",
+   "waarom": "Een kop met jullie Price & Kensington-theepotten ertussen, in vier van de vijftien kleuren uit de webwinkel, met de echte vanafprijs. Laat zien dat er naast thee ook theegerei is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Zin in thee? Bestel voor 13:00.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wanneer heb ik het?",
+   "waarom": "Een label over jullie losse Grunneger Wadd'n met wat de webwinkel belooft: op werkdagen voor 13:00 besteld, zelfde dag verzonden, en gratis verzending vanaf €50. Zo valt de twijfel over levertijd weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Geef geen cadeau. Tenzij…",
+   "invalshoek": "cadeau",
+   "vraag": "Wat geef ik iemand die alles al heeft?",
+   "waarom": "Een omgekeerde kop met jullie eigen foto van de High Tea: de cadeaubon voor een High Tea vanaf €19,95, in een goudkleurige envelop en 2 jaar geldig. Een cadeau dat bezoekers naar Houwerzijl haalt."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Welkom",
+   "onderwerp": "Welkom in De Theefabriek",
+   "kop": "Welkom in De Theefabriek",
+   "tekst": "Een welkomstmail met jullie kerk bovenaan, een rij met vier zekerheden (verzending, biologisch, gratis verzending, Google-score), vier theeën om mee te beginnen en het theemuseum.",
+   "punten": [
+    "Vier zekerheden in één rij",
+    "Vier theeën met vanafprijs",
+    "Het museum, de schenkerij en drie getallen"
+   ]
+  },
+  {
+   "ref": "M04",
+   "type": "Wat zit erin",
+   "onderwerp": "Wat zit er in je kopje?",
+   "kop": "Wat zit er in je kopje?",
+   "tekst": "Een mail met vier theeën in grote cirkels, hoe je losse thee bestelt in drie stappen, een theepot erbij en waar jullie thee vandaan komt.",
+   "punten": [
+    "Vier theeën om te proeven",
+    "Bestellen in drie stappen",
+    "Van China tot Colombia"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P22",
+   "P33",
+   "P09",
+   "P34",
+   "P24",
+   "P12"
+  ],
+  "mails": [
+   "M10",
+   "M04"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
