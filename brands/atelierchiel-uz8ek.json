@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "atelierchiel-uz8ek",
+ "merk": "Atelier Chiel",
+ "domein": "atelierchiel.be",
+ "lead_id": "SP-atelierchiel.be",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#355347",
+ "kop": "Zes advertenties voor Atelier Chiel, klaar om te testen.",
+ "kop_kort": "Bloemen uit Henis, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Atelier Chiel, een bloemenwinkel waar je ook na sluitingstijd terechtkunt, aan de bloemenautomaat, in de zelfbedieningszone of bij de afhaalfrigo, en die levert van Borgloon tot in Maastricht: dat weten vooral de mensen die al eens langs de Bilzersteenweg reden. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen uit de webshop. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Verse boeketten uit Henis, ook online",
+ "product": {
+  "naam": "Atelier Chiel",
+  "tekst": "Dezelfde boeketten als in het atelier in Henis, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 6 advertenties van Atelier Chiel, van februari tot april 2026; sinds 12 april staat er niets nieuws (gezocht op 23-12-2026). Op de site zag ik geen aanmelding voor een nieuwsbrief, terwijl bloemen iets is wat mensen vaker kopen.",
+ "waarom_jullie": "Sinds 2007 een familiezaak in Henis, met een bloemenautomaat, een zelfbedieningszone en een afhaalfrigo die 24/24 open zijn, levering van Borgloon tot in Maastricht en eigen producten zoals de Wintergeur-kaars en huisgemaakte okkernotenwijn.",
+ "kans": "Jullie laatste Meta-advertentie startte op 12 april 2026 en ik zag geen nieuwsbriefaanmelding op de site, terwijl Valentijn en Moederdag eraan komen en jullie dag en nacht kunnen verkopen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Bloemen kopen, dag en nacht.", "invalshoek": "probleem en oplossing", "vraag": "Waar haal ik nog bloemen als alles dicht is?",
+   "waarom": "Een grote kop in jullie groen met 'tot 17 uur' doorgestreept en 'dag en nacht' in handschrift, met jullie foto uit het atelier eronder. Vertelt in één blik wat weinig bloemisten hebben: de bloemenautomaat en zelfbedieningszone buiten de openingsuren."},
+  {"fase": "TOF", "ref": "N06", "titel": "Meer dan 19 jaar bloemwerk.", "invalshoek": "de maker", "vraag": "Wie maakt mijn bloemen?",
+   "waarom": "Jullie bruidsboeket over het hele beeld, alleen met een kop en jullie eigen woorden: van verjaardagsboeket tot flowercloud boven je eretafel. Geen kaartje, het werk spreekt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Bloemen in een doosje voor € 36.", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?",
+   "waarom": "Het Bloemendoosje met handgeschreven pijltjes naar wat erin zit, zoals jullie het zelf omschrijven: bloemen in seizoenskleuren, een doosje in de kleur van de bloemen, zo op tafel. Haalt de twijfel weg bij online bloemen bestellen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo krijg je je bloemen.", "invalshoek": "hoe het werkt", "vraag": "Hoe bestel en haal ik af?",
+   "waarom": "Jullie winkel als achtergrond met vier opties als lijstje op een telefoonscherm: bestellen 7/7, 24/24 afhalen uit de frigo, ophalen bij 5 supermarkten of laten leveren voor € 6,50. Laat zien hoe makkelijk het is."},
+  {"fase": "BOF", "ref": "N17", "titel": "We leveren in 12 gemeenten.", "invalshoek": "zekerheid", "vraag": "Leveren jullie ook bij mij?",
+   "waarom": "Links de gemeenten waar jullie leveren, van Tongeren-Borgloon tot Maastricht, rechts het klassieke boeket vanaf € 25 en de levering voor € 6,50. Neemt de laatste vraag voor de bestelling weg."},
+  {"fase": "BOF", "ref": "N16", "titel": "Bloemen of wijn? Allebei.", "invalshoek": "cadeau", "vraag": "Wat geef ik als cadeau?",
+   "waarom": "Een venndiagram met bloemen en wijn, met in het midden jullie wijnkist met huisgemaakte okkernotenwijn en een bloemstuk voor € 59. Een cadeau dat alleen jullie hebben, voor wie twijfelt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Elke week vers gekozen", "kop": "Elke week vers gekozen",
+   "tekst": "Een welkomstmail met een grote kop en een foto uit het atelier, vier boeketten uit de webshop, Atelier Chiel in drie cijfers, bloemwerk voor feesten en de bloemenautomaat.",
+   "punten": ["Het atelier en wie er werkt", "Vier boeketten met webshopprijs", "Automaat en levering als reden om te bestellen"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Een cadeau voor elk moment", "kop": "Een cadeau voor elk moment",
+   "tekst": "Een cadeaumail met per moment een geschenk uit de webshop: verjaardag, zomaar, etentje en thuis, hoe bestellen werkt in drie stappen en het abonnement op een zijden boeket.",
+   "punten": ["Vier momenten, vier cadeaus", "Bestellen in drie stappen", "Abonnement voor elk seizoen"]}
+ ],
+ "refs": {"ads": ["P11", "P33", "P01", "P06", "P16", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
