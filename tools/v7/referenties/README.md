@@ -74,3 +74,7 @@ Vervangt de oude referenties in Figma (bestand met de pagina "Referenties & temp
 | M10 | Welkom met USP-rij | Hero, rij met 3-4 iconen (bezorging, materiaal, garantie), collectie-raster, over ons. |
 | M11 | Grote kop als opening | Opent met grote typografie en één sterk beeld; daaronder nog steeds de vaste modules (producten, bewijs, tweede fotoblok, USP, footer). |
 | M12 | Seizoenscollectie | Seizoenskop, raster van tegels per categorie met knoppen. |
+
+
+## Sjablonen
+Voor 18 advertentiepatronen en 6 mailstructuren staat een sjabloon klaar: `tools/v7/sjablonen/patronen.py` (ads, via `"patroon"` in merk.json) en de mailmodules in `tools/v7/sjablonen/maak.py`. Voorbeelden van ingevulde merk.json-bestanden (RØFF, KLOQ, Good Hair, 23-12-2026) staan buiten de repo in de projectbestanden (sprint/ws5-creative/test-renders-v2/).

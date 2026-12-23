@@ -6,11 +6,14 @@ Gebruik: python3 tools/v7/sjablonen/maak.py <werkmap>/merk.json
   Voorbeeld van merk.json: tools/v7/sjablonen/voorbeeld-merk.json. Regels: tools/v7/CREATIEF.md.
 
 Lay-outfamilies (CREATIEF.md §4): A foto vol beeld + scrim, B foto boven + vlak onder, C uitgeknipt product op kleur,
-D raster/vergelijking, E groot getal, F notitie (native). Alles valt binnen de Stories-veilige zone (y 250–1560).
+D raster/vergelijking, E groot getal, F notitie (native).
+Referentiepatronen (tools/v7/referenties/, P-codes): zet "patroon": "Pxx" bij een advertentie; sjablonen in patronen.py. Alles valt binnen de Stories-veilige zone (y 250–1560).
 De sjablonen zijn een startpunt: pas gerust per merk aan, maar laat qc.py daarna opnieuw draaien.
 """
 import json, sys, html
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from patronen import PATRONEN, hand_css
 
 E = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -55,6 +58,15 @@ def punten(items, kleur="var(--accent)", size=34):
 
 
 def ad(spec, a):
+    if a.get("patroon"):
+        if a["patroon"] not in PATRONEN:
+            raise ValueError(f"patroon {a['patroon']} heeft nog geen sjabloon (zie patronen.py); bouw die advertentie zelf in HTML")
+        body = PATRONEN[a["patroon"]](spec, a)
+        if a.get("band"):  # optionele fotostrook onderaan, voor elk patroon (vult lege onderkant)
+            by = a.get("band_y", 1500)
+            body += f'<img src="{E(a["band"])}" style="position:absolute;left:0;top:{by}px;width:1080px;height:{1920-by}px;object-fit:cover;object-position:{a.get("band_focus","center")}">'
+        return f"""<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>{base_css(spec, 1080, 1920)}\n{hand_css(spec)}</style></head>
+<body style="position:relative">{body}</body></html>"""
     fam = a["familie"]; k = spec["kleuren"]
     ky = 260 + spec.get("logo_h", 60) + 56   # kop begint onder het logo
     knop = f'<a class="btn" style="font-size:34px;padding:26px 46px">{E(a["knop"])}</a>' if a.get("knop") else ""
@@ -188,13 +200,80 @@ def m_footer(spec, m):
 <p style="font-size:13px;margin-top:18px">{m.get('social', '')}</p><p style="font-size:12px;opacity:.7;margin-top:10px;line-height:1.5">{m.get('adres', '')}<br>Je ontvangt deze mail omdat je je hebt aangemeld via {E(spec.get('domein', ''))}. <u>Afmelden</u></p></div>"""
 
 
+# ---- modules voor de mailstructuren uit tools/v7/referenties (M03, M04, M05, M07, M10, M11) ----
+
+def m_notities(spec, m):
+    """M03: product + handgeschreven notitie ernaast, afwisselend links/rechts. Alleen echte feiten of echte teamkeuzes met bron."""
+    rijen = ""
+    for i, it in enumerate(m["items"]):
+        img = f'<img src="{E(it["foto"])}" style="width:250px;height:250px;object-fit:{it.get("fit","contain")};background:#fff;border-radius:14px;flex:none">'
+        txt = (f'<div style="flex:1"><div class="hand" style="font-size:30px;line-height:1.05;color:{m.get("kleur","var(--accent)")};transform:rotate({-2 if i % 2 == 0 else 2}deg)">{it["notitie"]}</div>'
+               f'<div style="font-size:15px;font-weight:600;margin-top:14px">{it["naam"]}</div><div style="font-size:13.5px;opacity:.8;margin-top:3px">{it.get("prijs","")}</div></div>')
+        rijen += f'<div style="display:flex;gap:26px;align-items:center;margin-top:22px">{img + txt if i % 2 == 0 else txt + img}</div>'
+    knop = f'<div style="text-align:center;margin-top:24px"><a class="btn" style="font-size:14px;padding:13px 26px">{E(m["knop"])}</a></div>' if m.get("knop") else ""
+    return f'<div style="padding:30px 32px;background:{m.get("vlak","var(--licht)")}"><h2 class="kop" style="font-size:26px;text-align:center">{m["kop"]}</h2>{rijen}{knop}</div>'
+
+
+def m_cirkels(spec, m):
+    """M04: ingrediënten of materialen in grote cirkels, elk met één zin."""
+    items = m["items"]; w = 168 if len(items) == 3 else 240
+    c = "".join(f'<div style="width:{w}px;text-align:center"><img src="{E(x["foto"])}" style="width:{w-24}px;height:{w-24}px;border-radius:50%;object-fit:cover;object-position:{x.get("focus","center")};display:block;margin:0 auto;border:4px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.08)">'
+                f'<div class="kop" style="font-size:18px;margin-top:12px">{x["naam"]}</div><div style="font-size:13px;line-height:1.4;margin-top:4px;opacity:.85">{x["zin"]}</div></div>' for x in items)
+    return f'<div style="padding:32px 24px;background:{m.get("vlak","var(--licht)")}"><h2 class="kop" style="font-size:26px;text-align:center">{m["kop"]}</h2>{("<p style=text-align:center;font-size:14px;margin-top:6px>" + m["zin"] + "</p>") if m.get("zin") else ""}<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:22px 18px;margin-top:22px">{c}</div></div>'
+
+
+def m_momenten(spec, m):
+    """M05: raster van momenten (ochtend/avond, stap 1-2-3-4), foto met label en één regel."""
+    t = "".join(f'<div style="width:270px"><div style="position:relative;height:300px;border-radius:12px;overflow:hidden"><img src="{E(x["foto"])}" style="width:100%;height:100%;object-fit:{x.get("fit","cover")};object-position:{x.get("focus","center")};background:#fff">'
+                f'<span style="position:absolute;left:12px;top:12px;background:#fff;color:var(--ink);font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px">{x["moment"]}</span></div>'
+                f'<div style="font-size:15px;font-weight:600;margin-top:10px">{x["naam"]}</div><div style="font-size:13px;line-height:1.4;opacity:.8;margin-top:2px">{x.get("regel","")}</div></div>' for x in m["items"])
+    return f'<div style="padding:30px 24px;background:{m.get("vlak","var(--bg)")}"><h2 class="kop" style="font-size:26px;text-align:center">{m["kop"]}</h2><div style="display:flex;flex-wrap:wrap;gap:20px 12px;margin-top:20px">{t}</div></div>'
+
+
+def m_menu(spec, m):
+    """M07: producten als menukaart: ronde foto, naam, één regel en prijs, afwisselend links/rechts."""
+    r = ""
+    for i, x in enumerate(m["items"]):
+        img = f'<img src="{E(x["foto"])}" style="width:150px;height:150px;border-radius:50%;object-fit:{x.get("fit","cover")};object-position:{x.get("focus","center")};background:#fff;flex:none">'
+        txt = f'<div style="flex:1;text-align:{"left" if i % 2 == 0 else "right"}"><div style="display:flex;gap:10px;align-items:baseline;{"" if i % 2 == 0 else "flex-direction:row-reverse;"}"><span class="kop" style="font-size:20px">{x["naam"]}</span><span style="flex:1;border-bottom:2px dotted rgba(0,0,0,.3)"></span><span style="font-size:15px;font-weight:600">{x.get("prijs","")}</span></div><div style="font-size:13.5px;line-height:1.4;margin-top:6px;opacity:.85">{x["regel"]}</div></div>'
+        r += f'<div style="display:flex;gap:22px;align-items:center;padding:16px 0;border-top:{"0" if i == 0 else "1px solid rgba(0,0,0,.08)"}">{img + txt if i % 2 == 0 else txt + img}</div>'
+    knop = f'<div style="text-align:center;margin-top:18px"><a class="btn" style="font-size:14px;padding:13px 26px">{E(m["knop"])}</a></div>' if m.get("knop") else ""
+    return f'<div style="padding:30px 36px;background:{m.get("vlak","var(--licht)")}"><div style="text-align:center;font-size:12px;letter-spacing:.12em;opacity:.7">{m.get("boven","")}</div><h2 class="kop" style="font-size:28px;text-align:center;margin-top:4px">{m["kop"]}</h2><div style="margin-top:12px">{r}</div>{knop}</div>'
+
+
+ICONEN = {"truck": '<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/>',
+          "blad": '<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 7-7"/>',
+          "hart": '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
+          "ster": '<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/>',
+          "hand": '<path d="M7 12V6a1.5 1.5 0 0 1 3 0v5m0-6a1.5 1.5 0 0 1 3 0v6m0-5a1.5 1.5 0 0 1 3 0v6m0-3a1.5 1.5 0 0 1 3 0v4a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a1.5 1.5 0 0 1 2.5-1.6L7 14"/>',
+          "pakket": '<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5zM3 7.5l9 4.5 9-4.5M12 12v9"/>',
+          "boom": '<path d="M12 21v-6M7 15h10l-5-11z"/>',
+          "recycle": '<path d="M7 7 9.5 3h5L17 7M20 14l2-4M4 14l-2-4M8 20h8M6 10l-2 4 4 6M18 10l2 4-4 6"/>'}
+
+
+def m_iconen(spec, m):
+    """M10: rij met 3-4 iconen en korte tekst (bezorging, materiaal, garantie)."""
+    t = "".join(f'<div style="flex:1;text-align:center;padding:0 8px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{ICONEN.get(x.get("icoon"),"")}</svg>'
+                f'<div style="font-size:14px;font-weight:600;margin-top:8px">{x["titel"]}</div><div style="font-size:12.5px;line-height:1.35;margin-top:3px;opacity:.8">{x.get("tekst","")}</div></div>' for x in m["items"])
+    return f'<div style="display:flex;padding:26px 16px;background:{m.get("vlak","var(--bg)")};border-bottom:1px solid rgba(0,0,0,.07)">{t}</div>'
+
+
+def m_grotekop(spec, m):
+    """M11: opening met grote typografie en één sterk beeld."""
+    knop = f'<a class="btn" style="font-size:14px;padding:13px 26px;margin-top:20px">{E(m["knop"])}</a>' if m.get("knop") else ""
+    return f"""<div style="padding:34px 30px 0;background:{m.get('vlak','var(--bg)')}"><h1 class="kop" style="font-size:{m.get('size',76)}px;line-height:.95;letter-spacing:-0.02em">{m['kop']}</h1>
+<p style="font-size:16px;line-height:1.5;margin-top:16px;max-width:460px">{m.get('zin','')}</p>{knop}</div>
+<div style="padding:26px 0 0;background:{m.get('vlak','var(--bg)')}"><img src="{E(m['foto'])}" style="width:100%;height:{m.get('h',460)}px;object-fit:cover;display:block;object-position:{m.get('focus','center')}"></div>"""
+
+
 MODULES = {"balk": m_balk, "header": m_header, "hero": m_hero, "producten": m_producten, "tegels": m_tegels, "stappen": m_stappen,
-           "quote": m_quote, "fotoblok": m_fotoblok, "split": m_split, "usp": m_usp, "footer": m_footer}
+           "quote": m_quote, "fotoblok": m_fotoblok, "split": m_split, "usp": m_usp, "footer": m_footer,
+           "notities": m_notities, "cirkels": m_cirkels, "momenten": m_momenten, "menu": m_menu, "iconen": m_iconen, "grotekop": m_grotekop}
 
 
 def mail(spec, m):
     body = "\n".join(MODULES[x["type"]](spec, x) for x in m["modules"])
-    return f"""<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>{base_css(spec, 600)}</style></head><body>{body}</body></html>"""
+    return f"""<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>{base_css(spec, 600)}\n{hand_css(spec)}</style></head><body>{body}</body></html>"""
 
 
 def main(path):
