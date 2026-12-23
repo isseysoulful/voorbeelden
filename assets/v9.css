@@ -84,3 +84,31 @@ picture{display:contents}
 .extra9{max-width:1000px;margin:clamp(24px,3vw,36px) auto 0;padding:22px 24px;border-radius:22px;background:var(--night);color:#fff;text-align:left}
 .extra9 strong{display:block;font-weight:500;font-size:19px;letter-spacing:-.03em}
 .extra9 p{margin:6px 0 0;color:var(--muted-d);font-size:15.5px;max-width:62ch}
+
+/* invalshoeken op een tijdlijn: kennismaken → overtuigen → kopen, met de eigen advertenties per stap */
+.fl{list-style:none;margin:clamp(40px,5vw,64px) auto 0;padding:0;max-width:1080px;display:grid;gap:34px;position:relative;text-align:left}
+.fl::before,.fl::after{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line);border-radius:2px}
+.fl::after{background:var(--ink);transform-origin:top;transform:scaleY(var(--ff,1));transition:transform 1.6s cubic-bezier(.4,0,.2,1)}
+.js .fl-sec:not(.in) .fl{--ff:0}
+.fl-step{position:relative;padding-left:34px}
+.fl-step::before{content:"";position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--ink);z-index:1;transition:background .3s,box-shadow .3s}
+.js .fl-sec:not(.in) .fl-step::before{background:#fff;box-shadow:0 0 0 2px #D5D7DE}
+.fl-step:nth-child(2)::before{transition-delay:.5s}.fl-step:nth-child(3)::before{transition-delay:1s}
+.fl-n{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
+.fl-step h3{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.045em}
+.fl-wie{margin:8px 0 0;font-size:15.5px;color:var(--text)}
+.fl-doel{margin:2px 0 0;font-size:15px;color:var(--muted)}
+.fl-ads{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.fl-ads li{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:16px;padding:8px 14px 8px 8px}
+.fl-thumb{flex:none;width:54px!important;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.fl-thumb img{width:54px;height:96px;object-fit:cover}
+.fl-ads b{display:block;font-weight:500;font-size:16px;letter-spacing:-.02em}
+.fl-ads span{display:block;margin-top:2px;font-size:14.5px;color:var(--muted);line-height:1.35}
+.fl-end{max-width:62ch;margin:clamp(28px,4vw,44px) auto 0;text-align:center;font-size:15.5px;color:var(--muted)}
+@media (min-width:860px){
+  .fl{grid-template-columns:repeat(3,1fr);gap:24px}
+  .fl::before,.fl::after{left:6px;right:6px;top:5px;bottom:auto;width:auto;height:2px}
+  .fl::after{transform-origin:left;transform:scaleX(var(--ff,1))}
+  .fl-step{padding:34px 0 0}
+  .fl-step::before{top:0}
+}

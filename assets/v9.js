@@ -18,3 +18,12 @@
   box.addEventListener('input', update);
   update();
 })();
+
+(() => {
+  // Tijdlijn met invalshoeken loopt vol zodra hij in beeld is.
+  const sec = document.querySelector('.fl-sec');
+  if (!sec) return;
+  if (!('IntersectionObserver' in window)) return sec.classList.add('in');
+  const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sec.classList.add('in'); io.disconnect(); } }, { threshold: .25 });
+  io.observe(sec);
+})();

@@ -87,11 +87,12 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     ads = d["advertenties"]
     assert all(a["fase"] in FASE for a in ads), "fase moet TOF/MOF/BOF zijn"
     if (ROOT / slug / "src" / "ad1.png").exists():
-        import importlib.util as _ilu  # load tools/v7/build_page.py by path (a plain import finds v8's build_page first)
-        _spec = _ilu.spec_from_file_location("v7_build_page", ROOT / "tools" / "v7" / "build_page.py")
-        _m = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_m)
-        imgs = _m.imgs
-        imgs(slug, d)
+        # tools/v7/build_page.py op bestandspad laden: op naam zou Python tools/v8/build_page.py pakken (geen imgs)
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("v7_build_page", ROOT / "tools" / "v7" / "build_page.py")
+        v7 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(v7)
+        v7.imgs(slug, d)
     assert (ROOT / slug / "img" / "ad1.jpg").exists(), f"geen beelden in {slug}/img/"
     images(slug)
 
@@ -106,6 +107,13 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     wa = f"https://wa.me/{WA}?text=" + quote(f"Hoi Issey, ik heb de voorbeelden voor {merk} gezien.")
     mailto = f"mailto:{MAIL}?subject=" + quote(f"Voorbeelden voor {merk}")
     kop = d.get("kop_kort") or f"{tw} advertenties voor {merk}, klaar om te testen."
+    # Standaard vanaf 23-12 (Issey): zes advertenties, twee per stap van de funnel
+    verdeling = {f: sum(a["fase"] == f for a in ads) for f in FASE}
+    if list(verdeling.values()) != [2, 2, 2]:
+        print(f"let op {slug}: verdeling {verdeling}, standaard is 2 per stap (6 advertenties)", file=sys.stderr)
+    for w_, getal in TELWOORD.items():
+        if w_ != n and re.search(rf"\b{getal}\b", kop, re.I):
+            print(f"let op {slug}: kop_kort noemt '{getal}' maar er zijn {n} advertenties", file=sys.stderr)
     img = ROOT / slug / "img"
     mails = [m for k, m in enumerate(d.get("nieuwsbrieven", [])[:2]) if (img / ("mail.jpg" if k == 0 else "mail2.jpg")).exists()] if L["nieuwsbrieven"] else []
     n_mail = len(mails)
@@ -143,6 +151,33 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
         f'<figcaption><span>{i} van {n} · {FASE[a["fase"]]} · {e(a["titel"])}</span>{e(a.get("waarom", ""))}</figcaption></figure>'
         for i, a in enumerate(ads, 1)
     )
+
+    # Invalshoeken op een tijdlijn (terug uit v7, Issey 23-12): per stap van de funnel de advertenties met hun invalshoek en klantvraag
+    FASE_UITLEG = {
+        "TOF": ("Mensen die {merk} nog niet kennen.", "Doel: stoppen met scrollen en nieuwsgierig worden."),
+        "MOF": ("Mensen die jullie al eens zagen, maar twijfelen.", "Doel: hun vragen beantwoorden."),
+        "BOF": ("Mensen die bijna bestellen.", "Doel: het laatste duwtje, zonder risico."),
+    }
+    stappen_fl, idx = "", 0
+    for k, f in enumerate(("TOF", "MOF", "BOF"), 1):
+        ga = [(i, a) for i, a in enumerate(ads, 1) if a["fase"] == f]
+        if not ga:
+            continue
+        items = "".join(
+            f'<li><button class="ph-btn fl-thumb" type="button" data-i="{i-1}" aria-label="Bekijk advertentie {i} groot">'
+            f'<picture><source type="image/webp" srcset="img/ad{i}-s.webp"><img src="img/ad{i}-s.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"></picture></button>'
+            f'<div><b>{e((a.get("invalshoek") or a["titel"])[:1].upper() + (a.get("invalshoek") or a["titel"])[1:])}</b>'
+            + (f'<span>&ldquo;{e(a["vraag"])}&rdquo;</span>' if a.get("vraag") else "") + '</div></li>'
+            for i, a in ga)
+        wie, doel = FASE_UITLEG[f]
+        stappen_fl += (f'<li class="fl-step"><span class="fl-n">Stap {k}</span><h3>{FASE[f]}</h3>'
+                       f'<p class="fl-wie">{e(fill(wie))}</p><p class="fl-doel">{e(doel)}</p><ul class="fl-ads" role="list">{items}</ul></li>')
+    funnel_html = f'''<section class="sec fl-sec" id="invalshoeken"><div class="wrap">
+<div class="center"><h2>Waarom vijf verschillende advertenties?</h2>
+<p class="lead">Niet iedereen koopt om dezelfde reden, en niet iedereen is meteen klaar om te kopen. Elke advertentie heeft daarom een eigen invalshoek: de reden waarom iemand koopt. En elke stap, van eerste blik tot bestelling, krijgt zijn eigen advertenties.</p></div>
+<ol class="fl" role="list">{stappen_fl}</ol>
+<p class="fl-end">We testen de invalshoeken naast elkaar. Na een paar dagen zie je welke het meest oplevert. Daar maken we er meer van, en wat niet werkt, gaat eruit.</p>
+</div></section>'''.replace("Waarom vijf", "Waarom " + tw.lower())
 
     gm_rows, gm_msgs = "", ""
     tijden = ["09:41", "08:12"]
@@ -290,6 +325,8 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
 <ul class="phones" role="list" style="--n:{n}">{cards}</ul>
 <div class="ph-nav"><button class="ph-prev" type="button" aria-label="Vorige advertentie"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m15 6-6 6 6 6 1.4-1.4-4.6-4.6 4.6-4.6z"/></svg></button><button class="ph-next" type="button" aria-label="Volgende advertentie"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m9 6 6 6-6 6-1.4-1.4 4.6-4.6-4.6-4.6z"/></svg></button></div>
 </section>
+
+{funnel_html}
 
 <section class="sec wa-sec" id="bericht"><div class="wrap center">
 <p class="sv-kicker">Een berichtje van Issey</p>

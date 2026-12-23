@@ -1,6 +1,6 @@
-# v9-voorbeeldpagina's (CONCEPT, 22-12-2026)
+# v9-voorbeeldpagina's (standaard voor nieuwe pagina's vanaf 23-12-2026)
 
-Nog niet in gebruik. v8 (`tools/v8/README.md`) blijft de standaard tot Issey v9 goedkeurt. Al verstuurde pagina's nooit opnieuw bouwen.
+Issey gaf 23-12 akkoord om met v9 te produceren. Al verstuurde pagina's nooit opnieuw bouwen.
 
 v9 = v8 (zelfde JSON, beelden, huisstijl, hero, advertenties, WhatsApp-noot, Gmail-inbox, afsluiter) plus:
 
@@ -10,6 +10,7 @@ v9 = v8 (zelfde JSON, beelden, huisstijl, hero, advertenties, WhatsApp-noot, Gma
 | "Zo werken we samen": drie stappen + de week als één regel | v8 had stappen, week en diensten in drie secties die hetzelfde vertelden |
 | Prijsblok in twee varianten (`--prijzen=zichtbaar` / `aanvraag`) | Om te testen of zichtbare prijzen meer of minder gesprekken opleveren |
 | Rekenvoorbeeld met instelbare, zichtbare aanname (1,5 / 2 / 3 euro omzet per euro budget), budget + vergoeding = investering, en "omzet is geen winst" | v8 noemde "2 tot 3 keer het budget" als gemiddelde zonder bron |
+| "Waarom vijf verschillende advertenties?" (23-12, terug uit v7 op verzoek van Issey): tijdlijn Kennismaken → Overtuigen → Kopen met per stap de eigen advertenties, hun invalshoek en de klantvraag; tik op een advertentie opent hem groot | Laat zien dat er een plan achter zit, voor kleinere merken die zelf weinig van marketing weten |
 | "Wie maakt dit?": Issey's achtergrond (alleen wat Issey zelf aangaf), geen logo's of reviews | Vertrouwen: wie zit erachter |
 | Webp naast jpg, advertenties 3+ lazy | Mobiel ±55% minder data (Tokkenspel: 1,9 MB → 0,86 MB) |
 | Modules per lane (`lanes.json`) | Andere stappen, pakketten en rekenvoorbeeld per branche |
@@ -32,3 +33,6 @@ Ontbreekt `waarom_jullie` of `kans`, dan valt die regel weg en waarschuwt het sc
 
 ## Pakketten
 `pakketten.json` is een kopie van het concept in `/mnt/project-files/sprint/ws8-pricing/PACKAGES.md` (nog niet goedgekeurd). Prijzen veranderen alleen daar en dan hier.
+
+## Zes advertenties (vanaf 23-12, Issey)
+Standaard zijn er zes advertenties: twee per stap (TOF, MOF, BOF). De pagina past zich aan elk aantal aan (koppen, tijdlijn, lightbox), maar het script waarschuwt als de verdeling niet 2/2/2 is, of als `kop_kort` een ander aantal noemt dan er advertenties zijn (bv. "Vijf redenen…" bij zes advertenties).
