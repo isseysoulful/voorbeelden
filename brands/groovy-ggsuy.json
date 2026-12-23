@@ -1,0 +1,48 @@
+{
+"v": 9,
+"slug": "groovy-ggsuy",
+"merk": "Groovy Magnets",
+"domein": "groovymagnets.com",
+"lead_id": "SP-groovymagnets.com",
+"lane": "wonen",
+"prijzen": "aanvraag",
+"accent": "#E54B4B",
+"kop": "Zes advertenties voor Groovy Magnets, klaar om te testen.",
+"kop_kort": "Een magnetische wand in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team Groovy Magnets, jullie maken modulaire muurbekleding uit Antwerpen: magneetbehang en magneetstickers als basis, met stalen toppings van een lokaal metaalatelier erop. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde magnetische wand",
+"product": {
+"naam": "Magneetbehang en toppings",
+"tekst": "Dezelfde magnetische wand, zes verschillende redenen om eraan te beginnen. Elke reden wordt een eigen advertentie."
+},
+"fan": [2, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 9 actieve advertenties van Groovy Magnets, de nieuwste gestart op 16 december 2026, met koppen als 'Shop onze magneetstickers' en 'Ontdek ons magneetbehang'.",
+"waarom_jullie": "Lies en Pieter ontwerpen in Antwerpen modulaire muurbekleding zonder boren; de stalen toppings komen van een lokaal metaalatelier, in beperkte oplages, en worden in jullie eigen atelier geassembleerd.",
+"kans": "Jullie actieve Meta-advertenties noemen vooral het product ('Shop onze magneetstickers'); hoe het werkt, de Black box als begin en de gratis stalen hebben nog geen eigen advertentie.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Een muur vol ideeën", "invalshoek": "probleem en oplossing", "vraag": "Moet ik weer gaatjes boren?",
+ "waarom": "Het probleem dat iedereen kent, doorgestreept: gaatjes in de muur. Jullie eigen zin over boren als voltooid verleden tijd, met de roze schapjes als antwoord eronder."},
+{"fase": "TOF", "ref": "N02", "titel": "Ophangen zonder boren.", "invalshoek": "het gevoel", "vraag": "Hoe ziet dat er thuis uit?",
+ "waarom": "Jullie eigen foto over het hele beeld, alleen de kop en het logo: iemand die een plankje op een burgundy sticker zet. Het moment, niet de productlijst."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo werkt een magnetische wand.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt dat precies?",
+ "waarom": "Wie het concept niet kent, haakt af bij magneetbehang. Twee cirkels leggen het uit zoals jullie site: kies je basis, voeg toppings toe, en schuif zo vaak je wilt."},
+{"fase": "MOF", "ref": "N09", "titel": "Gemaakt in Antwerpen.", "invalshoek": "transparantie", "vraag": "Wie maakt dit en waar?",
+ "waarom": "Een Instagram-post van groovy_magnets met jullie blauwe wand en wat jullie zelf vertellen: stalen toppings van een lokaal metaalatelier, in beperkte oplages, geassembleerd in jullie atelier."},
+{"fase": "BOF", "ref": "N10", "titel": "Alles om meteen te beginnen.", "invalshoek": "alles-in-één", "vraag": "Waar begin ik?",
+ "waarom": "De Black box als instap, met wat erin zit op een prijskaartje: krijtbord magneetsticker 34 x 44 cm, multi-pencil met pennenhouder en een houten wandplankje, voor €62,95."},
+{"fase": "BOF", "ref": "N17", "titel": "Koop nog geen behang.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt?",
+ "waarom": "Een omgekeerde kop die twijfel wegneemt: eerst de gratis staalwaaier. Daaronder wat al op jullie site staat: verzonden binnen 1 tot 2 dagen en 14 dagen retour."}
+],
+"nieuwsbrieven": [
+{"ref": "M03", "type": "Welkom met reviews", "onderwerp": "Een muur die met je meeverandert", "kop": "Een muur die met je meeverandert.",
+ "tekst": "Een welkomstmail met drie producten en wat klanten er zelf over schreven, Lies en Pieter met jullie verhaal, de feiten over verzenden, stalen en retour, en jullie blauwe wand.",
+ "punten": ["Drie producten met echte reviews", "Dat zijn Lies en Pieter", "Gratis stalen, 14 dagen retour"]},
+{"ref": "M06", "type": "Gebruik per ruimte", "onderwerp": "Welke muur is de volgende?", "kop": "Welke muur is de volgende?",
+ "tekst": "Een inspiratiemail met vier plekken voor een magnetische wand (keuken, kinderkamer, toilet, bureau), elk met het product en de prijs, vier toppings om mee te schuiven en een review van Inge.",
+ "punten": ["Vier ruimtes, vier producten", "Toppings met prijs", "Review over het toilet"]}
+],
+"refs": {"ads": ["P11", "P20", "P17", "P08", "P24", "P12"], "mails": ["M03", "M06"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

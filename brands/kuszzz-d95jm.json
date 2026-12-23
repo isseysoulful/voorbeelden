@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "kuszzz-d95jm",
+ "merk": "KUSzzz",
+ "domein": "kuszzz.com",
+ "lead_id": "SP-kuszzz.com",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#16150F",
+ "kop": "Zes advertenties voor KUSzzz, klaar om te testen.",
+ "kop_kort": "Horecakussens op maat, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor horecaondernemers, gemaakt met jullie eigen projectfoto's en de informatie van jullie site.",
+ "noot": "Hoi team KUSzzz, sinds 2011 maken jullie kussens en stoffering op maat in jullie eigen atelier in Eygelshoven, met een 4,9 uit 99 Google reviews en terrassen van Roermond tot Delft. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, gericht op horeca, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde horecakussens",
+ "product": {
+  "naam": "Horecakussens op maat",
+  "tekst": "Dezelfde kussens uit jullie atelier, zes verschillende redenen om gratis inmeten te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 35 advertenties van KUSzzz uit 2026, maar sinds de reeks van begin juli loopt er niets meer, en de nieuwste gingen over loungesets voor thuis. Op de site zag ik geen aanmelding voor een nieuwsbrief, terwijl horecaklanten elk seizoen terugkomen voor wassen, opslag en vervanging.",
+ "waarom_jullie": "Sinds 2011 handgemaakt in een eigen atelier in Eygelshoven, met gratis inmeten in heel Nederland en België, een prijs nog tijdens het bezoek en een 4,9 uit 99 Google reviews.",
+ "kans": "Jullie horecapagina zegt het zelf: wie in de winter inmeet, heeft de kussens klaar voor de eerste terrasdag. Dat is precies het moment voor advertenties en een mail aan horecazaken, en daar zag ik nu niets van.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eén drankje wordt er twee.", "invalshoek": "het gevoel", "vraag": "Wat levert een goed kussen mijn zaak op?", "waarom": "Jullie eigen zin van de horecapagina als kop, met drie terrassen die jullie inrichtten in boogvensters. Het gaat om langer blijven zitten, niet om het kussen."},
+  {"fase": "TOF", "ref": "N06", "titel": "Hebben wij u ooit laten zitten?", "invalshoek": "de maker", "vraag": "Wie zit er achter dit bedrijf?", "waarom": "De vraag waarmee jullie zelf samenvatten hoe je werkt, met jullie eigen foto in een kader op stof. Een familiebedrijf met een eigen atelier, dat vertrouwen wil je laten zien."},
+  {"fase": "MOF", "ref": "N14", "titel": "Gemaakt voor een vol terras.", "invalshoek": "kenmerken", "vraag": "Kan dit tegen een druk terras?", "waarom": "Lijntjes naar drie dingen van jullie site op een echte terrasstoel: het geborduurde logo, linten of klittenband en snel drogend schuim."},
+  {"fase": "MOF", "ref": "N09", "titel": "Dit hangt aan elk kussen.", "invalshoek": "transparantie", "vraag": "Waar en hoe wordt het gemaakt?", "waarom": "Het KUSzzz-label als etiket: eigen atelier, zelf ingemeten, levertijd, servicegarantie en geen lagelonenlanden. Allemaal van jullie site."},
+  {"fase": "BOF", "ref": "N16", "titel": "Bestel nog geen terraskussens.", "invalshoek": "seizoen", "vraag": "Wanneer moet ik bestellen?", "waarom": "Een omgekeerde kop met een voorwaarde: tenzij je ze klaar wilt hebben voor de eerste terrasdag. Jullie eigen advies over inmeten in de winter."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo zit het bij KUSzzz.", "invalshoek": "zekerheid", "vraag": "Waar zit ik aan vast?", "waarom": "Een notitie met wat al vaststaat voor je belt: gratis inmeten, de prijs tijdens het bezoek, 2 jaar servicegarantie en melden zonder kosten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Seizoensmail horeca", "onderwerp": "Klaar voor de eerste terrasdag", "kop": "Klaar voor de eerste terrasdag.", "tekst": "Een mail aan horecazaken in de winter: wat jullie maken als een menukaart, hoe het traject gaat en wat er na levering geregeld is.", "punten": ["Terras-, lounge-, sier- en plofkussens en borduren als menukaart", "Zo gaat het in vier stappen, met de prijs tijdens het bezoek", "Wassen en winteropslag na levering"]},
+  {"ref": "M03", "type": "Bewijsmail", "onderwerp": "Een echte upgrade van je terras", "kop": "Een echte upgrade van je terras.", "tekst": "Een mail met echte Google reviews van horecazaken, naast foto's van jullie projecten, plus wie er achter KUSzzz zit.", "punten": ["Drie echte reviews als handgeschreven notities", "2011, 2 jaar servicegarantie en inmeten in NL en BE", "Eén aanspreekpunt en de showroom in Eygelshoven"]}
+ ],
+ "refs": {"ads": ["P22", "P21", "P02", "P27", "P12", "P09"], "mails": ["M07", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

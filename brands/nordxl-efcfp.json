@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "nordxl-efcfp",
+ "merk": "NordXL",
+ "domein": "nordxl.nl",
+ "lead_id": "SP-nordxl.nl",
+ "lane": "wonen",
+ "prijzen": "aanvraag",
+ "accent": "#c4161c",
+ "kop": "Zes advertenties voor NordXL, klaar om te testen.",
+ "kop_kort": "Van eettafel tot badmeubel: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team NordXL, jullie ontwerpen en maken meubels op maat in jullie eigen fabriek in Groningen, met een showroom ernaast en een winkel in Appingedam. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond jullie eiken meubels, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde eiken meubels op maat",
+ "product": {
+  "naam": "Eiken meubels op maat",
+  "tekst": "Dezelfde meubels, zes verschillende redenen om er een te laten maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 23 advertenties van NordXL, de laatste van september 2026, en bijna allemaal draaien ze om 30% korting. Een reeks die laat zien hoe maatwerk bij jullie werkt, van eerste kennismaking tot de twijfel vlak voor de aankoop, zag ik er niet tussen.",
+ "waarom_jullie": "NordXL ontwerpt alle meubelen zelf en maakt ze op bestelling in de eigen fabriek in Groningen, met een showroom bij de fabriek en een winkel in Appingedam. Bezorgen doen jullie meerdere keren per week met een eigen vrachtwagen.",
+ "kans": "Jullie hebben alles al in huis voor advertenties die niet op korting leunen: een configurator waarin je zelf de maat kiest, echte vanafprijzen, een showroom zonder afspraak en veel foto's van meubels in echte huizen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Een tafel die net niet past.",
+   "invalshoek": "herkenning",
+   "vraag": "Waarom past die tafel nooit precies?",
+   "waarom": "Een herkenbaar probleem doorgestreept en vervangen door jullie antwoord: precies op maat. Met jullie foto van tafel Juna, voor wie NordXL nog niet kent."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Op maat gemaakt in Groningen.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt mijn meubel eigenlijk?",
+   "waarom": "Twee meldingen zoals op een telefoon: je tafel gaat de werkplaats in, en het voorstel voor de bezorging. Laat zien dat jullie zelf maken en zelf bezorgen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo bestel je een tafel op maat.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt maatwerk bestellen?",
+   "waarom": "Drie stappen als notitie: model kiezen, maat en afwerking bepalen, en jullie maken hem. Met tafel Amalia. Haalt de drempel weg voor wie maatwerk ingewikkeld vindt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Ook je badkamer, van massief eiken.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar is het van gemaakt?",
+   "waarom": "Badkamermeubel Rick met drie aanwijzingen van jullie productpagina: massief eikenhout, ingezaagde fronten en maat naar keuze. Laat zien dat NordXL meer is dan tafels."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Eerst zien en voelen? Kom langs.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik het eerst zien?",
+   "waarom": "Briefjes met de showroom bij de fabriek, de openingstijden zonder afspraak en de winkel in Appingedam. Voor wie bijna besluit maar het hout eerst wil voelen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Nu in de outlet.",
+   "invalshoek": "de aanbieding",
+   "vraag": "Waarom nu?",
+   "waarom": "Sidetable Senn uit jullie outlet als prijskaartje: € 1.100, normaal € 1.526. Een concrete reden om nu te kiezen, zonder kortingscode."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij NordXL",
+   "kop": "Jouw meubel. Op maat.",
+   "tekst": "Een welkomstmail met een grote kop, wat NordXL anders maakt, hoe maatwerk werkt in drie stappen en vier tafels met vanafprijs.",
+   "punten": [
+    "Maatwerk in drie stappen",
+    "Vier tafels met vanafprijs",
+    "Showroom bij de fabriek"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Per kamer",
+   "onderwerp": "Elke kamer, op maat",
+   "kop": "Elke kamer, op maat.",
+   "tekst": "Een mail die per kamer één meubel laat zien: eetkamer, badkamer, woonkamer en hal, met levertijd en samples om het materiaal te voelen.",
+   "punten": [
+    "Vier kamers, vier meubels",
+    "Levertijd eiken 1 tot 5 weken",
+    "Samples voor € 10"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P05",
+   "P09",
+   "P01",
+   "P10",
+   "P24"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

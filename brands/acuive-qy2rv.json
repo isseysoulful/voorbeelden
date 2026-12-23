@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "acuive-qy2rv",
+"merk": "Acuive",
+"domein": "acuive.nl",
+"lead_id": "SP-acuive.nl",
+"lane": "opleidingen",
+"prijzen": "zichtbaar",
+"accent": "#3D236F",
+"kop": "Zes advertenties voor Acuive, klaar om te testen.",
+"kop_kort": "Een nieuw vak in je eigen tempo, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Acuive, al ruim 15 jaar leiden jullie in Amersfoort pedicures en schoonheidsspecialisten op, en op 2 januari is de eerste infodag van het nieuwe jaar. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die naar die infodag en de studiegids toe werken, met jullie eigen foto's, prijzen en reviews. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Pedicure-opleiding", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 4, 5],
+"funnel_obs": "Wat ik zag: elke eerste zaterdag van de maand is er een gratis infodag (de volgende op 2 januari) en iedereen kan een gratis studiegids aanvragen. In de advertentiebibliotheek van Meta draait het nu vooral om Medisch Pedicure en de infodag, en op de site zag ik geen aanmelding voor een nieuwsbrief.",
+"waarom_jullie": "Ruim 15 jaar opleider in uiterlijke verzorging, met eigen praktijklokalen bij CollegePoint in Amersfoort, erkend door ProVoet en Anbos, btw-vrij via CRKBO, en cursisten die jullie gemiddeld een 9,4 geven.",
+"kans": "Wie een studiegids aanvraagt of op de infodag was, krijgt daarna geen nieuwsbrief: er is geen aanmelding op de site. Juist bij een keuze die weken duurt is dat het moment om twijfelaars vast te houden, en januari is voor veel mensen de maand van een nieuwe start.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Word geen pedicure.", "invalshoek": "omgekeerde kop", "vraag": "Is dit vak wel iets voor mij?", "waarom": "Een kop die je even laat stoppen met scrollen, op jullie eigen foto van een praktijkles. De zin eronder draait het om: tenzij je een dankbaar vak zoekt waarin je mensen écht helpt, jullie eigen woorden over het pedicurevak."},
+{"fase": "TOF", "ref": "N01", "titel": "Waarom ik ga omscholen naar pedicure", "invalshoek": "iemand zoals ik", "vraag": "Kan ik dit naast mijn werk en gezin?", "waarom": "Een notitie zoals iemand die zelf maakt die twijfelt over omscholen: direct starten, eigen tempo naast baan of gezin, praktijklessen in Amersfoort, ProVoet en de vraag of het UWV meebetaalt. Alles van jullie site."},
+{"fase": "MOF", "ref": "N09", "titel": "Geen kleine lettertjes.", "invalshoek": "transparantie", "vraag": "Wat kost het precies en hoe lang duurt het?", "waarom": "De gegevens van de pedicure-opleiding als etiket: € 1.950, € 100 inschrijfkosten, 5-10 maanden, 10 praktijklesdagen, een coach en geen btw. Precies wat twijfelaars willen weten voordat ze een gids aanvragen."},
+{"fase": "MOF", "ref": "N12", "titel": "Klanten geven ons gemiddeld een 9,4.", "invalshoek": "bewijs", "vraag": "Zijn andere cursisten tevreden?", "waarom": "Jullie 9,4 van klantervaringen.nl met een echt citaat van Sandra over de persoonlijke begeleiding, boven drie bogen met jullie eigen lesfoto's."},
+{"fase": "BOF", "ref": "N17", "titel": "Kom kijken op 2 januari.", "invalshoek": "drempel weg", "vraag": "Kan ik eerst de school zien?", "waarom": "Het programma van de infodag als rij schermmeldingen over jullie terrasfoto: inloop, presentatie, rondleiding en afsluiting, met de knop om een plaats te reserveren."},
+{"fase": "BOF", "ref": "N07", "titel": "Kies je vak. Start direct.", "invalshoek": "varianten met prijs", "vraag": "Welke opleiding kies ik?", "waarom": "Drie opleidingen naast elkaar met hun echte prijs onder jullie foto van een praktijklokaal, en de knop om de gratis studiegids aan te vragen."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "De opleidingen als menukaart", "onderwerp": "Welk vak past bij jou?", "kop": "Welk vak past bij jou?", "tekst": "Een mail voor wie de studiegids aanvroeg: vier opleidingen als menukaart met prijs en één regel uitleg, een citaat van een student en de praktijklocatie.", "punten": ["Pedicure, medisch pedicure en schoonheid naast elkaar", "Citaat van Yvonne over de begeleiding", "Btw-vrij, coach of mentor, direct starten"]},
+{"ref": "M12", "type": "Nieuw jaar, nieuw vak", "onderwerp": "Nieuw jaar. Nieuw vak?", "kop": "Nieuw jaar. Nieuw vak?", "tekst": "Een januarimail die naar de infodag van 2 januari toe werkt, met het verhaal van oud-student Cora die met steun van het UWV overstapte.", "punten": ["Infodag 2 januari en de eerste stappen", "Cora: van technische sales naar pedicure", "60% studeert naast baan of gezin"]}
+],
+"refs": {"ads": ["P12", "P09", "P27", "P22", "P06", "P23"], "mails": ["M07", "M12"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "lensroses-ms26t",
+ "merk": "Lens Roses",
+ "domein": "lens-roses.com",
+ "lead_id": "SP-lens-roses.com",
+ "lane": "niche",
+ "prijzen": "aanvraag",
+ "accent": "#114B5F",
+ "kop": "Zes advertenties voor Lens Roses, klaar om te testen.",
+ "kop_kort": "Rozen uit Oudenburg, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Lens Roses, een rozenkwekerij sinds 1870, meer dan 850 soorten, eigen creaties als Guirlande d'Amour en nu het blote-wortelseizoen loopt: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde rozen van Lens Roses",
+ "product": {
+  "naam": "De rozen van Lens Roses",
+  "tekst": "Dezelfde rozen, zes verschillende redenen om ze te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie site heeft een Meta-pixel, maar in de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van Lens Roses.",
+ "waarom_jullie": "Een rozenkwekerij sinds 1870 in Oudenburg, met meer dan 850 soorten online, eigen moschatahybriden en een rozentuin van 2.500 m² die je kunt bezoeken.",
+ "kans": "Jullie verzenden doorheen Europa en het blote-wortelseizoen loopt van november tot half april, maar op Meta zag ik geen advertenties en de nieuwsbrief komt 4 keer per jaar.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Jouw tuin, één roos.", "invalshoek": "probleem en oplossing", "vraag": "Wat zet ik tegen die kale muur?", "waarom": "Herkenbare plekken in de tuin links, jullie eigen Guirlande d'Amour tegen een muur rechts: de bekendste moschatahybride van Louis Lens, trossen tot 80 bloemen, € 15,50 met blote wortel."},
+  {"fase": "TOF", "ref": "N05", "titel": "Rozen plant je deze winter.", "invalshoek": "zoekvraag", "vraag": "Wanneer plant je rozen?", "waarom": "Veel mensen denken aan de lente. Jullie foto van het rozenveld over het hele beeld, met het antwoord van jullie eigen site: blote wortel gaat van november tot half april de grond in."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wij kweken onze rozen zelf.", "invalshoek": "transparantie", "vraag": "Waar komen die rozen vandaan?", "waarom": "Het pad door jullie kwekerij met handgeschreven pijltjes naar wat jullie zelf vertellen: sinds 1870, 850+ soorten, 1,5 jaar van oculatie tot rooien en een rozentuin van 2.500 m²."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo loopt het rozenjaar.", "invalshoek": "hoe het werkt", "vraag": "Wanneer kan ik wat bestellen?", "waarom": "Jullie rozenjaar van de homepage als plakbriefjes rond Bouquet Parfait: september blote wortel in de webshop, november afhalen of verzenden, half april rozen in pot, juni bloei."},
+  {"fase": "BOF", "ref": "N18", "titel": "Hoe meer rozen, hoe lager de prijs.", "invalshoek": "een goede deal", "vraag": "Is een hele border niet duur?", "waarom": "Jullie staffelprijzen bestaan al: Bouquet Parfait € 14,20 per stuk, € 13,10 vanaf 10 en € 12,40 vanaf 25. Drie bogen met jullie eigen creaties maken dat zichtbaar."},
+  {"fase": "BOF", "ref": "N16", "titel": "Weet je niet welke roos? Geef de keuze.", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand met een tuin?", "waarom": "De echte cadeaukaart als label over jullie kwekerij: € 25 tot € 200, meteen digitaal, vijf jaar geldig en in de winkel of online te gebruiken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Merkverhaal", "onderwerp": "Van ons veld naar jouw tuin", "kop": "Van ons veld naar jouw tuin", "tekst": "Een redactionele mail over de kwekerij: zelf gekweekt, Guirlande d'Amour van Louis Lens, vier eigen creaties met prijs en de rozentuin in Oudenburg.", "punten": ["Wij kweken onze rozen zelf", "Vier eigen creaties met echte prijzen", "1870, 850+ soorten en 2.500 m² rozentuin"]},
+  {"ref": "M01", "type": "Seizoensmail", "onderwerp": "In drie stappen aan je rozen", "kop": "In drie stappen aan je rozen", "tekst": "Een seizoensmail voor het blote-wortelseizoen: kiezen, ontvangen en planten in drie stappen, vier rozen, de staffelprijzen en de snoeidemonstraties in februari.", "punten": ["Kies, ontvang, plant tot half april", "Vier rozen voor dit seizoen", "Staffelprijzen en snoeidemonstraties"]}
+ ],
+ "refs": {"ads": ["P16", "P11", "P01", "P10", "P22", "P24"], "mails": ["M02", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

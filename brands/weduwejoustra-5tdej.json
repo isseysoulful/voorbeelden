@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "weduwejoustra-5tdej",
+ "merk": "Weduwe Joustra",
+ "domein": "weduwejoustra.nl",
+ "lead_id": "SP-weduwejoustra.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#b4442e",
+ "kop": "Zes advertenties voor Weduwe Joustra, klaar om te testen.",
+ "kop_kort": "Sinds 1864 in Sneek, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Weduwe Joustra, Beerenburg die al sinds 1864 in hetzelfde pand aan het Kleinzand wordt gemaakt, met dezelfde kruiden en receptuur, een winkeltje met een origineel drankorgel en een proeflokaal op zolder: dat verhaal kennen vooral de mensen die al eens in Sneek zijn geweest. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen uit de webshop. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Beerenburg uit Sneek, ook online",
+ "product": {
+  "naam": "Weduwe Joustra",
+  "tekst": "Dezelfde Beerenburg als in het winkeltje aan het Kleinzand, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van Weduwe Joustra zelf, wel van supermarkten die jullie Beerenburg noemen (gezocht op 23-12-2026). De webshop staat los op een eigen subdomein en in november en december zijn er geen rondleidingen, dus de webshop en de winkel dragen nu alles.",
+ "waarom_jullie": "Sinds 1864 Beerenburg uit hetzelfde pand in hartje Sneek, met dezelfde kruiden en receptuur, een eigen distilleerderij, een slijterij met een origineel drankorgel en een proeflokaal op zolder.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van jullie zelf, terwijl supermarkten jullie Beerenburg wel in hun eigen advertenties noemen en jullie webshop cadeaus als de Scheepskist met eigen gravering en de Thuisproeverij heeft.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Waar komt Beerenburg vandaan?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat is Beerenburg eigenlijk?",
+   "waarom": "Jullie eigen foto van de kruiden in de ketel over het hele beeld, met de vraag die veel mensen hebben en jullie antwoord: uit Sneek, sinds 1864, in hetzelfde pand, met dezelfde kruiden en receptuur. Geen kaartje, alleen het verhaal."},
+  {"fase": "TOF", "ref": "N06", "titel": "Zes generaties later. Nog steeds aan het Kleinzand.", "invalshoek": "de maker", "vraag": "Wie zitten erachter?",
+   "waarom": "Jullie teamfoto voor het pand, in een kader zoals een Instagram-post, met de namen van jullie eigen teampagina: Joeke en Joost maken het, Fardau en Marten vertellen hoe. Mensen kopen graag van mensen."},
+  {"fase": "MOF", "ref": "N13", "titel": "Drie of vijf jaar op eikenhout?", "invalshoek": "vergelijken", "vraag": "Welke Beerenburg past bij mij?",
+   "waarom": "De vatenzolder met de twee gerijpte kruiken eronder: F.S. (3 jaar, iets van cognac) en F.S.O.B. (5 jaar, richting zachte whisky), met jullie eigen omschrijving en webshopprijs. Helpt kiezen zonder te twijfelen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo gaat een VIP-tour bij de Weduwe.", "invalshoek": "hoe het werkt", "vraag": "Wat doe je daar eigenlijk?",
+   "waarom": "Briefjes rond jullie foto van de proeverij op zolder, met wat de VIP-tour inhoudt: koffie en een Beerenburg bonbon in het winkeltje, een kijkje in de productieruimte en een proeverij met kaas en worst, voor € 25,00 per persoon. Haalt mensen uit de buurt naar Sneek."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeau met een naam erop.", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand die alles al heeft?",
+   "waarom": "Het koperen etiket van de Scheepskist als productlabel: 0,7 liter, 2 drinkbekertjes, uw eigen tekst op 3 regels van max. 20 tekens, €33,50. Een persoonlijk cadeau dat jullie al aanbieden maar nergens laten zien."},
+  {"fase": "BOF", "ref": "N10", "titel": "Zes likeuren in één houten kistje.", "invalshoek": "alles-in-één", "vraag": "Wat zit er precies in?",
+   "waarom": "De Thuisproeverij met lijntjes naar wat erin zit: Beerenburg, Beerinnenburg, Speculaas- en Babbelaarlikorette, Oranjelikeur en Dikke Citroen, 6 flesjes van 0,2 liter voor €32,70. Laat in één beeld zien wat je koopt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Een brief uit Sneek", "kop": "Een brief uit Sneek",
+   "tekst": "Een brief van het team met de teamfoto, het verhaal van de Weduwe sinds 1864, vier cadeaus en kruiken uit de webshop, het drankorgel in de winkel en het proeflokaal op zolder.",
+   "punten": ["Het verhaal in jullie eigen woorden", "Vier producten met webshopprijs", "Winkel en proeflokaal als reden om langs te komen"]},
+  {"ref": "M02", "type": "Redactioneel", "onderwerp": "Gerijpt op eikenhouten vaten", "kop": "Gerijpt op eikenhouten vaten",
+   "tekst": "Een magazine-achtige mail over de gerijpte Beerenburg: F.S. en F.S.O.B. naast elkaar, de kruiden in de distilleerderij, napjes en glazen erbij, de wijnkelder van Steve en hoe bestellen werkt.",
+   "punten": ["Twee gerijpte kruiken uitgelegd", "Van distilleerderij tot wijnkelder", "Bestellen of afhalen in drie stappen"]}
+ ],
+ "refs": {"ads": ["P33", "P08", "P23", "P10", "P27", "P02"], "mails": ["M08", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

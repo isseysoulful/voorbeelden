@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "schoolvoorcoaching-dnhun",
+"merk": "School voor Coaching",
+"domein": "schoolvoorcoaching.nl",
+"lead_id": "SP-schoolvoorcoaching.nl",
+"lane": "opleidingen",
+"prijzen": "zichtbaar",
+"accent": "#3C0B3F",
+"kop": "Zes advertenties voor School voor Coaching, klaar om te testen.",
+"kop_kort": "Coachen leer je door te doen, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team School voor Coaching, al bijna 30 jaar leiden jullie in Utrecht coaches op, en tussen februari en april starten vier opleidingen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die naar die startdata toe werken, met jullie eigen foto's, prijzen en reviews. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Coaching voor Professionals", "tekst": "Dezelfde leergang, zes verschillende redenen om je in te schrijven. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: de volgende starts zijn 10 en 11 februari, 18 en 22 maart en 7 april, met kosteloze kennismakingsworkshops op 21 januari en 1 maart. Jullie scores op Springest (gemiddeld 9,3 uit 203 reviews) staan op de site, maar alleen als badge.",
+"waarom_jullie": "Bijna 30 jaar opleidingen in coaching, teamcoaching en leiderschap vanuit een eigen pand aan de Biltstraat in Utrecht, met een eigen team van trainers en een 9,6 op Springest voor Coaching voor Professionals.",
+"kans": "Op de site staan alleen LinkedIn en YouTube als kanalen, en de sterke Springest-scores en citaten van oud-deelnemers komen nergens in advertenties of mails terug. Met vier starts tussen februari en april is januari het moment om twijfelaars naar de kennismakingsworkshop te halen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Op je gemak met ongemak.", "invalshoek": "het moment", "vraag": "Hoe voelt het om aan zo'n opleiding te beginnen?", "waarom": "Een vergrendelscherm op de ochtend van de startdag, met jullie eigen groepsfoto en jullie zin 'Wij creëren de grond. Jij maakt de beweging.' Het laat de startdatum van 18 maart zien zonder een aanbieding te worden."},
+{"fase": "TOF", "ref": "N03", "titel": "Minder. Hard. Werken.", "invalshoek": "de werkwijze", "vraag": "Wat leer ik hier anders dan elders?", "waarom": "Twee schakelaars onder jullie foto van een trainer: hard werken uit, vanuit ontspanning aan. Het vertelt in één blik hoe jullie naar coachen kijken, met jullie eigen woorden over de ánder in beweging brengen."},
+{"fase": "MOF", "ref": "N05", "titel": "Is deze opleiding iets voor mij?", "invalshoek": "praktisch", "vraag": "Past dit naast mijn werk en niveau?", "waarom": "Vier briefjes rond jullie foto beantwoorden de vragen van twijfelaars: hbo-niveau, naast je baan, om de week één dag in Utrecht, 14 dagen in ongeveer acht maanden. De knop nodigt uit om te bellen."},
+{"fase": "MOF", "ref": "N12", "titel": "Coachen leer je door te doen.", "invalshoek": "bewijs", "vraag": "Werkt deze manier van leren echt?", "waarom": "'Uit een boekje' doorgestreept, met de 9,6 op Springest en een echt citaat van oud-deelnemer Peter Jongejans. Jullie eigen buitenfoto van een groep eronder laat zien dat het om doen gaat."},
+{"fase": "BOF", "ref": "N17", "titel": "Twijfel je nog? Kom eerst kijken.", "invalshoek": "drempel weg", "vraag": "Kan ik eerst sfeer proeven?", "waarom": "Links de vragen die mensen tegenhouden, rechts het antwoord: de kosteloze kennismakingsworkshop op 21 januari in jullie pand, met een foto van jullie tuin."},
+{"fase": "BOF", "ref": "N07", "titel": "Jouw plek in de volgende groep.", "invalshoek": "startdatum", "vraag": "Wanneer kan ik beginnen en wat kost het?", "waarom": "Een kaartje met de echte prijzen en startdata van Coaching voor Professionals (dag- en blokvariant) over jullie groepsfoto, met de knop 'Optie nemen' zoals op jullie site."}
+],
+"nieuwsbrieven": [
+{"ref": "M01", "type": "Zo verloopt de leergang", "onderwerp": "Coachen leer je door te doen", "kop": "Coachen leer je door te doen.", "tekst": "Een mail voor wie de brochure downloadde of de workshop bezocht: de leergang in vier stappen van startdag tot eindgesprek, een citaat van een oud-deelnemer en de kerncijfers.", "punten": ["Van startdag tot fase 3, met jullie foto's", "9,6 op Springest, 14 dagen, erkend sinds 2008", "Om de week in Utrecht of in blokken"]},
+{"ref": "M12", "type": "Voorjaarsstarts", "onderwerp": "Nieuwe groepen, nieuw voorjaar", "kop": "Nieuwe groepen, nieuw voorjaar.", "tekst": "Een overzicht van de vier opleidingen die tussen februari en april starten, met prijzen, Springest-scores en een uitnodiging voor de kennismakingsworkshop.", "punten": ["Vier opleidingen met startdatum en prijs", "Workshop op 21 januari of 1 maart", "9,3 gemiddeld uit 203 reviews"]}
+],
+"refs": {"ads": ["P05", "P03", "P10", "P11", "P16", "P24"], "mails": ["M01", "M12"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
