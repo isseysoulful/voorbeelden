@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "blackfish-qzhtv",
+"merk": "BLACKFISH",
+"domein": "blackfish.nl",
+"lead_id": "SP-blackfish.nl",
+"lane": "retail",
+"prijzen": "aanvraag",
+"accent": "#8b57a7",
+"kop": "Zes advertenties voor BLACKFISH, klaar om te testen.",
+"kop_kort": "Voorstraat 6, eigen label, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi Ella en Timo, een winkel aan de Voorstraat waar het ook leuk is als je niks koopt, een mystique-kamer en een eigen label dat jullie zelf ontwerpen en door jullie kleermaker in India met de hand laten maken: dat is een verhaal dat online meer ruimte verdient. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde winkel en hetzelfde label",
+"product": {"naam": "BLACKFISH The Label", "tekst": "Hetzelfde label, zes verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan veel advertenties van BLACKFISH, de nieuwste gestart op 19 december, maar geen van de advertenties die ik bekeek heeft een linktitel. Ze lijken op gepromote berichten, niet op advertenties die naar de webshop sturen. En de 216 reviews op Trustpilot (4,9 van 5) staan alleen onderaan de site.",
+"waarom_jullie": "Een eigen winkel aan de Voorstraat in Utrecht, zeven dagen per week open, een eigen label dat met de hand in India wordt gemaakt en 4,9 van 5 uit 216 reviews op Trustpilot.",
+"kans": "Jullie adverteren al regelmatig op Meta, maar de advertenties die ik bekeek sturen niet naar de webshop, en de nieuwsbrief heeft alleen een aanmeldveld onderaan de site.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Muziek aan, deur open.", "invalshoek": "het gevoel", "vraag": "Wat voor winkel is dit eigenlijk?", "waarom": "Een muziekspeler met de winkel als nummer: Timo's platen en geluidssysteem horen bij BLACKFISH. Het laat in één beeld zien dat het een plek is om naartoe te gaan, zeven dagen per week."},
+{"fase": "TOF", "ref": "N06", "titel": "De winkel moet ook leuk zijn als je niks koopt.", "invalshoek": "de makers", "vraag": "Wie zitten erachter?", "waarom": "Ella en Timo zelf, met de zin die ze in een interview gaven. Mensen kopen liever bij mensen die ze kunnen zien."},
+{"fase": "MOF", "ref": "N09", "titel": "Zo is de Aurora gemaakt.", "invalshoek": "transparantie", "vraag": "Waarom kost een jurk €144,99?", "waarom": "Handgeschreven notities bij jullie eigen foto: geborduurd fluweel, één maat van XS tot ongeveer XXL, met de hand gemaakt in India. Precies wat op de productpagina staat."},
+{"fase": "MOF", "ref": "N05", "titel": "Welke maat? Gewoon deze.", "invalshoek": "zoekvraag en antwoord", "vraag": "Past het mij wel?", "waarom": "Twijfel over de maat houdt online kopers tegen. De Enya Cardigan is 'Free size' van X-SMALL tot X-LARGE; een eenvoudig schema maakt dat in één oogopslag duidelijk."},
+{"fase": "BOF", "ref": "N07", "titel": "Maak de look af.", "invalshoek": "varianten", "vraag": "Wat draag ik erbij?", "waarom": "Een look uit The Label met de losse stukken en echte prijzen eronder: een blouse, een corsetriem en een vestje. Zo wordt één aankoop er makkelijk drie."},
+{"fase": "BOF", "ref": "N17", "titel": "Goed om te weten.", "invalshoek": "zekerheid", "vraag": "Wat als het niet past?", "waarom": "Wat jullie al bieden, als focusmodi op een telefoon: gratis verzending vanaf €75, gratis ophalen en retour in de winkel, 14 dagen retour en een cadeaubon vanaf €10."}
+],
+"nieuwsbrieven": [
+{"ref": "M12", "type": "Collectiemail", "onderwerp": "Vier werelden onder één dak", "kop": "De plek voor buitengewone vondsten.", "tekst": "Een mail voor nieuwe aanmeldingen: The Label, kleding nieuw en vintage, de mystique-kamer en sieraden, met vier stukken uit het label, de reviews en Ella en Timo.", "punten": ["Vier categorieën als tegels", "Vier stukken uit The Label met echte prijzen", "4,9 van 5 uit 216 reviews"]},
+{"ref": "M06", "type": "Stylingmail", "onderwerp": "Zo draag je The Label", "kop": "Zo draag je The Label.", "tekst": "Een mail met per stuk hoe je het draagt, in jullie eigen woorden van de productpagina's, plus het verhaal achter het label.", "punten": ["Vier stukken, elk met een stylingtip", "Door jullie ontworpen, met de hand gemaakt in India", "Gratis verzending vanaf €75"]}
+],
+"refs": {"ads": ["P31", "P30", "P01", "P17", "P23", "P06"], "mails": ["M12", "M06"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
