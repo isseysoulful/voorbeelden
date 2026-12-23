@@ -1,0 +1,118 @@
+{
+"v": 9,
+"slug": "dosignacademy-tz4uw",
+"merk": "Dosign Academy",
+"domein": "dosign-academy.com",
+"lead_id": "SP-dosign-academy.com",
+"lane": "opleidingen",
+"accent": "#009fe7",
+"kop": "Zes advertenties voor Dosign Academy, klaar om te testen.",
+"kop_kort": "Van de eerste nieuwsgierigheid naar een avond proefstuderen, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Dosign Academy, jullie leiden technici op in piping, instrumentatie, automatisering en constructiemanagement, met docenten die zelf in de industrie werken en een lesavond om de twee weken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond het proefstuderen van 19 januari, met jullie eigen foto's, docenten en prijzen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Technische opleidingen",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+3,
+5
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23 december drie actieve advertenties van jullie, alle drie over het proefstuderen van 19 januari. Op de site vond ik geen nieuwsbriefaanmelding of brochure.",
+"waarom_jullie": "Een technisch opleidingsinstituut met vier leslocaties, docenten die zelf in de industrie werken, groepen van maximaal vijftien en een lesavond om de twee weken, zodat je het geleerde meteen in je werk toepast.",
+"kans": "Wie op 19 januari komt proefstuderen, heeft daarna nog geen reden om terug te komen: er is geen nieuwsbrief en geen brochure om achter te laten. Met advertenties per opleiding en een mail voor wie kwam kijken, blijft die interesse warm tot de volgende start.",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N03",
+"titel": "Je vak echt begrijpen.",
+"invalshoek": "het gevoel",
+"vraag": "Wat levert het me op?",
+"waarom": "Een doorgestreepte zin met een handgeschreven antwoord, boven jullie eigen foto van een diploma-uitreiking."
+},
+{
+"fase": "TOF",
+"ref": "N06",
+"titel": "Les van mensen uit de industrie.",
+"invalshoek": "wie geeft les",
+"vraag": "Van wie leer ik het?",
+"waarom": "Drie docenten van jullie teampagina in bogen naast elkaar, met de zin van jullie site dat ze zelf in de industrie werken."
+},
+{
+"fase": "MOF",
+"ref": "N15",
+"titel": "Leren naast je baan.",
+"invalshoek": "hoe het werkt",
+"vraag": "Past het naast mijn werk?",
+"waarom": "Een lijstje zoals een focusmodus op je telefoon: een lesavond om de twee weken, kleine groepen, elk blok een andere docent, direct toepassen."
+},
+{
+"fase": "MOF",
+"ref": "N07",
+"titel": "Welke opleiding past bij jou?",
+"invalshoek": "varianten",
+"vraag": "Wat kies ik?",
+"waarom": "Vier opleidingen als plakbriefjes met hun prijs excl. btw, over een foto van een cursist aan zijn bureau."
+},
+{
+"fase": "BOF",
+"ref": "N16",
+"titel": "Eerst een avond proefstuderen?",
+"invalshoek": "moment",
+"vraag": "Kan ik eerst kijken?",
+"waarom": "Het proefstuderen van dinsdag 19 januari als agendameldingen op een telefoon, met het adres en de proefles van 19.15 uur."
+},
+{
+"fase": "BOF",
+"ref": "N10",
+"titel": "Alles inbegrepen.",
+"invalshoek": "alles-in-één",
+"vraag": "Wat krijg ik erbij?",
+"waarom": "Een etiket met wat bij elke opleiding inbegrepen is: lesmateriaal, faciliteiten, parkeren, eten en drinken, met opleidingsadviseur Sophie erbij."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M01",
+"type": "Uitnodiging",
+"onderwerp": "Eén avond, dan weet je het",
+"kop": "Eén avond, dan weet je het",
+"tekst": "Een uitnodiging voor het proefstuderen met het programma van de avond, drie docenten, de woorden van cursist Anas en Sophie voor wie eerst wil praten.",
+"punten": [
+"Het programma van 17.30 tot 20.15 uur",
+"Drie docenten uit de industrie",
+"Studieadvies van Sophie"
+]
+},
+{
+"ref": "M12",
+"type": "Opleidingen",
+"onderwerp": "Groei verder in 2027",
+"kop": "Groei verder in 2027",
+"tekst": "Een mail met de vier opleidingen naast elkaar, hun prijzen excl. btw en het verhaal van Dosigner Anna De Clerq.",
+"punten": [
+"Piping, instrumentatie, automatisering en constructiemanagement",
+"Prijzen excl. btw, ook als je werkgever betaalt",
+"Een verhaal uit Dosigners in action"
+]
+}
+],
+"refs": {
+"ads": [
+"P11",
+"P22",
+"P06",
+"P10",
+"P05",
+"P27"
+],
+"mails": [
+"M01",
+"M12"
+]
+},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
