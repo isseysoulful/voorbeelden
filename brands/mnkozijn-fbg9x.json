@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "mnkozijn-fbg9x",
+ "merk": "MN Kozijn",
+ "domein": "mnkozijn.nl",
+ "lead_id": "SP-mnkozijn.nl",
+ "lane": "verbouw",
+ "accent": "#002956",
+ "kop": "Zes advertenties voor MN Kozijn, klaar om te testen.",
+ "kop_kort": "MN Kozijn, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Boxmeer, Uden, Vught, Ravenstein en Zevenaar die aan nieuwe kozijnen of deuren denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team MN Kozijn, vijf showrooms, ruim 25 jaar ervaring en een bedrijf dat in 2008 op een zolderkamer begon. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan nieuwe kozijnen denken, met foto's uit jullie eigen fotoshoot en showroom. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showrooms",
+ "product": {
+  "naam": "Kozijnen, deuren en schuifpuien van MN Kozijn",
+  "tekst": "Dezelfde showrooms en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van de pagina van de vestiging Ravenstein, met een algemene tekst (ontdek het aanbod, plan nu een afspraak), zonder projecten of reviews. Op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Profel Expert dealer met ruim 25 jaar ervaring, vijf showrooms in Brabant en Gelderland, gratis opmeten bij je thuis en eigen monteurs. Op de pagina van Boxmeer staat een teller van meer dan 37.490 geplaatste kozijnen.",
+ "kans": "Nieuwe kozijnen kies je niet in één avond. Advertenties per regio die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie zich oriënteert, houden MN Kozijn in beeld tot iemand gaat kiezen. Nu laten de advertenties geen projecten of klantreacties zien, terwijl die op jullie site wel staan.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "“Zéér netjes gewerkt.”", "invalshoek": "iemand zoals ik", "vraag": "Hoe ervaren anderen MN Kozijn?", "waarom": "Een echte reactie van jullie Boxmeer-pagina als kop, met een foto van een kozijn die vanaf de rand het beeld in schuift. Wie twijfelt, hoort eerst een klant."},
+  {"fase": "TOF", "ref": "N02", "titel": "Zo voelt een nieuw kozijn.", "invalshoek": "het gevoel", "vraag": "Wat merk ik thuis van nieuwe kozijnen?", "waarom": "Vier standen zoals op je telefoon: stil, warm, licht en onderhoudsarm, elk met een zin van jullie site, over een interieurfoto met aluminium kozijnen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in een voordeur?", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies bij een voordeur op maat?", "waarom": "Een etiket zoals op een verpakking: Politiekeurmerk, isolatie, op maat ontworpen, elke stijl en kleur en tien jaar garantie op afwerking en montage, allemaal van jullie deurenpagina."},
+  {"fase": "MOF", "ref": "N05", "titel": "Kunststof, aluminium of hout?", "invalshoek": "zoekvraag en antwoord", "vraag": "Welk materiaal past bij mijn huis?", "waarom": "De vraag die mensen googelen, beantwoord in een notitie met jullie eigen omschrijving per materiaal en een foto van de kozijnen op ware grootte in de showroom."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen kozijnen, tenzij…", "invalshoek": "zekerheid", "vraag": "Hoe weet ik dat het past en wat het kost?", "waarom": "Een omgekeerde kop: koop geen kozijnen, tenzij ze eerst gratis bij je thuis zijn opgemeten. Met de adviseur uit jullie fotoshoot en gratis opmeten, vrijblijvende offerte en eigen monteurs."},
+  {"fase": "BOF", "ref": "N12", "titel": "37.490+ kozijnen geplaatst.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen met mijn huis?", "waarom": "Het getal van de teller op jullie Boxmeer-pagina groot over de teamfoto voor de showroom, met de vijf showrooms en een uitnodiging om een afspraak te plannen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Oriëntatie", "onderwerp": "Kunststof, aluminium of hout?", "kop": "Kunststof, aluminium of hout?", "tekst": "Een mail voor wie zich oriënteert: de drie materialen in grote cirkels met jullie eigen omschrijving, de kleurstalen in de showroom, drie stappen van advies tot montage en een echte klantreactie.", "punten": ["Drie materialen naast elkaar", "Van advies tot montage", "Een echte klantreactie"]},
+  {"ref": "M03", "type": "Merkverhaal", "onderwerp": "Begonnen op een zolderkamer", "kop": "Begonnen op een zolderkamer.", "tekst": "Een welkomstmail over Marco en Lars, drie klantreacties van jullie site als handgeschreven notities, de vier beloftes en een raster met voordeuren, schuifpuien, zonwering en aluminium kozijnen.", "punten": ["Het verhaal sinds 2008", "Drie echte klantreacties", "Alles voor je gevel"]}
+ ],
+ "refs": {"ads": ["P35", "P06", "P27", "P09", "P12", "P13"], "mails": ["M04", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
