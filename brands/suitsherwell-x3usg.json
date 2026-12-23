@@ -1,0 +1,50 @@
+{
+ "v": 9,
+ "slug": "suitsherwell-x3usg",
+ "merk": "SUITSHERWELL",
+ "domein": "suitsherwell.com",
+ "lead_id": "SP-suitsherwell.com",
+ "lane": "mode",
+ "prijzen": "zichtbaar",
+ "accent": "#242833",
+ "kop": "Zes advertenties voor SUITSHERWELL, klaar om te testen.",
+ "kop_kort": "Pak je plek, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team SUITSHERWELL, een maatpakkenlabel voor vrouwen van twee zussen uit Genk, ontworpen in België onder het oog van mama Lydia en gemaakt in Portugal, met maatwerk in Genk of aan huis: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie van SUITSHERWELL",
+ "product": {
+  "naam": "Blazers, broeken, maatwerk en de cadeaubon",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van SUITSHERWELL. Jullie verhaal, maatwerk en fotoshoots staan wel op de site.",
+ "waarom_jullie": "Een eigen Belgisch maatpakkenlabel voor vrouwen, sinds 2020 van de zussen Gloria en Mandy Kourkouliotis, ontworpen in België onder het oog van mama Lydia, duurzaam gemaakt in Portugal, met een eigen winkel en maatwerk in Genk of aan huis.",
+ "kans": "Jullie hebben sterke eigen fotoshoots, maatwerk en een retouchebudget bij elk maatpak, maar op Meta zag ik geen advertenties en de nieuwsbriefaanmelding staat alleen onderaan de site, zonder welkomstcadeau of pop-up; met zes invalshoeken en twee nieuwsbrieven komt dat verhaal ook bij vrouwen die jullie nog niet kennen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Pak je plek.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie eigen foto van de witte Margaritari-blazer over het hele beeld, met een korte woordgrap op 'pak' en één zin: minimalistische maatpakken voor vrouwen, ontworpen in België, gemaakt in Portugal."},
+  {"fase": "TOF", "ref": "N03", "titel": "Een maatpak voor haar.", "invalshoek": "probleem en oplossing", "vraag": "Bestaan er pakken die voor vrouwen gemaakt zijn?",
+   "waarom": "Het doorgestreepte 'voor hem' en een handgeschreven 'voor haar' zeggen in één blik waar jullie label voor staat, boven jullie foto van de Nyctophilia-set: eigen design van twee zussen, voor het vrouwelijk lichaam in al zijn vormen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Kijk eens aan de binnenkant.", "invalshoek": "transparantie", "vraag": "Waarom is dit zijn prijs waard?",
+   "waarom": "De binnenkant van de Lykea-blazer met handgeschreven pijltjes naar wat de productpagina zelf noemt: viscosevoering, 45% wol in de blend, ontworpen in België en gemaakt in Portugal."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo wordt jouw maatpak gemaakt.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt maatwerk eigenlijk?",
+   "waarom": "Een notitie met jullie vier stappen van de maatwerkpagina: kennismaking, opmeting en ontwerp, na enkele weken het eerste pasmoment en kleine retouches meestal binnen een week, met jullie eigen foto van het opmeten."},
+  {"fase": "BOF", "ref": "N16", "titel": "Cadeaubon vanaf €50.", "invalshoek": "cadeau", "vraag": "Wat geef ik als ik haar maat niet weet?",
+   "waarom": "Jullie eigen cadeaubonfoto met een hangtag: geef haar de keuze, met waardes van € 50 tot € 795, voor de collectie of een afspraak op maat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zit net niet? Inbegrepen.", "invalshoek": "zekerheid", "vraag": "En als het niet perfect zit?",
+   "waarom": "Links wat iedereen kent bij een pak (mouwen of broek te lang, taille te ruim), rechts jullie Kairos-pak en wat jullie zelf beloven: elk maatpak bevat een retouchebudget, en in de winkel doen jullie de retouches."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom in de sisterhood", "onderwerp": "Welkom in de sisterhood",
+   "kop": "Welkom in de sisterhood.",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers: jullie verhaal als zussen, drie iconen met wat SHW anders maakt, de vier blazers en een uitnodiging voor maatwerk.",
+   "punten": ["Slow fashion, retouchebudget, snel verzonden", "Kairos, Margaritari, Oneira en Nyctophilia", "Maatwerk in Genk of aan huis"]},
+  {"ref": "M07", "type": "De blazerkaart", "onderwerp": "Kies je blazer zoals je een menu kiest",
+   "kop": "Kies je blazer zoals je een menu kiest.",
+   "tekst": "Jullie blazers als menukaart met ronde foto's, naam, één regel en prijs, daarna de vier stappen van maatwerk, de groene Lémoni-blouson en jullie verhaal in drie tegels.",
+   "punten": ["Vier blazers met prijs", "Liever op maat: vier stappen", "2020, België, Portugal"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P01", "P09", "P24", "P16"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

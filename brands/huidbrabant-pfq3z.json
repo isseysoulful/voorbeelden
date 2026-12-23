@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "huidbrabant-pfq3z",
+"merk": "Huidtherapie Brabant",
+"domein": "huidtherapie-brabant.nl",
+"lead_id": "SP-huidtherapie-brabant.nl",
+"lane": "diensten",
+"prijzen": "zichtbaar",
+"accent": "#4E3785",
+"kop": "Zes advertenties voor Huidtherapie Brabant, klaar om te testen.",
+"kop_kort": "Jullie team, jullie praktijken, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten en prijzen van jullie site.",
+"noot": "Hoi team Huidtherapie Brabant, drie praktijken in Prinsenbeek, Dongen en Tilburg, BIG-geregistreerde huidtherapeuten en een eerste afspraak die altijd gratis is: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en zonder voor- en nabeelden of resultaatbeloftes. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde praktijk",
+"product": {"naam": "Huidtherapie, LPG en pedicure in Prinsenbeek, Dongen en Tilburg", "tekst": "Hetzelfde team en dezelfde behandelingen, zes verschillende redenen om een intake te plannen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van Huidtherapie Brabant twee advertenties, allebei gestart in september 2023, en niets recenters. Jullie site noemt een nieuwsbrief, maar ik vond nergens een plek om je ervoor aan te melden.",
+"waarom_jullie": "Drie praktijken in Prinsenbeek, Dongen en Tilburg, BIG-geregistreerde huid- en oedeemtherapeuten en een eerste afspraak die altijd een gratis intake is.",
+"kans": "Jullie hebben een gratis intake, heldere LPG- en pedicureprijzen en ruime avondopening, maar in de advertentiebibliotheek van Meta zag ik sinds september 2023 geen advertenties die mensen in de regio daarop wijzen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Monique en Madelon, eigenaressen.", "invalshoek": "de makers", "vraag": "Wie zijn de mensen achter deze praktijk?", "waarom": "De twee eigenaressen in een Instagram-post, met Moniques eigen woorden van jullie teampagina. Een gezicht en een belofte maken een praktijk meteen persoonlijk."},
+{"fase": "TOF", "ref": "N02", "titel": "Even helemaal voor uw huid.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om daar te liggen?", "waarom": "Drie rustige momenten uit jullie eigen fotoshoot in boogvensters: gezicht, ontspanning en pedicure. Niet de techniek, maar hoe het voelt."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo begint het bij ons.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik bel?", "waarom": "Jullie werkwijze als schema: gratis intake, behandelplan op maat, dan pas de eerste behandeling. En dat er geen verwijzing nodig is, haalt een drempel weg."},
+{"fase": "MOF", "ref": "N05", "titel": "Hoeveel laserbehandelingen nodig?", "invalshoek": "zoekvraag en antwoord", "vraag": "Hoe vaak moet ik komen voor laserontharing?", "waarom": "De vraag die mensen googelen voordat ze beginnen, met het eerlijke antwoord van jullie site: meestal 6 tot 8, om de 4 tot 12 weken, met de LightSheer Desire Quattro."},
+{"fase": "BOF", "ref": "N18", "titel": "Een LPG-kuur van 6, er is er 1 gratis.", "invalshoek": "een goede deal", "vraag": "Is er een reden om nu te beginnen?", "waarom": "De kuur die al op jullie LPG-pagina staat, als prijskaartje: 5 + 1 gratis vanaf € 225, en een proefbehandeling voor wie eerst wil voelen hoe het is."},
+{"fase": "BOF", "ref": "N17", "titel": "Gratis intake, in drie praktijken.", "invalshoek": "zekerheid", "vraag": "Zit ik ergens aan vast?", "waarom": "Drie meldingen op een vergrendelscherm: de intake is gratis, een verwijzing is niet nodig en Prinsenbeek is tot 21:30 open. Alles wat twijfel wegneemt, op één scherm."}
+],
+"nieuwsbrieven": [
+{"ref": "M03", "type": "Het team in hun eigen woorden", "onderwerp": "Ons team, in hun eigen woorden", "kop": "Ons team, in hun eigen woorden.", "tekst": "Een mail waarin drie therapeuten met een handgeschreven zin vertellen wat hen drijft, met jullie praktijken in drie tegels en de wachtruimte in Prinsenbeek.", "punten": ["Monique, Madelon en Samantha", "3 praktijken, sinds 2011 direct toegankelijk", "Gratis intake en avondopening"]},
+{"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Iedere huid omhult een uniek mens", "kop": "Iedere huid omhult een uniek mens.", "tekst": "Jullie eigen zin als opening, daarna de LPG-prijzen als menukaart, pedicure en laserontharing.", "punten": ["LPG vanaf € 45", "Pedicure vanaf € 42", "Laserontharing in 6 tot 8 behandelingen"]}
+],
+"refs": {"ads": ["P08", "P22", "P17", "P15", "P24", "P05"], "mails": ["M03", "M11"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
