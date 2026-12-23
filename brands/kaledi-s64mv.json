@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "kaledi-s64mv",
+"merk": "Kaledi Academy",
+"domein": "kaledi.nl",
+"lead_id": "SP-kaledi.nl",
+"lane": "opleidingen",
+"accent": "#8c6d47",
+"kop": "Zes advertenties voor Kaledi Academy, klaar om te testen.",
+"kop_kort": "Van de eerste nieuwsgierigheid naar de open dag, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Kaledi Academy, jullie leiden sinds 2017 op tot pedicure, medisch pedicure en schoonheidsspecialist, op drie locaties en in kleine groepen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor de opleiding Pedicure, met jullie eigen foto's, de agenda en de woorden van jullie oud-studenten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Opleiding Pedicure", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 4, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23 december twee actieve advertenties van jullie, allebei met dezelfde boodschap over 2027. Op de site vond ik geen nieuwsbriefaanmelding of brochure.",
+"waarom_jullie": "Een opleidingsinstituut met drie leslocaties, een team van tien mensen, erkenning door ProVoet en Anbos, een plek in het CRKBO-register en praktijklessen in groepen van 5 tot 12 cursisten.",
+"kans": "Wie op 28 december of 7 januari naar de open dag komt, heeft nog geen reden om terug te komen: er is geen nieuwsbrief en geen brochure om achter te laten. Met advertenties naar de open dag en de avondstart van 18 januari, en een mail voor wie kwam kijken, blijft die interesse warm.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Tien tenen. Een nieuw vak.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Een korte woordgrap in grote letters over een foto uit jullie praktijkles, met de geruststelling dat je geen vooropleiding nodig hebt."},
+{"fase": "TOF", "ref": "N01", "titel": "Brenda haalde haar laatste examen.", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het om daar te leren?", "waarom": "De foto en de woorden van oud-student Brenda B. uit jullie recensies, als polaroid op een foto van jullie pand in Hengelo."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo word je pedicure bij Kaledi", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet de opleiding eruit?", "waarom": "Een notitie zoals op je telefoon: theorie thuis op eigen tempo, één ochtend of avond praktijkles, groepen van 5 tot 12 en 10 uur stage."},
+{"fase": "MOF", "ref": "N07", "titel": "Overdag of 's avonds?", "invalshoek": "varianten", "vraag": "Past het naast mijn werk?", "waarom": "De dag- en avondopleiding naast elkaar, met de tijden, de 22 weken en de eerstvolgende startdata in Hengelo."},
+{"fase": "BOF", "ref": "N16", "titel": "Kom eerst rondkijken.", "invalshoek": "moment", "vraag": "Kan ik eerst kijken?", "waarom": "De twee open dagen en de start van de avondopleiding als kalenderkaartjes, over een foto van jullie behandelstoel, met een knop naar de agenda."},
+{"fase": "BOF", "ref": "N10", "titel": "Alle kosten op één bon.", "invalshoek": "alles-in-één", "vraag": "Wat kost het precies?", "waarom": "Een kassabon met inschrijfgeld, lesgeld, boeken en materialen van jullie tarievenpagina, plus de betaling in termijnen en de scholingscheque."}
+],
+"nieuwsbrieven": [
+{"ref": "M06", "type": "Na de open dag", "onderwerp": "Fijn dat je kwam kijken", "kop": "Fijn dat je kwam kijken", "tekst": "Een mail voor wie op de open dag was: in drie kaarten hoe de theorie, de praktijk en de begeleiding werken, met de woorden van oud-student Linda B.", "punten": ["Theorie thuis, praktijk op school", "Een coach als je hulp nodig hebt", "22 weken, 4 uur zelfstudie, 10 uur stage"]},
+{"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Kaledi Academy", "kop": "Welkom bij Kaledi Academy", "tekst": "Een welkomstmail met jullie drie sterke punten in een rij, de drie opleidingen naast elkaar en de drie leslocaties.", "punten": ["Erkend, kleine groepen, eigen tempo", "Pedicure, Medisch Pedicure en Schoonheidsspecialist", "Hengelo, Rotterdam en Amersfoort"]}
+],
+"refs": {"ads": ["P33", "P21", "P09", "P15", "P23", "P24"], "mails": ["M06", "M10"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
