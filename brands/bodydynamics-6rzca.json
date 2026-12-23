@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "bodydynamics-6rzca",
+ "merk": "Body Dynamics",
+ "domein": "body-dynamics.nl",
+ "lead_id": "SP-body-dynamics.nl",
+ "lane": "fitness",
+ "accent": "#C3F949",
+ "kop": "Zes advertenties voor Body Dynamics, klaar om te testen.",
+ "kop_kort": "Body Dynamics in Tiel, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Tiel die in januari willen beginnen met sporten en voor nieuwe leden in hun eerste week, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Body Dynamics, wat opvalt op jullie site is het familiegevoel: sinds 1999 in Tiel, twee locaties, 26 lessen en 5+ trainers die met je meekijken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool",
+ "product": {
+  "naam": "Body Dynamics in Tiel",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefles te plannen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties met twee maanden gratis, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een familiesportschool in Tiel sinds 1999, met twee locaties, 26 lessen, 5+ trainers, 75+ fitnessapparaten en Reformer Pilates en de Milon Cirkel onder één dak.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die elk een ander deel van de sportschool laten zien, plus een welkomstmail voor de eerste week, kunnen van een proefles een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "Sinds 1999", "invalshoek": "het verhaal", "vraag": "Wie zijn jullie?", "waarom": "Het familieverhaal in één getal: Tenny begon in 1999, Youi en Autumn gaan door, met jullie eigen teamfoto erbij."},
+  {"fase": "TOF", "ref": "P10", "titel": "Wat train jij deze week?", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Spinning, Reformer Pilates, Body Pump en yoga op plakbriefjes rond jullie foto van een groepsles."},
+  {"fase": "MOF", "ref": "P09", "titel": "Zo begin je", "invalshoek": "de eerste stap", "vraag": "Hoe begin ik?", "waarom": "Een notitie in drie regels: gratis kennismaking, rondleiding en binnen 1 werkdag contact, naast jullie foto van een trainer met een lid."},
+  {"fase": "MOF", "ref": "P16", "titel": "Alleen trainen? Begeleid", "invalshoek": "vraag en antwoord", "vraag": "Sta ik er alleen voor?", "waarom": "Drie redenen waarom alleen trainen lastig is links, rechts 5+ trainers die vanaf je eerste training met je meekijken."},
+  {"fase": "BOF", "ref": "P01", "titel": "Wat zit er in de Health Club?", "invalshoek": "alles in één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Jullie zaal met drie labels: alle groepslessen, vrije fitness en professionele begeleiding, onbeperkt vanaf € 47,95."},
+  {"fase": "BOF", "ref": "P11", "titel": "Eerst gratis proberen", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?", "waarom": "Lid worden doorgestreept, gratis proberen in handschrift, boven jullie Reformer Pilates-zaal."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom in de eerste week", "onderwerp": "Welkom bij de familie", "kop": "Welkom bij de familie.", "tekst": "Een welkomstmail voor nieuwe leden: in drie stappen op gang, met de Milon Cirkel en Reformer Pilates uitgelicht.", "punten": ["Een trainer loopt de vloer met je door", "Milon Cirkel: een volledige workout in 35 minuten", "Quote van Jan Smans"]},
+  {"ref": "M05", "type": "Jouw week bij Body Dynamics", "onderwerp": "Zo kan je week eruitzien", "kop": "Jouw week bij Body Dynamics.", "tekst": "Een mail die een week vol kracht, groepsles, yoga en Reformer Pilates laat zien, en het verschil tussen Health Club en Basic Club.", "punten": ["Vrije fitness, groepsles, yoga, Reformer Pilates", "Basic Club vanaf € 18,95", "Quote van Hajo Bloemendaal"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P16", "P01", "P11"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
