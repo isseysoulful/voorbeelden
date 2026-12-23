@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "borghuis-h5fwj",
+ "merk": "Borghuis Keukens",
+ "domein": "borghuiskeukens.nl",
+ "lead_id": "SP-borghuiskeukens.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#f87561",
+ "kop": "Zes advertenties voor Borghuis Keukens, klaar om te testen.",
+ "kop_kort": "Borghuis Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio die aan een nieuwe keuken denken, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Borghuis, jullie zijn in 2018 begonnen in Klazienaveen, werken op afspraak, meten zelf in voordat er iets besteld wordt en laten de keuken plaatsen door jullie eigen monteurs. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die zich oriënteren op een nieuwe keuken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Een nieuwe keuken bij Borghuis Keukens in Klazienaveen",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar advertenties van jullie, en op de site kun je het Borghuis Magazine aanvragen, maar ik vond geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een showroom vol keukens met namen van familieleden, een eigen klantkeuken in een verbouwde boerderij, zelf inmeten, eigen monteurs, 5 jaar garantie op de montage en een 9,4 uit 57 reviews.",
+ "kans": "Een keuken koop je na weken of maanden oriënteren. Advertenties in de regio richting een showroomafspraak, en een nieuwsbrief voor wie het magazine aanvraagt of nog twijfelt, houden Borghuis in beeld tot het moment dat iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een plek om te leven.", "invalshoek": "het gevoel", "vraag": "Wat wil ik eigenlijk met mijn keuken?",
+   "waarom": "Jullie eigen foto van de keuken van Janine en Floris, vol beeld. Het woord koken doorgestreept en vervangen door leven, met jullie eigen zin eronder: hier begint de dag, wordt gekookt, gelachen en geleefd."},
+  {"fase": "TOF", "ref": "N01", "titel": "De keuken van Janine en Floris.", "invalshoek": "iemand zoals ik", "vraag": "Hoe ziet zo'n keuken er bij iemand thuis uit?",
+   "waarom": "Een echte klantkeuken in een verbouwde boerderij, met handgeschreven briefjes over wat er in zit: houten fronten op de gietvloer, koken richting het leefgedeelte, de messing spoelbak en het plekje voor de kat. Alles uit jullie eigen verhaal over deze keuken."},
+  {"fase": "MOF", "ref": "N14", "titel": "Avery: meer keuken, zelfde ruimte.", "invalshoek": "kenmerken", "vraag": "Wat maakt deze keuken anders?",
+   "waarom": "Jullie showroomkeuken Avery met lijntjes naar drie details van jullie eigen pagina: extra hoge onderkasten, het rvs-werkblad met naadloze spoelbak en de afzuiging in het plafond. Voor wie al aan het vergelijken is."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt jouw keuken tot stand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n traject eigenlijk?",
+   "waarom": "Jullie werkwijze als rij focusmodi op een telefoon, over een foto van een adviesgesprek: inspiratie, kennismaking, 3D-tekening, offerte, zelf inmeten en montage door eigen monteurs. Iemand die twijfelt ziet in één beeld wat er gebeurt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vier vragen, vier antwoorden.", "invalshoek": "zekerheid", "vraag": "Kan ik erop vertrouwen dat het goed komt?",
+   "waarom": "De vier dingen waar mensen vlak voor een keukenkeuze over twijfelen, met jullie antwoord ernaast: zelf inmeten, eigen monteurs, 5 jaar garantie op de montage en een duidelijke offerte. Eronder jullie monteurs aan het werk."},
+  {"fase": "BOF", "ref": "N07", "titel": "Fay, Vienna of Avery?", "invalshoek": "kiezen", "vraag": "Welke stijl past bij mij?",
+   "waarom": "Drie showroomkeukens naast elkaar, elk met één kenmerk van jullie site. Jullie zetten geen prijzen online, dus de vraag is hier geen prijs maar een afspraak: kom ze in het echt zien in Klazienaveen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Inspiratie voor oriënteerders", "onderwerp": "Inspiratie voor jouw nieuwe keuken", "kop": "Inspiratie voor jouw nieuwe keuken.",
+   "tekst": "Een mail voor mensen die het magazine aanvroegen of nog oriënteren, met tegels voor de showroomkeukens, de keukens van klanten, de projecten en het magazine, een quote uit de keuken van Janine en Floris en het team.",
+   "punten": ["Showroomkeukens met namen van familieleden", "Keukens van klanten en nieuwbouwprojecten", "5 jaar garantie op de montage"]},
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Borghuis Keukens", "kop": "Welkom bij Borghuis Keukens.",
+   "tekst": "Een welkomstmail met vier iconen (op afspraak, 5 jaar garantie, zelf inmeten, eigen monteurs), de werkwijze in vijf stappen, drie showroomkeukens en het verhaal van Jeroen.",
+   "punten": ["Werkwijze in vijf stappen", "Fay, Vienna en Avery", "9,4 uit 57 reviews"]}
+ ],
+ "refs": {"ads": ["P11", "P10", "P02", "P06", "P16", "P28"], "mails": ["M12", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
