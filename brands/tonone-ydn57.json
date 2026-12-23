@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "tonone-ydn57",
+"merk": "Tonone",
+"domein": "tonone.com",
+"lead_id": "SP-tonone.com",
+"lane": "wonen",
+"prijzen": "aanvraag",
+"accent": "#e64d0c",
+"kop": "Zes advertenties voor Tonone, klaar om te testen.",
+"kop_kort": "Bureau, bed of vloer: zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team Tonone, jullie ontwerpen de Bolt serie zelf en laten hem maken met lokale vakmensen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de Bolt, met jullie eigen foto's en hometours. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde Bolt serie",
+"product": {"naam": "De Bolt serie: bureau, bed en vloer", "tekst": "Dezelfde lamp, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zo'n 20 advertenties van Tonone uit 2026, onder meer met een link naar Instagram en een Lumi als zakelijk kerstgeschenk. Een reeks die de Bolt stap voor stap laat zien, van eerste kennismaking tot de twijfel vlak voor de aankoop, zag ik er niet tussen.",
+"waarom_jullie": "Tonone bestaat sinds 2013, ontwerpt alles zelf met lokale vakmensen en verkoopt via een eigen webshop en verkooppunten. De Bolt serie heeft 29 modellen in 11 kleuren.",
+"kans": "Jullie hebben alles al in huis voor advertenties: hometours bij klanten thuis, een herkenbaar detail in de messing vleugelmoer, en 2 jaar garantie met losse onderdelen in de shop.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Relax, it's just a lamp.", "invalshoek": "het gevoel", "vraag": "Hoe ziet dat eruit in een kamer?", "waarom": "Jullie eigen slogan op jullie foto van de Bolt Floor naast een schommelstoel. Rust in plaats van specificaties, voor wie Tonone nog niet kent."},
+{"fase": "TOF", "ref": "N01", "titel": "Zo hangt Bolt bij anderen thuis.", "invalshoek": "echte mensen", "vraag": "Past dit bij een gewoon huis?", "waarom": "Een foto uit jullie hometours als Instagram-post van @tonone_official, met jullie eigen zin over de hometours. Echte huizen overtuigen sneller dan een studio."},
+{"fase": "MOF", "ref": "N07", "titel": "Bureau, bed of vloer.", "invalshoek": "varianten", "vraag": "Welke Bolt past bij mij?", "waarom": "Drie Bolts uitgeknipt naast elkaar met hun prijzen, en de 29 modellen en 11 kleuren eronder. Zo kiest iemand zelf waar de lamp komt."},
+{"fase": "MOF", "ref": "N14", "titel": "Eén vleugelmoer doet al het werk.", "invalshoek": "het detail", "vraag": "Wat maakt deze lamp anders?", "waarom": "BOLT groot in jullie oranje, met de Desk 2 arm foot ervoor. De massief messing vleugelmoer is het detail dat Bolt herkenbaar maakt."},
+{"fase": "BOF", "ref": "N17", "titel": "2 jaar garantie. En daarna?", "invalshoek": "zekerheid", "vraag": "Wat als er iets kapotgaat?", "waarom": "Jullie garantie als groot getal, met de losse onderdelen uit de shop eronder. Voor wie twijfelt over een lamp van een paar honderd euro."},
+{"fase": "BOF", "ref": "N10", "titel": "Beide kanten.", "invalshoek": "de set", "vraag": "Hoeveel heb ik er nodig?", "waarom": "\"Jouw kant\" doorgestreept, \"beide kanten\" ervoor in de plaats, met de echte set van 2 Bolt Bed Sidefit voor €638. Een concrete reden om er twee te bestellen."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Productverhaal", "onderwerp": "Eén vleugelmoer, 29 modellen", "kop": "Eén vleugelmoer. 29 modellen.", "tekst": "Een mail over de Bolt serie: vier modellen met prijs, hoe ze ontworpen en per order gemaakt worden, en een foto uit een hometour.", "punten": ["Vier Bolts met prijs", "Ontworpen, gemaakt, per order geassembleerd", "Een hometour als bewijs"]},
+{"ref": "M05", "type": "Lichtgids", "onderwerp": "Welk licht hoort bij welk moment?", "kop": "Welk licht hoort bij welk moment?", "tekst": "Een gids per moment van de dag: werken, lezen in bed, de avond en overal, met de juiste lamp erbij en jullie service in drie tegels.", "punten": ["Vier momenten, vier lampen", "2 jaar garantie, 14 dagen retour", "De set van twee voor naast het bed"]}
+],
+"refs": {"ads": ["P33", "P08", "P34", "P19", "P13", "P11"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
