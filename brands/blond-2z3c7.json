@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "blond-2z3c7",
+"merk": "Blond Amsterdam",
+"domein": "blond-amsterdam.com",
+"lead_id": "SP-blond-amsterdam.com",
+"lane": "wonen",
+"prijzen": "aanvraag",
+"accent": "#e2007a",
+"kop": "Zes advertenties voor Blond Amsterdam, klaar om te testen.",
+"kop_kort": "Eén atelier, twee tekenaars, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi Femque en Janneke, 25 jaar servies dat jullie zelf tekenen, tegenover elkaar aan tafel in jullie atelier, en een 4,76 uit 2.194 reviews: dat verhaal verdient meer dan één advertentie. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde servies",
+"product": {"naam": "Servies en woonaccessoires", "tekst": "Hetzelfde servies, zes verschillende redenen om het te willen hebben. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu 2 advertenties van Blond Amsterdam, allebei dezelfde productcarrousel van Delfts Blond. Een carrousel laat zien wat er te koop is, maar niet waarom iemand het wil hebben. Jullie hebben dat waarom genoeg: het tekenen zelf, de eigen tekst op een beker, de start op Valentijnsdag en een volgeboekt atelier.",
+"waarom_jullie": "Sinds Valentijnsdag 2001 tekenen Femque en Janneke alle illustraties zelf, met potlood, inkt en ecoline, en klanten geven jullie een 4,76 uit 2.194 reviews.",
+"kans": "In de advertentiebibliotheek van Meta zag ik nu 2 advertenties, beide dezelfde Delfts Blond-carrousel, terwijl personaliseren, Valentijn en het verhaal achter de tekeningen nog niet in jullie advertenties terugkomen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Wat er in elk kopje zit.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Jullie eigen verhaal als warenetiket: eigen ontwerp, getekend met potlood, inkt en ecoline, ambachtelijk gemaakt en sinds Valentijnsdag 2001. Een knipoog die meteen laat zien dat er makers achter zitten."},
+{"fase": "TOF", "ref": "N04", "titel": "Maandagochtend. Twee mokken.", "invalshoek": "humor en herkenning", "vraag": "Waarom zou ik meer betalen voor een mok?", "waarom": "Een eerlijke vergelijking met een gewone witte mok, zonder concurrent te noemen. De laatste regel (er past koffie in, bij allebei) is de grap die het geloofwaardig maakt."},
+{"fase": "MOF", "ref": "N05", "titel": "Een cadeau met een naam erop?", "invalshoek": "zoekvraag", "vraag": "Hoe maak ik een cadeau persoonlijk?", "waarom": "Personaliseren staat op jullie homepage maar niet in jullie advertenties. Twee schakelaars en jullie eigen foto van het schrijven op een beker maken het in één blik duidelijk."},
+{"fase": "MOF", "ref": "N07", "titel": "Welk stuk mist er nog op tafel?", "invalshoek": "varianten", "vraag": "Wat heb ik nog niet uit Delfts Blond?", "waarom": "Voor wie al een Delfts Blond-stuk heeft: vier stukken als puzzel, met echte prijzen, en één ligt nog los. Zo wordt één beker een hele ontbijttafel."},
+{"fase": "BOF", "ref": "N16", "titel": "Blond begon op Valentijnsdag.", "invalshoek": "seizoen en cadeau", "vraag": "Wat geef ik op 14 februari?", "waarom": "Jullie zijn op Valentijnsdag 2001 begonnen en hebben een eigen Valentijncollectie. Dat verhaal plus drie echte producten van €10,99 is een cadeau-advertentie die bij niemand anders past."},
+{"fase": "BOF", "ref": "N17", "titel": "Vóór 13:00 besteld, dezelfde werkdag verzonden.", "invalshoek": "zekerheid", "vraag": "Komt het op tijd en kan ik het terugsturen?", "waarom": "Voor wie twijfelt bij het afrekenen: dezelfde werkdag verzonden, gratis verzending vanaf €50, 14 dagen bedenktijd en 4,76 uit 2.194 reviews, achter één groot woord uit jullie eigen verhaal: blij."}
+],
+"nieuwsbrieven": [
+{"ref": "M02", "type": "Merkverhaal", "onderwerp": "Mensen blij maken, dáár tekenen wij voor", "kop": "Mensen blij maken, dáár tekenen wij voor.", "tekst": "Een redactionele mail voor nieuwe inschrijvers: hoe Blond op Valentijnsdag 2001 begon, het tekenen met potlood, inkt en ecoline, je eigen tekst op een beker en de workshops aan de Utrechtsestraat.", "punten": ["Het verhaal achter de tekeningen", "Personaliseren, met een echte review", "Zelf schilderen in het atelier"]},
+{"ref": "M09", "type": "Collecties in kleurblokken", "onderwerp": "Blue looks good on you", "kop": "Blue looks good on you.", "tekst": "Een speelse productmail in drie kleurblokken: Delfts Blond, Valentijn en personaliseren, elk met echte producten en prijzen.", "punten": ["Delfts Blond, drie stukken", "Valentijn, drie bekers", "Hetzelfde bord, met jouw tekst"]}
+],
+"refs": {"ads": ["P27", "P14", "P03", "P18", "P23", "P19"], "mails": ["M02", "M09"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
