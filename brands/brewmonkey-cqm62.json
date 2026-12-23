@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "brewmonkey-cqm62",
+"merk": "Brew Monkey",
+"domein": "brewmonkeykit.com",
+"lead_id": "SP-brewmonkeykit.com",
+"lane": "niche",
+"prijzen": "aanvraag",
+"accent": "#AA9465",
+"kop": "Zes advertenties voor Brew Monkey, klaar om te testen.",
+"kop_kort": "Bier brouw je zelf, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Brew Monkey, van een zolderkamer in 2018 naar twee bedrijfsruimtes bij de Jamfabriek en gemiddeld 4,7 sterren uit meer dan 2550 beoordelingen: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde bierbrouwpakket",
+"product": {"naam": "Compleet Bierbrouw Pakket", "tekst": "Hetzelfde pakket, zes verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: van de 15 advertenties die nu in Nederland actief zijn, hebben er 14 een kerstcadeau als titel. Na de feestdagen valt dat verhaal weg, terwijl een bierbrouwpakket het hele jaar een reden heeft: je eigen bier, een verjaardag, Vaderdag of een navulpakket voor de volgende ronde.",
+"waarom_jullie": "Gemiddeld 4,7 sterren uit meer dan 2550 beoordelingen, pakketten in 6 niveaus van Basis tot Platinum en een handleiding in 6 talen met instructievideo's.",
+"kans": "14 van jullie 15 actieve Meta-advertenties hebben een kerstcadeau als titel (gecontroleerd op 23 december); voor januari en de rest van het jaar staat er nog geen ander verhaal klaar.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Je eigen bier, gewoon in je keuken.", "invalshoek": "het gevoel", "vraag": "Kan ik echt zelf bier brouwen, thuis?", "waarom": "Jullie eigen sfeerfoto van een pakket op tafel, met eronder wat je gebruikt: gistemmer, mout, hop en gist, hydrometer en flessen."},
+{"fase": "TOF", "ref": "N06", "titel": "Ik had een idee, begonnen op mijn zolderkamer.", "invalshoek": "de maker", "vraag": "Wie zit er achter dit merk?", "waarom": "Sanders eigen zin van de over-ons-pagina als notitie, met wat er sinds 2018 gebeurde en zijn foto tussen de dozen."},
+{"fase": "MOF", "ref": "N10", "titel": "Alles in één doos.", "invalshoek": "alles in één", "vraag": "Wat zit er precies in een pakket?", "waarom": "Het Compleet Bierbrouw Pakket met handgeschreven pijltjes naar wat erin zit, en de prijs van €69,95."},
+{"fase": "MOF", "ref": "N07", "titel": "Welk pakket past bij jou?", "invalshoek": "varianten", "vraag": "Welk pakket moet ik kiezen?", "waarom": "Basis, Compleet en Premium naast elkaar in drie banen, met de prijs en in een paar woorden het verschil."},
+{"fase": "BOF", "ref": "N16", "titel": "Een cadeau dat nog moet rijpen.", "invalshoek": "cadeau", "vraag": "Wat geef ik een bierliefhebber?", "waarom": "Een woordgrap op jullie eigen foto van het bottelen: bier moet nog weken rijpen. Met de cadeaubon voor wie niet weet welk pakket."},
+{"fase": "BOF", "ref": "N17", "titel": "Eén bestelling. Morgen brouwen.", "invalshoek": "zekerheid", "vraag": "Hoe snel en hoe zeker is het?", "waarom": "Een tabel met jullie pakket tegenover zelf alles bij elkaar zoeken, met morgen in huis, gratis verzending boven €20 en 30 dagen gratis retour."}
+],
+"nieuwsbrieven": [
+{"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Het begon op een zolderkamer", "kop": "Het begon op een zolderkamer.", "tekst": "Een persoonlijke mail van Sander: hoe Brew Monkey begon, het pakket waar de meesten mee starten, de drie stappen naar je eerste bier en een echte review.", "punten": ["Het verhaal van Sander, sinds 2018", "Het Compleet Bierbrouw Pakket uitgelicht", "Zo brouw je je eerste bier in drie stappen"]},
+{"ref": "M10", "type": "Welkomstmail", "onderwerp": "Bier brouw je zelf", "kop": "Bier brouw je zelf.", "tekst": "De eerste mail na aanmelding: wat je krijgt bij Brew Monkey, vier pakketten om mee te beginnen, waarom klanten jullie 4,7 sterren geven en wie er achter het merk zit.", "punten": ["Gratis verzending, 30 dagen retour, handleiding in 6 talen", "Kies je niveau: van Basis tot navulpakket", "Over ons: Sander en het team in 's-Hertogenbosch"]}
+],
+"refs": {"ads": ["P23", "P09", "P01", "P28", "P33", "P14"], "mails": ["M08", "M10"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
