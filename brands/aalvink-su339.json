@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "aalvink-su339",
+ "merk": "Aalvink",
+ "domein": "aalvink.nl",
+ "lead_id": "SP-aalvink.nl",
+ "lane": "niche",
+ "accent": "#f8a100",
+ "kop": "Zes advertenties voor Aalvink, klaar om te testen.",
+ "kop_kort": "Twents vlees van de slager, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Aalvink, een slagerij sinds 1918, vlees van lokale Twentse boeren en gemiddeld een 9,5 uit 5.861 klantbeoordelingen: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van de picanha tot de stooflappen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde Twentse vlees van Aalvink",
+ "product": {
+  "naam": "Het vlees van Aalvink",
+  "tekst": "Dezelfde slagerij en dezelfde webshop, zes verschillende redenen om bij jullie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu negen actieve advertenties van jullie, vooral productcatalogus en stoofvlees, en een video waarin Jan iets uitlegt.",
+ "waarom_jullie": "Een slagerij sinds 1918 die sinds 2010 online verkoopt, met vlees van lokale Twentse boeren, gekoeld bezorgd door heel Nederland, en gemiddeld een 9,5 uit 5.861 klantbeoordelingen op WebwinkelKeur.",
+ "kans": "Jullie 9,5 en de meer dan 6.000 reviews staan groot op de site, maar ik zag ze niet terug in de advertenties die nu lopen; die laten vooral producten zien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Er is altijd iemand die het vlees regelt.", "invalshoek": "het gevoel", "vraag": "Wie zorgt er dit jaar voor goed vlees?", "waarom": "Een herkenbare zin over jullie eigen sfeerfoto van gegrilde steak, met in handschrift: dit jaar ben jij het. Daaronder: vers Twents vlees, gekoeld aan de deur."},
+  {"fase": "TOF", "ref": "N03", "titel": "Diepvries. Import. Vers uit Twente.", "invalshoek": "probleem en oplossing", "vraag": "Waar komt mijn vlees eigenlijk vandaan?", "waarom": "Twee woorden doorgestreept en vervangen door wat jullie site zelf zegt: alle producten komen van lokale Twentse boeren. Met jullie picanha op de leisteen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Ons vlees, zwart op wit.", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "Een etiket zoals op een verpakking: herkomst Twentse boeren, grasgevoerd rundvlees, gesneden door jullie slagers, vacuüm verpakt, gekoeld bezorgd, geen diepvries. Sinds 1918."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,5 uit 5.861 beoordelingen.", "invalshoek": "bewijs", "vraag": "Kan ik vlees online vertrouwen?", "waarom": "Jullie WebwinkelKeur-score groot in beeld, met een echte review van Anton over de spareribs: meer vlees dan ribben, echt geweldig en super mals."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo komt je vlees aan.", "invalshoek": "zekerheid", "vraag": "Blijft vers vlees wel goed onderweg?", "waarom": "Plakbriefjes rond jullie entrecote: vóór 14.00 uur besteld meestal binnen 3 dagen in huis, vacuüm verpakt, gekoeld in een doos zonder piepschuim, geen verzendkosten vanaf € 200."},
+  {"fase": "BOF", "ref": "N07", "titel": "Picanha, spareribs, buikspek.", "invalshoek": "varianten", "vraag": "Wat bestel ik voor de BBQ?", "waarom": "Drie bestsellers uitgeknipt tussen de kopregels op jullie oranje, met de echte kiloprijzen: picanha € 34,99, spareribs € 13,99 en buikspek vanaf € 12,50."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkomstmail", "onderwerp": "Vers Twents vlees, zo werkt het", "kop": "Vers Twents vlees, zo werkt het.", "tekst": "Een mail die in drie stappen laat zien hoe bestellen werkt, vier BBQ-favorieten met kiloprijs en een echte review over de picanha.", "punten": ["Bestellen in drie stappen", "Vier favorieten met prijs", "Review van Camiel"]},
+  {"ref": "M12", "type": "Seizoensmail", "onderwerp": "Tijd voor de stoofpan", "kop": "Tijd voor de stoofpan.", "tekst": "Een wintermail met vier stukken stoofvlees en hun prijs, de recepten van Jan en Aalvink in drie tegels.", "punten": ["Vier stukken stoofvlees", "Recepten van Jan", "9,5, sinds 1918, gekoeld di t/m vr"]}
+ ],
+ "refs": {"ads": ["P30", "P11", "P27", "P13", "P10", "P34"], "mails": ["M01", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
