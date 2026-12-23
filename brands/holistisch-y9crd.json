@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "holistisch-y9crd",
+"merk": "Academie voor Holistisch Coachen",
+"domein": "holistischcoachen.nl",
+"lead_id": "SP-holistischcoachen.nl",
+"lane": "opleidingen",
+"accent": "#943D9A",
+"kop": "Zes advertenties voor de Academie voor Holistisch Coachen, klaar om te testen.",
+"kop_kort": "Van eerste webinar tot groep 127, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Academie voor Holistisch Coachen, sinds 2007 leiden jullie in Driebergen coaches op in groepen van maximaal 12, en op 6 maart start groep 127. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die naar het introductiewebinar van 7 januari en de start in maart toe werken, met jullie eigen foto's, de opbouw van de opleiding en de woorden van oud-deelnemers. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Holistische LeefstijlCoaching", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [2, 3, 5],
+"funnel_obs": "Wat ik zag: wie wil instromen, schrijft zich eerst in voor een gratis introductiewebinar, het volgende is op 7 januari. In de advertentiebibliotheek van Meta lopen nu 17 advertenties, waarvan veel met dezelfde webinartitel.",
+"waarom_jullie": "Een opleidingsinstituut dat sinds 2007 coaches opleidt, met een vast team docenten, CRKBO-registratie, accreditatie door BLCN en KTNO en groepen van maximaal 12.",
+"kans": "Jullie advertenties vertellen nu vooral één boodschap: kom naar het webinar. Oud-deelnemers als Nicole Kokke, de opbouw van de 26 lesdagen en de startdata van maart en mei staan op de site, maar nog niet in de advertenties.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Jouw nieuwe beroep wordt geladen.", "invalshoek": "verlangen", "vraag": "Kan ik hier echt een nieuw beroep van maken?", "waarom": "Een laadbalk van lesdag 1 naar lesdag 26 onder een van jullie portretten. Eronder wat de opleiding is: 26 lesdagen in 18 maanden, in groepen van maximaal 12."},
+{"fase": "TOF", "ref": "N01", "titel": "Na ruim 30 jaar jeugdhulpverlening een nieuwe weg.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor iemand zoals ik?", "waarom": "Een Instagram-post met de foto van Nicole Kokke en haar eigen woorden van jullie site: een opleiding met een gouden randje. Voor wie ook na jaren in een ander vak een nieuwe weg zoekt."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat zit erin?", "invalshoek": "transparantie", "vraag": "Wat leer ik precies en wat kost het?", "waarom": "De opleiding als etiket: de vijf onderdelen met het aantal lesdagen, de proefcliënten, de groepsgrootte en onderaan de prijs van € 6.995, btw-vrij door de CRKBO-registratie."},
+{"fase": "MOF", "ref": "N15", "titel": "Wat oud-deelnemers zeggen.", "invalshoek": "ervaringen", "vraag": "Wat vinden mensen die het gedaan hebben?", "waarom": "Drie plakbriefjes met citaten van Marleen, Marjan en Miranda van jullie opleidingspagina, rond de foto van jullie lesruimte."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst kijken.", "invalshoek": "drempel weg", "vraag": "Kan ik eerst vrijblijvend kennismaken?", "waarom": "Inschrijven doorgestreept, eerst kijken in handschrift: het gratis introductiewebinar van 7 januari, thuis te volgen. Met de foto van Mark en Marie Anne, in jullie paars."},
+{"fase": "BOF", "ref": "N16", "titel": "Start 6 maart.", "invalshoek": "startdatum", "vraag": "Wanneer kan ik beginnen?", "waarom": "Jullie lesruimte met handgeschreven notities: maximaal 12 per groep, 10.00 tot 17.00 uur, koffie en thee inbegrepen. Groep 127 start op zaterdag 6 maart, groep 128 op vrijdag 14 mei."}
+],
+"nieuwsbrieven": [
+{"ref": "M05", "type": "Startmomenten", "onderwerp": "Wanneer begin jij?", "kop": "Wanneer begin jij?", "tekst": "Een mail voor wie zich voor het webinar aanmeldde: de drie startmomenten van het webinar tot groep 128, de opleiding in cijfers en een citaat van Marjan.", "punten": ["Webinar 7 januari, groep 127 op 6 maart, groep 128 op 14 mei", "26 lesdagen, maximaal 12 per groep, sinds 2007", "Marjan over de opbouw van het programma"]},
+{"ref": "M03", "type": "Notities bij drie opleidingen", "onderwerp": "Drie opleidingen, één vraag: wat past bij jou?", "kop": "Drie opleidingen, één vraag", "tekst": "Een mail voor twijfelaars: drie opleidingen naast elkaar met een handgeschreven notitie, het verhaal van Nicole Kokke en een uitnodiging voor een gratis studieadvies.", "punten": ["Holistische LeefstijlCoaching, LeefstijlCoach (BLCN), NEI Therapeut", "Nicole Kokke over haar overstap", "Gratis studieadviesgesprek"]}
+],
+"refs": {"ads": ["P04", "P08", "P27", "P10", "P11", "P01"], "mails": ["M05", "M03"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

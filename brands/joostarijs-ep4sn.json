@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "joostarijs-ep4sn",
+"merk": "Joost Arijs",
+"domein": "joostarijs.be",
+"lead_id": "SP-joostarijs.be",
+"lane": "retail",
+"prijzen": "aanvraag",
+"accent": "#111111",
+"kop": "Zes advertenties voor Joost Arijs, klaar om te testen.",
+"kop_kort": "Pure patisserie uit Gent, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Joost Arijs, sinds 2011 in de Vlaanderenstraat, the bakery ernaast en dit jaar het nieuwe atelier van 800m² in Sint-Denijs-Westrem: dat verhaal kennen vooral de mensen die al binnen zijn geweest. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen uit de webshop. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde patisserie en chocolade",
+"product": {"naam": "Joost Arijs", "tekst": "Dezelfde pralines, koekjes en patisserie, zes verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden advertenties rond de opening in Sint-Denijs-Westrem (30 juni tot 14 juli 2026) en daarna geen meer, ook niet in de kerstperiode. Pralines, macarons, koekjes en chocolade kunnen jullie al gekoeld verzenden.",
+"waarom_jullie": "Patisserie en chocolade van een voormalig chef-patissier van Hof van Cleve, sinds 2011 in de Vlaanderenstraat in Gent, met the bakery ernaast en sinds 2026 een tweede winkel met atelier van 800m² in Sint-Denijs-Westrem.",
+"kans": "Na de advertenties rond de opening in Sint-Denijs-Westrem (30 juni tot 14 juli 2026) zag ik in de advertentiebibliotheek van Meta geen nieuwe meer, terwijl de webshop pralines, macarons en koekjes al gekoeld verzendt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Gewoon echt lekker.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik nu zin krijgen in een praline?", "waarom": "Jullie eigen foto van een doos pralines over het hele beeld, met jullie eigen woorden 'gewoon echt lekker'. Het verkoopt het moment en noemt de Vlaanderenstraat voor wie in de buurt woont."},
+{"fase": "TOF", "ref": "N06", "titel": "Van Hof van Cleve naar de Vlaanderenstraat.", "invalshoek": "de maker", "vraag": "Wie zit er achter Joost Arijs?", "waarom": "Een notitie zoals op een telefoon, met het verhaal van jullie Over ons-pagina: Ter Groene Poorte, chef-patissier in Hof van Cleve, sinds 2011 een eigen zaak en nu het atelier in Sint-Denijs-Westrem."},
+{"fase": "MOF", "ref": "N07", "titel": "Welk koekje neem jij mee?", "invalshoek": "varianten", "vraag": "Wat kan ik meenemen of laten opsturen?", "waarom": "Jullie foto van de kleurige koekjesdozen met vier koekjes eronder op een rij, met de echte prijzen van €7,50 tot €13,30. Makkelijk kiezen, en koekjes kunnen jullie verzenden."},
+{"fase": "MOF", "ref": "N09", "titel": "Tierlantijntjes. Pure smaken.", "invalshoek": "transparantie", "vraag": "Wat maakt deze patisserie anders?", "waarom": "Eén doorgestreept woord en jullie eigen belofte: geen zware smaakcombinaties of drukke decoraties, alles draait om de puurheid van de ingrediënten. Daaronder een van jullie taarten van dichtbij."},
+{"fase": "BOF", "ref": "N16", "titel": "Eeuwige twijfelaar?", "invalshoek": "cadeau", "vraag": "Wat geef ik als ik niet weet wat iemand lekker vindt?", "waarom": "Jullie eigen zin over de cadeaubon op een hangtag, met de echte bedragen van €25 tot €100, over jullie foto van de cadeaukaart. Werkt rond elk cadeaumoment, niet alleen met kerst."},
+{"fase": "BOF", "ref": "N17", "titel": "Afhalen of laten verzenden?", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik het als ik niet in Gent woon?", "waarom": "Een eenvoudig schema: patisserie en ijs haal je af, pralines en macarons gaan gekoeld de deur uit, met een persoonlijke boodschap erbij. Zo valt de grootste twijfel van online kopers weg."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkomstmail", "onderwerp": "Puur, verfijnd en zonder tierlantijntjes", "kop": "Puur. Verfijnd. Zonder tierlantijntjes.", "tekst": "Een welkomstmail voor nieuwe inschrijvers en winkelklanten: grote kop, het verhaal in drie jaartallen, vier producten die verzonden kunnen worden en de degustatieruimte in de Vlaanderenstraat.", "punten": ["2011, 2021 en 800m² in drie tegels", "Vier producten met echte prijzen", "Proeven in de Vlaanderenstraat"]},
+{"ref": "M05", "type": "Cadeaumail", "onderwerp": "Een doosje voor elk moment", "kop": "Een doosje voor elk moment.", "tekst": "Een mail per moment: bij de koffie, voor aan tafel, als cadeau en voor onderweg, met the bakery en drie manieren om te kiezen als je twijfelt.", "punten": ["Vier momenten, vier producten", "the bakery naast de eerste winkel", "Cadeaubon, boodschap en afhalen of verzenden"]}
+],
+"refs": {"ads": ["P33", "P09", "P23", "P11", "P24", "P17"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

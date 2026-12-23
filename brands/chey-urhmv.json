@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "chey-urhmv",
+ "merk": "Chey Haircare",
+ "domein": "cheyhaircare.com",
+ "lead_id": "SP-cheyhaircare.com",
+ "lane": "beauty",
+ "prijzen": "zichtbaar",
+ "accent": "#64564F",
+ "kop": "Zes advertenties voor Chey Haircare, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor Chey Haircare.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team Chey Haircare, jullie maken vegan, Curly Girl Method-approved haarverzorging voor elk haartype en hebben nu drie nieuwe producten op de homepage, van de Elasticity Drops tot de Overnight Style Fixer. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen productfoto's en jullie eigen woorden, van de nieuwe Overnight Style Fixer tot de New Hair Era Gift Box. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Vegan, CG-proof haarverzorging voor elk haartype",
+ "product": {
+  "naam": "Overnight Style Fixer, Hair Primer, Strong Hold Gel, de Drops en de New Hair Era Gift Box",
+  "tekst": "Hetzelfde assortiment, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar 11 advertenties van Chey in Nederland, de laatste van 13 december voor de cadeauboxen; op 23 december liep er geen enkele. Op cheyhaircare.com vond ik geen inschrijving voor een nieuwsbrief, en de productpagina's tonen geen reviews.",
+ "waarom_jullie": "Chey Haircare, opgericht door Chey Ciani, maakt vegan haarverzorging die Curly Girl Method-approved is, met navulzakken, een eigen Kids-lijn en verkooppunten als CG Producten en Lockenbox.",
+ "kans": "Jullie advertenties komen in pieken (de laatste rond de cadeauboxen) en er is nog geen nieuwsbrief om klanten tussen twee flessen shampoo vast te houden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Nieuw: je krullen in model terwijl je slaapt.", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?",
+   "waarom": "De nieuwe Overnight Style Fixer als nummer in een muziekspeler, met jullie eigen productfoto als hoes. Een product dat 's nachts werkt past bij een rustig, donker beeld dat in een drukke feed opvalt."},
+  {"fase": "TOF", "ref": "N03", "titel": "Zonder primer, met primer", "invalshoek": "probleem en oplossing", "vraag": "Heb ik dit nodig?",
+   "waarom": "Links de dingen die jullie zelf noemen op de productpagina (klitten, pluis, product dat niet goed verdeelt, een zwaar gevoel), rechts de Hair Primer. Mensen herkennen eerst hun probleem, dan pas het product."},
+  {"fase": "MOF", "ref": "N14", "titel": "Wat zit er in de Strong Hold Gel?", "invalshoek": "kenmerken", "vraag": "Wat zit erin?",
+   "waarom": "Dunne lijntjes naar lijnzaad, guave en wat er níet in zit, zoals op jullie productpagina. Voor CG-kopers is de ingrediëntenlijst vaak de reden om te kopen."},
+  {"fase": "MOF", "ref": "N07", "titel": "Kracht of soepelheid?", "invalshoek": "varianten", "vraag": "Welke past bij mij?",
+   "waarom": "De Protein Drops en Elasticity Drops tussen de woorden van de kop, met beide prijzen en de Drops Duo. Helpt mensen kiezen in plaats van twijfelen tussen twee flesjes die op elkaar lijken."},
+  {"fase": "BOF", "ref": "N16", "titel": "Drie nieuwe lanceringen in één doos.", "invalshoek": "cadeau", "vraag": "Wat geef ik cadeau?",
+   "waarom": "Jullie eigen foto van de New Hair Era Gift Box over het hele beeld, met alleen een kop, de prijs en de waarde van €64,80 die jullie zelf noemen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo snel staat Chey bij je op de mat.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het?",
+   "waarom": "Een etiket met wat jullie verzendpagina belooft: 1 tot 2 werkdagen in Nederland, gratis boven €50 en 14 dagen retour. Dat haalt de laatste twijfel weg vlak voor de aankoop."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Chey Haircare", "kop": "Welkom bij Chey Haircare",
+   "tekst": "Een welkomstmail met vier iconen (natuurlijk, vegan, navulbaar, snel thuis), vier producten om mee te beginnen, de navulzakken en de Hair Quiz als eerste stap.",
+   "punten": ["Vier iconen met jullie eigen beloftes", "Vier startproducten met prijs", "Navulzakken en de Hair Quiz"]},
+  {"ref": "M12", "type": "Cadeaus", "onderwerp": "Cadeaus voor elk haartype", "kop": "Cadeaus voor elk haartype",
+   "tekst": "Een cadeaumail met zes tegels, van de New Hair Era Gift Box tot de Kids Travel Care Set, en twee losse favorieten voor wie iets kleiners zoekt.",
+   "punten": ["Zes cadeaus in tegels met prijs", "De giftbox met waarde en besparing", "Twee losse favorieten"]}
+ ],
+ "refs": {"ads": ["P31", "P16", "P02", "P34", "P33", "P27"], "mails": ["M10", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

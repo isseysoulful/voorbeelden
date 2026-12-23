@@ -1,0 +1,50 @@
+{
+ "v": 9,
+ "slug": "ophelia-z8mfe",
+ "merk": "Ophelia Lingerie",
+ "domein": "ophelialingerie.be",
+ "lead_id": "SP-ophelialingerie.be",
+ "lane": "mode",
+ "prijzen": "aanvraag",
+ "accent": "#6b2c37",
+ "kop": "Zes advertenties voor Ophelia Lingerie, klaar om te testen.",
+ "kop_kort": "Lingerie die fluistert, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Ophelia Lingerie, sinds 2015 lingerie uit jullie eigen atelier achteraan in de winkel in de Kloosterstraat, met de hand gemaakt door Paulien en Marie, en gespecialiseerd in bh's zonder beugel: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde lingerie van Ophelia",
+ "product": {
+  "naam": "Bh's zonder beugel, body's en cadeaubonnen",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan acht advertenties van Ophelia lingerie uit het afgelopen jaar, de nieuwste gestart op 4 november 2026. Op 23 december draaide er geen enkele, midden in de cadeauweken.",
+ "waarom_jullie": "Sinds 2015 een eigen Belgisch lingerielabel van ontwerpster Ophelia Debisschop, met een winkel en atelier in de Kloosterstraat in Antwerpen waar elk stuk met de hand wordt gemaakt, gespecialiseerd in bh's zonder beugel.",
+ "kans": "Jullie hebben sterke eigen foto's, een duidelijk verhaal over het atelier en echte klantberichten op de site, maar Meta draait in losse pulsen en stond stil in december; met zes invalshoeken en twee nieuwsbrieven blijft dat verhaal het hele jaar in beeld.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Lingerie die fluistert.", "invalshoek": "het gevoel", "vraag": "Wat is Ophelia voor merk?",
+   "waarom": "Jullie eigen zin 'In een wereld vol lawaai kan lingerie fluisteren' als nummer in een muziekspeler, met de bh aan de spiegel als hoes. Rustig en herkenbaar, geen schreeuwerige reclame."},
+  {"fase": "TOF", "ref": "N06", "titel": "Gemaakt achteraan in onze winkel.", "invalshoek": "de maker", "vraag": "Wie maakt dit?",
+   "waarom": "De foto uit het atelier in een wit kader op jullie eigen kant. Vertelt in één blik dat alles in Antwerpen met de hand wordt gemaakt, door Paulien en Marie."},
+  {"fase": "MOF", "ref": "N14", "titel": "Zonder beugel, extra ondersteunend.", "invalshoek": "kenmerken", "vraag": "Geeft een bh zonder beugel wel steun?",
+   "waarom": "De Clara bra Berry met handgeschreven pijltjes naar wat de site zelf noemt: geometrisch kant, voering van bamboe en verstelbare fluwelen bandjes. Beantwoordt de twijfel die bij beugelloos hoort."},
+  {"fase": "MOF", "ref": "N07", "titel": "Fever bra, in drie kleuren.", "invalshoek": "varianten", "vraag": "Welke kleur neem ik?",
+   "waarom": "Plum, forest green en black in drie verticale banen, elk met de echte prijs van € 155. Helpt kiezen zonder te zoeken."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef geen lingerie, tenzij je de maat weet.", "invalshoek": "cadeau", "vraag": "Wat als ik de maat niet weet?",
+   "waarom": "Een omgekeerde kop die het grootste bezwaar bij lingerie als cadeau benoemt, met jullie papieren cadeaubon in de mooie doos vanaf € 20 als antwoord. Werkt rond Valentijn en Moederdag net zo goed."},
+  {"fase": "BOF", "ref": "N17", "titel": "Past hij niet? Ruil hem.", "invalshoek": "zekerheid", "vraag": "En als het niet past?",
+   "waarom": "Een foto over het hele beeld met alleen de kop en jullie eigen voorwaarden: 14 dagen om te ruilen, in de winkel gratis, gratis verzending vanaf € 150 in de Benelux."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Favorieten van Ophelia", "onderwerp": "Achteraan in onze winkel",
+   "kop": "De favorieten van Ophelia.",
+   "tekst": "Opent in het atelier, daarna de Flow bra en de Clara bra met Ophelia's eigen woorden als handgeschreven notitie, een echt klantbericht en de nieuwe stukken met zonnepatroon.",
+   "punten": ["Flow bra en Clara bra met Ophelia's notities", "Klantbericht: 'Ze zitten echt als een tweede huid.'", "Nieuw: Goddess bra, Iris bra en Inspire top Sun"]},
+  {"ref": "M06", "type": "Zo draag je het", "onderwerp": "Drie stukken, drie momenten",
+   "kop": "Zo draag je het.",
+   "tekst": "Drie kaarten met hoe je de Flow bra, de Clara bra en de Essential body draagt, jullie verhaal in drie tegels en de cadeaubon voor wie twijfelt over de maat.",
+   "punten": ["Elke dag, open rug, als top", "Sinds 2015, eigen atelier, 14 dagen ruilen", "Cadeaubon in een mooie doos"]}
+ ],
+ "refs": {"ads": ["P31", "P21", "P01", "P28", "P12", "P33"], "mails": ["M03", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

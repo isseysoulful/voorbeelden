@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "anholts-ptu2g",
+"merk": "Thermen & Wellness Anholts",
+"domein": "anholts.nl",
+"lead_id": "SP-anholts.nl",
+"lane": "diensten",
+"prijzen": "aanvraag",
+"accent": "#FCC24E",
+"kop": "Zes advertenties voor Anholts, klaar om te testen.",
+"kop_kort": "Jullie baden, jullie sauna's, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten en prijzen van jullie site.",
+"noot": "Hoi team Anholts, een familiebedrijf met sauna's, baden, beauty en een eigen restaurant in het beekdal van Schoonebeek, elke dag open vanaf 10 uur: daar valt veel over te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen prijzen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde thermencentrum",
+"product": {"naam": "Sauna's, baden, beauty en restaurant in Schoonebeek", "tekst": "Dezelfde plek, zes verschillende redenen om te komen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van Anholts acht advertenties, gestart tussen december 2025 en januari 2026, allemaal in het Duits. Op dit moment draait er geen enkele.",
+"waarom_jullie": "Een familiebedrijf met sauna's, baden, beauty en een eigen restaurant, elke dag open vanaf 10 uur, met badenkaarten die je met meerdere personen mag afstempelen en een eigen spaarprogramma.",
+"kans": "Jullie hebben badenkaarten, damesdagen, een avondtarief en een spaarprogramma voor gasten die vaker komen, maar in de advertentiebibliotheek van Meta zag ik geen Nederlandstalige advertenties die mensen in de regio daarop wijzen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Een paar uur vakantie.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het daar?", "waarom": "Jullie eigen woorden van de homepage, groot over jullie foto van het bad bij schemer. Geen uitleg, alleen het gevoel van even weg zijn."},
+{"fase": "TOF", "ref": "N06", "titel": "Een keten. Een familiebedrijf.", "invalshoek": "de makers", "vraag": "Wie zitten erachter?", "waarom": "Geert en Ilse in badjas, met de groet waarmee jullie homepage eindigt. Een familiebedrijf voelt anders dan een keten, en dat laat deze advertentie zien."},
+{"fase": "MOF", "ref": "N05", "titel": "Welke sauna kies ik?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat is er allemaal?", "waarom": "Jullie cabines als notitie op een telefoon: Fins met de opgietingen, Ruusu met rozenkwarts, de kruidensauna en de buitencabine met open haard. Precies wat een nieuwe gast wil weten."},
+{"fase": "MOF", "ref": "N07", "titel": "Drie wellnessdagen om uit te kiezen.", "invalshoek": "varianten", "vraag": "Wat kan ik boeken?", "waarom": "Rosa, Relax en Tulipano naast elkaar met de prijs van jullie site. Wie twijfelt, ziet in één beeld wat er te kiezen is."},
+{"fase": "BOF", "ref": "N18", "titel": "Hoe vaker u komt, hoe voordeliger.", "invalshoek": "een goede deal", "vraag": "Is er een reden om vaker te komen?", "waarom": "De 12 kaart als prijskaartje: € 360, 30 per bezoek, en te delen met meerdere personen. Met de prijzen die per 1 januari 2027 op jullie site staan."},
+{"fase": "BOF", "ref": "N17", "titel": "Elke dag open vanaf 10 uur.", "invalshoek": "zekerheid", "vraag": "Kan ik zomaar komen?", "waarom": "Jullie terras bij avond met handgeschreven pijlen: drankjes rondom de baden en een eigen keuken tot 20 uur. Online reserveren of in de app, de laatste stap zo klein mogelijk."}
+],
+"nieuwsbrieven": [
+{"ref": "M02", "type": "Redactionele mail", "onderwerp": "Alles op een rijtje", "kop": "Alles op een rijtje.", "tekst": "Een mail als een tijdschrift: de opgieting in de Finse sauna, de avond bij het vuur en beauty zonder saunabezoek, elk met een eigen foto en kop.", "punten": ["Opgieting om 14.00, 17.00 en 20.00 uur", "Avondtarief vanaf 16.30 uur", "Beauty ook zonder sauna"]},
+{"ref": "M12", "type": "Seizoensmail", "onderwerp": "Een nieuw jaar, een nieuwe badenkaart", "kop": "Een nieuw jaar, een nieuwe badenkaart.", "tekst": "De nieuwe badenkaarten van 2027 als tegels met prijs, de damesdagen van het nieuwe jaar en het spaarprogramma.", "punten": ["5, 12 en 25 kaart", "Damesdagen vanaf 13 januari", "250 welkomstpunten"]}
+],
+"refs": {"ads": ["P33", "P11", "P09", "P23", "P24", "P01"], "mails": ["M02", "M12"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

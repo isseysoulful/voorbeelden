@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "huidoss-tqhek",
+ "merk": "Huidkliniek Oss",
+ "domein": "huidtherapieoss.nl",
+ "lead_id": "SP-huidtherapieoss.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#482521",
+ "kop": "Zes advertenties voor Huidkliniek Oss, klaar om te testen.",
+ "kop_kort": "Nieuwe naam, jullie eigen foto's, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van huidtherapieoss.nl.",
+ "noot": "Hoi team Huidkliniek Oss, sinds 2011 huid- en oedeemtherapie in Oss en vanaf dit jaar een nieuwe naam. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "De nieuwe naam, het team, de Observ 520X en laserontharing",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 4 advertenties van Huidkliniek Oss, uit januari, eind augustus en september. Sinds eind september staat er niets nieuws.",
+ "waarom_jullie": "Een praktijk die Merlijn Roex-van der Aa in 2011 begon, nu met drie huidtherapeuten, drie behandelkamers in het paramedisch centrum Ussen, een Observ 520X voor huidanalyse en sinds 2026 een nieuwe naam.",
+ "kans": "Jullie heten sinds dit jaar HuidKliniek Oss, maar op jullie site en in jullie advertenties is daar nog weinig van te zien. Een nieuwe naam is een mooie reden om Oss opnieuw te laten weten wie jullie zijn.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Vanaf 2026 heten wij HuidKliniek Oss.", "invalshoek": "nieuw", "vraag": "Is dit dezelfde praktijk?",
+   "waarom": "De oude naam doorgestreept, de nieuwe naam groot, en jullie eigen gevel met het 'Nieuw geopend'-bord. Zo weet Oss meteen: zelfde huidtherapeuten, zelfde adres, nieuwe naam."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2011, met een hart voor het vak.", "invalshoek": "de makers", "vraag": "Wie gaat er aan mijn huid werken?",
+   "waarom": "Merlijn groot in beeld, met Maartje en Josje eronder. De zin 'met een hart voor het vak' komt van jullie eigen site. Mensen kiezen een huidtherapeut die ze al een beetje kennen."},
+  {"fase": "MOF", "ref": "N14", "titel": "8 seconden voor een huidanalyse.", "invalshoek": "kenmerken", "vraag": "Wat doen jullie anders?",
+   "waarom": "Eén groot getal uit jullie eigen tekst over de Observ 520X: 8 lichtmodi, in 8 seconden in beeld. Met de foto van Merlijn bij het apparaat."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werkt een eerste afspraak.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, een eerste afspraak?",
+   "waarom": "Een notitie op de telefoon met jullie werkwijze: intakegesprek, huidanalyse, behandelplan met het kostenplaatje erbij, en wat je zelf thuis kunt doen."},
+  {"fase": "BOF", "ref": "N18", "titel": "Twee gebieden tegelijk? 10% korting.", "invalshoek": "een goede deal", "vraag": "Wat kost het?",
+   "waarom": "Laserontharing met twee echte prijzen van jullie prijslijst 2026 (oksels €75, onderbenen €160) en de staffel die erop staat: twee gebieden 10%, drie gebieden 20% korting."},
+  {"fase": "BOF", "ref": "N17", "titel": "Waar je op kunt rekenen.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?",
+   "waarom": "Een etiket met wat jullie site zelf zegt: 4-jarige hbo-opleiding, kwaliteitsregister, beschermde titel, vaak vergoed en niet altijd een verwijzing nodig."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Nieuwe naam", "onderwerp": "Nieuwe naam, vertrouwde handen", "kop": "Nieuwe naam, vertrouwde handen.",
+   "tekst": "Een mail die met grote letters de nieuwe naam aankondigt, met jullie gevel, vier behandelingen met echte prijzen, een klantervaring van jullie site en Merlijn die in 2011 begon.",
+   "punten": ["De nieuwe naam groot", "Vier behandelingen met prijs", "Klantervaring van Tamara"]},
+  {"ref": "M05", "type": "Je eerste afspraak", "onderwerp": "Van hulpvraag naar plan", "kop": "Van hulpvraag naar plan, in vier stappen.",
+   "tekst": "Een mail met jullie werkwijze in vier foto's (intake, huidanalyse, behandelplan, samen verder), uitleg over vergoeding en een klantervaring van Manoesjka.",
+   "punten": ["Vier stappen met foto", "Vaak vergoed", "Laserstaffel in de balk"]}
+ ],
+ "refs": {"ads": ["P35", "P23", "P13", "P09", "P01", "P27"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
