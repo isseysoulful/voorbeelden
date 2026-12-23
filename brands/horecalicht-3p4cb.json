@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "horecalicht-3p4cb",
+ "merk": "Horecalicht",
+ "domein": "horecalicht.nl",
+ "lead_id": "2026-12-23-horecalicht.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#90692f",
+ "kop": "Zes advertenties voor Horecalicht, klaar om te testen.",
+ "kop_kort": "Meer sfeer op horecatafels, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor restaurants, hotels en bars die hun verlichting willen vernieuwen, gemaakt met jullie eigen foto's en de informatie van horecalicht.nl.",
+ "noot": "Hoi team Horecalicht, jullie leveren draadloze tafellampen, projectverlichting en maatwerk uit eigen atelier, met advies, levering en montage door jullie eigen team. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor horecaondernemers die hun licht willen vernieuwen, met jullie eigen foto's en prijzen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde lampen en hetzelfde team",
+ "product": {
+  "naam": "Horecalicht voor horeca en hotels",
+  "tekst": "Dezelfde tafellampen, laadoplossingen en lichtplannen, zes verschillende redenen voor een horecazaak om een demo of prijs aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta draaien nu vier advertenties van Horecalicht, met twee boodschappen (losse laadkabels en één aanspreekpunt). Op de site zag ik geen inschrijving voor een nieuwsbrief. Jullie site vertelt wel veel: 38 modellen met prijzen, een configurator met laadoplossing en een gratis demo op locatie.",
+ "waarom_jullie": "Jullie doen advies, product, levering en montage zelf, met 38 modellen draadloze tafellampen, een showroom in Maarsbergen en een 4,9 uit 5 op Google.",
+ "kans": "Jullie advertenties laten nu vooral twee boodschappen zien en op de site staat geen nieuwsbrief. Meer invalshoeken in de advertenties en een nieuwsbrief voor klanten en partners houden jullie in beeld richting het terrasseizoen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Licht dat de gast laat blijven.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat doet licht met mijn zaak?",
+   "waarom": "Jullie eigen kop van de projectenpagina, in losse woorden door een foto van een restaurant met jullie railverlichting, wandlampen en een tafellamp. Alleen de kop en één regel over wat jullie doen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Koop geen kaarsen meer.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Moet ik elke avond kaarsen aansteken?",
+   "waarom": "Jullie site rekent zelf voor wat kaarsen per jaar kosten. Deze advertentie zet dat om in één omgekeerde kop, met de Colonna Montano en drie feiten: oplaadbaar, tot 26 uur brandduur, binnen en op het terras."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo gaat het elke avond.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt dat in de praktijk?",
+   "waarom": "De avond van een bediening als vier focusmodi op een telefoon: van de laadtrolley, op tafel, kleur kiezen, accu leeg. Over een foto van jullie tafellamp tijdens het diner."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Glas, hout of metaal.",
+   "invalshoek": "varianten",
+   "vraag": "Welke lamp past bij mijn interieur?",
+   "waarom": "Drie van jullie 38 modellen tussen de woorden van de kop: Vetro Classico, Legno Sfera en Cono Velario. Daaronder de echte vanaf-prijs uit de configurator, excl. btw."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Eerst zien, dan kiezen.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik de lampen eerst zien?",
+   "waarom": "Een prijskaartje met 'Demo op locatie: gratis' over een foto van een restaurant met jullie verlichting. Ook de showroom in Maarsbergen en de online demo van 20 tot 30 minuten staan erop."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Lampen en lader in één offerte.",
+   "invalshoek": "alles in één",
+   "vraag": "Hoe laad ik al die lampen op?",
+   "waarom": "Een hotelrestaurant met jullie tafellampen, met daaronder drie laadoplossingen en hun prijzen per laadunit: het 6-in-1 en 8-in-1 laadstation en de 48-in-1 laadtrolley."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Eén partij voor al het licht in uw zaak",
+   "kop": "Eén partij voor al het licht in uw zaak.",
+   "tekst": "Een brief van het team, met de foto van jullie stand op de Horecava: Lusso Lighting sinds 2018, eigen montageteam en eigen atelier. Daaronder drie feiten, de lobby van een hotel en vier lampen uit de collectie met prijs.",
+   "punten": [
+    "Het team en de Horecava",
+    "38 modellen, 26 uur brandduur",
+    "Vier lampen uit de collectie"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Gebruikskaarten",
+   "onderwerp": "Drie manieren van laden",
+   "kop": "Sfeer op tafel, zonder kabels.",
+   "tekst": "Een mail over het laden: kaarten voor het laadstation, de laadtrolley en de wisselbare accu, elk met drie korte stappen. Daarna de gratis demo en de drie stappen van lichtadvies tot montage.",
+   "punten": [
+    "Drie laadconcepten",
+    "Gratis demo",
+    "Van advies tot montage"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P20",
+   "P12",
+   "P06",
+   "P34",
+   "P24",
+   "P23"
+  ],
+  "mails": [
+   "M08",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
