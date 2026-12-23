@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../assets/v9.css?v=9">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
-<body data-lane="niche" data-prijzen="aanvraag">
+<body data-lane="niche" data-prijzen="zichtbaar">
 <header class="top"><div class="wrap top-in"><a class="logo" href="https://soulfulagency.com">Soulful</a>
 <a class="btn btn-sm btn-ink" href="https://calendar.app.google/8tEMigygbhJpxmRa7">Plan een gesprek</a></div></header>
 <main>
@@ -82,16 +82,14 @@
 <div class="wk9"><p class="wk9-kop">Zo kan een maand eruitzien</p><ol role="list" style="--k:4"><li><span>Week 1</span>Nieuwe advertenties live, met een klein testbudget</li><li><span>Week 2</span>Kijken wat werkt, de rest eruit</li><li><span>Week 3</span>Nieuwsbrief: uitleg of gebruikstip</li><li><span>Week 4</span>Kort verslag en het plan voor volgende maand</li></ol><p class="wk9-noot">Een voorbeeld, geen vast pakket. Wat werkt, doen we vaker.</p></div>
 </div></section>
 
-<section class="sec prijs-sec" id="prijzen" data-variant="aanvraag"><div class="wrap">
-<div class="pk-aanvraag"><div><h2>Wat het kost.</h2>
-<p class="lead">Een vaste maandprijs, afgestemd op wat Ekowax nodig heeft. Na het gesprek krijgen jullie een voorstel op papier, met precies wat we doen en wat het kost.</p>
-<div class="cta-row"><a class="btn btn-ink" href="https://calendar.app.google/8tEMigygbhJpxmRa7">Vraag een voorstel aan</a></div></div>
-<ul class="pk-lijst" role="list"><li><b>Vaste prijs per maand</b>Geen uurtje-factuurtje, geen verrassingen achteraf.</li>
-<li><b>Advertentiebudget apart</b>Dat betalen jullie zelf rechtstreeks aan Meta. Wij zitten er nooit tussen.</li>
-<li><b>Klein beginnen kan</b>Eerst advertenties of eerst e-mail, en uitbreiden als het werkt.</li></ul></div>
+<section class="sec prijs-sec" id="prijzen" data-variant="zichtbaar"><div class="wrap center">
+<h2>Wat het kost.</h2>
+<p class="lead">Vaste maandprijzen, maandelijks opzegbaar bij de kleinere pakketten. In het gesprek kiezen we samen wat past bij Ekowax.</p>
+<ul class="pks" role="list"><li class="pk"><p class="pk-naam">Meta-advertenties</p><p class="pk-prijs">vanaf €650<small> per maand</small></p><p class="pk-tekst">Elke maand nieuwe advertenties, wekelijks bijgestuurd.</p><ul role="list"><li>4 nieuwe advertenties per maand</li><li>Wekelijks bijsturen</li><li>Maandverslag met wat we hierna testen</li></ul></li><li class="pk pk-rec"><p class="pk-naam">Essential<em>Past vaak goed bij een start</em></p><p class="pk-prijs">€900<small> per maand</small></p><p class="pk-tekst">Advertenties en nieuwsbrief in één hand, met elke maand een gesprek.</p><ul role="list"><li>4 advertenties en 2 nieuwsbrieven per maand</li><li>Elke maand één automatische mail beter</li><li>Maandelijks gesprek van 30 minuten</li></ul></li><li class="pk"><p class="pk-naam">Growth</p><p class="pk-prijs">€1.900<small> per maand</small></p><p class="pk-tekst">Een vast testritme voor merken die al verkopen en willen doorgroeien.</p><ul role="list"><li>8 nieuwe advertenties per maand</li><li>Elke week een nieuwsbrief</li><li>Elke twee weken samen kijken wat werkt</li></ul></li></ul>
+<p class="pk-voet">Prijzen per maand, excl. btw en excl. advertentiebudget. Advertentiebudget betalen jullie zelf rechtstreeks aan Meta. Losse projecten, zoals het opzetten van automatische mails, apart en vooraf afgesproken.</p>
 </div></section>
 
-<section class="calc-sec"><div class="wrap"><div class="calc9" id="rekenvoorbeeld" data-fee="">
+<section class="calc-sec"><div class="wrap"><div class="calc9" id="rekenvoorbeeld" data-fee="650">
 <div><h3>Rekenvoorbeeld</h3><p class="calc9-sub">Schuif met het budget en kies een aanname. Geen belofte: wat het echt oplevert, verschilt per merk en zien we pas na een paar weken testen.</p>
 <label for="c9-budget">Advertentiebudget per dag <output id="c9-budget-v">€50</output></label>
 <input type="range" id="c9-budget" min="10" max="300" step="5" value="50">
@@ -99,7 +97,7 @@
 <label><input type="radio" name="c9r" value="1.5"><span>€1,50</span></label><label><input type="radio" name="c9r" value="2" checked><span>€2</span></label><label><input type="radio" name="c9r" value="3"><span>€3</span></label>
 </fieldset></div>
 <div class="calc9-out"><span>Omzet per maand in dit voorbeeld</span><strong id="c9-omzet">€3.000</strong>
-<dl><div><dt>Advertentiebudget per maand</dt><dd id="c9-budget-m">€1.500</dd></div></dl>
+<dl><div><dt>Advertentiebudget per maand</dt><dd id="c9-budget-m">€1.500</dd></div><div><dt>Onze vergoeding, vanaf</dt><dd id='c9-fee'></dd></div><div><dt>Totale investering</dt><dd id='c9-tot'></dd></div></dl>
 <em>Omzet is geen winst: daar gaan inkoop, verzending en btw nog af.</em></div>
 </div></div></section>
 
