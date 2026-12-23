@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "huidgericht-fc9ty",
+ "merk": "Huidgericht",
+ "domein": "huidgericht.nl",
+ "lead_id": "SP-huidgericht.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#383931",
+ "kop": "Zes advertenties voor Huidgericht, klaar om te testen.",
+ "kop_kort": "Jullie praktijk, jullie foto's, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van huidgericht.nl.",
+ "noot": "Hoi team Huidgericht, sinds 2015 huidtherapie in Den Bosch en Heesch, als eerste in Nederland met HELEO4 en drie promoties die nu op jullie site staan. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Intake, HELEO4, Mix & Match en de cadeaubon",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 9 advertenties van Huidgericht, allemaal uit september en allemaal met hetzelfde aanbod: een gratis huidscan met persoonlijk advies. Sinds eind september staat er niets nieuws.",
+ "waarom_jullie": "Twee huidtherapeuten die in 2015 hun eigen praktijk begonnen, nu met een cosmetisch arts in het team, praktijken in Den Bosch en Heesch, een eigen webshop en als eerste aanbieder van HELEO4 in Nederland.",
+ "kans": "Jullie hebben nu drie promoties op de site (HELEO4-kuur, Mix & Match en laserontharen) en een cadeaubon, maar de laatste advertenties gingen alleen over de gratis huidscan en zijn eind september gestopt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2015 eerlijk over je huid.", "invalshoek": "de makers", "vraag": "Wie zitten erachter?",
+   "waarom": "Drie boogvensters met jullie eigen fotoshoot: het team, een SkinPen-behandeling en de praktijk. Met jullie eigen kernwaarde: geen valse beloftes. Mensen kiezen een huidtherapeut die ze vertrouwen."},
+  {"fase": "TOF", "ref": "N03", "titel": "Geen standaard, maar maatwerk.", "invalshoek": "probleem en oplossing", "vraag": "Is dit iets voor mijn huid?",
+   "waarom": "Jullie IPL-foto over het hele beeld, met alleen een kop en jullie logo. Het doorgestreepte woord komt uit jullie eigen tekst: geen standaardoplossingen, maar maatwerk."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo begint het bij Huidgericht.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, een eerste afspraak?",
+   "waarom": "Een notitie op de telefoon met de eerste stappen van jullie site: intake huidtherapie €31, afhankelijk van de vraag een huidanalyse, een behandelplan op maat, en de intake voor laserontharen is gratis."},
+  {"fase": "MOF", "ref": "N14", "titel": "Drie soorten licht, één behandeling.", "invalshoek": "kenmerken", "vraag": "Wat is HELEO4 eigenlijk?",
+   "waarom": "HELEO4 met de drie soorten licht die jullie zelf noemen (rood, near-infrarood en blauw), dat jullie de eerste aanbieder in Nederland zijn en de prijs van €125 van jullie prijslijst."},
+  {"fase": "BOF", "ref": "N18", "titel": "Kies drie behandelingen, krijg 15% korting.", "invalshoek": "een goede deal", "vraag": "Wat kost het?",
+   "waarom": "Jullie Mix & Match-promotie als een som: SkinPen plus IPL plus LED is 15% korting. Een echte actie van jullie promotiepagina, geen verzonnen korting."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef geen cadeau, tenzij...", "invalshoek": "cadeau", "vraag": "Kan ik dit ook cadeau doen?",
+   "waarom": "De cadeaubon van jullie site, voor behandelingen én producten, online te bestellen of op te halen in Den Bosch of Heesch. Met jullie eigen tas in beeld."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom en behandelingen", "onderwerp": "Rock your skin, met een plan", "kop": "Rock your skin, met een plan.",
+   "tekst": "Een welkomstmail met jullie favoriete behandelingen in grote cirkels (SkinPen, laserontharen, IPL en peelings, met echte vanaf-prijzen), de eerste stappen, een review van Anita en jullie fotoshoot.",
+   "punten": ["Vier behandelingen met prijs", "Zo begint het in drie stappen", "HELEO4 in de balk"]},
+  {"ref": "M10", "type": "Promoties", "onderwerp": "Kies je kuur, wij doen de rest", "kop": "Kies je kuur, wij doen de rest.",
+   "tekst": "Een mail met een rij iconen, de drie promoties die nu op jullie site staan als kaarten, de cadeaubon en een review van Touria.",
+   "punten": ["HELEO4-kuur €400", "Mix & Match 15% korting", "Cadeaubon"]}
+ ],
+ "refs": {"ads": ["P22", "P11", "P09", "P01", "P26", "P12"], "mails": ["M04", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

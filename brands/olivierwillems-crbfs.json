@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "olivierwillems-crbfs",
+ "merk": "Olivier Willems Chocolatier",
+ "domein": "olivierwillems.be",
+ "lead_id": "SP-olivierwillems.be",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#8e6b11",
+ "kop": "Zes advertenties voor Olivier Willems, klaar om te testen.",
+ "kop_kort": "Chocolatier aan zee, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Olivier Willems, Chocolatier van het jaar 2025 bij Gault&Millau, een open atelier op de Groentemarkt, bean-to-bar en pralines naar de maskers van Ensor: dat verhaal kennen vooral de mensen die al eens in Oostende binnenliepen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Pralines, zeechocolade en bean-to-bar uit Oostende",
+ "product": {
+  "naam": "Olivier Willems Chocolatier",
+  "tekst": "Dezelfde pralines en zeechocolade als in de winkel op de Groentemarkt, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 23-12-2026 geen advertenties van Olivier Willems in België, terwijl de webshop thuis levert binnen 3 tot 5 werkdagen.",
+ "waarom_jullie": "Meer dan 30 jaar chocolatier, Chocolatier van het jaar 2025 bij Gault&Millau, La Tablette d'Or 2025, een open atelier op de Groentemarkt in Oostende en eigen bean-to-bar met bonen die Olivier rechtstreeks bij de producent kiest.",
+ "kans": "Ik zag geen advertenties en geen reviews op de site, terwijl de webshop thuis levert en jullie met de Ensor-pralines en de zeechocolade iets hebben wat mensen na een dagje Oostende nog willen nabestellen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Chocolade zoals de zee hier is.", "invalshoek": "de maker", "vraag": "Wie maakt deze chocolade?", "waarom": "Drie boogvensters met het atelier, Olivier zelf en de winkel op de Groentemarkt, met jullie eigen zin: rechtuit, puur en met een klein hoekje af. Een chocolatier kies je ook om de mens erachter."},
+  {"fase": "TOF", "ref": "N04", "titel": "De Noordzee, maar in chocolade.", "invalshoek": "herkenning", "vraag": "Wat neem ik mee uit Oostende?", "waarom": "Een kop waarin jullie schelpjes en visjes de woorden vervangen. Wie Oostende kent, ziet het meteen, en het product staat er gewoon tussen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo maakt Olivier zijn bean-to-bar", "invalshoek": "transparantie", "vraag": "Wat is er anders aan deze chocolade?", "waarom": "Een notitie op een telefoonscherm met wat jullie zelf vertellen: bonen rechtstreeks bij de producent, zacht geroosterd, urenlang vermalen, geen suiker om iets te verbergen. Feiten in plaats van 'ambachtelijk'."},
+  {"fase": "MOF", "ref": "N10", "titel": "Niet openen.", "invalshoek": "wat erin zit", "vraag": "Wat zit er in het Ensor-doosje?", "waarom": "Een omgekeerde kop boven het Ensor-doosje, met de vier smaken eronder. Speelt in op jullie eigen zin 'open het schilderij en proef wat erachter zit'."},
+  {"fase": "BOF", "ref": "N17", "titel": "Naar Oostende? Of gewoon thuis.", "invalshoek": "zekerheid", "vraag": "Moet ik ervoor naar Oostende?", "waarom": "Het woord Oostende doorgestreept en jullie levering eronder: thuis binnen 3 tot 5 werkdagen, online bestellen vanaf 45 euro. Neemt de laatste drempel weg voor wie niet aan zee woont."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een doos vol Oostende om cadeau te doen.", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand die van chocolade houdt?", "waarom": "Jullie doos vol kleurige pralines over het hele beeld, met alleen de kop en de keuze: een box uit de webshop of een cadeaubon."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Welkom bij de chocolatier aan zee", "kop": "Welkom bij de chocolatier aan zee", "tekst": "Een welkomstmail met een rij van vier zekerheden (thuislevering, open atelier, bean-to-bar, Gault&Millau), vier producten uit het atelier, Olivier in drie cijfers en het verhaal van Olivier en Inge.", "punten": ["Vier redenen in één rij", "Vier producten uit het atelier", "Het verhaal achter de chocolatier"]},
+  {"ref": "M04", "type": "Ingrediënten in cirkels", "onderwerp": "De zee, in onze chocolade", "kop": "De zee, in onze chocolade", "tekst": "Een productmail rond de zee: schelpjes, visjes en bean-to-bar in grote cirkels met wat erin zit, een echte quote van chef Willem Hiele van jullie site en de Ensor-pralines.", "punten": ["Wat erin zit, in drie cirkels", "Een echte quote van jullie site", "Ensor en cadeaubonnen"]}
+ ],
+ "refs": {"ads": ["P22", "P34", "P09", "P12", "P11", "P20"], "mails": ["M10", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "woodchoice-pdhcx",
+ "merk": "WoodChoice",
+ "domein": "woodchoice.nl",
+ "lead_id": "SP-woodchoice.nl",
+ "lane": "wonen",
+ "prijzen": "aanvraag",
+ "accent": "#a0522d",
+ "kop": "Zes advertenties voor WoodChoice, klaar om te testen.",
+ "kop_kort": "Oud eiken, met de hand gemaakt: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team WoodChoice, jullie maken badkamermeubels, eettafels en tv-meubels van (oud) eiken met de hand, met een showroom en werkplaats in Nieuw-Buinen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond die meubels, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgemaakte eiken meubels",
+ "product": {
+  "naam": "Meubels van (oud) eiken",
+  "tekst": "Dezelfde meubels, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 30 advertenties van WoodChoice, waarvan 15 nu actief, vooral productcarrousels. Een reeks die het verhaal van het oude hout en het handwerk vertelt, van eerste kennismaking tot de twijfel vlak voor de aankoop, zag ik er niet tussen. Een aanmelding voor een nieuwsbrief vond ik niet op de site.",
+ "waarom_jullie": "Sebastiaan en Leslie runnen WoodChoice sinds 2017 als familiebedrijf. Alle meubels worden met de hand gemaakt, van oud eiken uit oude boerderijen en schuren, en jullie maken ook eigen ontwerpen op basis van een foto en afmetingen.",
+ "kans": "Jullie hebben alles al in huis voor advertenties die meer vertellen dan een product en een prijs: hout met een verhaal van 80 tot 300 jaar, een 9,1 uit 296 reviews, echte vanafprijzen, een showroom en werkplaats om te bezoeken en een direct leverbaar-pagina.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Hout met een verhaal.", "invalshoek": "het gevoel", "vraag": "Wat maakt dit meubel anders?", "waarom": "Drie bogen met jullie foto's van badkamermeubels van oud eiken. Eén zin over het hout en het handwerk, voor wie WoodChoice nog niet kent."},
+  {"fase": "TOF", "ref": "N03", "titel": "Koop geen eettafel, tenzij hij precies past.", "invalshoek": "probleem en oplossing", "vraag": "Waarom past een standaard tafel nooit?", "waarom": "Een uitdagende kop met jullie antwoord eronder: eettafels in iedere afmeting, rechthoekig, ovaal of rond. Met een foto van eettafel Kyara."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waar zit het verschil?", "invalshoek": "transparantie", "vraag": "Waar betaal ik voor?", "waarom": "Een badkamermeubel van oud eiken met drie aanwijzingen van jullie productpagina: oud eiken tot 300 jaar oud, softclose lades en met de hand gemaakt."},
+  {"fase": "MOF", "ref": "N12", "titel": "“Echt vakmanschap.”", "invalshoek": "bewijs", "vraag": "Zijn andere kopers tevreden?", "waarom": "Een klantreview van jullie site als Instagram-post, met het gemiddelde van 9,1 uit 296 reviews. Voor wie twijfelt of het de prijs waard is."},
+  {"fase": "BOF", "ref": "N07", "titel": "Kies je meubel.", "invalshoek": "varianten", "vraag": "Wat kost het ongeveer?", "waarom": "Drie meubels naast elkaar met vanafprijs: Aliza, Nadya en tv-meubel Savian. Voor wie al bijna weet wat het wordt."},
+  {"fase": "BOF", "ref": "N18", "titel": "Direct leverbaar. € 1.700.", "invalshoek": "de aanbieding", "vraag": "Waarom nu?", "waarom": "Eettafel Atalia van jullie direct leverbaar-pagina over de hele foto: € 1.700, was € 1.850, vaak maar één exemplaar. Een concrete reden om nu te kiezen, zonder kortingscode."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij WoodChoice", "kop": "Hout met een verhaal.", "tekst": "Een welkomstmail met een grote kop, een rij iconen met wat WoodChoice anders maakt, hoe maatwerk werkt in drie stappen en vier populaire meubels met vanafprijs.", "punten": ["Maatwerk in drie stappen", "Vier meubels met vanafprijs", "Showroom in Nieuw-Buinen"]},
+  {"ref": "M04", "type": "Materialen", "onderwerp": "Waar je meubel van gemaakt is", "kop": "Waar je meubel van gemaakt is.", "tekst": "Een mail over het hout: oud eiken, rustiek eiken, barnwood en steigerhout in grote cirkels, een klantreview en twee meubels die direct leverbaar zijn.", "punten": ["Vier houtsoorten uitgelegd", "Klantreview van de site", "Direct leverbaar"]}
+ ],
+ "refs": {"ads": ["P22", "P12", "P02", "P08", "P23", "P33"], "mails": ["M10", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

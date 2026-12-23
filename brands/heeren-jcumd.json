@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "heeren-jcumd",
+ "merk": "Heeren van Loosdrecht",
+ "domein": "heerenvanloosdrecht.nl",
+ "lead_id": "SP-heerenvanloosdrecht.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#8c5f16",
+ "kop": "Zes advertenties voor Heeren van Loosdrecht, klaar om te testen.",
+ "kop_kort": "Croquetten uit Loosdrecht, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor restaurants, cafés en hotels, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi Jos, jullie maken sinds 2014 ambachtelijke croquetten en borrelhapjes zonder kunstmatige geur-, kleur- of smaakstoffen, staan bij honderden horecazaken op de kaart en zijn ook via zeven groothandels te bestellen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich op horecaondernemers richten, met jullie eigen productfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde croquetten",
+ "product": {
+  "naam": "Heeren van Loosdrecht croquetten en borrelhapjes voor de horeca",
+  "tekst": "Dezelfde ambachtelijke croquetten, zes verschillende redenen voor een horecazaak om een proeverij aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van Heeren van Loosdrecht, en op de site staat geen nieuwsbriefaanmelding, terwijl jullie honderden horecaklanten hebben en net nieuwe mini's in de mix hebben gezet.",
+ "waarom_jullie": "Ambachtelijke croquetten en borrelhapjes uit Loosdrecht sinds 2014, met een rustig getrokken bouillon en puur scharrelvlees, Green Key Approved Product sinds 2020, en te bestellen direct of via Bidfood, Sligro, Hanos en andere groothandels.",
+ "kans": "Jullie gaan als exposant naar Horecava 2027 en hebben met Mini's in the MIX iets nieuws voor de borrelkaart. Advertenties naar horecaondernemers en een nieuwsbrief voor vaste klanten laten dat ook buiten de beurs en de bezoeken van de sales croquetteurs zien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Doe nog maar een rondje.", "invalshoek": "herkenning", "vraag": "Wat zet ik op mijn borrelkaart?",
+   "waarom": "Een zin die elke kroegbaas kent, over jullie foto van de Heertjes, met een handgeschreven pijl. Jullie praten zelf ook met een knipoog (Madammekes, Heertjes), dus dit past bij het merk."},
+  {"fase": "TOF", "ref": "N05", "titel": "Wat is een Waterlander?", "invalshoek": "vraag en antwoord", "vraag": "Wat maakt deze hapjes anders?",
+   "waarom": "Een Instagram-vraagsticker met de vraag die een gast aan tafel stelt, en het antwoord uit jullie assortiment: rivierkreeft, bisque en venkel. Nieuwsgierigheid trekt de blik, de productnaam blijft hangen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Dit zit er in een Heeren 1830.", "invalshoek": "transparantie", "vraag": "Waarom kost dit meer dan een standaard croquet?",
+   "waarom": "Handgeschreven aantekeningen op jullie foto: scharrelvlees, rustig getrokken bouillon, lavas in plaats van extra zout en grove paneer. Precies wat jullie bereidingspagina vertelt, in één beeld."},
+  {"fase": "MOF", "ref": "N13", "titel": "Direct. Of via je groothandel.", "invalshoek": "twee routes", "vraag": "Moet ik hiervoor van leverancier wisselen?",
+   "waarom": "Twee helften: direct van de Heeren met levering op donderdag of vrijdag, of via de groothandel die de zaak al gebruikt. Dat haalt de grootste drempel weg voor een chef die al een vaste leverancier heeft."},
+  {"fase": "BOF", "ref": "N18", "titel": "Zes mini's in één doos.", "invalshoek": "de mix", "vraag": "Hoe begin ik zonder een volle vriezer?",
+   "waarom": "Mini's in the MIX met jullie eigen foto's van Madammekes, Javaantjes en Groentemannekes: 96 stuks, zes smaken. Jullie eigen argument, minder voorraad, staat erbij."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst bestellen. Eerst proeven.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het bij mijn gasten past?",
+   "waarom": "Doorgestreept bestellen, handgeschreven proeven, met de knop uit jullie eigen header: een proeverij aanvragen. Keuken en bediening proeven eerst, zonder risico."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom in vier stappen", "onderwerp": "Geen standaard snack op je kaart", "kop": "Geen standaard snack op je kaart.",
+   "tekst": "Een welkomstmail voor nieuwe horecaklanten met de vier stappen van jullie site (kennismaken, proeven, leveren, serveren), de feiten in drie tegels, de vegan Groentecroquetten en de kant-en-klare teksten voor hun socials.",
+   "punten": ["Kennismaken, proeven, leveren, serveren", "Sinds 2014, 7 groothandels, Green Key", "Teksten voor je socials"]},
+  {"ref": "M02", "type": "Redactioneel: de mini's", "onderwerp": "Mini's voor aan de bar", "kop": "Mini's voor aan de bar.",
+   "tekst": "Een mail voor vaste klanten over Mini's in the MIX, met per mini een eigen blok (Waterlanders, Javaantjes, Monseigneurtjes), de mix in cijfers en de Loosdrechtse KaasCroquantjes.",
+   "punten": ["Zes mini's in één doos", "96 stuks (6x16)", "Waterlanders, Javaantjes, Monseigneurtjes"]}
+ ],
+ "refs": {"ads": ["P30", "P07", "P01", "P15", "P23", "P11"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

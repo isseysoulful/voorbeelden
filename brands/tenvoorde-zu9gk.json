@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "tenvoorde-zu9gk",
+ "merk": "Ten Voorde hovenier",
+ "domein": "tenvoordehovenier.nl",
+ "lead_id": "SP-tenvoordehovenier.nl",
+ "lane": "verbouw",
+ "prijzen": "zichtbaar",
+ "accent": "#027233",
+ "kop": "Zes advertenties voor Ten Voorde hovenier, klaar om te testen.",
+ "kop_kort": "Ten Voorde hovenier, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin denken, gemaakt met jullie eigen projectfoto's en de informatie van jullie site.",
+ "noot": "Hoi team Ten Voorde, André begon in 2013 als hovenier voor zichzelf en nu werkt een jong en groeiend team aan tuinen op de Veluwe en daarbuiten: ontwerp, aanleg en onderhoud zonder abonnement. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die zich oriënteren op een nieuwe tuin, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde team",
+ "product": {
+  "naam": "Een nieuwe tuin van Ten Voorde hovenier uit Elspeet",
+  "tekst": "Hetzelfde team en dezelfde projecten, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar advertenties van jullie, maar op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 2013 een eigen hoveniersbedrijf met een groeiend team, Tuinkeur gecertificeerd, en projectverhalen van klanten die schrijven: geen verkooppraatjes, alleen vakwerk.",
+ "kans": "Een nieuwe tuin plan je maanden vooruit. Advertenties op de Veluwe en rond Amersfoort richting een offerte, en een nieuwsbrief per seizoen voor wie nog twijfelt of al klant is, houden Ten Voorde in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N13", "titel": "Jouw stijl, niet de onze.", "invalshoek": "kiezen", "vraag": "Kan een hovenier mijn smaak maken?", "waarom": "Een vraagsticker zoals in Instagram Stories (strak en modern of natuurlijk en groen) over jullie foto van de tuin in Elspeet, met jullie eigen belofte dat je niet voor hun stijl kiest maar voor die van jezelf."},
+  {"fase": "TOF", "ref": "N02", "titel": "Hovenier van elk seizoen.", "invalshoek": "het gevoel", "vraag": "Wat kan er met mijn tuin?", "waarom": "Jullie eigen zin van de homepage boven drie boogvensters met projectfoto's: bloeiende border, veranda en verlichte trap. Eronder ontwerp, aanleg en onderhoud in één regel."},
+  {"fase": "MOF", "ref": "N01", "titel": "De veranda werd het pronkstuk.", "invalshoek": "wat klanten zeggen", "vraag": "Zijn andere mensen tevreden?", "waarom": "De veranda van Willie in Elspeet als Instagram-post, met letterlijk haar zin van jullie projectpagina: André heeft alles persoonlijk uitgemeten."},
+  {"fase": "MOF", "ref": "N15", "titel": "Ontwerp en aanleg uit één hand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n traject?", "waarom": "Twee cirkels, jouw ideeën en ons vakwerk, met een projectfoto in het midden en jullie werkwijze eronder: eerst thuis kijken, dan offerte en ontwerp, pas daarna aanleggen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Bel ons niet, tenzij...", "invalshoek": "de omgekeerde vraag", "vraag": "Is dit iets voor mij?", "waarom": "Een omgekeerde kop die vraagt of je een tuin wilt die helemaal bij jou past, met drie vinkjes die op jullie site staan: vrijblijvende offerte, eigen team en Tuinkeur."},
+  {"fase": "BOF", "ref": "N17", "titel": "Onderhoud zonder kleine lettertjes.", "invalshoek": "zekerheid", "vraag": "Zit ik dan ergens aan vast?", "waarom": "Jullie tuinonderhoud als etiket: geen vast abonnement, per seizoen of eenmalig, en extra onderhoud waarvoor jullie binnen een week proberen te komen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Volgend voorjaar", "onderwerp": "Volgend voorjaar een nieuwe tuin?", "kop": "Volgend voorjaar een nieuwe tuin?", "tekst": "Een mail met vier iconen (ontwerp, aanleg, houtwerk, onderhoud), vier projecten als kaarten (Weesp, Ermelo, Nunspeet, Elspeet), een quote van Ruben van de Brink en het verhaal van André sinds 2013.", "punten": ["Vier projecten uit jullie werkgebied", "Quote: geen verkooppraatjes, alleen vakwerk", "Tuinkeur en erkend leerbedrijf"]},
+  {"ref": "M05", "type": "Het tuinjaar", "onderwerp": "Hovenier van elk seizoen", "kop": "Hovenier van elk seizoen.", "tekst": "Een mail met het tuinjaar in vier momenten (beplanting, terras, snoeien, winterklaar), de werkwijze in vijf stappen, een quote van Frans van Kreuningen en Ten Voorde in drie feiten.", "punten": ["Vier seizoensmomenten", "Werkwijze in vijf stappen", "Onderhoud zonder abonnement"]}
+ ],
+ "refs": {"ads": ["P07", "P22", "P08", "P17", "P12", "P27"], "mails": ["M10", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
