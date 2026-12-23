@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "adr-fr337",
+"merk": "ADR Instituut",
+"domein": "adrinstituut.nl",
+"lead_id": "SP-adrinstituut.nl",
+"lane": "opleidingen",
+"accent": "#c20a5b",
+"kop": "Zes advertenties voor ADR Instituut, klaar om te testen.",
+"kop_kort": "Van de gratis workshop tot de Beroepsopleiding, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de les, jullie startdata en de informatie van jullie site.",
+"noot": "Hoi team ADR Instituut, jullie leiden sinds 1996 (legal) mediators op, in groepen van maximaal 16 in Amsterdam en Den Bosch. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de gratis workshops, de informatieavonden en de Beroepsopleiding, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Beroepsopleiding (Legal) Mediator",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu vier advertenties van jullie, met als linktitel de titel van jullie homepage of niets, de oudste loopt sinds juni.",
+"waarom_jullie": "Een instituut uit 1996, mede opgericht door de rechtenfaculteit van de UvA, met trainers die zelf een mediationpraktijk hebben en accreditatie van NRTO, NOvA, KNB en MfN.",
+"kans": "De gratis informatieavonden van 25 januari en 10 februari zijn een mooie eerste stap om op te adverteren. Met advertenties die daar direct naartoe leiden en een paar opvolgmails voor aanmelders kan die interesse vaker een plek in de groep van april worden.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Sinds 1996", "invalshoek": "de maker", "vraag": "Wie zit er achter deze opleiding?", "waarom": "Het jaartal groot, met dat jullie mede zijn opgericht door de rechtenfaculteit van de UvA, naast een foto van een trainer aan het werk."},
+{"fase": "TOF", "ref": "N03", "titel": "Zit het gesprek muurvast?", "invalshoek": "probleem en oplossing", "vraag": "Herken ik dit uit mijn werk?", "waarom": "Plakbriefjes met wat iedereen kent uit een vastgelopen gesprek, rond een foto uit jullie les, met de gratis workshop als eerste stap."},
+{"fase": "MOF", "ref": "N13", "titel": "Waarom 20 dagen?", "invalshoek": "eerlijk vergelijken", "vraag": "Waarom is deze opleiding langer en duurder?", "waarom": "Jullie eigen antwoord uit de veelgestelde vragen als notitie: ongeveer twee keer zoveel dagdelen, per dagdeel niet duurder."},
+{"fase": "MOF", "ref": "N14", "titel": "Vijf modules, één vak", "invalshoek": "kenmerken", "vraag": "Wat leer ik precies?", "waarom": "De vijf modules onder drie boogfoto's uit de les, met de brochure als volgende stap."},
+{"fase": "BOF", "ref": "N07", "titel": "Kies uw start", "invalshoek": "varianten", "vraag": "Wanneer en waar kan ik beginnen?", "waarom": "De vier startdata van 2027 in Den Bosch en Amsterdam als overzicht, met de prijs van € 10.900, vrijgesteld van btw."},
+{"fase": "BOF", "ref": "N17", "titel": "Nog twijfels? Begin klein.", "invalshoek": "zekerheid", "vraag": "Wat als ik nog niet zeker ben?", "waarom": "Handgeschreven pijlen naar de informatieavond, een optie op een plaats en het inhalen van een gemist blok."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Kennismaakmail", "onderwerp": "Conflicten oplossen is een vak", "kop": "Conflicten oplossen is een vak", "tekst": "Een mail met een grote kop en de gratis informatieavonden en workshops van januari en februari als kaarten, elk met een eigen knop.", "punten": ["Vier gratis instappen", "Het instituut in cijfers", "Lessen aan de Herengracht"]},
+{"ref": "M05", "type": "Opvolgmail na de informatieavond", "onderwerp": "Van eerste avond tot mediator", "kop": "Van eerste avond tot mediator", "tekst": "Een mail die de weg naar het certificaat in vier stappen laat zien, met per stap een eigen foto uit de les.", "punten": ["Vier stappen met foto's", "Proefmediation en certificaat", "Opleidingspunten en verdiepingsdag"]}
+],
+"refs": {"ads": ["P13", "P10", "P09", "P22", "P27", "P01"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
