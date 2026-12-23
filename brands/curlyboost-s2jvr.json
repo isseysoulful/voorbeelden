@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "curlyboost-s2jvr",
+ "merk": "Curly Boost",
+ "domein": "curlyboost.com",
+ "lead_id": "SP-curlyboost.com",
+ "lane": "beauty",
+ "prijzen": "aanvraag",
+ "accent": "#5E8683",
+ "kop": "Zes advertenties voor Curly Boost, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor Curly Boost.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team Curly Boost, Monique ontwikkelde jullie krulverzorging in haar eigen salon in Mierlo-Hout, samen met een laborant, en de producten worden in Nederland geproduceerd. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's en jullie eigen woorden, van Monique met haar lijn tot de Curly Boost Bundel. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Krulverzorging uit de salon, geproduceerd in Nederland",
+ "product": {
+  "naam": "Cleanser, Moisturizer, Curl Crème, Flex Control Gel en de bundels",
+  "tekst": "Hetzelfde assortiment, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: op 23 december stonden er 8 actieve advertenties van Curly Boost in de advertentiebibliotheek van Meta, gestart op 22 en 23 december. Vier daarvan dragen dezelfde titel over jullie 9,7 uit 290+ reviews; geen enkele noemt jullie 34 verkooppunten of de salon.",
+ "waarom_jullie": "Curly Boost is ontwikkeld door krullenkapster Monique in haar salon in Mierlo-Hout, wordt in Nederland geproduceerd, scoort 9,7 uit 291 reviews en ligt bij 34 verkooppunten in Nederland en België.",
+ "kans": "Jullie advertenties zijn net gestart en leunen vooral op de reviews; advertenties per stap van de klantreis, van Monique zelf tot de bundel, geven elke stap een eigen reden om te kopen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Van krullenkapper naar een eigen lijn.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Jullie foto van Monique met de tubes, als Instagram-post, met haar eigen zin van jullie homepage. Mensen kopen krulverzorging liever van een kapster dan van een merk."},
+  {"fase": "TOF", "ref": "N03", "titel": "Geen pluis, maar definitie en glans.", "invalshoek": "probleem en oplossing", "vraag": "Is dit iets voor mij?",
+   "waarom": "Een krullenkop uit jullie salon over het hele beeld, met jullie eigen kop. Geen kaartje of vlak: het resultaat doet het werk en valt op in een drukke feed."},
+  {"fase": "MOF", "ref": "N15", "titel": "Je mooiste krullen in 3 stappen.", "invalshoek": "hoe het werkt", "vraag": "Hoe gebruik ik het?",
+   "waarom": "Een salonfoto met Cleanser, Moisturizer en Curl Crème op een rij, elk met de stap van jullie routine. Laat in één blik zien waarom je de drie samen gebruikt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat erin zit, en wat niet.", "invalshoek": "transparantie", "vraag": "Wat zit erin?",
+   "waarom": "De Curl Crème met een etiket in de vorm van een voedingswaardetabel: 98% natuurlijke ingrediënten, vrij van parabenen, sulfaten en siliconen, geen microplastics, geproduceerd in Nederland. Voor wie de CG-methode volgt en eerst het etiket leest."},
+  {"fase": "BOF", "ref": "N18", "titel": "De bestseller, als bundel.", "invalshoek": "een goede deal", "vraag": "Is het zijn geld waard?",
+   "waarom": "Een prijskaartje bij jullie foto met de drie tubes: de Curly Boost Bundel 200 ml voor €67,50, met de besparing die op jullie homepage staat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop deze bundel niet, tenzij je weet wat jouw krul nodig heeft.", "invalshoek": "zekerheid", "vraag": "Wat als het niet bij mijn krul past?",
+   "waarom": "Een omgekeerde kop bij de Bundel Compleet, met jullie krullenquiz, advies van Monique via WhatsApp, 14 dagen bedenktijd en voor 17:30 besteld, vandaag verzonden. Haalt de twijfel weg die bij krulproducten hoort."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom", "onderwerp": "Ontwikkeld in de salon, voor thuis", "kop": "Ontwikkeld in de salon, voor thuis",
+   "tekst": "Een welkomstmail met het verhaal van Monique, de drie stappen van de routine met handgeschreven notities uit jullie eigen productteksten, een echte review en jullie cijfers.",
+   "punten": ["Het verhaal van Monique en haar eigen lijn", "Cleanser, Moisturizer en Curl Crème met notitie en prijs", "9,7 uit 291 reviews en 34 verkooppunten"]},
+  {"ref": "M01", "type": "Routine", "onderwerp": "Alles voor je krullen, stap voor stap", "kop": "Alles voor je krullen, stap voor stap",
+   "tekst": "Een routinemail: de vier stappen van reinigen tot extra hold uitgelegd, alle vier de producten met prijs en daarna de Bundel Compleet.",
+   "punten": ["De vier stappen van jullie routine", "Vier producten van €24,95 naast elkaar", "De Bundel Compleet: 4 producten voor €89,85"]}
+ ],
+ "refs": {"ads": ["P08", "P33", "P23", "P27", "P24", "P12"], "mails": ["M03", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
