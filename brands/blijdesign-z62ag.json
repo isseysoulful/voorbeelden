@@ -1,0 +1,119 @@
+{
+"v": 9,
+"slug": "blijdesign-z62ag",
+"merk": "Blij Design",
+"domein": "blijdesign.nl",
+"lead_id": "SP-blijdesign.nl",
+"lane": "wonen",
+"prijzen": "zichtbaar",
+"accent": "#804C25",
+"kop": "Zes advertenties voor Blij Design, klaar om te testen.",
+"kop_kort": "Handgemaakte lampen, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team Blij Design, sinds 2019 ontwerpen en maken jullie elke lamp zelf, in een eigen werkplaats die op zonne-energie draait, met gerecycled FSC-hout en restmateriaal dat terug de productie in gaat. Dat verhaal verdient een vaste plek in jullie advertenties. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde lampen",
+"product": {
+"naam": "Handgemaakte designlampen",
+"tekst": "Dezelfde lampen, zes verschillende redenen om er een op te hangen. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+2,
+6
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan tien advertenties van Blij Design sinds november 2025, maar op dit moment draait er geen. Jullie hebben genoeg om te vertellen: een eigen werkplaats, de Seattle waar het mee begon, twee nieuwe kleuren en een showroom in Apeldoorn.",
+"waarom_jullie": "Sinds 2019 ontwerpen en maken jullie elke lamp zelf in een eigen werkplaats in Nederland, van gerecycled hout met 100% FSC-keurmerk en op zonne-energie.",
+"kans": "In de advertentiebibliotheek van Meta staan tien advertenties van Blij Design sinds november 2025, maar nu draait er geen; de nieuwe kleuren Brown en Taupe en het verhaal van de werkplaats zitten nog in geen enkele advertentie.",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N05",
+"titel": "Welke lamp boven de eettafel?",
+"invalshoek": "zoekvraag en antwoord",
+"vraag": "Welke lamp hang ik boven de eettafel?",
+"waarom": "De vraag die mensen zelf stellen als kop, over jullie eigen sfeerfoto van de Milano boven tafel. Geen uitleg nodig: het antwoord hangt er al, vanaf €129."
+},
+{
+"fase": "TOF",
+"ref": "N08",
+"titel": "2 nieuwe kleuren: Brown en Taupe.",
+"invalshoek": "nieuw",
+"vraag": "Is er iets nieuws?",
+"waarom": "Jullie nieuwste nieuws als één groot getal: naast zwart en naturel is elke lamp nu ook in Brown en Taupe te krijgen. De Eclipse laat beide kleuren zien, met echte prijzen."
+},
+{
+"fase": "MOF",
+"ref": "N09",
+"titel": "Wat zit er in een Seattle?",
+"invalshoek": "transparantie",
+"vraag": "Waar is hij van gemaakt?",
+"waarom": "Het etiket van de lamp waar Blij Design mee begon: gerecycled MDF met 100% FSC, eigen werkplaats, zonne-energie en volledig gemonteerd geleverd. Allemaal letterlijk van jullie site."
+},
+{
+"fase": "MOF",
+"ref": "N15",
+"titel": "Van idee tot lamp, in onze eigen werkplaats.",
+"invalshoek": "hoe het werkt",
+"vraag": "Wie maakt mijn lamp, en hoe?",
+"waarom": "Drie boogvensters met jullie eigen foto's uit de werkplaats: van 3D-ontwerp en snijmachine tot met de hand in elkaar gezet. Laat zien waarom een handgemaakte lamp meer kost dan een lamp van de bouwmarkt."
+},
+{
+"fase": "BOF",
+"ref": "N17",
+"titel": "Koop hem pas als je hem zag.",
+"invalshoek": "zekerheid",
+"vraag": "Kan ik hem eerst zien?",
+"waarom": "Een lamp koop je niet graag blind. Omgekeerde kop met wat jullie echt bieden: de showroom in Apeldoorn op afspraak, verkooppunten in heel Nederland en volledig gemonteerd geleverd."
+},
+{
+"fase": "BOF",
+"ref": "N07",
+"titel": "Hang. Wand. Plafond.",
+"invalshoek": "varianten",
+"vraag": "Past hij ook ergens anders?",
+"waarom": "De Milano in alle drie de versies tussen de woorden door, allemaal vanaf €129. Voor wie al twijfelt: er is er een voor elke plek in huis."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M03",
+"type": "Merkverhaal",
+"onderwerp": "Met liefde handgemaakt in Nederland",
+"kop": "Met liefde handgemaakt in Nederland.",
+"tekst": "Een welkomstmail voor nieuwe inschrijvers: de werkplaats, drie lampen met een handgeschreven notitie (de Seattle waar het begon, de Eclipse in de nieuwe kleuren, de Milano), hoe een lamp gemaakt wordt en drie feiten.",
+"punten": [
+"Drie lampen, drie verhalen",
+"Zo maken we een lamp, in vier stappen",
+"2019, 100% FSC en zonne-energie"
+]
+},
+{
+"ref": "M06",
+"type": "Per ruimte",
+"onderwerp": "De juiste lamp voor elke ruimte",
+"kop": "De juiste lamp voor elke ruimte.",
+"tekst": "Een mail met gebruikskaarten: boven de eettafel, als warm accent, voor gelaagd licht en aan de muur, elk met jullie sfeerfoto, een lamp en de prijs. Daarna vier lampen uit de collectie.",
+"punten": [
+"Vier ruimtes, vier lampen",
+"Meer uit de collectie met prijzen",
+"Handgemaakt en volledig gemonteerd"
+]
+}
+],
+"refs": {
+"ads": [
+"P33",
+"P13",
+"P27",
+"P22",
+"P12",
+"P34"
+],
+"mails": [
+"M03",
+"M06"
+]
+},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
