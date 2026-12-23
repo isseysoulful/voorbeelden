@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "kei-bju7w",
+ "merk": "Kei Boulderhal",
+ "domein": "keiboulderhal.nl",
+ "lead_id": "SP-keiboulderhal.nl",
+ "lane": "fitness",
+ "prijzen": "aanvraag",
+ "accent": "#2f7a0c",
+ "kop": "Zes advertenties voor Kei Boulderhal, klaar om te testen.",
+ "kop_kort": "Boulderen bij Kei, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die nog nooit geboulderd hebben en voor wie al bij Kei klimt, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Kei, jullie hebben twee boulderhallen in Amersfoort en sinds februari ook een in Apeldoorn, met iedere week zo'n 20 nieuwe boulders per locatie en een gratis introductieles op dinsdagavond. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nog nooit geboulderd hebben, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hallen",
+ "product": {
+  "naam": "Boulderen bij Kei in Amersfoort en Apeldoorn",
+  "tekst": "Dezelfde drie hallen, zes verschillende redenen om voor het eerst te komen boulderen of terug te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik dit jaar advertenties van Kei Apeldoorn, maar geen van de twee hallen in Amersfoort, en de nieuwsbrief gaat zo'n vier keer per jaar uit.",
+ "waarom_jullie": "Drie boulderhallen (De Hoef 1300 m², Wagenwerkplaats in de oude NS-werkplaats 900 m², Apeldoorn 1200 m²), niet reserveren, geen ervaring nodig, de Keikompetitie sinds 2016 en een gratis introductieles elke dinsdag.",
+ "kans": "Januari is de maand waarin mensen iets nieuws willen proberen. Advertenties rond Amersfoort voor beginners en een vaste nieuwsbrief voor wie al klimt kunnen die interesse naar de introductieles en de strippenkaart of het abonnement brengen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Gewoon binnenlopen. Geen ervaring nodig.", "invalshoek": "geen drempel", "vraag": "Kan ik dat wel, zonder ervaring?",
+   "waarom": "Jullie eigen foto van een klimmer, vol beeld, met de twee dingen die een beginner wil horen: niet reserveren en geen ervaring nodig. Eronder jullie eigen belofte: korte uitleg, daarna direct van start."},
+  {"fase": "TOF", "ref": "N05", "titel": "Gratis introles, elke dinsdag.", "invalshoek": "het moment", "vraag": "Wanneer kan ik het eens proberen?",
+   "waarom": "Een vergrendelscherm op dinsdag 19:00 met drie meldingen van Kei. Het ziet eruit als iets op je eigen telefoon en geeft een vast moment om te beginnen: de gratis introductieles."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo begin je bij Kei.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik binnenkom?",
+   "waarom": "Drie stappen uit jullie beginnerspagina: binnenlopen, korte uitleg, starten op zo'n 20 makkelijke routes. Wie twijfelt ziet in één beeld dat het eerste bezoek simpel is."},
+  {"fase": "MOF", "ref": "N10", "titel": "Drie hallen, één abonnement.", "invalshoek": "keuze", "vraag": "Is er een hal bij mij in de buurt?",
+   "waarom": "De drie hallen naast elkaar met hun eigen foto, oppervlakte en aantal boulders. Met één abonnement, strippenkaart of jaarkaart klim je in alle drie, en dat zie je meteen."},
+  {"fase": "BOF", "ref": "N18", "titel": "Tien keer boulderen, betaal er negen.", "invalshoek": "voordeel", "vraag": "Wat is de slimste manier om te beginnen?",
+   "waarom": "De strippenkaart als prijskaartje aan een touwtje, over jullie foto: €126, je betaalt voor 9 keer en hij is 2 jaar geldig. Voor wie wil beginnen zonder meteen lid te worden."},
+  {"fase": "BOF", "ref": "N17", "titel": "Kom je elke week? Neem een abonnement.", "invalshoek": "eerlijk advies", "vraag": "Wanneer is een abonnement de moeite waard?",
+   "waarom": "Jullie eigen advies van de prijzenpagina: klim je een keer per week of vaker, dan past het abonnement. €59 per maand, de minimale termijn en de opzegtermijn staan er eerlijk bij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Deze week bij Kei", "onderwerp": "Neem iemand mee die nog nooit boulderde", "kop": "Neem iemand mee die nog nooit boulderde.",
+   "tekst": "Een mail voor leden en bezoekers die hen vraagt een vriend mee te nemen, met vier kaarten (introductieles op dinsdag, nieuwe boulders, de bar, de gezinskaart in Apeldoorn), de techniekcursus en de Wagenwerkplaats.",
+   "punten": ["Gratis introductieles op dinsdag", "Zo'n 20 nieuwe boulders per week per locatie", "Basis techniekcursus in 3 lessen"]},
+  {"ref": "M11", "type": "Prijzen als menukaart", "onderwerp": "Zo vaak boulder jij", "kop": "Zo vaak boulder jij.",
+   "tekst": "Een mail die de kaarten naast elkaar zet als een menukaart (entree, strippenkaart, abonnement, jaarkaart), met de drie hallen in tegels en de schoenenhuur en de shop.",
+   "punten": ["Entree, strippenkaart, abonnement, jaarkaart", "Drie hallen in Amersfoort en Apeldoorn", "Klimschoenen huren voor €4,50"]}
+ ],
+ "refs": {"ads": ["P20", "P05", "P17", "P23", "P24", "P12"], "mails": ["M06", "M11"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

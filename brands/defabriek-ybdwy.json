@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "defabriek-ybdwy",
+ "merk": "Boulderhal de Fabriek",
+ "domein": "boulderhaldefabriek.nl",
+ "lead_id": "SP-boulderhaldefabriek.nl",
+ "lane": "fitness",
+ "prijzen": "zichtbaar",
+ "accent": "#c2580a",
+ "kop": "Zes advertenties voor Boulderhal de Fabriek, klaar om te testen.",
+ "kop_kort": "Boulderen in Haarlem en Hoofddorp, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die nog nooit hebben geboulderd en voor wie al een keer langskwam, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Boulderhal de Fabriek, jullie hebben een mooi verhaal: de eerste boulderhal van Haarlem, in de oude fabriekshal van de Union Chocoladefabriek, en sinds 2021 ook een hal in Hoofddorp. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hal",
+ "product": {
+  "naam": "Boulderen bij De Fabriek in Haarlem en Hoofddorp",
+  "tekst": "Dezelfde hal, zes verschillende redenen om te komen of terug te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta promoten jullie vooral losse Instagram-posts van de hal. Reviews met een score zag ik niet op de site of in de advertenties.",
+ "waarom_jullie": "Twee hallen (Haarlem, 1200 m2 in de oude Union Chocoladefabriek, en Hoofddorp, 1100 m² in een oude bollenschuur), elke dag open, een introductie met instructeur, Kidsfabriek en Jeugdfabriek, cursussen, een winkel en abonnementen die in 13 boulderhallen gelden.",
+ "kans": "Januari is de maand waarin mensen iets nieuws willen proberen. Advertenties die de drempel van de eerste keer weghalen, en een nieuwsbrief voor wie al eens kwam, kunnen die nieuwsgierigheid naar een strippenkaart of abonnement brengen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Klimschoenen en een beetje lef.", "invalshoek": "het gevoel", "vraag": "Kan ik dat wel?", "waarom": "Jullie eigen zin van de site als groot woord, LEF in jullie oranje, met een eigen foto als kaart erover: meer dan klimschoenen en een beetje lef heb je niet nodig."},
+  {"fase": "TOF", "ref": "P22", "titel": "Boulderen is voor jong en oud.", "invalshoek": "voor wie", "vraag": "Is het wel iets voor mij?", "waarom": "Drie boogvensters met jullie eigen foto's van een kind, een klimster en een groep die ondersteboven hangt, met de niveaus 2 t/m 8."},
+  {"fase": "MOF", "ref": "P17", "titel": "Je eerste keer in 3 stappen.", "invalshoek": "hoe werkt het", "vraag": "Hoe gaat zo'n eerste keer?", "waarom": "Een stroomschema van online registreren via de korte uitleg naar de rest van de dag boulderen, met ronde foto's uit de hal."},
+  {"fase": "MOF", "ref": "P08", "titel": "Klimmen in een oude chocoladefabriek.", "invalshoek": "het verhaal", "vraag": "Waarom juist hier?", "waarom": "Een Instagram-post met jullie groepsfoto en het verhaal: in 2018 de eerste boulderhal van Haarlem, in de Union Chocoladefabriek, en sinds 2021 Hoofddorp."},
+  {"fase": "BOF", "ref": "P24", "titel": "Elke week klimmen? Neem een abonnement.", "invalshoek": "aanbod", "vraag": "Wat kost het als ik vaker ga?", "waarom": "Een prijskaartje op jullie foto van twee trainers: maandabonnement €56, geldig in 13 boulderhallen, minimaal 3 maanden en 10% korting in de winkel."},
+  {"fase": "BOF", "ref": "P02", "titel": "Introductie met instructeur: €18,50.", "invalshoek": "zekerheid", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Callouts op jullie foto van een trainer met een groep: entree, instructie, huurschoenen en ongeveer 2 uur, in groepjes van maximaal 4."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom voor nieuwe bezoekers", "onderwerp": "Welkom bij De Fabriek", "kop": "Welkom bij De Fabriek.", "tekst": "Een welkomstmail met drie iconen (korte uitleg, niveau 2 t/m 8, jong en oud), klimschoenen huren en de twee hallen.", "punten": ["Korte uitleg van een instructeur", "Klimschoenen huren", "Haarlem en Hoofddorp"]},
+  {"ref": "M07", "type": "Tarieven als menukaart", "onderwerp": "Kies je kaart", "kop": "Kies je kaart.", "tekst": "Een mail met de tarieven als menukaart (dagentree, 10-strippenkaart, maandabonnement, jaarabonnement) en de Kidsfabriek.", "punten": ["Vier kaarten met prijs", "Abonnement geldig in 13 hallen", "Kidsfabriek vanaf 7 jaar"]}
+ ],
+ "refs": {"ads": ["P19", "P22", "P17", "P08", "P24", "P02"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

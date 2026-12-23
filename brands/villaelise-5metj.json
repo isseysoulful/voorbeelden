@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "villaelise-5metj",
+ "merk": "Villa Elise",
+ "domein": "villa-elise.nl",
+ "lead_id": "SP-villa-elise.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#A65868",
+ "kop": "Zes advertenties voor Villa Elise, klaar om te testen.",
+ "kop_kort": "Tien kamers, één villa, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Villa Elise, een boutique hotel met tien kamers in Winterswijk, met Green Key Goud en suites met ligbad of sauna. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde villa",
+ "product": {
+  "naam": "De suites, de Lazy Sunday, de gezinskamer en de arrangementen",
+  "tekst": "Dezelfde villa, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie advertenties voor arrangementen en suites. De gezinskamers, de Lazy Sunday en zakelijk verblijf kwam ik daar niet tegen.",
+ "waarom_jullie": "Een boutique hotel met tien kamers in Winterswijk, Green Key Goud, suites met ligbad of infrarood sauna en arrangementen samen met Restaurant de Zwaan.",
+ "kans": "Jullie site heeft meer te vertellen dan nu in de advertenties staat: gezinskamers van 45 m², de Lazy Sunday en het hele hotel afhuren voor bedrijven. Elk daarvan kan een eigen advertentie krijgen, en een nieuwsbrief laat gasten terugkomen (er is nu geen aanmelding op de site).",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Even nergens heen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom hier een nachtje weg?",
+   "waarom": "Jullie suite met vrijstaand ligbad over het hele beeld, alleen een korte kop en de vanafprijs van €150. Geen kaartje, alleen het gevoel van een nacht weg in Winterswijk."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Zondag nog niet naar huis.",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Kan ik op zondag later uitchecken?",
+   "waarom": "Een vraag uit jullie veelgestelde vragen als twee meldingen op een telefoon: de Lazy Sunday (uitchecken tot 15:00 uur in de suites) en het ontbijtbuffet tot 10.30 uur."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "38 m² wellness suite met je eigen infrarood sauna.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat krijg ik in die suite?",
+   "waarom": "Eén groot getal van jullie site, met de foto waarop de sauna te zien is: suite 3, met ligbad en regendouche, vanaf €170 per nacht."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Plek voor 2 volwassenen en 2 kinderen.",
+   "invalshoek": "kenmerken",
+   "vraag": "Past ons gezin erin?",
+   "waarom": "Handgeschreven pijltjes op jullie foto van kamer 10 Pepijn: de keukenhoek met magnetron en het tweepersoonsbed, met eronder 45 m², het stapelbed en het dakterras."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Kies je kamer.",
+   "invalshoek": "varianten met prijs",
+   "vraag": "Wat kost een nacht?",
+   "waarom": "Een prijskaartje met vier echte vanafprijzen van jullie site: comfort kamer €100, suite met ligbad €150, gezinskamer €165 en wellness suite €170."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Uit eten en blijven slapen.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat zit er in een arrangement?",
+   "waarom": "Een doorgestreepte kop in jullie wijnrood: niet naar huis rijden, maar blijven slapen. Met wat er in het culinaire arrangement zit en de prijs van €260 voor twee."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Even helemaal weg in de Achterhoek",
+   "kop": "Even helemaal weg in de Achterhoek.",
+   "tekst": "Een mail die opent met een grote kop en jullie suite met hoekbad, vier kamertypes met vanafprijs, een quote van een gast, de Lazy Sunday en inchecken zonder app.",
+   "punten": [
+    "Vier kamertypes met prijs",
+    "Een echte quote van een gast",
+    "Lazy Sunday in de suites"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Arrangementen",
+   "onderwerp": "Uit eten en blijven slapen",
+   "kop": "Uit eten en blijven slapen.",
+   "tekst": "Een avond in vier momenten (aankomst, avond, nacht, ochtend), de drie arrangementen voor twee met hun vanafprijs en de terrassen voor de zomer.",
+   "punten": [
+    "Je avond in vier momenten",
+    "Drie arrangementen met prijs",
+    "Terras of dakterras"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P05",
+   "P13",
+   "P01",
+   "P24",
+   "P11"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

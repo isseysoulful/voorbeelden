@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "sneeboer-rpk47",
+ "merk": "Sneeboer",
+ "domein": "sneeboer.com",
+ "lead_id": "SP-sneeboer.com",
+ "lane": "niche",
+ "prijzen": "aanvraag",
+ "accent": "#9c1f18",
+ "kop": "Zes advertenties voor Sneeboer, klaar om te testen.",
+ "kop_kort": "Handgesmeed sinds 1913, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Sneeboer, een familiebedrijf dat sinds 1913 tuingereedschap smeedt in Bovenkarspel, nu met de vierde generatie aan het roer: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde handgesmede gereedschap van Sneeboer",
+ "product": {
+  "naam": "Het tuingereedschap van Sneeboer",
+  "tekst": "Hetzelfde gereedschap, zes verschillende redenen om het te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van een eigen Sneeboer-pagina in Nederland.",
+ "waarom_jullie": "Een familiebedrijf uit Bovenkarspel dat sinds 1913 tuingereedschap smeedt, sinds 2012 hofleverancier is, in 2023 door de vierde generatie werd overgenomen en zijn werkplaats laat draaien op 332 zonnepanelen.",
+ "kans": "Op jullie contactpagina staat dat de nieuwsbrief 3 keer per jaar verschijnt, en op Meta zag ik geen advertenties van jullie eigen pagina. Er is een keuzehulp en een sterk ambachtsverhaal dat nu nergens in advertenties terugkomt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Nog altijd met de hand gesmeed.", "invalshoek": "de maker", "vraag": "Wie maakt dit gereedschap?", "waarom": "Jullie eigen foto van het aambeeld vol in beeld met één groot jaartal: sinds 1913 een familiebedrijf uit Bovenkarspel, nu de vierde generatie."},
+  {"fase": "TOF", "ref": "N02", "titel": "Gereedschap voor generaties.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik meer betalen voor een schopje?", "waarom": "Een doorgestreept 'voor één seizoen' boven jullie foto van het Verplantschopje in de hand: jullie eigen belofte, tools for life and generations to come."},
+  {"fase": "MOF", "ref": "N14", "titel": "Schoffelen zonder te bukken.", "invalshoek": "kenmerken", "vraag": "Wat maakt deze schoffel anders?", "waarom": "Handgeschreven pijltjes naar wat jullie zelf over de Royal Schoffel zeggen: tanden voor zware grond, een punt om onkruid weg te trekken, een getailleerde steel en lichter dan een gewone schoffel. € 100."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waarom een Sneeboer", "invalshoek": "transparantie", "vraag": "Waar en hoe wordt het gemaakt?", "waarom": "Een notitie met wat jullie zelf vertellen: handgesmeed in Bovenkarspel sinds 1913, roestvrij staal met een heft van essen- of kersenhout, hofleverancier sinds 2012 en stroom van 332 zonnepanelen."},
+  {"fase": "BOF", "ref": "N07", "titel": "Planten, wieden, spitten.", "invalshoek": "varianten", "vraag": "Waar begin ik mee?", "waarom": "Drie klussen met het gereedschap ertussen en hun echte prijzen: Verplantschopje vanaf € 53,50, Royal Schoffel € 100 en Spade met steps vanaf € 154,50."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen nieuwe spade,", "invalshoek": "zekerheid", "vraag": "Is het die prijs waard?", "waarom": "Een omgekeerde kop met wat er echt geldt: 50 jaar garantie op roestvast staal, verzending op dinsdag en donderdag, 14 dagen bedenktijd en graveren voor € 5,95."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkomstmail", "onderwerp": "Welkom bij Sneeboer", "kop": "Welkom bij Sneeboer", "tekst": "Een welkomstmail met een rij van vier dingen die Sneeboer anders maken, vier producten om mee te beginnen, de keuzehulp in drie stappen en de Piet Oudolf collection.", "punten": ["Handgesmeed, hofleverancier, eigen stroom, graveren", "Vier producten met echte prijzen", "De keuzehulp in drie stappen"]},
+  {"ref": "M04", "type": "Cadeaumail", "onderwerp": "Gereedschap om door te geven", "kop": "Gereedschap om door te geven", "tekst": "Een mail over waar een Sneeboer van gemaakt is, met drie cadeaus, drie cijfers en een gegraveerde naam.", "punten": ["Roestvrij staal, essen of kersen, smeedwerk", "Geschenksets en de Piet Oudolf collection", "5,0 uit 42 reviews op Google"]}
+ ],
+ "refs": {"ads": ["P13", "P11", "P01", "P09", "P34", "P12"], "mails": ["M10", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

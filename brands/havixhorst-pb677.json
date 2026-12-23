@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "havixhorst-pb677",
+ "merk": "De Havixhorst",
+ "domein": "dehavixhorst.nl",
+ "lead_id": "SP-dehavixhorst.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#B4460F",
+ "kop": "Zes advertenties voor De Havixhorst, klaar om te testen.",
+ "kop_kort": "Een kasteel, een keuken, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team De Havixhorst, een havezate uit 1753 met 13 kamers, een restaurant met 13 punten in Gault Millau en het Reestdal achter de kasteeltuinen. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde kasteel",
+ "product": {
+  "naam": "De suites, het restaurant, de arrangementen en direct reserveren",
+  "tekst": "Hetzelfde kasteel, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van een eigen Havixhorst-pagina, alleen twee gezamenlijke advertenties van Quality Lodgings uit juli 2026.",
+ "waarom_jullie": "Een 5-sterren boutiquehotel in een havezate uit 1753, met 13 individueel ingerichte kamers, een restaurant met groente uit eigen tuin en vlees van eigen Schotse Hooglanders, en een beeldentuin met ruim 100 beelden.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: vier arrangementen, suites tot 36 m², direct reserveren met laagste prijsgarantie en gratis upgrade, en het Reestdal achter de tuin. Er is al een nieuwsbriefaanmelding op de homepage, dus een vaste nieuwsbrief kan meteen naar mensen die zich al aanmeldden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Even helemaal weg, in het Reestdal.", "invalshoek": "het gevoel", "vraag": "Waarom hier een nachtje weg?", "waarom": "Drie bogen met jullie eigen foto's: het kasteel bij avond, de beeldentuin en het Reestdal. Eronder de havezate uit 1753 met 13 kamers."},
+  {"fase": "TOF", "ref": "N08", "titel": "Wat op uw bord ligt, komt van dichtbij.", "invalshoek": "herkomst", "vraag": "Waar komt het eten vandaan?", "waarom": "Een gerecht uit jullie restaurant met drie handgeschreven briefjes: groente en fruit uit eigen tuin, zuivel van de boer uit Nijeveen en vlees van eigen Schotse Hooglanders."},
+  {"fase": "MOF", "ref": "N14", "titel": "Geen kamer is hetzelfde ingericht.", "invalshoek": "kenmerken", "vraag": "Hoe ziet de kamer eruit?", "waarom": "Jullie foto van de Grand Luxe Suite met labels op wat erin zit: hoog plafond, hotelbed van topkwaliteit, airco en kluisje. Eronder 36 m² met bad, douche en zithoek."},
+  {"fase": "MOF", "ref": "N15", "titel": "Welk arrangement past bij u?", "invalshoek": "keuzehulp", "vraag": "Welk arrangement kies ik?", "waarom": "Drie wensen met een pijl naar het arrangement dat erbij hoort: het Havixhorst Arrangement, het Gastronomisch Arrangement met 7 wijnen en het Midweekarrangement."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén nacht. Verder hoeft u niets te regelen.", "invalshoek": "alles-in-één", "vraag": "Wat zit er in het arrangement?", "waarom": "Drie kaartjes met wat er in het Havixhorst Arrangement zit: een 5-gangen diner, Champagne als aperitief en een Hollands ontbijt aan tafel."},
+  {"fase": "BOF", "ref": "N17", "titel": "Twijfelt u nog?", "invalshoek": "bezwaren wegnemen", "vraag": "Waarom direct boeken?", "waarom": "Drie twijfels naast de drie voordelen van direct reserveren bij jullie: tot 24 uur vooraf kosteloos annuleren, gratis upgrade indien beschikbaar en de laagste prijsgarantie."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Arrangementen", "onderwerp": "Een nacht in het kasteel", "kop": "Een nacht in het kasteel.", "tekst": "Een mail die opent met het kasteel bij avond, daarna de vier arrangementen als menukaart, de beeldentuin en de voordelen van direct reserveren.", "punten": ["Vier arrangementen als menukaart", "Ruim 100 beelden in de tuin", "Direct reserveren: 24 uur annuleren"]},
+  {"ref": "M05", "type": "Verblijf", "onderwerp": "Een verblijf in vier momenten", "kop": "Een verblijf in vier momenten.", "tekst": "Een dag op De Havixhorst in vier momenten (middag, avond, nacht, ochtend), met de kaasplank met drie wijnen in de kelder als extra.", "punten": ["Je dag in vier momenten", "Kaas en wijn in de kelder", "13 kamers, fietsen te huur"]}
+ ],
+ "refs": {"ads": ["P22", "P10", "P02", "P17", "P23", "P16"], "mails": ["M07", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

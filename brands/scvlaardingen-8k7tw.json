@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "scvlaardingen-8k7tw",
+ "merk": "Sportcentrum Vlaardingen",
+ "domein": "sportcentrumvlaardingen.nl",
+ "lead_id": "SP-sportcentrumvlaardingen.nl",
+ "lane": "fitness",
+ "prijzen": "aanvraag",
+ "accent": "#a05200",
+ "kop": "Zes advertenties voor Sportcentrum Vlaardingen, klaar om te testen.",
+ "kop_kort": "Sporten in Vlaardingen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Vlaardingen die in januari willen beginnen en voor wie de proefweek al deed, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sportcentrum Vlaardingen, jullie hebben veel onder één dak: eGym, twee groepsleszalen, personal training, de sauna voor leden en SportLounge9, en met Polderpoort een tweede centrum. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Sporten bij Sportcentrum Vlaardingen en Polderpoort",
+  "tekst": "Dezelfde club, zes verschillende redenen om te beginnen of te blijven. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie dit jaar vooral proefweek- en challenge-advertenties (\"1 week gratis proberen\", \"Gezocht: 12 vrouwen\"). Reviews van leden met een score zag ik niet op de site of in de advertenties.",
+ "waarom_jullie": "Twee centra in Vlaardingen (Zwanensingel en Polderpoort), zeven dagen per week open, eGym met 8 slimme toestellen, twee groepsleszalen, personal training, sauna voor leden en een sportlounge.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die per reden laten zien wat er bij jullie is, en een nieuwsbrief voor wie de proefweek deed, kunnen die interesse naar een lidmaatschap brengen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P10",
+   "titel": "Weinig tijd? Train 2x 30 minuten per week.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Heb ik daar wel tijd voor?",
+   "waarom": "Plakbriefjes rond jullie eigen eGym-foto: 8 slimme toestellen, instellingen op je polsband en geen wachttijden."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P01",
+   "titel": "Hier train je nooit alleen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Sta ik daar niet alleen te klooien?",
+   "waarom": "Handgeschreven pijltjes op jullie foto van een coach aan het werk: intake, helpdesk midden in de fitness en rekening houden met blessures."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P22",
+   "titel": "Fitness, lessen en een lounge. Onder één dak.",
+   "invalshoek": "wat er is",
+   "vraag": "Wat vind ik daar allemaal?",
+   "waarom": "Drie boogvensters met jullie eigen foto's van de fitness, de spinningzaal en SportLounge9."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P17",
+   "titel": "Welk lidmaatschap past bij mij?",
+   "invalshoek": "zoekvraag",
+   "vraag": "Welk lidmaatschap moet ik nemen?",
+   "waarom": "Een stroomschema van wens naar aanbod, dat eindigt bij jullie lidmaatschapstest van 6 vragen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P13",
+   "titel": "1 week gratis. Fitness en groepslessen.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik het eerst proberen?",
+   "waarom": "Eén groot getal voor de gratis proefweek, met wat er daarna gebeurt: binnen 1 werkdag contact voor een kennismaking."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P05",
+   "titel": "Twee centra. Eén proefweek.",
+   "invalshoek": "keuze",
+   "vraag": "Waar kan ik terecht?",
+   "waarom": "Meldingen op een telefoon boven jullie luchtfoto van Polderpoort: fitness tot 22:00, padel en tennis, en zelf je vestiging kiezen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Proefweek en eerste stappen",
+   "onderwerp": "Begin niet op 1 januari",
+   "kop": "Begin niet op 1 januari. Begin met een proefweek.",
+   "tekst": "Een mail die opent met een grote kop, dan de proefweek in drie stappen, eGym, de sauna en SportLounge9 en Polderpoort.",
+   "punten": [
+    "Proefweek in 3 stappen",
+    "eGym in 30 minuten",
+    "Ook bij Polderpoort"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Een week in de zalen",
+   "onderwerp": "Een week bij Sportcentrum Vlaardingen",
+   "kop": "Een week bij Sportcentrum Vlaardingen.",
+   "tekst": "Een mail met het lesrooster als momenten van de week (spinning, Kick & Boxing, Yoga XL), daarna personal training en de sauna.",
+   "punten": [
+    "Lessen met naam van de instructeur",
+    "Personal training",
+    "Sauna gratis voor leden"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P10",
+   "P01",
+   "P22",
+   "P17",
+   "P13",
+   "P05"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
