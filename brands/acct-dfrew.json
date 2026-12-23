@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "acct-dfrew",
+"merk": "ACCT",
+"domein": "acct.nl",
+"lead_id": "SP-acct.nl",
+"lane": "diensten",
+"prijzen": "zichtbaar",
+"accent": "#c8161d",
+"kop": "Zes advertenties voor het ACCT, klaar om te testen.",
+"kop_kort": "Jullie team, jullie praktijk, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team ACCT, drie tandartsen die samen eigenaar zijn, voortanden als specialiteit en al meer dan 30 jaar aan de Burgemeester Vening Meineszlaan: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en zonder voor- en nabeelden of resultaatbeloftes. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde praktijk",
+"product": {"naam": "Cosmetische tandheelkunde in Amsterdam", "tekst": "Dezelfde praktijk en tandartsen, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 22 advertenties van het ACCT, gestart in reeksen: maart 2025, december 2025 en eind mei, begin juni 2026. Er lopen er nu 12, de nieuwste sinds 3 juni 2026. Een inschrijving voor een nieuwsbrief voor patiënten zag ik op de site niet, alleen voor jullie cursussen.",
+"waarom_jullie": "Al meer dan 30 jaar in Amsterdam, met drie esthetisch tandartsen die samen eigenaar zijn en zelf cursussen geven aan collega's.",
+"kans": "Jullie Meta-advertenties komen in losse reeksen met maanden ertussen, en patiënten die een renovatie of facings overwegen kunnen zich nergens inschrijven om jullie te blijven volgen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Drie tandartsen, samen eigenaar.", "invalshoek": "de makers", "vraag": "Wie gaat er aan mijn tanden werken?", "waarom": "Jullie teamfoto voor het woord dat jullie specialiteit is: voortanden. Bij cosmetische tandheelkunde kiezen mensen eerst de tandarts, pas daarna de behandeling."},
+{"fase": "TOF", "ref": "N13", "titel": "Zo natuurlijk mogelijk.", "invalshoek": "vergelijken", "vraag": "Word ik straks niet te wit of te nep?", "waarom": "De grootste angst bij facings, doorgestreept en vervangen door jullie eigen woorden van de site: zo natuurlijk mogelijk, met zo min mogelijk ingrijpen."},
+{"fase": "MOF", "ref": "N05", "titel": "Wat zijn facings eigenlijk?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat is een facing precies?", "waarom": "De vraag die mensen googelen, beantwoord in een notitie met wat jullie site zegt: composiet of porselein, op maat in vorm en kleur, en wat ze kunnen."},
+{"fase": "MOF", "ref": "N15", "titel": "Eerst kijken, dan pas mooier maken", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er bij de eerste afspraak?", "waarom": "Jullie werkwijze in drie stappen: eerst een gezonde mond, dan uitleg over opties en risico's, dan vooraf zien wat je kunt verwachten met een begroting."},
+{"fase": "BOF", "ref": "N09", "titel": "Geen facings, tenzij...", "invalshoek": "transparantie", "vraag": "Wat gaat het mij kosten?", "waarom": "De kostenvraag houdt mensen het langst tegen. Jullie begroting na de eerste afspraak, met wat wel en niet in de prijs zit, haalt die drempel weg zonder dat er een prijs in de advertentie hoeft."},
+{"fase": "BOF", "ref": "N17", "titel": "Maandag open tot 20:00.", "invalshoek": "zekerheid", "vraag": "Past een afspraak in mijn week?", "waarom": "Jullie avond- en zaterdagopening groot over een portret van Freek. Voor wie werkt is dat vaak de laatste reden om het nog uit te stellen."}
+],
+"nieuwsbrieven": [
+{"ref": "M01", "type": "Eerste afspraak", "onderwerp": "Zo begint een mooiere lach bij ons", "kop": "Zo begint een mooiere lach bij ons.", "tekst": "Een mail voor mensen die facings of een renovatie overwegen: de eerste afspraak in drie stappen, jullie cijfers, Bart en Deirdre en het team.", "punten": ["De eerste afspraak in drie stappen", "30 jaar, 3 tandartsen, sinds 1993", "Bart en Deirdre stellen zich voor"]},
+{"ref": "M04", "type": "Kennismaking", "onderwerp": "Wie u bij ons ziet", "kop": "Wie u bij ons ziet.", "tekst": "Een kennismakingsmail: de drie tandartsen in cirkels met elk hun eigen vak, de behandelingen waar jullie mee helpen en jullie openingstijden.", "punten": ["Drie tandartsen in cirkels", "Vier behandelingen in iconen", "Maandagavond en zaterdag open"]}
+],
+"refs": {"ads": ["P19", "P11", "P09", "P22", "P12", "P33"], "mails": ["M01", "M04"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
