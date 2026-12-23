@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "schermer-m49m7",
+ "merk": "Schermer 1782",
+ "domein": "schermer1782.nl",
+ "lead_id": "2026-12-23-schermer1782.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#b01117",
+ "kop": "Zes advertenties voor Schermer 1782, klaar om te testen.",
+ "kop_kort": "Meer zakelijke klanten voor Schermer 1782, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor slijterijen, horeca en bedrijven die een relatiegeschenk zoeken, gemaakt met jullie eigen foto's en de informatie van schermer1782.nl.",
+ "noot": "Hoi team Schermer 1782, jullie stoken sinds 1782 in Hoorn met eeuwenoude recepturen en importeren al 45 jaar wijnen uit de Balkan. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor slijterijen, horeca en bedrijven, met jullie eigen foto's en productgegevens. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde assortiment uit Hoorn",
+ "product": {
+  "naam": "Schermer 1782 voor zakelijke klanten",
+  "tekst": "Dezelfde jenevers, likeuren, WensWijnen en relatiegeschenken, zes verschillende redenen voor een slijterij, horecazaak of bedrijf om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van Schermer 1782, en op de site staat geen inschrijving voor een nieuwsbrief. Jullie site vertelt wel veel: de geschiedenis sinds 1782, het predicaat Hofleverancier, wijnen rechtstreeks van de producent en relatiegeschenken met het logo van de klant. Het kerstassortiment tonen jullie op vakbeurzen, met monsters en een offerte op maat.",
+ "waarom_jullie": "Jullie zijn een van de oudste en laatste onafhankelijke distilleerderijen van Nederland, Hofleverancier sinds 2002, en leveren aan slijterijen, horeca en bedrijven.",
+ "kans": "Er draaien geen advertenties en er is geen nieuwsbrief, terwijl het kerstassortiment alleen op beurzen te zien is. Advertenties en een nieuwsbrief houden zakelijke klanten tussen de beurzen door warm.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "1782.",
+   "invalshoek": "merk",
+   "vraag": "Wie is Schermer?",
+   "waarom": "Jullie jaartal groot in jullie rood, met in één zin wat jullie bijzonder maakt: een van de oudste en laatste onafhankelijke distilleerderijen van Nederland, nog altijd in Hoorn. Daaronder jullie eigen foto van het assortiment."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Met jullie logo erop.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Hoe maak ik een relatiegeschenk persoonlijk?",
+   "waarom": "Een doorgestreepte zin voor bedrijven die een relatiegeschenk zoeken: geen fles zonder verhaal, maar een WensWijn of Schermer-drank met hun eigen logo of bedrukking."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Schermer Dry Gin, van dichtbij.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat is het voor fles?",
+   "waarom": "Jullie Dry Gin met pijlen naar wat op de site staat: 43% alcohol, 70 cl, gestookt in de eigen distilleerderij in Hoorn met traditionele recepturen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Eén leverancier voor de hele zaak.",
+   "invalshoek": "voor wie",
+   "vraag": "Is dit iets voor mijn zaak?",
+   "waarom": "Jullie assortimentsfoto met plakbriefjes voor de klantgroepen van jullie eigen site: slijterij en wijnhandel, horeca en bedrijven."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Eerst proeven, dan kiezen.",
+   "invalshoek": "drempel weg",
+   "vraag": "Kan ik het eerst proeven?",
+   "waarom": "Twee meldingen boven jullie foto van de directie voor het pand: na de beurs monsters van het kerstassortiment aanvragen, en een offerte op maat met logo of eigen bedrukking."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Borrel voor de relaties.",
+   "invalshoek": "zo bestel je",
+   "vraag": "Wat kost een relatiegeschenk?",
+   "waarom": "Een notitie zoals een inkoper die maakt, met prijzen uit jullie webshop: WENS-wijn BEDANKT, Boerenjongens in de twistpot en de Dry Gin, plus de offerte voor een eigen logo. Op de achtergrond jullie foto met kurken."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Grote kop",
+   "onderwerp": "Sinds 1782 in Hoorn",
+   "kop": "Sinds 1782 in Hoorn.",
+   "tekst": "Een mail die opent met het jaartal en jullie foto voor het pand, daarna vier dranken uit de eigen distilleerderij met prijs en een blok over 45 jaar wijnen uit de Balkan.",
+   "punten": [
+    "Vier eigen dranken met prijs",
+    "Wijnen rechtstreeks van de producent",
+    "Hofleverancier"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Momenten",
+   "onderwerp": "Een fles voor elk moment",
+   "kop": "Een fles voor elk moment.",
+   "tekst": "Een mail voor relatiegeschenken: per moment een fles (bedankt, feest, winter, borrel), daarna drie stappen om een relatiegeschenk met eigen logo te regelen.",
+   "punten": [
+    "Bedankt, feest, winter, borrel",
+    "Monsters na de beurs",
+    "Offerte met eigen logo"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P11",
+   "P01",
+   "P10",
+   "P05",
+   "P09"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
