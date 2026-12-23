@@ -1,0 +1,1023 @@
+{
+ "bijgewerkt": "2026-12-23",
+ "bron": "Pinterest-zoekopdrachten (nl.pinterest.com), alleen als layout-inspiratie",
+ "ads": [
+  {
+   "code": "P01",
+   "naam": "Aantekeningen met pijlen",
+   "idee": "Product of flatlay met handgeschreven labels en pijltjes naar details.",
+   "bouwen": "Foto full-bleed; 3-5 labels in een handschriftfont (Caveat/Gochi Hand) met SVG-pijlen; geen kader.",
+   "past_bij": [
+    "N09",
+    "N15"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/bb/ce/6c/bbce6c977e2c18e34e2fc6d7380fcc44.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/27/3a/c5/273ac55fceae8a90104b6a5000718a11.jpg",
+     "zoekterm": "supplement ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/fe/43/28/fe43280ff1b3e31de7366b15e95d03fa.jpg",
+     "zoekterm": "home decor brand instagram ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/19/64/3a/19643acdbcb328a22815f3e2a3143df5.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    }
+   ]
+  },
+  {
+   "code": "P02",
+   "naam": "Callout-lijntjes",
+   "idee": "Uitsnede of model met dunne lijnen naar 3-5 kenmerken.",
+   "bouwen": "Product groot op effen kleur; labels links/rechts met 1px lijn + bolletje; labels 30-34px.",
+   "past_bij": [
+    "N15",
+    "N09"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/61/f5/e4/61f5e4a6ba71f3dc8e8548f6d8edeed1.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/b9/39/b6/b939b63207a4940f116b27c7be038282.jpg",
+     "zoekterm": "skincare meta ad design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/c1/15/08/c1150837c397bee319bfdc722841c0c3.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/64/1d/a9/641da9a0cc70f31f874177430790b053.jpg",
+     "zoekterm": "skincare instagram story ad"
+    }
+   ]
+  },
+  {
+   "code": "P03",
+   "naam": "Schakelaar aan/uit",
+   "idee": "iOS-schakelaars: probleem uit, oplossing aan.",
+   "bouwen": "Twee pill-switches (CSS) van 300px breed op foto of kleurvlak; korte labels.",
+   "past_bij": [
+    "N02",
+    "N05"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/9a/7e/47/9a7e479d387144fc45e0a55859c08318.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/a7/5c/69/a75c695f9dc1c2b842ee0ac9942c2f0e.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/7d/3e/3c/7d3e3c34bd6d1c1295647f085b065c1d.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/02/90/be/0290be636ec6e5ebe0b486a8a29c9675.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P04",
+   "naam": "Laadbalk of meter",
+   "idee": "Voortgangsbalk of brandstofmeter die naar vol gaat.",
+   "bouwen": "CSS-balk of SVG-meter boven het product; één korte zin eronder.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/2d/cb/96/2dcb96be8bb0215bf864b10244636465.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/78/62/13/7862136ef35225b96da82150d10f8143.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P05",
+   "naam": "Telefoonmelding of oproep",
+   "idee": "Gemiste oproep, melding of inkomend gesprek van het product.",
+   "bouwen": "Witte melding-kaarten met afgeronde hoeken (24px) op foto; app-icoon in merkkleur; verschuif-knop.",
+   "past_bij": [
+    "N02",
+    "N06"
+   ],
+   "let_op": "Geen nep-afzender die echt lijkt (geen bank/overheid).",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/0f/e2/bd/0fe2bd50699352d6e98774b1647584c5.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d0/1b/04/d01b0466007f2bde6d700ef3db66068e.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/99/ce/91/99ce9159dfd599044578d0f7f6aa5187.jpg",
+     "zoekterm": "supplement ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d1/3d/3f/d13d3f2de34dbff7f44bf0d7e608660c.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P06",
+   "naam": "Focusmodus-lijst",
+   "idee": "Rij iOS-focusmodi of een dagschema met het product als moment.",
+   "bouwen": "3-4 donkere pills met icoon en '...' op foto; productmoment gemarkeerd.",
+   "past_bij": [
+    "N02",
+    "N01"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/26/54/d2/2654d2f9eb10eb41e95989f00787a104.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/00/4a/76/004a76247a26b024fef3e7de114e213c.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/c3/2c/52/c32c5256d026d59c7cf6948042a7a6bf.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    }
+   ]
+  },
+  {
+   "code": "P07",
+   "naam": "Story-sticker of poll",
+   "idee": "IG-vraagsticker of poll ('welke kies jij?').",
+   "bouwen": "Witte sticker-kaart met vraag + 2 opties, gekanteld -3°; product eronder.",
+   "past_bij": [
+    "N13",
+    "N01"
+   ],
+   "let_op": "Antwoorden in stickers alleen echt of als vraag, nooit als verzonnen klantquote.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/08/0a/ea/080aead72ee83b33232ef0e573e856bb.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/b5/78/be/b578be1a500700bc81e4b234fca79c92.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/b6/17/ad/b617add068dc1604095e4b04a7cd5eeb.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/48/78/21/487821890ef28ace95d520c7d848460f.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    }
+   ]
+  },
+  {
+   "code": "P08",
+   "naam": "IG-post kader",
+   "idee": "Het beeld zit in een Instagram-postkader dat over een foto zweeft.",
+   "bouwen": "Witte kaart met header (avatar+naam merk), foto, icoonrij; achtergrond = tweede foto, wazig.",
+   "past_bij": [
+    "N01",
+    "N12"
+   ],
+   "let_op": "Aantallen likes niet verzinnen: weglaten.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/15/1d/ee/151dee81526757fef57deb82cb256c4c.jpg",
+     "zoekterm": "beauty brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/cc/2a/9e/cc2a9eed884c61f56d91db7ab978aa10.jpg",
+     "zoekterm": "home decor brand instagram ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d8/b0/a9/d8b0a95824a81576f95116a06dc75376.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ce/ad/e8/ceade8bbeed5a3266570ba553347b863.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P09",
+   "naam": "Notities-app",
+   "idee": "Een Apple Notes-pagina: 'Waarom ik overstapte op...'",
+   "bouwen": "Gele 'All iCloud' header, datum, titel 28-34px vet, 3 regels met emoji-vinkjes, productfoto onderaan.",
+   "past_bij": [
+    "N01",
+    "N09"
+   ],
+   "let_op": "Alleen echte voordelen uit feiten.txt.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/f3/ac/b8/f3acb87ac7eb90ecf909a870b4cb3b35.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/51/75/5e/51755e521841416260253e28e4796e07.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    }
+   ]
+  },
+  {
+   "code": "P10",
+   "naam": "Plakbriefjes",
+   "idee": "Handgeschreven briefjes of een lijstje op papier rond het product.",
+   "bouwen": "Gele/witte vierkanten (220px) licht gedraaid, handschriftfont; product in het midden.",
+   "past_bij": [
+    "N15",
+    "N01"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/7b/0b/3a/7b0b3ab7a2f469cacce1fcca3a5424fc.jpg",
+     "zoekterm": "skincare instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/0c/db/db/0cdbdb2b2e0490584def52ef8fce7312.jpg",
+     "zoekterm": "jewelry brand instagram ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/56/c7/da/56c7dadecb88ab22b87e72b7829a41ef.jpg",
+     "zoekterm": "ugc style static ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/4b/05/33/4b0533f0d922afa54fe5fe9d663baf52.jpg",
+     "zoekterm": "home decor brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P11",
+   "naam": "Doorgestreept woord",
+   "idee": "Een woord doorgestreept en vervangen ('wil → heb dit nodig').",
+   "bouwen": "Groot schreefloos; doorhaling als 6px lijn in merkkleur; product rechtsonder.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/7a/f1/98/7af198fc23a85b89998679404d2b1da5.jpg",
+     "zoekterm": "beauty brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/bd/aa/d5/bdaad59224a3594d9fffe3916fc9b6c2.jpg",
+     "zoekterm": "jewelry brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P12",
+   "naam": "Koop dit niet, tenzij...",
+   "idee": "Omgekeerde kop met voorwaarde.",
+   "bouwen": "Kop 120px+ in 3 regels links, product rechts; 3 vinkjes onderaan.",
+   "past_bij": [
+    "N13",
+    "N16"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/0d/86/79/0d8679f8bbb80e5b666d665cb90becda.jpg",
+     "zoekterm": "skincare meta ad design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/c3/35/e8/c335e80a56d45cb4e9657502cf5d3c6c.jpg",
+     "zoekterm": "skincare meta ad design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/1e/42/0a/1e420a3458e2fdf8088b10ecdc089f35.jpg",
+     "zoekterm": "clothing brand static ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P13",
+   "naam": "Grote stat",
+   "idee": "Eén groot getal met wat het betekent.",
+   "bouwen": "Getal 220px+, uitleg 34px, product groot ernaast.",
+   "past_bij": [
+    "N12"
+   ],
+   "let_op": "Getal MOET in feiten.txt staan met bron; anders dit patroon niet gebruiken.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/a5/c7/80/a5c780aa3b65a93e678cf973bb60313b.jpg",
+     "zoekterm": "beauty brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/e7/a8/b5/e7a8b5eb7f15737ead218652c9cf4f0b.jpg",
+     "zoekterm": "skincare meta ad design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/3f/c7/ec/3fc7ec7750b8ca11dba06141e00f7a27.jpg",
+     "zoekterm": "skincare meta ad design"
+    }
+   ]
+  },
+  {
+   "code": "P14",
+   "naam": "Wij vs. zij tabel",
+   "idee": "Twee kolommen met vinkjes en kruisjes.",
+   "bouwen": "Merk-kolom in merkkleur, 'de rest' grijs; 4-5 rijen; generiek alternatief, nooit een concurrent bij naam.",
+   "past_bij": [
+    "N13"
+   ],
+   "let_op": "Alleen kenmerken die waar zijn voor het merk.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/f4/d4/e7/f4d4e7caef85242dc615f22538097c44.jpg",
+     "zoekterm": "supplement ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/2c/da/62/2cda62d211eaa6fb48348f89d8bf4163.jpg",
+     "zoekterm": "comparison ad creative us vs them"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/38/d7/bb/38d7bb1d5463448c130aaf45c97827b0.jpg",
+     "zoekterm": "comparison ad creative us vs them"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/62/bb/0a/62bb0a85a6a31ee745c7b83277fd19c0.jpg",
+     "zoekterm": "comparison ad creative us vs them"
+    }
+   ]
+  },
+  {
+   "code": "P15",
+   "naam": "Dit / dat split",
+   "idee": "Twee helften met pijltjes: 'dit' en 'dat'.",
+   "bouwen": "Verticale tweedeling in twee kleuren, één foto op de naad, pijlen met korte labels.",
+   "past_bij": [
+    "N13",
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/c7/ea/db/c7eadbd11057b48a836c42568e9e11e4.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d9/92/d1/d992d154897a38d1fab326a47c01f796.jpg",
+     "zoekterm": "comparison ad creative us vs them"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ab/a7/08/aba708b86dbce56f8d628e4fde1199e0.jpg",
+     "zoekterm": "comparison ad creative us vs them"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/08/b6/b2/08b6b2017662776b1c6189f00d0750a1.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P16",
+   "naam": "Probleem / oplossing",
+   "idee": "Links de problemen als lijst, rechts het product.",
+   "bouwen": "Linkerkolom met 4-5 pill-labels, dunne scheidingslijn, product rechts groot.",
+   "past_bij": [
+    "N05",
+    "N15"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/e5/b9/53/e5b95386361b449c7c760e2d619b2b2e.jpg",
+     "zoekterm": "beauty brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/49/9c/ad/499cad6baded8d2c1f82533e83690422.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/7f/37/48/7f37480ef69f09ab5bf3c0366086dcbb.jpg",
+     "zoekterm": "supplement ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P17",
+   "naam": "Venn of stroomschema",
+   "idee": "Venn-diagram of 'als je X wilt → doe Y'.",
+   "bouwen": "Twee cirkels met handschrift of een lijnstroom naar het product.",
+   "past_bij": [
+    "N15"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/07/67/6c/07676c81718264e983636c4951ba7919.jpg",
+     "zoekterm": "supplement ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/b6/08/d1/b608d1c43768e7779607a1fdd35871d9.jpg",
+     "zoekterm": "supplement ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P18",
+   "naam": "Ontbrekend puzzelstuk",
+   "idee": "Het product als het ontbrekende stuk.",
+   "bouwen": "Puzzelvorm (SVG-pad) op foto of kleurvlak; korte vraag als kop.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/49/e0/ab/49e0abe46ed24211d663f3d9258c6a4c.jpg",
+     "zoekterm": "beauty brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/1f/1a/ab/1f1aab31703763899a3497b71a214bdd.jpg",
+     "zoekterm": "jewelry brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P19",
+   "naam": "Groot woord achter het beeld",
+   "idee": "Een enorm woord achter model of product.",
+   "bouwen": "Woord 300-420px in merkkleur achter een uitgesneden foto (z-index); kleine tekst onderaan.",
+   "past_bij": [
+    "N02",
+    "N06"
+   ],
+   "let_op": "Vraagt een vrijstaande foto (png zonder achtergrond).",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/fd/db/8d/fddb8d792360a74b5a642c4f3bef1ff2.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/6c/ff/30/6cff307b1114a86841824085aaa080d9.jpg",
+     "zoekterm": "skincare meta ad design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d4/95/5c/d4955cd9af8ced6aeccb94f15334f6e6.jpg",
+     "zoekterm": "clothing brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/dd/6d/67/dd6d6763c6dce6d7cd331caeb5b177f4.jpg",
+     "zoekterm": "clothing brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/fb/ca/3e/fbca3e1070a46ccfd1743673678fd29c.jpg",
+     "zoekterm": "jewelry brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P20",
+   "naam": "Tekst door het beeld",
+   "idee": "Kopwoorden die om het model heen staan.",
+   "bouwen": "Woorden los gepositioneerd rond de persoon, deels erachter; foto full-bleed.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/17/e2/17/17e217702079b090e363cc3acf9aac86.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/eb/b6/9a/ebb69aeff700b45adc95e5eae2dbc245.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P21",
+   "naam": "Foto in kader op textuur",
+   "idee": "Kleinere foto in een wit kader op een stof- of kleurvlak.",
+   "bouwen": "Achtergrond = close-up van product/materiaal; kaderfoto 60% breed; korte tekst eronder.",
+   "past_bij": [
+    "N06",
+    "N09"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/8e/73/da/8e73da0c0c57e6e5765981fccd6c9ee4.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/f4/6e/8b/f46e8bb13c8f31e2b1dbb757b0af52b3.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/5a/91/e2/5a91e29dade53728ac2d4234266d1e2d.jpg",
+     "zoekterm": "jewelry brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P22",
+   "naam": "Fotostrip of bogen",
+   "idee": "Drie stroken of boogvensters met één beeld erdoor.",
+   "bouwen": "3 verticale stroken of boogmaskers (border-radius 999px boven) met witruimte ertussen.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/5c/86/65/5c866580e19978ef541ee380cb00681d.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/bb/d0/67/bbd0672a59a3bb5ebd43e90092e76329.jpg",
+     "zoekterm": "home decor brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P23",
+   "naam": "Look met productrij",
+   "idee": "Sfeerfoto met de losse items eronder op rij.",
+   "bouwen": "Foto 65% hoogte; daaronder 3-4 vrijstaande items met naam; veel wit.",
+   "past_bij": [
+    "N15",
+    "N07"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/50/01/6e/50016edd7983d69e832284453463d110.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/43/75/b7/4375b7e6ac51db58f16447f56624ae1e.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    }
+   ]
+  },
+  {
+   "code": "P24",
+   "naam": "Hangtag of prijskaartje",
+   "idee": "Productinfo op een label of prijskaart-sticker.",
+   "bouwen": "Wit label met gaatje en touwtje (CSS) of story-prijssticker; prijs alleen als echt.",
+   "past_bij": [
+    "N16"
+   ],
+   "let_op": "Prijs van de site, nooit een verzonnen korting.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/72/b3/d1/72b3d13f55005c92ad020c77724daa41.jpg",
+     "zoekterm": "fashion brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ae/62/b8/ae62b8cca312e17d7cbe606093ee4eca.jpg",
+     "zoekterm": "clothing brand static ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P25",
+   "naam": "Product in de hand",
+   "idee": "Hand houdt product omhoog, korte kop.",
+   "bouwen": "Foto van hand+product full-bleed, kop 90px, één regel eronder.",
+   "past_bij": [
+    "N01",
+    "N12"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/41/a1/cd/41a1cdf388cc6b14d2547c0dbe30d9fe.jpg",
+     "zoekterm": "clothing brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/54/1a/b4/541ab4b2b22a36eeef8f06692be9663b.jpg",
+     "zoekterm": "supplement ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P26",
+   "naam": "Emoji-som",
+   "idee": "Probleem-emoji + product = blije emoji.",
+   "bouwen": "Drie elementen op één regel, enorm, op merkkleur; geen andere tekst behalve merknaam.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "Emoji als tekening (SVG), qc.py keurt emoji-tekens af.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/dd/bc/d0/ddbcd04eed3cc62caa50147523285be7.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P27",
+   "naam": "Etiket als grap",
+   "idee": "Productinfo als voedingswaardetabel of label.",
+   "bouwen": "Zwart-wit tabel in Helvetica met dikke lijnen, rijen = echte kenmerken.",
+   "past_bij": [
+    "N09"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/8a/f0/62/8af062a56a778111980863f249f73d1b.jpg",
+     "zoekterm": "jewelry brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P28",
+   "naam": "Variantkiezer",
+   "idee": "Varianten in verticale banen of een 'deze of die' keuze.",
+   "bouwen": "3 kleurbanen met elk een variant en naam verticaal; of 2 met pijlen.",
+   "past_bij": [
+    "N13",
+    "N07"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/c9/f7/0d/c9f70dcdb446bd8ff60b40b9a3c787c8.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/62/de/59/62de59eddfd7920e36355e426168ea2f.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ac/d9/2e/acd92ecd08ffac4dfbf507a484780bba.jpg",
+     "zoekterm": "pet brand ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P29",
+   "naam": "Vier tegels",
+   "idee": "Product in het midden, ingrediënten/materialen in tegels eromheen.",
+   "bouwen": "2x2 raster met labels in caps-vrije kleine tekst op elke tegel.",
+   "past_bij": [
+    "N09"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/73/e0/cd/73e0cd227a16778067a70b90caf93122.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/60/c3/1e/60c31ef98f1f52b9ca2885ab2c5b7262.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    }
+   ]
+  },
+  {
+   "code": "P30",
+   "naam": "Meme-zin",
+   "idee": "Herkenbare zin uit het dagelijks leven als kop.",
+   "bouwen": "Witte achtergrond of foto, kop in aanhalingstekens, product klein.",
+   "past_bij": [
+    "N02",
+    "N01"
+   ],
+   "let_op": "Geen bekende personen of filmbeelden gebruiken.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/b6/94/bf/b694bfdefe656cf6cb4008918a5e7937.jpg",
+     "zoekterm": "beauty brand static ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d4/07/13/d40713e286f6ee840561d8cb970eabe2.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    }
+   ]
+  },
+  {
+   "code": "P31",
+   "naam": "Muziekspeler",
+   "idee": "Het product als nummer in een muziekspeler.",
+   "bouwen": "Glazen kaart met hoes (productfoto), voortgangsbalk en knoppen (CSS).",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/1d/71/00/1d71003076ab29292af76634a26edd6e.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P32",
+   "naam": "Twee routines naast elkaar",
+   "idee": "Twee helften: oude manier vs. met het product, met een tijd of moeite-label.",
+   "bouwen": "Twee foto's naast elkaar, op elk een pill ('30 sec/dag'), koppen boven.",
+   "past_bij": [
+    "N13"
+   ],
+   "let_op": "Tijden/getallen alleen uit feiten.txt.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/dd/19/97/dd19977336f1d71ddd2520396029832e.jpg",
+     "zoekterm": "dtc ad creative inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/6c/1b/49/6c1b495a2ac3610eef54bfac61e85274.jpg",
+     "zoekterm": "comparison ad creative us vs them"
+    }
+   ]
+  },
+  {
+   "code": "P33",
+   "naam": "Woordgrap full-bleed",
+   "idee": "Een woordgrap in grote letters over de productfoto.",
+   "bouwen": "Kop 140px+ linksonder over full-bleed foto, verder niets.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/d9/8e/43/d98e4399d19106b161866b67076495af.jpg",
+     "zoekterm": "coffee brand instagram story ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/32/47/fc/3247fc3573d58564dd2747e1800c84f0.jpg",
+     "zoekterm": "food brand instagram ad creative"
+    }
+   ]
+  },
+  {
+   "code": "P34",
+   "naam": "Kop met uitsnedes ertussen",
+   "idee": "Kopregels afgewisseld met vrijstaande producten.",
+   "bouwen": "4 regels tekst, tussen de woorden 3-4 uitgesneden producten.",
+   "past_bij": [
+    "N07"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/c7/81/a1/c781a117b47246551159e6b087996447.jpg",
+     "zoekterm": "home decor brand instagram ad"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/e5/aa/d4/e5aad48b2abf522daa130275be9b7b8c.jpg",
+     "zoekterm": "home decor brand instagram ad"
+    }
+   ]
+  },
+  {
+   "code": "P35",
+   "naam": "Kijkje vanaf de rand",
+   "idee": "Product of dier piept van de zijkant het beeld in.",
+   "bouwen": "Uitsnede half buiten beeld rechts, kop links in 2 regels.",
+   "past_bij": [
+    "N02"
+   ],
+   "let_op": "",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/de/98/66/de98661ca11a1617caeb09e20bab9995.jpg",
+     "zoekterm": "pet brand ad creative"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/8f/64/06/8f640681f467d2f8474e9a80d43c1da3.jpg",
+     "zoekterm": "pet brand ad creative"
+    }
+   ]
+  }
+ ],
+ "mails": [
+  {
+   "code": "M01",
+   "naam": "Routine in stappen",
+   "idee": "Mail die de routine of het gebruik in 3 stappen laat zien (reinigen, verzorgen, beschermen / malen, zetten, drinken).",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/8b/cc/23/8bcc234a9177573fd179f3a4becd94d3.jpg",
+     "zoekterm": "skincare email design inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/7d/57/88/7d5788b260ed46237c9cf24f0bb562a3.jpg",
+     "zoekterm": "skincare email design inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/96/a8/af/96a8af24e9c7cb3e16d5fe2ebdf857cf.jpg",
+     "zoekterm": "skincare email design inspiration"
+    }
+   ]
+  },
+  {
+   "code": "M02",
+   "naam": "Redactionele lange mail",
+   "idee": "Magazine-achtig: per sectie een eigen kop, foto en korte tekst, wisselend links/rechts.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/95/89/96/958996b98b5f18fdd60a2be215736ccd.jpg",
+     "zoekterm": "skincare email design inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/b4/82/7f/b4827f2c8dda053e5ed5722bce7c5ff4.jpg",
+     "zoekterm": "skincare email design inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/4b/e6/1c/4be61c49674197a9b63c06fd56c56ec5.jpg",
+     "zoekterm": "skincare email design inspiration"
+    }
+   ]
+  },
+  {
+   "code": "M03",
+   "naam": "Favorieten van het team",
+   "idee": "Handgeschreven quotes of notities naast producten (alleen echte teamkeuzes of reviews met bron).",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/63/16/6e/63166ed02ee5fdb1e185a5b0278e2bc4.jpg",
+     "zoekterm": "skincare email design inspiration"
+    }
+   ]
+  },
+  {
+   "code": "M04",
+   "naam": "Ingrediënten of materialen",
+   "idee": "Grote cirkels met ingrediënt/materiaal en één zin waarom.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/33/e2/bb/33e2bb8fff0f1fff3d4587d3c5559acd.jpg",
+     "zoekterm": "skincare email design inspiration"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/b7/e4/a4/b7e4a419827cdfeb6faf24fb93780555.jpg",
+     "zoekterm": "pet brand email design"
+    }
+   ]
+  },
+  {
+   "code": "M05",
+   "naam": "Looks of momenten",
+   "idee": "Raster per moment (ochtend/middag/weekend, netjes/casual, 1-2-3-4).",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/3c/3e/ef/3c3eef13a6703ce9b003c0f3ba4df5aa.jpg",
+     "zoekterm": "fashion email newsletter design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/19/49/fb/1949fb7570d714d9f9f35018477e7e01.jpg",
+     "zoekterm": "fashion email newsletter design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/05/28/a4/0528a4f8414ace4aa3d7bd480676a653.jpg",
+     "zoekterm": "fashion email newsletter design"
+    }
+   ]
+  },
+  {
+   "code": "M06",
+   "naam": "Recept- of gebruikskaarten",
+   "idee": "Kaarten met 'zo gebruik je het', elk met foto en knop.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/8d/b8/e2/8db8e21da647bf3699a6616dbb228359.jpg",
+     "zoekterm": "food email marketing design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/1f/27/78/1f27789e5c2017205404724562eb0b64.jpg",
+     "zoekterm": "food email marketing design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/38/05/6d/38056df889ec3515df3c95e1005e8a9e.jpg",
+     "zoekterm": "food email marketing design"
+    }
+   ]
+  },
+  {
+   "code": "M07",
+   "naam": "Menulijst",
+   "idee": "Producten als menu: ronde foto + naam + één regel, afwisselend links/rechts.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/8f/8b/4f/8f8b4fc6a2bfffdd6e5362430d816073.jpg",
+     "zoekterm": "food email marketing design"
+    }
+   ]
+  },
+  {
+   "code": "M08",
+   "naam": "Verhaal van de maker",
+   "idee": "Brief-achtige mail: foto van maker/atelier, persoonlijke tekst, één product.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/bf/6b/3d/bf6b3d07a461beafe86f3ac0a97f8a96.jpg",
+     "zoekterm": "coffee brand email newsletter"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/cc/f4/0f/ccf40fa5f635f8d8ec337e005e8b491a.jpg",
+     "zoekterm": "pet brand email design"
+    }
+   ]
+  },
+  {
+   "code": "M09",
+   "naam": "Kleurblokken met stickers",
+   "idee": "Felle merkblokken met sticker-koppen, voor speelse merken.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/87/55/ba/8755baef88312d5d9268571f7950b44f.jpg",
+     "zoekterm": "klaviyo email design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/03/8a/84/038a84c07e6a94460ed83111d68ea44c.jpg",
+     "zoekterm": "food email marketing design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ef/d3/ae/efd3ae71f76bf92b449e0ca9257d53b6.jpg",
+     "zoekterm": "klaviyo email design"
+    }
+   ]
+  },
+  {
+   "code": "M10",
+   "naam": "Welkom met USP-rij",
+   "idee": "Hero, rij met 3-4 iconen (bezorging, materiaal, garantie), collectie-raster, over ons.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/d2/c5/2c/d2c52cbc4c20aa071e1eb3131a7a02c1.jpg",
+     "zoekterm": "home decor email newsletter design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/5b/4f/ea/5b4fea1cf83a214422345d8bd8f6350f.jpg",
+     "zoekterm": "home decor email newsletter design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/df/3a/49/df3a492bf860b2bd2b0f590829902410.jpg",
+     "zoekterm": "home decor email newsletter design"
+    }
+   ]
+  },
+  {
+   "code": "M11",
+   "naam": "Grote kop als opening",
+   "idee": "Opent met grote typografie en één sterk beeld; daaronder nog steeds de vaste modules (producten, bewijs, tweede fotoblok, USP, footer).",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/ec/75/fb/ec75fb9ee92250dd505798970a8e6717.jpg",
+     "zoekterm": "coffee brand email newsletter"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/7d/32/1d/7d321ded531c6b6defd544379491b59f.jpg",
+     "zoekterm": "pet brand email design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/c4/f6/bb/c4f6bbb8f4f2892d047a3d9bb7ee11d0.jpg",
+     "zoekterm": "food email marketing design"
+    }
+   ]
+  },
+  {
+   "code": "M12",
+   "naam": "Seizoenscollectie",
+   "idee": "Seizoenskop, raster van tegels per categorie met knoppen.",
+   "voorbeelden": [
+    {
+     "url": "https://i.pinimg.com/736x/ab/64/b3/ab64b33659bc246532800712a197191e.jpg",
+     "zoekterm": "klaviyo email design"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/88/de/e2/88dee2a40fabac0e812d93f25f1506e1.jpg",
+     "zoekterm": "home decor email newsletter design"
+    }
+   ]
+  }
+ ],
+ "let_op": "Layout-inspiratie, geen kopieervoorbeelden. Neem nooit tekst, cijfers, reviews, kortingen of merknamen over; alle inhoud komt van de site van het merk (feiten.txt). Beelden staan niet in deze repo, alleen de links."
+}

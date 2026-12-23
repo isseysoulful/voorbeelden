@@ -20,6 +20,7 @@ Volgorde per merk: feiten verzamelen → 5 advertenties + 2 nieuwsbrieven in HTM
 - Minstens 4 verschillende lay-outfamilies uit §4 per set. Niet vijf keer "foto boven, wit kaartje met vinkjes onder" (dat gebeurde in de december-sets het vaakst).
 - Minstens 1 advertentie zonder kaartje of paneel: foto over het hele beeld met alleen kop en logo.
 - Koppen beginnen niet allemaal met hetzelfde woord of dezelfde vorm (niet vijf vragen).
+- Vorm per advertentie: draai `python3 tools/v7/referenties/kies.py <slug>` en bouw elke advertentie naar één van de vijf gekozen patronen (P-codes, zie `referenties/README.md`). Zet ze als `refs` in `brands/<slug>.json`, zodat het volgende merk andere krijgt.
 
 ## 3. Invalshoeken (catalogus, gereconstrueerd uit 164 sets van december 2026)
 
@@ -50,6 +51,8 @@ B. Foto boven (55–65% van de hoogte), tekstvlak onder in merkkleur of licht vl
 C. Uitgeknipt product groot in het midden op merkkleur, kop boven, 2–3 korte regels.
 D. Raster of vergelijking: 2–4 varianten of "dit vs. dat" in kaarten.
 E. Typografisch: één groot getal of korte zin (bewijs, prijs, aantal), kleine foto erbij.
+De families zijn de basis; de patronen P01–P35 in `referenties/` zijn concrete uitwerkingen ervan en gaan voor.
+
 F. Native formaat: notitie, chatbericht, handgeschreven lijstje, review-kaart of Instagram-story-sticker. Max. 1 per set en alleen met echte inhoud.
 
 ## 5. Maatvoering advertentie (1080×1920)
@@ -77,6 +80,7 @@ F. Native formaat: notitie, chatbericht, handgeschreven lijstje, review-kaart of
 
 Benchmark: `sevensocks-msrs6/img/mail.webp`, `antskingdom-9jgeb/img/mail.jpg`, `sausmetpit-3yxft/img/mail.jpg`. De december-mails (één foto, tekst, knop) zijn het voorbeeld van hoe het niet moet.
 
+- Kies per mail een structuur uit `referenties/` (M01–M12, via `kies.py`); de twee mails van een merk hebben elk een andere.
 - Twee verschillende types per merk, bv. (1) welkom / merkverhaal met stappen en USP's en (2) product of collectie of cadeau met een productraster.
 - ≥ 6 modules: aankondigingsbalk (alleen echte feiten), logo-header, hero met kop ≤ 8 woorden + één zin + knop, productmodule (2–4 echte producten met foto, naam, één regel, echte prijs, knopje), bewijsmodule (3 tegels, echte quote of 1-2-3), tweede fotoblok, USP-strook, volledige footer (logo, 3–4 categorieknoppen, socials, adres, "Je ontvangt deze mail omdat…", Afmelden).
 - ≥ 4 verschillende echte foto's; afwisselende achtergronden (merkkleur, lichte tint, witte kaarten).
