@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "rawmaterials-3tdn5",
+"merk": "Raw Materials",
+"domein": "rawmaterials.eu",
+"lead_id": "SP-rawmaterials.eu",
+"lane": "wonen",
+"prijzen": "aanvraag",
+"accent": "#5A4632",
+"kop": "Zes advertenties voor Raw Materials, klaar om te testen.",
+"kop_kort": "Hout uit oude huizen, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team Raw Materials, sinds 1998 eigen meubels, FSC-gecertificeerd gerecycled hout uit oude huizen in India en zeegras en marmer dat per stuk verschilt: dat verhaal verdient meer dan een mooie webshop. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde meubels",
+"product": {"naam": "Meubels, verlichting en accessoires", "tekst": "Dezelfde meubels, zes verschillende redenen om ze te willen hebben. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik nu geen advertenties van Raw Materials, terwijl de Meta-pixel wel op jullie site staat. Jullie hebben genoeg om te vertellen: hout uit oude huizen, met de hand gevlochten zeegras, marmer met een eigen tekening en gratis bezorging vanaf €75.",
+"waarom_jullie": "Sinds 1998 ontwerpen jullie eigen meubels met ambachtslieden in India en Indonesië, en jullie zijn een van de weinige interieurmerken in Europa met het FSC-keurmerk.",
+"kans": "In de advertentiebibliotheek van Meta vond ik nu geen advertenties van Raw Materials, terwijl de Meta-pixel al op de site staat en de webshop geen reviews of advertenties heeft die het verhaal achter het hout vertellen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Ieder stuk hout heeft een verhaal.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik voor gerecycled hout kiezen?", "waarom": "Jullie tagline als Venn-diagram: balken uit oude huizen aan de ene kant, jouw tafel vanavond aan de andere, en de Farmwood borrelplank in het midden. Een instap van €58,95 voor wie het merk nog niet kent."},
+{"fase": "TOF", "ref": "N03", "titel": "Nog een kaal peertje boven tafel?", "invalshoek": "probleem en oplossing", "vraag": "Welke lamp hang ik boven de eettafel?", "waarom": "Een herkenbaar probleem en de Herba lamp als nummer in een muziekspeler: sfeer zonder uitleg. De foto met het zachte schaduwspel is van jullie eigen site."},
+{"fase": "MOF", "ref": "N09", "titel": "Waar is jouw eettafel van gemaakt?", "invalshoek": "transparantie", "vraag": "Waar komt het hout vandaan?", "waarom": "Als Instagram-post, omdat jullie daar actief zijn: de Farmwood eettafel met wat er echt in zit, FSC-gecertificeerd gerecycled hout uit oude huizen en gebouwen, in drie maten vanaf €995."},
+{"fase": "MOF", "ref": "N07", "titel": "Welk marmer mist er nog naast je bank?", "invalshoek": "varianten", "vraag": "Welke kleur past bij mijn interieur?", "waarom": "Vier marmersoorten als puzzelstukken, allemaal €249, en één ligt nog los. Laat zien dat er keuze is zonder een catalogus te worden."},
+{"fase": "BOF", "ref": "N17", "titel": "Gratis thuisbezorgd vanaf €75.", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik een meubel thuis?", "waarom": "Bij meubels twijfelen mensen over bezorging en retour. Jullie eigen voorwaarden, gratis vanaf €75, levering op de begane grond en 14 dagen om een retour te melden, in een kader op jullie eigen hout."},
+{"fase": "BOF", "ref": "N10", "titel": "Nieuwe tafel. De bank erbij.", "invalshoek": "alles in één", "vraag": "Wat zet ik er aan de tafel bij?", "waarom": "Een doorgestreept woord voor wie al naar de eettafel kijkt: niet losse stoelen zoeken, maar de bijpassende Farmwood eetkamerbank vanaf €409 erbij. Echte prijzen, geen korting."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Materialen", "onderwerp": "Waar onze meubels van gemaakt zijn", "kop": "Waar onze meubels van gemaakt zijn.", "tekst": "Een merkmail voor nieuwe inschrijvers: vier materialen in grote cirkels (gerecycled hout, zeegras, marmer en teak), het Farmwood-verhaal en vier producten met echte prijzen.", "punten": ["Vier materialen, ieder stuk anders", "Farmwood: hout uit oude huizen", "Sinds 1998, FSC en gratis bezorging vanaf €75"]},
+{"ref": "M12", "type": "Collecties", "onderwerp": "Voor lange avonden aan tafel", "kop": "Voor lange avonden aan tafel.", "tekst": "Een wintermail met een raster per categorie (eettafels, verlichting, bijzettafels, kasten), twee stukken om aan te schuiven en de Beachwood bank.", "punten": ["Shoppen per categorie", "Freya stoel en Farmwood bank", "Gratis bezorgd, FSC, 14 dagen retour"]}
+],
+"refs": {"ads": ["P17", "P31", "P08", "P18", "P21", "P11"], "mails": ["M04", "M12"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

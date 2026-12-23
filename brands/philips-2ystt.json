@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "philips-2ystt",
+"merk": "Philip's Biscuits",
+"domein": "philipsbiscuits.be",
+"lead_id": "SP-philipsbiscuits.be",
+"lane": "retail",
+"prijzen": "zichtbaar",
+"accent": "#621333",
+"kop": "Zes advertenties voor Philip's Biscuits, klaar om te testen.",
+"kop_kort": "Vijf winkels, één webshop, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi Ann en Maxim, vijf winkels in Antwerpen, Mechelen en Gent, een eigen bakatelier sinds 1991 en een Antwerps Handje dat volgens de kleindochter van Jos Hakker het dichtst bij het originele recept komt: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde Antwerpse Handjes",
+"product": {"naam": "Antwerpse Handjes", "tekst": "Dezelfde koekjes, zes verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar 8 advertenties van Philip's Biscuits, de laatste gestart op 17 november. Voor vijf winkels en een webshop is dat weinig. Jullie winkelklanten kennen jullie al; die zijn met een nieuwsbrief en een paar advertenties rond de winkels het makkelijkst terug te halen, ook online.",
+"waarom_jullie": "Vijf eigen winkels in Antwerpen, Mechelen en Gent, een eigen bakatelier sinds 1991 en een webshop met gratis verzending vanaf €60.",
+"kans": "In de advertentiebibliotheek van Meta staan dit jaar 8 advertenties van jullie, terwijl winkelklanten nog niet zichtbaar naar de webshop en nieuwsbrief worden geleid.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Nog steeds ambachtelijk gebakken.", "invalshoek": "de maker", "vraag": "Wie bakt deze koekjes eigenlijk?", "waarom": "Jullie eigen foto uit het bakatelier laat zien wat een fabriekskoek niet kan: hier wordt nog met de hand gebakken, door een klein team, sinds 1991."},
+{"fase": "TOF", "ref": "N02", "titel": "Vijf winkels. Eén webshop.", "invalshoek": "winkel en online", "vraag": "Ik ken de winkel, maar kan ik ook online bestellen?", "waarom": "Een advertentie voor mensen rond Antwerpen, Mechelen en Gent: de winkel die ze kennen, met de webshop en gratis verzending vanaf €60 erbij."},
+{"fase": "MOF", "ref": "N09", "titel": "1934", "invalshoek": "transparantie", "vraag": "Waarom deze handjes en niet die van de supermarkt?", "waarom": "Jullie hebben het mooiste bewijs zelf op de site staan: volgens de kleindochter van Jos Hakker komen jullie handjes het dichtst bij zijn originele recept uit 1934."},
+{"fase": "MOF", "ref": "N07", "titel": "Kies je Antwerpse Handjes.", "invalshoek": "varianten", "vraag": "Welke verpakking past bij mij?", "waarom": "Vier echte opties naast elkaar, van een zakje van €8,45 tot het originele blik, zodat kiezen makkelijk wordt."},
+{"fase": "BOF", "ref": "N17", "titel": "Zo komt je cadeau goed aan.", "invalshoek": "zekerheid", "vraag": "Komt mijn cadeau op tijd en met een boodschap aan?", "waarom": "Wat jullie al aanbieden, op één beeld: gratis verzending vanaf €60, een boodschap op een kaartje en levering op een latere datum."},
+{"fase": "BOF", "ref": "N16", "titel": "Relatiegeschenk regelen.", "invalshoek": "cadeau", "vraag": "Kan ik dit ook voor klanten of collega's bestellen?", "waarom": "Jullie bieden offertes vanaf 50 stuks. Een notitie-lijstje laat zien hoe makkelijk dat is, met het Classic blik als blikvanger."}
+],
+"nieuwsbrieven": [
+{"ref": "RE05", "type": "Welkomstmail", "onderwerp": "Fijn dat je er bent", "kop": "Fijn dat je er bent.", "tekst": "De eerste mail voor winkelklanten die zich aanmelden, bijvoorbeeld via een QR-code bij de kassa: wie Ann en Maxim zijn, het bakatelier en het verhaal van het Antwerpse Handje.", "punten": ["Sinds 1991, vijf winkels, gratis verzending vanaf €60", "Ann en Maxim en het bakatelier", "Het Antwerpse Handje sinds 1934"]},
+{"ref": "RE03", "type": "Productspotlight", "onderwerp": "Een stukje Antwerpen in een blik", "kop": "Een stukje Antwerpen in een blik.", "tekst": "Een mail met jullie klassiekers, de Ice Pearls om af te halen in de winkel en relatiegeschenken vanaf 50 stuks.", "punten": ["Vier klassiekers met echte prijzen", "Ice Pearls: online bestellen, afhalen in de winkel", "Relatiegeschenk vanaf 50 stuks"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

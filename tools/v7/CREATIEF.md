@@ -20,7 +20,7 @@ Volgorde per merk: feiten verzamelen → 6 advertenties + 2 nieuwsbrieven in HTM
 - Minstens 4 verschillende lay-outfamilies uit §4 per set. Niet zes keer "foto boven, wit kaartje met vinkjes onder" (dat gebeurde in de december-sets het vaakst).
 - Minstens 1 advertentie zonder kaartje of paneel: foto over het hele beeld met alleen kop en logo.
 - Koppen beginnen niet allemaal met hetzelfde woord of dezelfde vorm (niet zes vragen).
-- Vorm per advertentie: draai `python3 tools/v7/referenties/kies.py <slug>` en bouw elke advertentie naar één van de zes gekozen patronen (P-codes, zie `referenties/README.md`). Zet ze als `refs` in `brands/<slug>.json`, zodat het volgende merk andere krijgt.
+- Vorm per advertentie: draai `python3 tools/v7/referenties/kies.py <slug> --plaatjes <werkmap>/refs`, bekijk de gedownloade voorbeeldbeelden en bouw elke advertentie naar één van de zes gekozen patronen (P-codes, zie `referenties/README.md`). Zet ze als `refs` in `brands/<slug>.json`, zodat het volgende merk andere krijgt.
 
 ## 3. Invalshoeken (catalogus, gereconstrueerd uit 164 sets van december 2026)
 

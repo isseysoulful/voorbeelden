@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "mourits-qgnnz",
+"merk": "Mourits Huidtherapie",
+"domein": "mouritshuidtherapie.nl",
+"lead_id": "SP-mouritshuidtherapie.nl",
+"lane": "diensten",
+"prijzen": "aanvraag",
+"accent": "#4FC4D0",
+"kop": "Zes advertenties voor Mourits Huidtherapie, klaar om te testen.",
+"kop_kort": "Jullie team, jullie foto's, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi Simcha, drie vestigingen in Den Haag, Amsterdam en Den Bosch, meer dan 300 Google-beoordelingen en hbo-huidtherapeuten en BIG-geregistreerde artsen onder één dak: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en zonder voor- en nabeelden of resultaatbeloftes. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde klinieken",
+"product": {"naam": "Huidtherapie en huidadvies", "tekst": "Dezelfde klinieken en behandelaars, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 11 advertenties van Mourits Huidtherapie, gestart tussen juli 2025 en februari 2026. Nu loopt er geen. De meeste draaiden op de gratis proefbehandeling laserontharing en het gratis huidadvies, een paar in het Engels en één met korting. Jullie eigen team, de 300+ beoordelingen en het traject van intake tot nazorg zag ik er niet in terug.",
+"waarom_jullie": "Sinds 2017 groeide Mourits uit tot drie klinieken met hbo-huidtherapeuten en BIG-geregistreerde artsen onder één dak, met meer dan 300 Google-beoordelingen.",
+"kans": "Jullie Meta-advertenties staan sinds februari 2026 stil, en de vorige draaiden vooral op gratis acties in plaats van op jullie team en werkwijze.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Nog een serum? Of eerst laten kijken.", "invalshoek": "probleem en oplossing", "vraag": "Heeft al dat proberen eigenlijk zin?", "waarom": "Jullie site zegt het zelf: veel mensen hebben al van alles geprobeerd. Deze kop pakt dat herkenbare moment, op een foto van jullie wachtruimte in Amsterdam."},
+{"fase": "TOF", "ref": "N06", "titel": "Huidtherapeut én arts, onder één dak.", "invalshoek": "de makers", "vraag": "Wie gaat er aan mijn huid werken?", "waarom": "Wat Mourits anders maakt in één tekening: hbo-huidtherapeuten en BIG-geregistreerde artsen, met jullie eigen team eronder."},
+{"fase": "MOF", "ref": "N07", "titel": "Waar wil je beginnen?", "invalshoek": "varianten", "vraag": "Moet ik meteen een behandeling kiezen?", "waarom": "Drie echte instappen naast elkaar: gratis online huidadvies, een huidadvies in de kliniek en de gratis proefbehandeling laserontharing."},
+{"fase": "MOF", "ref": "N15", "titel": "Jouw traject bij Mourits", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik kom?", "waarom": "Jullie vijf stappen van intake tot evaluatie als afspeellijst. Het maakt een traject dat groot voelt overzichtelijk."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst advies. Dan pas kiezen.", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Voor wie twijfelt: het online huidadvies is kosteloos en vrijblijvend, en een gediplomeerde huidtherapeut kijkt mee."},
+{"fase": "BOF", "ref": "N12", "titel": "Meer dan 300 Google-beoordelingen.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen met mijn huid?", "waarom": "Jullie eigen cijfer en een echte review van jullie site, in een Instagram-post met het team. Geen voor- en nabeelden nodig."}
+],
+"nieuwsbrieven": [
+{"ref": "M12", "type": "Nieuw jaar", "onderwerp": "Een nieuw jaar voor je huid", "kop": "Een nieuw jaar voor je huid.", "tekst": "Een januarimail voor bestaande en nieuwe cliënten: vier behandelingen om mee te beginnen, jullie cijfers, het team en de avondopenstellingen.", "punten": ["Vier behandelingen als seizoenstegels", "300+ beoordelingen, 3 vestigingen, 6 dagen open", "Avondafspraken in Den Haag en Amsterdam"]},
+{"ref": "M06", "type": "Je eerste afspraak", "onderwerp": "Zo ziet je eerste afspraak eruit", "kop": "Zo ziet je eerste afspraak eruit.", "tekst": "Een welkomstmail voor wie net een huidadvies boekte: het traject in vier kaarten, wat goed is om te weten over aanbetaling en afzeggen, en de gratis proefbehandeling laserontharing.", "punten": ["Het traject in vier kaarten", "Aanbetaling, afzeggen en verwijzing", "Een echte review en de proefbehandeling"]}
+],
+"refs": {"ads": ["P30", "P17", "P28", "P31", "P26", "P08"], "mails": ["M12", "M06"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
