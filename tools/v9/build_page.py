@@ -103,6 +103,13 @@ def build(slug, prijzen=None, lane=None, jsonpath=None, outname="v9.html"):
     wa = f"https://wa.me/{WA}?text=" + quote(f"Hoi Issey, ik heb de voorbeelden voor {merk} gezien.")
     mailto = f"mailto:{MAIL}?subject=" + quote(f"Voorbeelden voor {merk}")
     kop = d.get("kop_kort") or f"{tw} advertenties voor {merk}, klaar om te testen."
+    # Standaard vanaf 23-12 (Issey): zes advertenties, twee per stap van de funnel
+    verdeling = {f: sum(a["fase"] == f for a in ads) for f in FASE}
+    if list(verdeling.values()) != [2, 2, 2]:
+        print(f"let op {slug}: verdeling {verdeling}, standaard is 2 per stap (6 advertenties)", file=sys.stderr)
+    for w_, getal in TELWOORD.items():
+        if w_ != n and re.search(rf"\b{getal}\b", kop, re.I):
+            print(f"let op {slug}: kop_kort noemt '{getal}' maar er zijn {n} advertenties", file=sys.stderr)
     img = ROOT / slug / "img"
     mails = [m for k, m in enumerate(d.get("nieuwsbrieven", [])[:2]) if (img / ("mail.jpg" if k == 0 else "mail2.jpg")).exists()] if L["nieuwsbrieven"] else []
     n_mail = len(mails)
