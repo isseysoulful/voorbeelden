@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "tweedejeugd-au3sh",
+ "merk": "De Tweede Jeugd",
+ "domein": "detweedejeugd.nl",
+ "lead_id": "SP-detweedejeugd.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#29743B",
+ "kop": "Zes advertenties voor De Tweede Jeugd, klaar om te testen.",
+ "kop_kort": "Supertosti's voor de horeca, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, vooral voor koffiezaken, lunchrooms en kantines, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team De Tweede Jeugd, sinds 2016 maken jullie tosti's met restbrood, met de hand in eigen keuken, en jullie Supertosti's liggen in koffiezaken, musea en bedrijfskantines door heel Nederland. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, vooral voor horecaondernemers, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Supertosti's",
+ "product": {
+  "naam": "Supertosti's voor de horeca",
+  "tekst": "Dezelfde negen culinaire tosti's, zes verschillende redenen om een proefdoos te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van De Tweede Jeugd. Jullie nieuwsbrieven (ook een zakelijke) zijn alleen bereikbaar via twee losse links op de contactpagina; op de homepage en in de webshop zag ik geen aanmeldveld.",
+ "waarom_jullie": "Sinds 2016 negen culinaire diepvriestosti's, met de hand gemaakt in eigen keuken op circulair zuurdesembrood, te vinden in koffiezaken, musea, bedrijfskantines en lunchrooms in heel Nederland.",
+ "kans": "Op jullie zakelijke pagina staan sterke argumenten voor de horeca (geen extra personeel, geen derving, een marge van 2 tot 2,5 x de inkoopprijs), maar ik vond geen advertenties die ze bij horecaondernemers brengen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Tosti's op je kaart, zonder de klus.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Hoe zet ik een goede tosti op de kaart zonder extra werk?",
+   "waarom": "Links zelf maken, rechts jullie Supertosti, met de punten van jullie eigen zakelijke pagina: inkoop, personeel en voorraad. Herkenbaar voor elke lunchroom."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Met de hand gemaakt, in onze eigen keuken.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt deze tosti's eigenlijk?",
+   "waarom": "Jullie eigen foto uit de keuken in een Instagram-kader, met jullie zin over het team. Laat zien dat er echte mensen achter het product staan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat zit er in een Supertosti?",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom is deze tosti beter dan een gewone?",
+   "waarom": "Handgeschreven pijltjes naar het zuurdesembrood met restbrood, de weidekaas, de ham van Buitengewone Varkens en de huisgemaakte uiencompôte. Allemaal van jullie menu."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo staat hij morgen op je kaart.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoeveel werk is het achter de bar?",
+   "waarom": "Drie stappen als telefoonmodi over jullie foto van de Pom-tosti: uit de vriezer, in het tosti-ijzer, op tafel. Precies het gemak dat jullie zelf noemen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Diepvries, dus altijd voorraad.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als ik ze niet op tijd verkoop?",
+   "waarom": "Een Venn-diagram van lekker en geen derving met de tosti in het midden, plus jullie marge van 2 tot 2,5 x de inkoopprijs en de knop naar de proefdoos."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Alle negen smaken in één proefdoos.",
+   "invalshoek": "alles in één",
+   "vraag": "Hoe weet ik welke smaken bij mijn zaak passen?",
+   "waarom": "De kop afgewisseld met jullie tosti's en de proefdoos zelf. De laatste stap is klein: eerst proeven, dan kiezen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M07",
+   "type": "Webshopmail",
+   "onderwerp": "Negen tosti's voor in je vriezer",
+   "kop": "Negen tosti's voor in je vriezer.",
+   "tekst": "Een mail voor de webshop-lijst: het tostimenu met echte prijzen, het proefdoosje voor wie niet kan kiezen, en hoe de levering werkt.",
+   "punten": [
+    "Ham-Kaas, Kimchi, Pom, Rendang en Paddenstoel als menukaart met prijs",
+    "Het proefdoosje met alle 9 smaken",
+    "Diepvries geleverd in heel Nederland"
+   ]
+  },
+  {
+   "ref": "M04",
+   "type": "Zakelijke mail",
+   "onderwerp": "Een tosti waar gasten voor terugkomen",
+   "kop": "Een tosti waar gasten voor terugkomen.",
+   "tekst": "Een mail voor de zakelijke lijst: wat er in een Supertosti zit, waarom het werkt achter de bar, en in drie stappen naar een proefdoos.",
+   "punten": [
+    "Restbrood, weidekaas en huisgemaakte ingrediënten in cirkels",
+    "Marge, personeel en voorraad in drie tegels",
+    "Zo begin je: proefdoos, smaken kiezen, levering"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P15",
+   "P08",
+   "P01",
+   "P06",
+   "P17",
+   "P34"
+  ],
+  "mails": [
+   "M07",
+   "M04"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "badhotel-yegsu",
+"merk": "Badhotel Renesse",
+"domein": "badhotelrenesse.nl",
+"lead_id": "SP-badhotelrenesse.nl",
+"lane": "diensten",
+"prijzen": "zichtbaar",
+"accent": "#a36440",
+"kop": "Zes advertenties voor Badhotel Renesse, klaar om te testen.",
+"kop_kort": "Jullie villa's, jullie spa, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten en prijzen van jullie sites.",
+"noot": "Hoi team Badhotel Renesse, twee villa's van rond 1910, zo'n 60 kamers rond een zwemtuin, Brasserie Bries en een private spa die ook open is voor wie niet blijft slapen: daar valt veel over te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde boutiquehotel",
+"product": {"naam": "Kamers, Brasserie Bries en Beach Spa Renesse", "tekst": "Dezelfde plek, zes verschillende redenen om te komen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 4, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat geen eigen advertentie van Badhotel Renesse of Beach Spa Renesse. Jullie naam komt alleen voor in één gezamenlijke advertentie van Erfgoed Logies uit november 2025.",
+"waarom_jullie": "Een boutiquehotel in twee villa's van rond 1910, sinds 1994 met Olav Davidse en zijn team, op 800 meter van het strand, met een eigen brasserie en een private spa.",
+"kans": "Beach Spa Renesse is ook te boeken door mensen die niet in het hotel slapen, maar ik zag geen advertenties die mensen in de regio daarop wijzen, en op beachsparenesse.nl kun je je niet aanmelden voor een nieuwsbrief.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Twee uur op niet storen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het daar?", "waarom": "Jullie saunafoto met een lijstje focusmodi zoals op een telefoon: de spa op niet storen, daarna de zwemtuin, het diner en het strand. Het gevoel van een paar dagen weg, zonder uitleg."},
+{"fase": "TOF", "ref": "N06", "titel": "Twee villa's van rond 1910.", "invalshoek": "de makers", "vraag": "Wie zitten erachter?", "waarom": "Het verhaal van jullie over-pagina als Instagram-post: notaris Dalebout, Villa Constantia en sinds 1994 Olav Davidse en zijn team. Een hotel met een verhaal voelt anders dan een keten."},
+{"fase": "MOF", "ref": "N14", "titel": "De Constantia Suite.", "invalshoek": "kenmerken", "vraag": "Hoe slaap ik daar?", "waarom": "Jullie foto van de suite met lijntjes naar wat je ziet: het COCO-MAT bed, het ligbad en de zithoek. Wie twijfelt over een kamer, ziet in één beeld wat hij krijgt."},
+{"fase": "MOF", "ref": "N05", "titel": "Privé-sauna aan zee?", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik er ook komen als ik er niet slaap?", "waarom": "De vraag die mensen in de regio stellen, met het antwoord van jullie site: de hele spa voor jou en je gezelschap, 2 uur, ook voor wie niet in het hotel slaapt."},
+{"fase": "BOF", "ref": "N17", "titel": "Boek direct en slaap uit.", "invalshoek": "zekerheid", "vraag": "Waarom direct bij het hotel boeken?", "waarom": "Het voordeel van direct boeken dat op jullie homepage staat, als briefje bij jullie balkonfoto: gratis late check-out tot 12.00 uur, op basis van beschikbaarheid."},
+{"fase": "BOF", "ref": "N16", "titel": "Een paar uur rust cadeau.", "invalshoek": "seizoen en cadeau", "vraag": "Wat geef ik iemand?", "waarom": "Jullie eigen zin over de cadeaubon voor Beach Spa Renesse, met de prijs van beachsparenesse.nl: € 49,95 per persoon voor 2 uur. Een cadeau dat het hele jaar past."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkomstmail", "onderwerp": "Welkom bij Badhotel Renesse", "kop": "Welkom bij Badhotel Renesse.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: de zwemtuin, een rij met wat jullie hebben, vier kamers om uit te kiezen en het verhaal van de villa's.", "punten": ["Zo'n 60 kamers in drie gebouwen", "Gratis late check-out bij direct boeken", "Sinds 1994"]},
+{"ref": "M05", "type": "Momentenmail", "onderwerp": "Zo ziet een dag bij ons eruit", "kop": "Zo ziet een dag bij ons eruit.", "tekst": "Een dag in vier momenten, van de hotelfiets tot het diner bij Brasserie Bries, met de vier warmtes van Beach Spa Renesse als menukaart.", "punten": ["Ochtend, middag, namiddag, avond", "Zoutkamer, infrarood, opgieting, stoom", "Spa ook voor niet-gasten"]}
+],
+"refs": {"ads": ["P06", "P08", "P02", "P15", "P10", "P17"], "mails": ["M10", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

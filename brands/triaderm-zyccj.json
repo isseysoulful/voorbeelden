@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "triaderm-zyccj",
+"merk": "Triaderm",
+"domein": "triaderm.nl",
+"lead_id": "SP-triaderm.nl",
+"lane": "diensten",
+"prijzen": "aanvraag",
+"accent": "#133bd8",
+"kop": "Zes advertenties voor Triaderm, klaar om te testen.",
+"kop_kort": "Jullie team, jullie praktijken, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten en prijzen van jullie site.",
+"noot": "Hoi team Triaderm, sinds 2007 huidtherapie in Utrecht, sinds 2017 ook in Arnhem, en elke therapeut hbo-opgeleid en kwaliteitsgeregistreerd: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en zonder voor- en nabeelden of resultaatbeloftes. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde praktijk",
+"product": {"naam": "Huid- en lasertherapie in Utrecht en Arnhem", "tekst": "Hetzelfde team en dezelfde behandelingen, zes verschillende redenen om een consult te plannen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan op dit moment geen advertenties van Triaderm. Op de site staan zes mooie reacties van cliënten en een inschrijving voor jullie nieuwsbrief met tips voor thuis.",
+"waarom_jullie": "Sinds 2007 huidtherapie in Utrecht en sinds 2017 ook in Arnhem, met een team waarin elke therapeut hbo-opgeleid en kwaliteitsgeregistreerd is.",
+"kans": "Jullie hebben een gratis consult, heldere prijzen en een vast team, maar in de advertentiebibliotheek van Meta zag ik geen advertenties die mensen in Utrecht en Arnhem daarop wijzen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Waar zit je mee?", "invalshoek": "probleem en oplossing", "vraag": "Kunnen ze mij hiermee helpen?", "waarom": "De huidklachten waar mensen op zoeken, als pillen naast een van jullie therapeuten. Wie zichzelf herkent in één woord, leest verder."},
+{"fase": "TOF", "ref": "N01", "titel": "In de woorden van onze cliënten.", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het om daar te komen?", "waarom": "Drie echte reacties van jullie site op plakbriefjes, over jullie teamfoto. Luisteren, op je gemak voelen, op tijd: precies wat iemand wil weten voor een eerste afspraak."},
+{"fase": "MOF", "ref": "N14", "titel": "Wie je bij ons behandelt", "invalshoek": "kenmerken", "vraag": "Is dit wel een echte specialist?", "waarom": "Jullie eigen belofte in drie handgeschreven aantekeningen: hbo-opgeleid, kwaliteitsgeregistreerd en continu bijgeschoold. Dat onderscheidt een huidtherapeut van een salon."},
+{"fase": "MOF", "ref": "N10", "titel": "Je eerste afspraak is gratis.", "invalshoek": "alles-in-één", "vraag": "Wat gebeurt er bij het eerste consult?", "waarom": "Wat je krijgt bij het gratis consult, in drie beelden uit jullie praktijk: samen naar je huid kijken, een plan op maat en wat je zelf thuis kunt doen."},
+{"fase": "BOF", "ref": "N07", "titel": "Wat kost laserontharen?", "invalshoek": "varianten met prijs", "vraag": "Wat gaat het mij kosten?", "waarom": "Jullie prijslijst als etiket: zes zones met hun echte prijs, van bovenlip tot hele benen. Wie twijfelt over de kosten, ziet het meteen."},
+{"fase": "BOF", "ref": "N18", "titel": "Meer zones, 10% extra korting.", "invalshoek": "een goede deal", "vraag": "Is er een reden om nu te beginnen?", "waarom": "De staffel die al op jullie prijslijst staat, groot over een portret: 10% extra korting bij laserontharen van meerdere oppervlakten, te beginnen met een gratis consult."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "Behandelmenu", "onderwerp": "Wat heeft jouw huid nodig?", "kop": "Wat heeft jouw huid nodig?", "tekst": "Een mail met jullie behandelingen als menukaart, met echte prijzen, jullie cijfers, een reactie van een cliënt en de praktijk in Arnhem.", "punten": ["Drie behandelingen met prijs", "2007, 2017 en 6 huidtherapeuten", "Gratis parkeren en avondopening"]},
+{"ref": "M08", "type": "Verhaal van de makers", "onderwerp": "In 2007 begonnen we met z'n drieën", "kop": "In 2007 begonnen we met z'n drieën.", "tekst": "Een brief van de eigenaren over hoe Triaderm begon, het team, wat je zelf thuis kunt doen en de praktijk in Arnhem.", "punten": ["Brief van Anke en Kim", "Het team en hun opleiding", "Advies voor thuis"]}
+],
+"refs": {"ads": ["P16", "P10", "P01", "P23", "P27", "P33"], "mails": ["M07", "M08"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
