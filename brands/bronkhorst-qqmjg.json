@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "bronkhorst-qqmjg",
+ "merk": "Bronkhorst Buitenleven",
+ "domein": "bronkhorstbuitenleven.nl",
+ "lead_id": "SP-bronkhorstbuitenleven.nl",
+ "lane": "verbouw",
+ "accent": "#3C3A75",
+ "kop": "Zes advertenties voor Bronkhorst Buitenleven, klaar om te testen.",
+ "kop_kort": "Bronkhorst, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een tuinkamer, poolhouse, thuisgym of tuinkantoor denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Bronkhorst, jullie maken sinds 2004 buitenverblijven op maat, met meer dan 35 vakmensen, een eigen werkplaats en een showroom in Uddel. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die zich oriënteren op een buitenverblijf, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde vakmanschap",
+ "product": {
+  "naam": "Buitenverblijven op maat, van advies tot bouw",
+  "tekst": "Hetzelfde team en dezelfde werkplaats, zes verschillende redenen om een adviesgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van Bronkhorst Buitenleven nu zes advertenties, waaronder \"Jouw eigen gym, gewoon in de tuin\". Op de site zag ik geen aanmelding voor een nieuwsbrief, wel een brochure van meer dan 95 pagina's en een checklist die je via e-mail ontvangt.",
+ "waarom_jullie": "Sinds 2004 buitenverblijven op maat, een team van meer dan 35 vakmensen, een eigen werkplaats en showroom in Uddel, een ontwerp in 3D met een transparant financieel overzicht en één aanspreekpunt van advies tot oplevering.",
+ "kans": "Een buitenverblijf koop je zelden en de oriëntatie duurt lang. Advertenties die elk een andere reden geven voor een adviesgesprek, en een nieuwsbrief voor wie de brochure al aanvroeg, houden jullie in beeld tot iemand een afspraak maakt. Jullie projectfoto's, de werkplaats en de werkwijze zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Werk in alle rust thuis.", "invalshoek": "het gevoel", "vraag": "Hoe voelt een eigen tuinkantoor?", "waarom": "Jullie eigen tuinkantoor met houtkachel vol in beeld, met jullie eigen zin als kop en drie 'focusmodi' zoals op een telefoon: niet storen, werken, kachel aan."},
+  {"fase": "TOF", "ref": "N03", "titel": "Geen bouwpakket.", "invalshoek": "probleem en oplossing", "vraag": "Is dit niet gewoon een tuinhuis uit een pakket?", "waarom": "Begint met wat jullie niet doen, zoals in jullie veelgestelde vragen staat, en laat dan een poolhouse uit jullie projecten zien: ontworpen en gebouwd door jullie eigen team."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo ontstaat een Bronkhorst.", "invalshoek": "transparantie", "vraag": "Wie maakt het en hoe?", "waarom": "Vier tegels met jullie eigen foto's: het adviesgesprek, de schets, de houtmonsters en de timmermannen in de werkplaats in Uddel."},
+  {"fase": "MOF", "ref": "N14", "titel": "Een tuinkamer om in te wonen.", "invalshoek": "kenmerken", "vraag": "Wat kan er allemaal in?", "waarom": "Een tuinkamer uit jullie projecten met lijntjes naar de haard, de lichtstraat en de loungehoek, zodat iemand meteen ziet wat er mogelijk is."},
+  {"fase": "BOF", "ref": "N10", "titel": "Van a tot z geregeld.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies?", "waarom": "Jullie werkwijze als etiket: advies op locatie, ontwerp in 3D, transparant financieel overzicht, vaste projectleider, eigen werkplaats en nazorg."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zelf regelen of Bronkhorst.", "invalshoek": "zekerheid", "vraag": "Moet ik zelf aannemers coördineren?", "waarom": "Links wat iemand zonder jullie zelf moet regelen, rechts één aanspreekpunt en een vaste projectleider, met een uitnodiging voor een adviesgesprek."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Inspiratie", "onderwerp": "Wat wordt uw buitenverblijf?", "kop": "Wat wordt uw buitenverblijf?", "tekst": "Een inspiratiemail met vier soorten buitenverblijven uit jullie eigen projecten, de brochure, samenwerken met de eigen hovenier en een echte review.", "punten": ["Vier eigen projecten", "De brochure", "Een echte review"]},
+  {"ref": "M01", "type": "Werkwijze", "onderwerp": "Van eerste idee tot oplevering", "kop": "Van eerste idee tot oplevering.", "tekst": "Een mail voor wie verder oriënteert: de werkwijze in drie stappen, de werkplaats, de materialen in de showroom en wat een adviesgesprek inhoudt.", "punten": ["De werkwijze", "De werkplaats", "Het adviesgesprek"]}
+ ],
+ "refs": {"ads": ["P06", "P12", "P29", "P02", "P27", "P16"], "mails": ["M12", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}
