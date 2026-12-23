@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "huidzorgwest-yhmfy",
+"merk": "Huidzorg West",
+"domein": "huidzorgwest.nl",
+"lead_id": "SP-huidzorgwest.nl",
+"lane": "diensten",
+"prijzen": "aanvraag",
+"accent": "#38999c",
+"kop": "Zes advertenties voor Huidzorg West, klaar om te testen.",
+"kop_kort": "Jullie team, jullie praktijk, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's, beelden uit jullie bedrijfsfilm en de teksten van jullie site.",
+"noot": "Hoi team Huidzorg West, twee praktijken in Delft en Rijswijk, een team van acht met huidtherapeuten en een cosmetisch dermatoloog, en elke maand een gratis inloopspreekuur: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en zonder voor- en nabeelden of resultaatbeloftes. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde praktijk",
+"product": {"naam": "Huidtherapie in Delft en Rijswijk", "tekst": "Dezelfde praktijk en behandelaars, zes verschillende redenen om binnen te lopen of een afspraak te maken. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 8 advertenties van Huidzorg West. Er lopen er nu 3: twee sinds eind mei 2026 en de SPF-advertentie, die al sinds april 2024 draait. Het gratis inloopspreekuur, de locatie Rijswijk en de winter als moment voor huidverbetering zag ik er niet in terug.",
+"waarom_jullie": "Sinds 2010 in Delft en inmiddels ook in Rijswijk Buiten, met NVH-huidtherapeuten, een cosmetisch dermatoloog en samenwerking met het Reinier de Graaf Ziekenhuis.",
+"kans": "Jullie actieve Meta-advertenties zijn van mei 2026 en april 2024, terwijl jullie site in januari een gratis inloopspreekuur in Delft en Rijswijk aankondigt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Pigment, roodheid of acne?", "invalshoek": "probleem en oplossing", "vraag": "Kunnen ze iets met mijn huidklacht?", "waarom": "De drie klachten waar jullie site mee opent, in één beeld met vier tegels: de vraag, laser en IPL, peelings en de huidscan. Alle beelden komen uit jullie bedrijfsfilm."},
+{"fase": "TOF", "ref": "N06", "titel": "Eerlijk advies.", "invalshoek": "de makers", "vraag": "Wie gaat er naar mijn huid kijken?", "waarom": "Jullie eigen belofte (eerlijk advies) groot rond een van jullie huidtherapeuten. Mensen boeken bij een gezicht, niet bij een behandeling."},
+{"fase": "MOF", "ref": "N05", "titel": "Waarom juist in de winter?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is dit een goed moment om te beginnen?", "waarom": "De vraag van jullie eigen blog als kop, met het antwoord eronder: minder zon rond laser en peelings, maar eerst kijken wat je huid nodig heeft."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo begin je bij ons", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er bij mijn eerste afspraak?", "waarom": "Jullie intake in drie stappen, van de medische vragenlijst tot het behandelplan met prijsindicatie, rond een still van het intakegesprek uit jullie film."},
+{"fase": "BOF", "ref": "N17", "titel": "Even binnenlopen met je huidvraag?", "invalshoek": "zekerheid", "vraag": "Kan ik eerst vrijblijvend iets vragen?", "waarom": "Het gratis inloopspreekuur als agendamelding op een telefoon, met de echte data van januari in Delft en Rijswijk. Laagdrempeliger wordt het niet."},
+{"fase": "BOF", "ref": "N07", "titel": "Eerst laten kijken?", "invalshoek": "varianten met prijs", "vraag": "Wat kost het om te beginnen?", "waarom": "Jullie drie consulten als prijskaartje: 15 minuten gratis, 30 minuten 35 euro, 45 minuten met huidscan 45 euro. Duidelijkheid over de eerste stap haalt de drempel weg."}
+],
+"nieuwsbrieven": [
+{"ref": "M05", "type": "Januari-agenda", "onderwerp": "Januari: tijd voor je huid", "kop": "Januari: tijd voor je huid.", "tekst": "Een januarimail voor de lijst met maandelijkse huidtips: de inloopspreekuren in Delft en Rijswijk en de avondopenstellingen als momenten, de drie consulten met prijs, jullie cijfers en het team.", "punten": ["Inloopspreekuren 12 en 18 januari", "Drie consulten met echte prijzen", "Team, locaties en vergoeding"]},
+{"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Huidzorg West", "kop": "Welkom bij Huidzorg West.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: wat jullie anders doen in drie iconen, vier huidklachten waar jullie mee helpen, Annamarie en hoe een eerste afspraak verloopt.", "punten": ["Drie iconen: advies, op maat, lasers", "Vier huidklachten met jullie behandelingen", "De eerste afspraak in drie stappen"]}
+],
+"refs": {"ads": ["P29", "P20", "P30", "P21", "P05", "P24"], "mails": ["M05", "M10"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
