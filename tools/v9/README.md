@@ -8,7 +8,7 @@ v9 = v8 (zelfde JSON, beelden, huisstijl, hero, advertenties, WhatsApp-noot, Gma
 |---|---|
 | "In het kort" direct onder de hero: waarom dit merk, wat we maakten, de kans, de volgende stap | De lezer moet binnen één scherm snappen waarom hij de mail kreeg en wat de vervolgstap is |
 | "Zo werken we samen": drie stappen + de week als één regel | v8 had stappen, week en diensten in drie secties die hetzelfde vertelden |
-| Prijsblok met alleen vanafprijzen: nieuwsbrieven vanaf €250, advertenties vanaf €650 per maand (Issey, 23-12) | Een merk ziet meteen of het haalbaar is, zonder te schrikken van de grotere pakketten. De varianten `zichtbaar` en `aanvraag` zijn vervallen |
+| Prijsblok met alleen vanafprijzen: nieuwsbrieven vanaf €250, advertenties vanaf €250 per maand (Issey, 23-12) | Een merk ziet meteen of het haalbaar is, zonder te schrikken van de grotere pakketten. De varianten `zichtbaar` en `aanvraag` zijn vervallen |
 | Rekenvoorbeeld met instelbare, zichtbare aanname (1,5 / 2 / 3 euro omzet per euro budget), budget + vergoeding = investering, en "omzet is geen winst" | v8 noemde "2 tot 3 keer het budget" als gemiddelde zonder bron |
 | "Waarom vijf verschillende advertenties?" (23-12, terug uit v7 op verzoek van Issey): tijdlijn Kennismaken → Overtuigen → Kopen met per stap de eigen advertenties, hun invalshoek en de klantvraag; tik op een advertentie opent hem groot | Laat zien dat er een plan achter zit, voor kleinere merken die zelf weinig van marketing weten |
 | "Wie maakt dit?": Issey's achtergrond (alleen wat Issey zelf aangaf), geen logo's of reviews | Vertrouwen: wie zit erachter |
