@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "gastronomie-6dv8c",
+"merk": "Academie voor Gastronomie",
+"domein": "academievoorgastronomie.nl",
+"lead_id": "SP-academievoorgastronomie.nl",
+"lane": "opleidingen",
+"accent": "#9A1005",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor Academie voor Gastronomie, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de lessen en de Echoput, met jullie docenten en met de opleidingen, startdata en prijzen van jullie site.",
+"noot": "Hoi team Academie voor Gastronomie, jullie leiden sinds 1991 gastronoom-sommeliers op, met de Echoput in Hoog Soeren als thuisbasis. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de Specialisatie Sommelier die op 18 januari start en rond jullie docenten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Specialisatie Sommelier en de andere opleidingen",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 4, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie vier advertenties, terwijl jullie in 2027 zeven opleidingen met eigen startdata hebben. Een nieuwsbriefaanmelding heb ik op de site niet gevonden.",
+"waarom_jullie": "Een academie sinds 1991 met WSET-partnerschap, docenten als Boudewijn Klosse, Martien Marcelissen en SVH Meesterkok Angelique Schmeinck, en lesdagen in de Echoput, een 5-sterren gastronomisch hotel dat 36 jaar een Michelinster had.",
+"kans": "Omdat elke opleiding een eigen startdatum heeft, kan elke start zijn eigen korte reeks advertenties krijgen, met een paar mails voor wie interesse toont.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Niet elk gerecht vraagt om wijn", "invalshoek": "nieuwsgierigheid", "vraag": "Wat schenk je als wijn niet past?", "waarom": "Een poll-sticker over jullie lesfoto: bier, saké, thee of alcoholvrij. Precies de dranken die de Specialisatie Sommelier behandelt, met de start op 18 januari 2027."},
+{"fase": "TOF", "ref": "N06", "titel": "Les van vakmensen", "invalshoek": "wie geeft les", "vraag": "Van wie leer ik het?", "waarom": "Een les van Peter Klosse en vier portretten: directeur Boudewijn Klosse, sommelier Martien Marcelissen, SVH Meesterkok Angelique Schmeinck en oprichter Peter Klosse."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat zit er in Gastronoom?", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "De opleiding als etiket: zes lesdagen op maandag, de examens WSET Level 2 en CIGE, de groepsgrootte, de start en de prijs, met een foto uit het leslokaal."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo word je gastronoom-sommelier", "invalshoek": "het pad", "vraag": "Hoe ziet de route eruit?", "waarom": "Een foto van het schenken met drie handgeschreven stappen, van Gastronoom via de specialisaties naar Professioneel Gastronoom-Sommelier."},
+{"fase": "BOF", "ref": "N17", "titel": "Start op 18 januari", "invalshoek": "de knoop doorhakken", "vraag": "Wanneer moet ik beslissen?", "waarom": "Een prijskaartje voor de Specialisatie Sommelier: € 1.400 excl. btw, zeven lesdagen op maandag, elke lesdag lunch met wijn en betalen in termijnen."},
+{"fase": "BOF", "ref": "N10", "titel": "De lunch en alle wijnen zitten erbij", "invalshoek": "alles-in-één", "vraag": "Wat zit er bij de prijs?", "waarom": "Een Instagram-post van een proefles in de Echoput: elke lesdag een twee gangenlunch met wijn én alternatieve dranken, zoals op jullie site staat."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Kennismaakmail", "onderwerp": "Smaak begrijpen, niet alleen proeven", "kop": "Smaak begrijpen, niet alleen proeven.", "tekst": "Een welkomstmail met de drie richtingen wijn & spijs, koken en gastheerschap, de Echoput en het verhaal van Peter Klosse, de smaakprofessor.", "punten": ["Drie richtingen in cirkels", "1991, WSET en 36 jaar Michelinster", "Peter Klosse en de Echoput"]},
+{"ref": "M03", "type": "Startdatamail", "onderwerp": "Nieuwe startdata voor 2027", "kop": "Nieuwe startdata voor 2027.", "tekst": "Een mail met vier opleidingen, elk met startdatum en prijs zoals op de site, en drie docenten die erover vertellen.", "punten": ["Vier opleidingen met startdata", "Drie docenten aan het woord", "Het restaurant van de Echoput"]}
+],
+"refs": {"ads": ["P07", "P23", "P27", "P10", "P24", "P08"], "mails": ["M03", "M04"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
