@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "byhinke-hubgj",
+ "merk": "By Hinke",
+ "domein": "byhinke.nl",
+ "lead_id": "SP-byhinke.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#6da063",
+ "kop": "Zes advertenties voor By Hinke, klaar om te testen.",
+ "kop_kort": "Leren tassen uit het atelier in Friesland, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team By Hinke, een atelier in Friesland waar jullie iedere dag leren tassen maken, tassen die klanten zelf kunnen samenstellen en een workshop waarin ze er zelf een maken: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "handgemaakte leren tassen, portemonnees en accessoires uit het eigen atelier in Nij Altoenae en via de webshop",
+ "product": {
+  "naam": "By Hinke",
+  "tekst": "Hetzelfde atelier, zes verschillende redenen om een tas te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van By Hinke, en de nieuwsbrief op de site geeft nog geen reden om je in te schrijven.",
+ "waarom_jullie": "Een eigen atelier in Nij Altoenae waar Hinke sinds de zomer van 2017 met haar team leren tassen maakt, met tassen die je zelf kunt samenstellen en workshops waarin je je eigen tas maakt.",
+ "kans": "Er draaien nu geen Meta-advertenties en de nieuwsbrief vraagt om een inschrijving zonder te zeggen wat je ervoor terugkrijgt. Advertenties over het atelier, het zelf samenstellen en de workshop, en een nieuwsbrief met een duidelijke reden om je in te schrijven, liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Elke tas maken we zelf, in Friesland.", "invalshoek": "de maker", "vraag": "Wie maakt deze tassen?", "waarom": "Handen achter de naaimachine in jullie atelier, foto over het hele beeld met alleen kop en logo. Dat jullie alles zelf maken is het sterkste wat jullie hebben."},
+  {"fase": "TOF", "ref": "N05", "titel": "Zelf een leren tas maken? Dat kan.", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik zelf een tas maken?", "waarom": "De workshop als lijstje in de vorm van de focusmodi van een telefoon: model kiezen, patronen tekenen, uitsnijden, naaimachine. Met de tijden van jullie workshoppagina."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo maak je je eigen ByHinke tas", "invalshoek": "hoe het werkt", "vraag": "Hoe stel ik mijn tas samen?", "waarom": "Jullie drie stappen van de homepage als notitie op een telefoon: kies een model, selecteer de kleuren, wij gaan voor je aan de slag. Met de kleurrijke tassen op het grind eronder."},
+  {"fase": "MOF", "ref": "N07", "titel": "Lou. Sieta. Romke.", "invalshoek": "varianten", "vraag": "Welke tas past bij mij?", "waarom": "Drie tassen tussen hun namen, met prijs en collectie eronder: Lou. uit PLAIN, Sieta. en Romke. uit DAILY BUSINESS. De namen met punt zoals jullie ze zelf schrijven."},
+  {"fase": "BOF", "ref": "N17", "titel": "Niet blij mee? Je hebt 14 dagen bedenktijd.", "invalshoek": "zekerheid", "vraag": "Wat als hij me toch niet bevalt?", "waarom": "Lou. met lijntjes naar waar ze gemaakt is, de collectie en de prijs. De 14 dagen bedenktijd uit jullie voorwaarden haalt de laatste twijfel weg."},
+  {"fase": "BOF", "ref": "N18", "titel": "Zuske Middel. Nu € 30, was € 40.", "invalshoek": "een goede deal", "vraag": "Is er nu een aanbieding?", "waarom": "De aanbieding die op 24-12 op jullie homepage stond, groot gebracht met SALE in jullie groen boven de portemonnee. Alleen te gebruiken zolang die aanbieding echt loopt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Een tas die bij je past", "kop": "Een tas die bij je past", "tekst": "Een mail over het atelier: alles zelf gemaakt, je tas zelf samenstellen of zelf maken in de workshop, en drie tassen uit het atelier met prijs.", "punten": ["Het atelier in Nij Altoenae", "Zelf samenstellen of zelf maken", "Drie tassen met prijs"]},
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Kant en klaar of zelf samengesteld", "kop": "Jingle Tote Bag", "tekst": "Een mail in jullie groen, donker en licht: de Jingle Tote Bag om zelf samen te stellen, de workshop en het DIY keycord in drie blokken met stickers.", "punten": ["Jingle Tote Bag € 60", "Workshop vanaf € 10 reservering", "DIY keycord € 17,50"]}
+ ],
+ "refs": {"ads": ["P25", "P06", "P09", "P34", "P02", "P19"], "mails": ["M08", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
