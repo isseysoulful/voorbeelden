@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "govertvannunen-qfgjs",
+ "merk": "Govert van Nunen",
+ "domein": "govertvannunen.nl",
+ "lead_id": "SP-govertvannunen.nl",
+ "lane": "retail",
+ "accent": "#31241b",
+ "kop": "Zes advertenties voor Govert van Nunen, klaar om te testen.",
+ "kop_kort": "Banketbakker sinds 1905, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Govert van Nunen, een banketbakkerij die sinds 1905 Tilburg van taart, gebak en bonbons voorziet, met een webshop die ook thuis bezorgt: daar zitten veel meer advertenties in dan één. Januari is een goed moment om te beginnen, als iedereen weer verjaardagen en feestjes plant. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "taarten, gebak, brood en bekroonde bonbons uit de eigen bakkerij, in de winkels in Tilburg en Goirle en via de webshop met bezorging aan huis",
+ "product": {
+  "naam": "Govert van Nunen",
+  "tekst": "Dezelfde bakkerij, zes verschillende redenen om een taart of bonbons te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: geen eigen advertenties op Meta, en de nieuwsbriefaanmelding op de site geeft geen reden om je in te schrijven.",
+ "waarom_jullie": "Sinds 1905 bakt de familie van Nunen in Tilburg, sinds 1995 met Robert en Jolanda, met een chocolaterie in Goirle sinds 2009 en bonbons die in 2016 werden bekroond door het Patisserie College.",
+ "kans": "Jullie bezorgen alleen in Tilburg en Goirle, dus elke euro aan advertenties kan precies daar landen. Begin januari plant iedereen de verjaardagen van het nieuwe jaar: advertenties per gelegenheid en een nieuwsbrief die bestellers terugbrengt, maken van één taart een vaste klant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1905 de banketbakker van Tilburg.", "invalshoek": "herkomst", "vraag": "Wie zijn jullie?", "waarom": "Jullie eigen historische foto van de winkel aan de Heuvelstraat over het hele beeld: meer dan honderd jaar vakmanschap in één beeld."},
+  {"fase": "TOF", "ref": "N04", "titel": "Bij een feestje hoort taart.", "invalshoek": "gelegenheid", "vraag": "Wat neem ik mee naar het feest?", "waarom": "Jullie eigen zin als grote kop, met de Red Velvet en de champagnetaart tussen de woorden: het moment waarop iemand aan taart denkt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Elke ochtend vers.", "invalshoek": "vakmanschap", "vraag": "Is het echt vers?", "waarom": "De appelspecialité, met wat jullie zelf zeggen: de patissiers staan elke ochtend vroeg op, met de recepten van de familie."},
+  {"fase": "MOF", "ref": "N15", "titel": "Taart bestellen in drie stappen.", "invalshoek": "zo werkt het", "vraag": "Hoe bestel ik een taart?", "waarom": "Drie stappen als knoppen: kies online, zet er een tekst (+ € 2,25) of foto (+ € 7) op, en gratis bezorgd vanaf € 45."},
+  {"fase": "BOF", "ref": "N12", "titel": "Bekroonde bonbons uit Goirle.", "invalshoek": "cadeau", "vraag": "Wat geef ik cadeau?", "waarom": "De bonbon-kadoboxen en het Tilburgs bonbonneke met prijs, en de bekroning van 2016 door het Patisserie College."},
+  {"fase": "BOF", "ref": "N17", "titel": "Taart aan huis in Tilburg en Goirle.", "invalshoek": "prijs en bezorging", "vraag": "Wat kost het en brengen jullie het?", "waarom": "De Red Velvet voor 8 tot 10 personen met de prijs van € 20,95 erbij, en gratis bezorging vanaf € 45."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Verhaalmail", "onderwerp": "Ambachtelijk sinds 1905", "kop": "Ambachtelijk sinds 1905", "tekst": "Een mail die het verhaal van de bakkerij vertelt: de oude winkel aan de Heuvelstraat, de patisserie, de chocolaterie en de Tilburgse Quukskes, elk met eigen foto en knop.", "punten": ["Appelspecialité, € 18,95", "Tilburgse Quukskes, € 6,75", "1905, 1961, 2009"]},
+  {"ref": "M07", "type": "Menukaartmail", "onderwerp": "Bij een feestje hoort taart", "kop": "Bij een feestje hoort taart", "tekst": "Een taartenkaart met vier taarten en hun prijs, hoe je hem persoonlijk maakt, en de winkel in Goirle voor wie liever zelf kiest.", "punten": ["Appeltaart € 12,50 tot Red Velvet € 20,95", "Tekst op de taart + € 2,25", "Gratis bezorgd vanaf € 45"]}
+ ],
+ "refs": {"ads": ["P33", "P34", "P12", "P06", "P23", "P01"], "mails": ["M01", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "opuspersonaltr-htnr9",
+ "merk": "OPUS Personal Training",
+ "domein": "opuspersonaltraining.nl",
+ "lead_id": "SP-opuspersonaltraining.nl",
+ "lane": "fitness",
+ "accent": "#8a6a35",
+ "kop": "Zes advertenties voor OPUS, klaar om te testen.",
+ "kop_kort": "OPUS in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor sporters in Barneveld en Amersfoort, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team OPUS, wat opvalt op jullie site is de breedte: personal training, small group, kickboksen, BoksFit, BJJ, Taekwon-Do en nu ook reformer pilates, gegeven door een team van atleten en kampioenen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die meer van die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym en vechtsportzaal",
+ "product": {
+  "naam": "OPUS Personal Training",
+  "tekst": "Dezelfde twee zalen aan de Anthonie Fokkerstraat, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu twaalf advertenties van jullie, waarvan acht keer dezelfde 'Proefles Kickboksen' en drie voor reformer pilates. Personal training, small group en BJJ zag ik er niet in terug.",
+ "waarom_jullie": "Een PT-studio met eigen vechtsportzaal in Barneveld, opgericht door tweevoudig wereldkampioen Taekwon-Do Dominique Surquin, met een gratis proefles en geen inschrijfkosten bij de groepslessen.",
+ "kans": "Jullie advertenties zeggen nu vooral één ding op één manier. Verschillende hoeken (de drempel weg, het rooster, de trainers, small group, personal training) en een nieuwsbrief voor proefles-aanvragen kunnen meer van jullie aanbod laten werken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P30",
+   "titel": "Nog nooit gebokst?",
+   "invalshoek": "humor en herkenning",
+   "vraag": "Kan ik meedoen als ik nog nooit gebokst heb?",
+   "waarom": "De twijfel van een beginner als kop, met jullie eigen zin over de handschoenen die klaarliggen als antwoord, op jullie foto van de handschoenen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P22",
+   "titel": "Getraind door atleten en kampioenen",
+   "invalshoek": "de maker",
+   "vraag": "Wie geeft de lessen?",
+   "waarom": "Drie bogen met jullie Taekwon-Do, BJJ en gym, en het wereldkampioenschap van Dominique eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P10",
+   "titel": "Welke avond kickboks jij?",
+   "invalshoek": "varianten",
+   "vraag": "Wanneer zijn de lessen?",
+   "waarom": "Het kickboksrooster van jullie site als plakbriefjes rond jullie foto, met ladies only en sparren apart."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P17",
+   "titel": "Personal training, maar dan samen",
+   "invalshoek": "vergelijken",
+   "vraag": "Is een PT niet te duur voor mij?",
+   "waarom": "Small Group Training als overlap tussen personal training en samen trainen, met de vanafprijs per persoon."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P27",
+   "titel": "Instappen kost je niets",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat kost het om te beginnen?",
+   "waarom": "Een etiket met wat jullie site belooft: gratis proefles, geen inschrijf- en administratiekosten, één maand opzegtermijn en de prijs voor 1x per week."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P08",
+   "titel": "Jouw trainer, jouw tijd",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe start ik met personal training?",
+   "waarom": "Jullie foto als Instagram-post, met de vrijblijvende intake en dat je je training zelf inplant."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Nieuw seizoen met lestegels",
+   "onderwerp": "Nieuw jaar, nieuwe sport",
+   "kop": "Nieuw jaar, nieuwe sport.",
+   "tekst": "Een januarimail met een tegel per les: kickboksen, BoksFit, BJJ en reformer pilates, elk met een knop voor de proefles, plus een klantquote en jullie team.",
+   "punten": [
+    "Een tegel per les",
+    "Gratis proefles",
+    "Opzegtermijn één maand"
+   ]
+  },
+  {
+   "ref": "M01",
+   "type": "Routine in drie stappen",
+   "onderwerp": "Zo begin je bij OPUS",
+   "kop": "Zo begin je bij OPUS.",
+   "tekst": "Een mail voor wie een tarief aanvraagt: intake, schema en voortgang als drie stappen, daarna personal training en small group naast elkaar.",
+   "punten": [
+    "Intake, schema, voortgang",
+    "Personal of Small Group",
+    "Barneveld en Amersfoort"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P30",
+   "P22",
+   "P10",
+   "P17",
+   "P27",
+   "P08"
+  ],
+  "mails": [
+   "M12",
+   "M01"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
