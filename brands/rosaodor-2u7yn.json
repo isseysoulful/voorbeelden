@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "rosaodor-2u7yn",
+ "merk": "Rosaodor",
+ "domein": "rosaodor.com",
+ "lead_id": "SP-rosaodor.com",
+ "lane": "beauty",
+ "prijzen": "zichtbaar",
+ "accent": "#A48151",
+ "kop": "Zes advertenties voor Rosaodor, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor Rosaodor.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de woorden van jullie site.",
+ "noot": "Hoi team Rosaodor, Nanda begon in 2018 met de eerste geuren en de naam is een eerbetoon aan de rozen waar het mee begon. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's en jullie eigen woorden, van de vraag wat wasparfum eigenlijk is tot jullie proefset. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Luxe wasparfum en huisgeuren uit Harderwijk",
+ "product": {
+  "naam": "Wasparfum, de proefset, de Discovery Set en Soft Laundry Perfume",
+  "tekst": "Hetzelfde assortiment, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: op 24 december stonden er in de advertentiebibliotheek van Meta geen actieve advertenties van Rosaodor; de laatste startte in november. Jullie hebben 4,9 op Google, Intenso staat op 4,87 uit 45 beoordelingen en met de proefset kies je zelf je zakjes.",
+ "waarom_jullie": "Rosaodor maakt sinds 2018 eigen geuren in Harderwijk, heeft 4,9 op Google en ligt bij verkooppunten in Nederland en België.",
+ "kans": "Op 24 december draaiden er geen advertenties in de advertentiebibliotheek van Meta; jullie proefset en reviews zijn een kant-en-klaar begin voor nieuwe klanten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Wat is wasparfum eigenlijk?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat is dit precies?",
+   "waarom": "Een Instagram-vraagsticker op jullie Intenso-sfeerfoto, met het antwoord uit jullie eigen productuitleg. Veel mensen kennen wasparfum nog niet; deze haalt die drempel eerst weg."},
+  {"fase": "TOF", "ref": "N02", "titel": "Een geur die blijft.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit willen?",
+   "waarom": "Jullie Emozione-foto over het hele beeld met jullie eigen zin van de homepage. Geen kaartje of vlak: de foto en de geur doen het werk in een drukke feed."},
+  {"fase": "MOF", "ref": "N10", "titel": "Eerst ruiken, dan kiezen.", "invalshoek": "alles in één set", "vraag": "Welke geur past bij mij?",
+   "waarom": "Een kop met jullie zakjes en een fles ertussen, en de Discovery Set met 16 geuren voor €19,95. Voor wie wil proberen voordat hij een fles van 500 ml koopt."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,9 / 5 op Google.", "invalshoek": "bewijs", "vraag": "Is het echt zo lekker?",
+   "waarom": "Drie boogvensters met jullie wasparfums en een echte review van Kirsten van jullie homepage. Laat zien dat anderen jullie geur al herkennen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo komt Intenso bij je thuis.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het?",
+   "waarom": "De Intenso-fles met lijntjes naar voor 13:00 besteld vandaag verzonden, gratis verzending vanaf €50, achteraf betalen en afhalen in Harderwijk. Haalt de laatste twijfels voor de bestelling weg."},
+  {"fase": "BOF", "ref": "N07", "titel": "Twijfel je? Kies 5, 10, 15 of 20 zakjes.", "invalshoek": "varianten", "vraag": "Kan ik klein beginnen?",
+   "waarom": "Een groot woord achter jullie zakjes, met de proefset vanaf €8,75 waarin je per zakje je eigen geur kiest. Een kleine eerste bestelling voor wie nog twijfelt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Rosaodor", "kop": "Welkom bij Rosaodor",
+   "tekst": "Een welkomstmail met jullie servicepunten als iconenrij, hoe je wasparfum gebruikt in drie stappen, vier producten om mee te beginnen en het verhaal van Nanda.",
+   "punten": ["Vandaag verzonden, gratis vanaf €50, achteraf betalen", "Zo gebruik je wasparfum in drie stappen", "Intenso, Emozione, de proefset en de Discovery Set"]},
+  {"ref": "M03", "type": "Favorieten", "onderwerp": "Jullie favorieten, in jullie eigen woorden", "kop": "Jullie favorieten",
+   "tekst": "Een mail met drie producten en een handgeschreven notitie uit een echte review bij elk, jullie cijfers en de nieuwe Soft Laundry Perfume.",
+   "punten": ["Proefset, textielspray Rosa en wasmiddel doekjes met echte reviews", "4,9 op Google en 212 geplante bomen", "PURA Soft Laundry Perfume voor €8,95"]}
+ ],
+ "refs": {"ads": ["P07", "P33", "P34", "P22", "P02", "P19"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
