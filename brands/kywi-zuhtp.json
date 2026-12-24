@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "kywi-zuhtp",
+ "merk": "KyWi Jewelry",
+ "domein": "kywi-jewelry.nl",
+ "lead_id": "2026-10-28-kywi-jewelry.nl",
+ "lane": "mode",
+ "prijzen": "zichtbaar",
+ "accent": "#7d6334",
+ "kop": "Zes advertenties voor KyWi Jewelry, klaar om te testen.",
+ "kop_kort": "Uit eigen atelier, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie van de KyWi Jewelry Originals.",
+ "noot": "Hoi team KyWi Jewelry, een sieradenlabel van dochter en moeder, sinds 2015 met een eigen atelier in Nijmegen en sieraden in kleine oplage die nergens anders te koop zijn: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, alleen met jullie eigen Originals en jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Originals van KyWi Jewelry",
+ "product": {
+  "naam": "Armbanden, oorbellen en kettingen uit eigen atelier",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  2,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één advertentie van KyWi Jewelry, gestart op 13 december, over de hele webshop met sieraden, tassen en fashion. Het verhaal van jullie eigen atelier en de Originals die nergens anders te koop zijn, kwam ik daar niet tegen.",
+ "waarom_jullie": "Een Nederlands sieradenlabel van Kyra en Wilma, dochter en moeder, sinds 2015 met een eigen atelier waar sieraden in kleine oplage worden gemaakt die nergens anders te koop zijn, beoordeeld met een 9,8 uit 131 reviews.",
+ "kans": "Jullie hebben 78 eigen Originals, een 9,8 uit 131 reviews en twee maanden garantie op eigen sieraden, maar de ene advertentie die ik zag gaat over de hele webshop en op WebwinkelKeur kwamen er de afgelopen 12 maanden 3 reviews bij; met zes invalshoeken rond het atelier en twee nieuwsbrieven komt dat verhaal ook bij mensen die jullie nog niet kennen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Van moeder en dochter, uit eigen atelier.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit hierachter?",
+   "waarom": "Twee meldingen op een vergrendelscherm boven jullie eigen foto van de Angeliet-armband: nieuw uit het eigen atelier, in kleine oplage en nergens anders te koop, zoals jullie het sinds 2015 doen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Omdat jij, jij bent.",
+   "invalshoek": "het gevoel",
+   "vraag": "Past dit bij mij?",
+   "waarom": "Jullie eigen slogan groot over de foto van de gouden ketting met letter, met alleen de prijs eronder: vanaf €15,95, met jouw eigen letter."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waar deze oorbel van gemaakt is.",
+   "invalshoek": "transparantie",
+   "vraag": "Is dit de prijs waard?",
+   "waarom": "Plakbriefjes rond de doortrek oorbel met het pareltrosje, met wat de productpagina zelf noemt: 18k goud vermeil, echte witte zoetwaterparels, handgemaakt, elk paar uniek, €24,95."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke steen draag jij?",
+   "invalshoek": "varianten",
+   "vraag": "Welke past bij mij?",
+   "waarom": "Jullie foto van een gestapelde pols met daaronder drie armbanden uit eigen atelier naast elkaar: druzy agaat en angeliet voor €32,95, groene onyx voor €42,95, allemaal 24k goud vermeil."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Een cadeautip tot €15.",
+   "invalshoek": "cadeau",
+   "vraag": "Wat geef ik zonder veel uit te geven?",
+   "waarom": "Een prijskaartje aan jullie foto van de armband met witte zoetwaterparels: €14,99, echte zoetwaterparels en binnen 2 werkdagen verzonden, aansluitend op jullie eigen categorie cadeautips tot € 15,00."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Koop dit niet, tenzij…",
+   "invalshoek": "zekerheid",
+   "vraag": "En als het tegenvalt?",
+   "waarom": "Een omgekeerde kop naast de chunky armband met Biwa parel, met wat jullie zelf beloven: 14 dagen om te retourneren, 2 maanden garantie op eigen sieraden, een 9,8 uit 131 reviews en binnen 2 werkdagen verzonden."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M08",
+   "type": "Het verhaal van KyWi",
+   "onderwerp": "Hoi, wij zijn Kyra en Wilma",
+   "kop": "Hoi, wij zijn Kyra en Wilma.",
+   "tekst": "Een welkomstmail in de vorm van het verhaal van de makers: dochter en moeder, het atelier met de vijver en waarom de waterlelie in het logo staat, vier Originals met prijs en een echte review.",
+   "punten": [
+    "Het verhaal achter KyWi en de waterlelie",
+    "2015, 9,8 en 2 maanden garantie in drie tegels",
+    "Vier Originals met prijs"
+   ]
+  },
+  {
+   "ref": "M09",
+   "type": "Cadeau met een kaartje",
+   "onderwerp": "Een cadeau met een kaartje erbij",
+   "kop": "Een cadeau met een kaartje erbij.",
+   "tekst": "Een cadeaumail in kleurblokken: voor je zus, voor mama, voor wie geslaagd is en voor jezelf, elk met een sieraad op zijn cadeaukaart, plus de cadeautips tot € 15,00.",
+   "punten": [
+    "Vier cadeaus voor vier mensen",
+    "Iconenrij: 2 werkdagen, eigen atelier, 9,8",
+    "Cadeautips tot €15"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P05",
+   "P33",
+   "P10",
+   "P23",
+   "P24",
+   "P12"
+  ],
+  "mails": [
+   "M08",
+   "M09"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
