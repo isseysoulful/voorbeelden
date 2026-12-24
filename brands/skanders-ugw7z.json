@@ -1,0 +1,33 @@
+{
+ "v": 9,
+ "slug": "skanders-ugw7z",
+ "merk": "Skanders",
+ "domein": "skanders.nl",
+ "lead_id": "SP-skanders.nl",
+ "lane": "fitness",
+ "accent": "#8DA491",
+ "kop": "Zes advertenties voor Skanders, klaar om te testen.",
+ "kop_kort": "Skanders in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Ridderkerk, Albrandswaard en Zwijndrecht, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Skanders, wat opvalt op jullie site is hoe sterk het verhaal al is: sinds 2010 van één kleine zaal naar drie locaties, 500+ sporters, echte groepslessen in plaats van rijen loopbanden en een eigen app. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde drie clubs",
+ "product": {"naam": "Skanders", "tekst": "Dezelfde groepslessen in drie clubs, zes verschillende redenen om in te schrijven. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een groepslesgym die sinds 2010 is gegroeid van één kleine zaal naar drie locaties, met 500+ sporters, 250+ trainingen per maand, een eigen app en een nieuwe Reformer Pilates-studio.",
+ "kans": "Jullie draaien al eigen advertenties, maar verspreid over drie Facebook-pagina's, en op de site zag ik geen Meta-pixel en geen nieuwsbriefaanmelding. Wie de inschrijfpagina bezoekt en niet meteen inschrijft, krijgen jullie zo niet meer terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Sporten doe je samen", "invalshoek": "het gevoel", "vraag": "Is dit weer zo'n sportschool?", "waarom": "Het woord 'alleen' doorgestreept en 'samen' erbij in handschrift, boven jullie eigen foto van twee lachende sporters met bokshandschoenen. Jullie eigen tekst over echte groepslessen eronder."},
+  {"fase": "TOF", "ref": "P13", "titel": "500+ sporters. Eén community.", "invalshoek": "iemand zoals ik", "vraag": "Wie traint daar?", "waarom": "Eén groot getal van jullie homepage over een volle groepsles, met de drie plaatsen en '7 dagen per week' eronder."},
+  {"fase": "MOF", "ref": "P05", "titel": "Je sportweek in één app", "invalshoek": "hoe het werkt", "vraag": "Hoe makkelijk is het?", "waarom": "Drie meldingen van de Skanders-app op een vergrendelscherm: reserveren, rooster per locatie en inchecken met QR-code, precies zoals jullie site het beschrijft."},
+  {"fase": "MOF", "ref": "P16", "titel": "Een gewone gym of Skanders", "invalshoek": "vergelijken", "vraag": "Wat is het verschil?", "waarom": "Links wat jullie zelf noemen als het gewone alternatief (rijen loopbanden, alleen trainen, een nummer zijn), rechts Skanders met een foto uit de bokszaal."},
+  {"fase": "BOF", "ref": "P22", "titel": "Eén abonnement, alles erbij", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik ervoor?", "waarom": "Drie foto's in bogen (boksen, HYROX-achtige training, bag work) met jullie eigen belofte: 15+ groepslessen op alle drie de locaties."},
+  {"fase": "BOF", "ref": "P01", "titel": "Maandelijks opzegbaar", "invalshoek": "zekerheid", "vraag": "Zit ik dan vast?", "waarom": "Handgeschreven aantekeningen met pijlen over een foto uit jullie ring, met wat Maandelijks Onbeperkt inhoudt: onbeperkt, alle locaties, alle lessen, looptijd 4 weken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Januarimail met grote kop", "onderwerp": "Train samen, word sterker", "kop": "Train samen, word sterker.", "tekst": "Een januarimail die opent met jullie eigen slogan in grote letters, daarna vier lessen als kaarten (boksen, HYROX, bag work, Reformer Pilates), jullie cijfers en het verhaal sinds 2010.", "punten": ["Vier lessen als kaarten", "Cijfers van de site", "Sinds 2010"]},
+  {"ref": "M05", "type": "Week in momenten", "onderwerp": "Jouw week bij Skanders", "kop": "Jouw week bij Skanders.", "tekst": "Een mail voor nieuwe leden en twijfelaars: vier momenten in de week (kracht, techniek, samen, rust), de Skanders-app en in drie stappen beginnen.", "punten": ["Vier momenten", "De Skanders-app", "In drie stappen beginnen"]}
+ ],
+ "refs": {"ads": ["P11", "P13", "P05", "P16", "P22", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
