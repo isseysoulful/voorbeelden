@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "salvador-tdcvw",
+ "merk": "Salvador",
+ "domein": "salvadorjewels.be",
+ "lead_id": "SP-salvadorjewels.be",
+ "lane": "mode",
+ "accent": "#1d3c8f",
+ "kop": "Zes advertenties voor Salvador, klaar om te testen.",
+ "kop_kort": "Handgemaakte juwelen uit Brugge, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor Salvador, gemaakt met jullie eigen foto's en de informatie van salvadorjewels.be.",
+ "noot": "Hoi team Salvador, jullie maken sinds 2010 handgemaakte juwelen in zilver en goud, met een atelier naast de Sint-Salvatorskerk in Brugge. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Handgemaakte juwelen in zilver en goud",
+ "product": {
+  "naam": "Salvador juwelen",
+  "tekst": "Dezelfde juwelen, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: op de contactpagina toont het nieuwsbriefblok een fouttekst in plaats van een aanmeldveld, dus wie zich wil aanmelden kan dat daar nu niet.",
+ "waarom_jullie": "Jullie maken sinds 2010 handgemaakte juwelen in zilver en 18 karaat goud, in een eigen atelier in Brugge, en poetsen zilver dat bij jullie gekocht is kosteloos.",
+ "kans": "Jullie hebben sterke eigen foto's en een duidelijk verhaal (handgemaakt, imperfectie, karakter in detail), maar het nieuwsbriefblok werkt niet en er is geen vaste stroom advertenties die nieuwe klanten naar de shop brengt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Schoonheid zit in imperfectie.",
+   "invalshoek": "het gevoel",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie eigen foto van de Oorhangers Flow over het hele beeld, met jullie eigen woorden van de over-ons-pagina."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Klein juweel, snel bij je.",
+   "invalshoek": "gemak",
+   "vraag": "Hoe snel heb ik het?",
+   "waarom": "Een melding op een vergrendelscherm: voorradige juwelen zijn binnen 2 dagen verpakt en verstuurd."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N06",
+   "titel": "Gemaakt in ons atelier.",
+   "invalshoek": "ambacht",
+   "vraag": "Wie maakt het?",
+   "waarom": "Een doorgestreept woord in jullie blauw, met de foto uit het atelier: sinds 2010 met de hand gemaakt in Brugge."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Zo is Flow gemaakt.",
+   "invalshoek": "product van dichtbij",
+   "vraag": "Wat maakt dit juweel bijzonder?",
+   "waarom": "Handgeschreven pijlen naar het stekertje, het gehamerde zilver en de zoetwaterparel, met de prijs eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Je eerste Salvador kiezen?",
+   "invalshoek": "keuzehulp",
+   "vraag": "Waar begin ik?",
+   "waarom": "Drie juwelen uit het vaste aanbod naast elkaar, vanaf €69, zodat de eerste aankoop makkelijk wordt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Twijfel? Geregeld.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het dof wordt of stukgaat?",
+   "waarom": "Links de twijfels, rechts jullie antwoord: zilver gratis poetsen, herstellingen in eigen atelier en een afspraak in Brugge."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Collectie",
+   "onderwerp": "Fine details for golden moments",
+   "kop": "Fine details for golden moments",
+   "tekst": "Een collectiemail met jullie eigen slogan: vier juwelen uit het vaste aanbod met prijs, een sfeerbeeld en de service van het atelier.",
+   "punten": [
+    "Vier juwelen met prijs",
+    "Asymmetrie en structuur",
+    "Zilver kosteloos gepoetst"
+   ]
+  },
+  {
+   "ref": "M02",
+   "type": "Redactioneel",
+   "onderwerp": "Karakter zit in het detail",
+   "kop": "Karakter zit in het detail",
+   "tekst": "Een verhalende mail over het atelier: het begin in 2010, onderhoud van zilver en goud, en een afspraak op maat.",
+   "punten": [
+    "Het verhaal sinds 2010",
+    "Zo blijft je juweel mooi",
+    "Ontwerp op maat in Brugge"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P05",
+   "P11",
+   "P01",
+   "P23",
+   "P16"
+  ],
+  "mails": [
+   "M12",
+   "M02"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
