@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "jackhannen-tjnep",
+ "merk": "Jack Hannen Hoveniersbedrijf",
+ "domein": "jackhannen.nl",
+ "lead_id": "SP-jackhannen.nl",
+ "lane": "verbouw",
+ "accent": "#79A936",
+ "kop": "Zes advertenties voor Jack Hannen, klaar om te testen.",
+ "kop_kort": "Jack Hannen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Midden-Limburg die aan een nieuwe of vernieuwde tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Jack Hannen, een ontwerp in 2D of 3D dat klanten met een VR-bril kunnen bekijken, een eigen machinepark en VHG-garantie: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud uit Sint Odiliënberg",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een vrijblijvend gesprek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu een stuk of elf advertenties van jullie. Op de site vond ik veel mooie projectfoto's, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een hoveniersbedrijf uit Sint Odiliënberg, VHG-lid, dat ontwerpt in 2D of 3D, het ontwerp laat bekijken met een VR-bril en aanlegt met een eigen machinepark.",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een gesprek aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Dit jaar genieten.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik het uitbesteden?", "waarom": "Een doorgestreept 'zelf sjouwen' boven een van jullie tuinen: het gevoel van een tuin die klaar is, niet het werk ervoor."},
+  {"fase": "TOF", "ref": "N06", "titel": "Eerst luisteren, dan ontwerpen.", "invalshoek": "de makers", "vraag": "Wie komt er bij mij langs?", "waarom": "Jullie eigen foto van een gesprek in de tuin over het hele beeld, met de eerste stap van jullie werkwijze: een vrijblijvend gesprek over wensen, ideeën en budget."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw nieuwe tuin tot stand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Drie plakbriefjes rond een van jullie tuinen: gesprek, ontwerp in 2D of 3D en rondkijken met een VR-bril, zoals jullie site het beschrijft."},
+  {"fase": "MOF", "ref": "N09", "titel": "Hier denken we vooraf over na.", "invalshoek": "transparantie", "vraag": "Wat zit er in een ontwerp?", "waarom": "Handgeschreven pijlen op een van jullie borders naar wat het ontwerp volgens jullie site meeneemt: bezonning, bodem en drainage, het beplantingsplan."},
+  {"fase": "BOF", "ref": "N17", "titel": "Tot € 10.000 borg.", "invalshoek": "zekerheid", "vraag": "Wat als er iets misgaat?", "waarom": "Het grote getal van het VHG-garantiefonds, met wat jullie VHG-pagina belooft: bij een terechte klacht worden fouten en schade hersteld."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén aanspreekpunt voor uw hele tuin.", "invalshoek": "alles in één", "vraag": "Kunnen jullie alles doen?", "waarom": "Jullie diensten als lijst over een voortuin: ontwerp, aanleg, onderhoud en gladheidsbestrijding, bij één bedrijf."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Uw tuin in professionele handen", "kop": "Uw tuin in professionele handen.", "tekst": "Een welkomstmail met een grote kop, jullie werkwijze in vier stappen, het ontwerp bekijken met een VR-bril en waarom Jack Hannen.", "punten": ["Werkwijze in vier stappen", "Ontwerp met VR-bril", "VHG en VCA"]},
+  {"ref": "M05", "type": "Onderhoud", "onderwerp": "Uw tuin het hele jaar verzorgd", "kop": "Uw tuin het hele jaar verzorgd", "tekst": "Een mail over tuinonderhoud met vier taken in een fotoraster, onderhoud op maat en zakelijke groenvoorzieningen.", "punten": ["Snoeien, gazon, onkruid, vijver", "Onderhoud op maat", "Ook zakelijk"]}
+ ],
+ "refs": {"ads": ["P11", "P33", "P10", "P01", "P13", "P06"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

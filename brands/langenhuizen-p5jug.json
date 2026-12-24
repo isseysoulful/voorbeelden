@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "langenhuizen-p5jug",
+ "merk": "Langenhuizen Hoveniers",
+ "domein": "langenhuizen.eu",
+ "lead_id": "SP-langenhuizen.eu",
+ "lane": "verbouw",
+ "accent": "#287929",
+ "kop": "Zes advertenties voor Langenhuizen Hoveniers, klaar om te testen.",
+ "kop_kort": "Langenhuizen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Veghel, Oss, Den Bosch en Uden die aan een nieuwe tuin of tuinonderhoud denken, gemaakt met projectfoto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Langenhuizen Hoveniers, een familiebedrijf sinds 1974, een vast 4-stappenplan en projecten van Schaijk tot Heesch met foto's om stil van te worden: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Loosbroek",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één advertentie, van de pagina Langenhuizen Infra en Groen, gestart eind december 2025. Daarna zag ik niets meer, en een nieuwsbrief-inschrijving vond ik op de site ook niet.",
+ "waarom_jullie": "Familiebedrijf sinds 1974 met ca. 35 medewerkers, aangesloten bij de VHG, met een vast 4-stappenplan van eerste gesprek tot onderhoud en echte projecten in de hele regio.",
+ "kans": "Een tuin kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld bij mensen binnen jullie werkgebied tot ze een afspraak maken, en een nieuwsbrief houdt oriënteerders en onderhoudsklanten warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Buiten genieten. De glimlach komt vanzelf.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het?", "waarom": "Jullie eigen slogan van de site, verdeeld boven en onder een avondfoto van de patiotuin in Heesch met de verlichte wand van cortenstaal."},
+  {"fase": "TOF", "ref": "N06", "titel": "Elke tuin een eigen stijl.", "invalshoek": "stijlen", "vraag": "Past dit bij mij?", "waarom": "Drie projecten in drie bogen: bloemrijk in Schaijk, mediterraan in Nuland en strak in Heesch. Zo ziet iemand meteen dat jullie niet één stijl maken."},
+  {"fase": "MOF", "ref": "N05", "titel": "Wij komen kosteloos langs.", "invalshoek": "drempel weg", "vraag": "Wat kost het om te beginnen?", "waarom": "Het eerste gesprek bij de klant aan tafel is bij jullie vrijblijvend en kosteloos. Dat staat op de site, en het verdient een grote kop met kleine projectfoto's ertussen."},
+  {"fase": "MOF", "ref": "N14", "titel": "3D: zie uw tuin voor hij er ligt.", "invalshoek": "hoe het werkt", "vraag": "Weet ik vooraf wat ik krijg?", "waarom": "Bij elk tuinontwerp hoort een 3D-voorstelling, en met de offerte weet je waar je aan toe bent. Eén groot woord en jullie eigen ontwerptekening van de tuin in Heesch."},
+  {"fase": "BOF", "ref": "N12", "titel": "Ontwerp en aanleg uit één hand.", "invalshoek": "kenmerken", "vraag": "Wat doen ze allemaal?", "waarom": "De moderne tuin in Heesch met labels op wat jullie deden: de vijver van 15,5 meter, de 8 eikenhouten plantenbakken, de beplanting en gazon met beregening."},
+  {"fase": "BOF", "ref": "N17", "titel": "Sinds 1974 het vak in handen.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Geen sterren, maar wat jullie echt hebben: familiebedrijf sinds 1974, ca. 35 medewerkers en aangesloten bij de VHG, op de binnentuin van het kantoor in Veghel."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom", "onderwerp": "Wij maken de tuin die bij u past", "kop": "Wij maken de tuin die bij u past", "tekst": "Een welkomstmail met handgeschreven notities bij drie tuinen uit de regio, daarna het 4-stappenplan en de mediterrane tuin in Nuland.", "punten": ["Drie tuinen uit de regio", "Ons 4-stappenplan", "Echt project"]},
+  {"ref": "M10", "type": "Onderhoud", "onderwerp": "De tuin is klaar. Nu genieten.", "kop": "De tuin is klaar. Nu genieten.", "tekst": "Een mail voor wie na de aanleg geen omkijken wil: onderhoud wekelijks, maandelijks, jaarlijks of op afroep, vier klussen, onderhoud voor bedrijven en de cijfers sinds 1974.", "punten": ["Onderhoud op maat", "Wat we voor u doen", "Ook voor bedrijven"]}
+ ],
+ "refs": {"ads": ["P20", "P22", "P34", "P19", "P02", "P23"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
