@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "dekrabbelaar-mhffg",
+ "merk": "Zwemschool de Krabbelaar",
+ "domein": "dekrabbelaar.nl",
+ "lead_id": "SP-dekrabbelaar.nl",
+ "lane": "fitness",
+ "accent": "#F0515A",
+ "kop": "Zes advertenties voor de Krabbelaar, klaar om te testen.",
+ "kop_kort": "De Krabbelaar in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor ouders in Muntendam, Stadskanaal en Assen die een zwemschool zoeken, en voor volwassenen die willen aquasporten, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Krabbelaar, wat opvalt op jullie site is hoe persoonlijk het is: kleine groepen, een vaste docent in het water, ouders die mogen meekijken en geen vakantiestop. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zwemschool",
+ "product": {
+  "naam": "Zwemschool de Krabbelaar",
+  "tekst": "Dezelfde zwemschool, zes verschillende redenen om in te schrijven of een proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt één advertentie voor drie locaties en een breed aanbod, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds 2011 actief in het Noorden, drie eigen baden in Muntendam, Stadskanaal en Assen, en een aanbod van babyzwemmen tot AquaFitness, met water van 29 tot 33 graden.",
+ "kans": "Januari is het moment waarop ouders zwemles regelen en volwassenen weer willen bewegen. Nu draait er één advertentie; aparte advertenties per doelgroep (ouders, baby en peuter, aquasport) en een welkomstmail na de inschrijving kunnen meer van die interesse een les maken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P21",
+   "titel": "Zwemmen met een lach",
+   "invalshoek": "het gevoel",
+   "vraag": "Wordt mijn kind hier blij van?",
+   "waarom": "Jullie eigen slogan boven een foto uit de les in een wit kader, op een wazig watervlak."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P02",
+   "titel": "Welke zwemschool past bij mijn kind?",
+   "invalshoek": "de vraag die ouders stellen",
+   "vraag": "Welke zwemschool kies ik?",
+   "waarom": "De vraag van ouders als kop, met lijntjes naar kleine groepen, eigen tempo en ouders die meekijken."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P06",
+   "titel": "Zo leert je kind zwemmen",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat dan?",
+   "waarom": "Vijf stappen van inschrijven tot het afzwemfeest als rijen, met de puzzelstukjes uitgelicht."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P34",
+   "titel": "Van babyzwemmen tot AquaFitness",
+   "invalshoek": "alles in één",
+   "vraag": "Is er ook iets voor mij?",
+   "waarom": "Jullie hele aanbod in één kop met fotootjes ertussen, voor het hele gezin."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P16",
+   "titel": "Twijfel? Probeer het",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat als het niks voor me is?",
+   "waarom": "Twijfels tegenover de gratis proefles, warm water en kleine groepen, met een foto uit de AquaFitness."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P22",
+   "titel": "Les gemist? Gewoon opnieuw inplannen",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als we een les missen?",
+   "waarom": "Kosteloos opnieuw inplannen en geen vakantiestop, boven drie bogen met foto's uit de les."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Welkom na de inschrijving",
+   "onderwerp": "Welkom bij de Krabbelaar",
+   "kop": "Welkom bij de Krabbelaar.",
+   "tekst": "Een welkomstmail voor nieuwe ouders: wat jullie anders doen, het aanbod voor jong en oud, juf Hinke en Wilco en een review.",
+   "punten": [
+    "Kleine groepen, vaste docenten, geen vakantiestop",
+    "Zwem ABC, baby peuter zwemmen, AquaFitness, peutersurvival",
+    "Quote van de moeder van Charlotte"
+   ]
+  },
+  {
+   "ref": "M02",
+   "type": "Onze drie baden",
+   "onderwerp": "Drie baden, drie sferen",
+   "kop": "Drie baden, drie sferen.",
+   "tekst": "Een redactionele mail over Muntendam, Stadskanaal en Assen, met het oefenuurtje en een review.",
+   "punten": [
+    "20 meter en 29 graden, luie trap, sauna en sportzaal",
+    "Oefenuurtje gratis voor leskinderen",
+    "Quote na Diploma C"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P21",
+   "P02",
+   "P06",
+   "P34",
+   "P16",
+   "P22"
+  ],
+  "mails": [
+   "M10",
+   "M02"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
