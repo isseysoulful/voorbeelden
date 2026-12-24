@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "huidkliniektwe-79wue",
+ "merk": "Huidkliniek Twente",
+ "domein": "huidkliniektwente.nl",
+ "lead_id": "SP-huidkliniektwente.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#664F4F",
+ "kop": "Zes advertenties voor Huidkliniek Twente, klaar om te testen.",
+ "kop_kort": "Laserontharing, tatoeages en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Huidkliniek Twente, een monumentaal pand naast het station in Almelo, zeven huidtherapeuten en twee cosmetisch artsen, en een 4,7 uit 182 Google-reviews. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Laserontharing, tatoeage verwijderen en huidverbetering",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om een intake te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu elf advertenties, onder andere over tatoeages verwijderen met een gratis intake en een eindejaarsactie voor laserontharing. Jullie 4,7 uit 182 Google-reviews en het pakket 5+1 zag ik in de titels die ik bekeek nog niet terug.",
+ "waarom_jullie": "Een huidkliniek in Almelo sinds 2011, sinds 2021 in een monumentaal pand naast het Centraal Station, met zeven huidtherapeuten en twee cosmetisch artsen, een VISIA huidscan bij de intake en een 4,7 uit 182 Google-reviews.",
+ "kans": "Laserontharing en tatoeages verwijderen zijn trajecten van meerdere behandelingen, maar een nieuwsbrief-inschrijving om cliënten tussen afspraken door te bereiken zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Scheren. Harsen. Klaar mee.", "invalshoek": "probleem en oplossing", "vraag": "Moet ik dit nou altijd blijven doen?", "waarom": "Jullie eigen vraag van de homepage, klaar met scheren en harsen, als doorgestreepte woorden. Met jullie foto van een laserbehandeling en de gratis intake eronder."},
+  {"fase": "TOF", "ref": "N06", "titel": "Welkom aan de Wierdensestraat 51.", "invalshoek": "de plek", "vraag": "Wie zijn jullie en waar zitten jullie?", "waarom": "Jullie monumentale pand met handgeschreven pijltjes: sinds 2021, naast het Centraal Station en gratis parkeren achter het pand. Met jullie eigen zin: loop gerust binnen."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,7 uit 182 Google-reviews.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie Google-score groot op donker, met de review van Laura Mulder over Esmee en een foto uit jullie behandelkamer."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo gaat je eerste afspraak", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er bij een intake?", "waarom": "Jullie drie stappen van de homepage als notitie op een telefoon: intake met de VISIA huidscan, een persoonlijk plan en begeleiding bij iedere stap."},
+  {"fase": "BOF", "ref": "N18", "titel": "Betaal er 5, de 6e is gratis.", "invalshoek": "een goede deal", "vraag": "Wat kost het?", "waarom": "Jullie pakket 5+1 op een prijskaartje, met de echte prijs voor de oksels van jullie tarievenpagina en betalen in 2 termijnen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen pakket voor je tatoeage.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik wat het gaat kosten?", "waarom": "Een omgekeerde kop met wat jullie zelf zeggen: eerst meten jullie de tatoeage op in een gratis intake van 15 minuten, de prijs gaat per cm²."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij Huidkliniek Twente", "kop": "Een huid waar je je weer goed in voelt.", "tekst": "Een welkomstmail voor nieuwe cliënten: hoe jullie werken, wie Loes en het team zijn en waarom je gerust even binnen kunt lopen.", "punten": ["Zo werken wij, in drie stappen", "Sinds 2011 in Almelo", "4,7 uit 182 Google-reviews"]},
+  {"ref": "M05", "type": "Behandelingen", "onderwerp": "Waarmee kunnen we je helpen?", "kop": "Waarmee kunnen we je helpen?", "tekst": "Een mail voor bestaande cliënten: laserontharing, tatoeages, huidverbetering en gratis advies, met het pakket 5+1 en de echte prijzen.", "punten": ["Vier redenen om langs te komen", "Pakket 5+1 en betalen in 2 termijnen", "Vaak deels vergoed in het gezicht"]}
+ ],
+ "refs": {"ads": ["P11", "P01", "P13", "P09", "P24", "P12"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
