@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "berenpop-p7te7",
+ "merk": "Berenpop Tegels en Sanitair",
+ "domein": "berenpop.nl",
+ "lead_id": "SP-berenpop.nl",
+ "lane": "verbouw",
+ "accent": "#009BCB",
+ "kop": "Zes advertenties voor Berenpop Tegels en Sanitair, klaar om te testen.",
+ "kop_kort": "Berenpop, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in en rond Maastricht die aan een nieuwe badkamer of tegelvloer denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Berenpop, sinds 1977 een begrip in Maastricht, een showroom van 400 m² met zo'n 30 opstellingen en badkamers als Koper en Chique die je meteen wilt zien: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe badkamer nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Tegels, sanitair en complete badkamers in Maastricht",
+  "tekst": "Dezelfde showroom en hetzelfde advies, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één actieve advertentie, \"Kom langs in onze showroom!\". Een nieuwsbrief-inschrijving vond ik op de site niet.",
+ "waarom_jullie": "Sinds 1977 een begrip in Maastricht, met een showroom van 400 m² en zo'n 30 opstellingen, 3D-ontwerp samen in de showroom en een eigen online ontwerptool.",
+ "kans": "Een badkamer kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld bij mensen in de regio tot ze een afspraak maken, en een nieuwsbrief houdt wie de ontwerptool al gebruikte warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Koper op repeat.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het?", "waarom": "Jullie badkamer Koper als nummer in een muziekspeler: groen meubel, koperen kranen en een douchewand met houtstructuur. Een vorm die opvalt tussen andere advertenties."},
+  {"fase": "TOF", "ref": "N05", "titel": "Welke tegel past bij jou?", "invalshoek": "zoekvraag", "vraag": "Waar begin ik?", "waarom": "De vraag die iedereen heeft, over jullie eigen foto van de tegelrekken. Het antwoord: zo'n 400 vloertegels die je in het echt kunt zien, mat of glanzend."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo'n 30 opstellingen op 400 m².", "invalshoek": "transparantie", "vraag": "Wat vind ik daar?", "waarom": "De cijfers van jullie showroom als grote kop, met kleine foto's ertussen. Laat zien waarom langskomen meer oplevert dan online zoeken."},
+  {"fase": "MOF", "ref": "N14", "titel": "Iets unieks, tot in het detail.", "invalshoek": "kenmerken", "vraag": "Wat maakt het bijzonder?", "waarom": "Badkamer Koper met labels op de details: koperen kranen, de houtstructuur en het groene meubel. Zo zie je wat de stijl maakt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Al sinds 1977 een begrip in Maastricht.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Geen sterren, maar wat jullie echt hebben: sinds 1977 aan het werk en duizenden mensen geadviseerd. Groot jaartal met de gevel van jullie showroom."},
+  {"fase": "BOF", "ref": "N10", "titel": "Je hele badkamer onder één dak.", "invalshoek": "alles-in-één", "vraag": "Kan ik alles op één plek regelen?", "waarom": "Tegels, sanitair, plafond en verlichting en een ontwerp in 3D, als briefjes rond een opstelling uit jullie showroom. Met de knop om een afspraak te maken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Kom kijken, voelen, kiezen", "kop": "Kom kijken, voelen, kiezen.", "tekst": "Een welkomstmail die opent met een grote kop en jullie showroom, daarna de weg van online ontwerp tot installatie via partners, wat je er vindt en de gevel aan Het Rondeel.", "punten": ["Zo kom je tot je badkamer", "Wat je bij ons vindt", "Sinds 1977 in Maastricht"]},
+  {"ref": "M07", "type": "Inspiratie", "onderwerp": "Welke badkamer ben jij?", "kop": "Welke badkamer ben jij?", "tekst": "Een inspiratiemail met vier stijlen uit jullie showroom als menukaart: Koper, Chique, Vintage en Industrieel, plus tegelvloeren voor de rest van het huis.", "punten": ["Vier stijlen, vier sferen", "Tegelvloeren", "1977, 400 m², 3D"]}
+ ],
+ "refs": {"ads": ["P31", "P33", "P34", "P02", "P19", "P10"], "mails": ["M11", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
