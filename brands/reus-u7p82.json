@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "reus-u7p82",
+ "merk": "Reus Buitenkamers",
+ "domein": "reusbuitenkamers.nl",
+ "lead_id": "SP-reusbuitenkamers.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#c4a885",
+ "kop": "Zes advertenties voor Reus Buitenkamers, klaar om te testen.",
+ "kop_kort": "Reus Buitenkamers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren die aan een buitenkamer, poolhouse of tuinkantoor denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Reus Buitenkamers, jullie projecten van Nunspeet tot Bussum, eiken en douglas uit de eigen werkplaats in Kootwijkerbroek en een oprichter die zowel tekent als bouwt: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde buitenkamer",
+ "product": {
+  "naam": "Houten buitenkamers, poolhouses en tuinkantoren op maat uit Kootwijkerbroek",
+  "tekst": "Dezelfde buitenkamers en hetzelfde team, zes verschillende redenen om een kostenindicatie aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties van jullie met projectverhalen, de kostenindicatie en het inspiratieboek. Op de site vond ik geen nieuwsbrief voor mensen die het inspiratieboek aanvragen en nog aan het oriënteren zijn.",
+ "waarom_jullie": "Ontwerp en bouw in één hand: Frank de Reus tekent zelf en werkt mee op de bouw, en elke buitenkamer wordt in eiken en douglas voorbereid in jullie werkplaats in Kootwijkerbroek.",
+ "kans": "Een buitenkamer kiest niemand in een week, maar wie het inspiratieboek aanvraagt krijgt op de site geen nieuwsbrief aangeboden. Zes verschillende redenen houden jullie in beeld tot iemand een kostenindicatie aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ochtendkoffie in januari.", "invalshoek": "het gevoel", "vraag": "Wat heb ik eraan, buiten de zomer?", "waarom": "Jullie eigen zin van de homepage als kop, met het paviljoen in Bussum in de sneeuw dat vanaf de rand het beeld in schuift."},
+  {"fase": "TOF", "ref": "N03", "titel": "In de winter / In de zomer", "invalshoek": "probleem en oplossing", "vraag": "Kan ik er ook zitten als het koud is?", "waarom": "Links wat jullie standaard isoleren, rechts de buitenkamer in Rotterdam met open puien: gesloten comfort in de winter, volledig open als de zon schijnt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo bouwen we jouw buitenkamer.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n bouw in zijn werk?", "waarom": "Jullie vijf stappen als telefoonmodi over een foto uit de werkplaats, met de constructie in de werkplaats uitgelicht omdat dat tijd en overlast scheelt."},
+  {"fase": "MOF", "ref": "N01", "titel": "“Ik heb dat helemaal losgelaten, dat vond ik heerlijk.”", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het voor iemand zoals ik?", "waarom": "De woorden van Geert-Jan uit Nunspeet in een Instagram-post, met zijn eigen foto uit jullie projectverhaal."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alles in één hand.", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf nog iets regelen?", "waarom": "Het bijgebouw in Uddel met handgeschreven pijlen naar wat jullie zelf doen: ontwerp, eiken en douglas, de werkplaats en de opbouw, met de kostenindicatie als knop."},
+  {"fase": "BOF", "ref": "N17", "titel": "Even uit, toch thuis.", "invalshoek": "zekerheid", "vraag": "Wat gaat het kosten?", "waarom": "Groot over de buitenkamer in Wenum Wiesel in de sneeuw, met de gratis en vrijblijvende kostenindicatie als volgende stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Beleef je mooiste momenten buiten", "kop": "Beleef je mooiste momenten buiten.", "tekst": "Een welkomstmail met een grote kop: Frank als ontwerper én vakman, jullie werkwijze in drie stappen, de woorden van Geert-Jan en het team in de werkplaats.", "punten": ["Frank tekent en bouwt", "Werkwijze in drie stappen", "Team in de werkplaats"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Eén buitenkamer, vier seizoenen", "kop": "Momenten uit onze projecten.", "tekst": "Een projectenmail per moment: ochtend in Bussum, avond in Rotterdam, werken in Uddel en zomer bij het poolhouse, met de kostenindicatie als afsluiter.", "punten": ["Vier projecten, vier momenten", "Quote van de site", "Kostenindicatie"]}
+ ],
+ "refs": {"ads": ["P35", "P16", "P06", "P08", "P01", "P33"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
