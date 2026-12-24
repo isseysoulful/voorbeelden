@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "zonex-8cmz3",
+ "merk": "ZonEx",
+ "domein": "zonex.nl",
+ "lead_id": "SP-zonex.nl",
+ "lane": "verbouw",
+ "accent": "#F5A051",
+ "kop": "Zes advertenties voor ZonEx, klaar om te testen.",
+ "kop_kort": "ZonEx, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren in Twente die aan zonwering, rolluiken, een overkapping of een nieuwe garagedeur denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team ZonEx, een showroom met zes overkappingen en Hörmann-deuren opgesteld, gratis inmeten door eigen vakmensen en klanten die dat letterlijk terugschrijven: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nog aan het oriënteren zijn, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Zonwering, rolluiken, overkappingen en garagedeuren uit Enschede",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen of een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu vijf advertenties van jullie, allemaal uit december en allemaal over een prijs of actie. Een advertentie over de showroom, een project of een klant zag ik niet, en op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1968 in Enschede, met een eigen teken- en ontwerpafdeling, een showroom waar zes overkappingen en de Hörmann-garagedeuren opgesteld staan en gratis inmeten door eigen vakmensen.",
+ "kans": "Jullie huidige advertenties zijn allemaal prijs- en actieadvertenties. Wie nog twijfelt tussen een rolluik, screen of overkapping heeft eerst een reden nodig om te komen kijken, en zonder nieuwsbrief blijven jullie daarna niet in beeld.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Je rolluiken weten hoe laat het is.", "invalshoek": "het gevoel", "vraag": "Hoe is het om ermee te leven?", "waarom": "Een dag met elektrische rolluiken als telefoonmodi, met de woorden van klant Rick eronder."},
+  {"fase": "TOF", "ref": "N03", "titel": "Kou buiten / Warm binnen", "invalshoek": "probleem en oplossing", "vraag": "Lost dit mijn probleem op?", "waarom": "Kou, geluid en inkijk links, rechts jullie rolluik met isolerende kern. Precies wat jullie actiepagina zelf noemt."},
+  {"fase": "MOF", "ref": "N13", "titel": "Van dit / naar dit", "invalshoek": "vergelijken", "vraag": "Waarom een sectionaaldeur?", "waarom": "Kanteldeur boven, sectionaaldeur onder, met het feit van jullie eigen site: 14 cm meer doorrijbreedte."},
+  {"fase": "MOF", "ref": "N01", "titel": "Eerst uitzoeken, dan thuis inmeten.", "invalshoek": "iemand zoals ik", "vraag": "Hoe gaat het in de praktijk?", "waarom": "De review van klant Mark over showroom en inmeten in een Instagram-post, met jullie showroom als foto."},
+  {"fase": "BOF", "ref": "N18", "titel": "Een Hörmann garagedeur met actieprijs.", "invalshoek": "een goede deal", "vraag": "Wat kost het?", "waarom": "Jullie actiedeur RenoMatic als productlabel: vanaf € 1375,- inclusief btw en aandrijving, met de echte specificaties."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen overkapping.", "invalshoek": "zekerheid", "vraag": "Waarom bij ZonEx?", "waarom": "Tenzij je hem eerst in het echt ziet: zes types in de showroom, gratis inmeten, eigen montage en tot 5 jaar garantie."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Showroom", "onderwerp": "Wat er in onze showroom voor je klaarstaat", "kop": "Kom kijken, voel de materialen.", "tekst": "Een showroommail als menukaart: overkappingen, garagedeuren, zonwering en gordijnen, een echte review en de drie stappen van showroom tot montage.", "punten": ["Showroom als menukaart", "Echte review", "Van showroom tot montage"]},
+  {"ref": "M09", "type": "Actie", "onderwerp": "Gratis upgrade naar elektrisch, tot 31 januari", "kop": "Gratis upgrade naar elektrisch.", "tekst": "Een actiemail in jullie logokleuren: de upgrade naar elektrisch bij rolluiken, de isolerende kern, solar rolluiken en een review van Rick.", "punten": ["Actie tot 31 januari 2027", "Isolerend en solar", "Echte review"]}
+ ],
+ "refs": {"ads": ["P06", "P16", "P15", "P08", "P27", "P12"], "mails": ["M07", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
