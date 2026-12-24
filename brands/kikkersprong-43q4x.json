@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "kikkersprong-43q4x",
+ "merk": "Zwemschool Kikkersprong",
+ "domein": "kikkersprong.nl",
+ "lead_id": "SP-kikkersprong.nl",
+ "lane": "fitness",
+ "accent": "#0072BF",
+ "kop": "Zes advertenties voor Kikkersprong, klaar om te testen.",
+ "kop_kort": "Kikkersprong in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor ouders die een zwemschool zoeken bij een van jullie vijf locaties, gemaakt met jullie eigen foto's, Fred, Fay, Finn en Fleur en de informatie van jullie site.",
+ "noot": "Hoi team Kikkersprong, wat opvalt op jullie site is hoe helder de lesmethode is: les vanuit het water, ± 8 kinderen per instructeur en geen badjes maar ieder kind in zijn eigen tempo. En met Fred, Fay, Finn en Fleur hebben jullie eigen figuren in huis. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zwemschool",
+ "product": {
+  "naam": "Zwemschool Kikkersprong",
+  "tekst": "Dezelfde zwemschool, zes verschillende redenen om je kind in te schrijven. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien vier advertenties, waarvan drie met hetzelfde aanbod (een maand gratis zwemles), en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een familiebedrijf sinds 2003 met een eigen lesmethode op basis van het ENVOZ Zwem-ABC, een eigen leerlingvolgsysteem en vijf locaties in Zuid-Holland.",
+ "kans": "Albrandswaard en IJsselmonde hebben nog plek en Gouda heeft een wachtlijst. Advertenties per locatie met meer dan één aanbod, en mails voor ouders in jullie leerlingvolgsysteem, kunnen die plekken gericht vullen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Veilig én met plezier", "invalshoek": "het gevoel", "vraag": "Hoe voelt zwemles hier?", "waarom": "Jullie eigen belofte als kop, boven drie bogen met foto's uit de les en de instructeur in het water."},
+  {"fase": "TOF", "ref": "P19", "titel": "Vanaf 3 jaar en 9 maanden", "invalshoek": "zoekvraag en antwoord", "vraag": "Is mijn kind al oud genoeg?", "waarom": "De vraag die ouders googelen als kop, met de kikker met het A-, B- en C-diploma voor een groot woord."},
+  {"fase": "MOF", "ref": "P02", "titel": "Dit krijg je bij Fred", "invalshoek": "alles-in-één", "vraag": "Wat zit er in het meest gekozen abonnement?", "waarom": "Fred met lijntjes naar wat het abonnement inhoudt, en de echte maandprijs."},
+  {"fase": "MOF", "ref": "P15", "titel": "Niet wachten op de groep", "invalshoek": "vergelijken", "vraag": "Wat is er anders dan bij andere zwemscholen?", "waarom": "Eerlijk naast elkaar: het badjes-systeem en jullie individuele doorstroom, zonder iemand bij naam."},
+  {"fase": "BOF", "ref": "P34", "titel": "Drie diploma's, één vaste prijs", "invalshoek": "een goede deal", "vraag": "Wat kost het hele Zwem-ABC?", "waarom": "Het ABC-pakket als kop met de kikker en de Kikkersprong-tas ertussen, met de prijs en de tien plekken."},
+  {"fase": "BOF", "ref": "P17", "titel": "Niet aan vast", "invalshoek": "zekerheid", "vraag": "Waar zeg ik ja tegen?", "waarom": "Twee cirkels die samenkomen bij Fay: inhaallessen en opzeggen met een termijn van één maand."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom in de familie", "onderwerp": "Welkom bij Zwemschool Kikkersprong", "kop": "Welkom in de Kikkersprong-familie.", "tekst": "Een welkomstmail voor nieuwe ouders: de lesmethode in drie cirkels, de niveaus van Geel+2 tot diploma C en het leerlingvolgsysteem.", "punten": ["Les vanuit het water", "Van Geel+2 tot diploma C", "Volg alles in het LVS"]},
+  {"ref": "M12", "type": "Welke zwemles past bij jullie?", "onderwerp": "Het nieuwe zwemjaar begint hier", "kop": "Welke zwemles past bij jullie?", "tekst": "De abonnementen als gekleurde tegels met de kikkers en de echte prijzen, plus het ABC-pakket.", "punten": ["Fred, Fay, Finn en Fleur", "ABC-pakket", "Nog plek in Albrandswaard en IJsselmonde"]}
+ ],
+ "refs": {"ads": ["P22", "P19", "P02", "P15", "P34", "P17"], "mails": ["M04", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
