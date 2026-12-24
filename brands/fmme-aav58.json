@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "fmme-aav58",
+ "merk": "FMME",
+ "domein": "fmme.com",
+ "lead_id": "SP-fmme.com",
+ "lane": "mode",
+ "prijzen": "zichtbaar",
+ "accent": "#96675a",
+ "kop": "Zes advertenties voor FMME, klaar om te testen.",
+ "kop_kort": "Leren werktassen voor vrouwen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor FMME, gemaakt met jullie eigen foto's en de informatie van fmme.com.",
+ "noot": "Hoi team FMME, jullie maken sinds 2018 leren laptoptassen, ontworpen voor en door vrouwen, met in elke tas de pink latte voering. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Leren laptoptassen en rugtassen voor vrouwen",
+ "product": {
+  "naam": "FMME. laptoptassen",
+  "tekst": "Dezelfde tassen, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van FMME. De nieuwsbrief heet 'Join our club!', maar zegt niet wat je ervoor terugkrijgt.",
+ "waarom_jullie": "Jullie verkopen sinds 2018 leren laptoptassen en rugtassen voor vrouwen, gemaakt van LWG-leer in een BSCI-gecertificeerd atelier waar jullie al meer dan 10 jaar mee werken.",
+ "kans": "Jullie tassen hebben een duidelijk verhaal (de punt in FMME, de pink latte voering, het atelier op zonne-energie), maar in de bibliotheek van Meta zag ik geen advertenties die dat aan nieuwe klanten laten zien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een werktas die gezien mag worden.",
+   "invalshoek": "het gevoel",
+   "vraag": "Kan een werktas ook mooi zijn?",
+   "waarom": "Jullie eigen studiofoto over het hele beeld, met een kop die past bij 'ontworpen voor en door vrouwen'."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Laptop mee. Handen vrij.",
+   "invalshoek": "herkenning",
+   "vraag": "Hoe neem ik mijn laptop mee zonder gesjouw?",
+   "waarom": "Een gewone Instagram-post met de Claire in zwart croco op de rug: zo ziet het eruit in de feed."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Open hem maar.",
+   "invalshoek": "product van dichtbij",
+   "vraag": "Wat zit er allemaal in?",
+   "waarom": "De open Caithy met handgeschreven pijlen naar de pink latte voering, de organizer en het laptopvak."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "FMME. feiten",
+   "invalshoek": "bewijs",
+   "vraag": "Is het echt goed gemaakt?",
+   "waarom": "Een etiket met de feiten van jullie about-pagina: LWG-leer, meer dan 10 jaar hetzelfde atelier, zonne-energie en BSCI."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Welke past bij jouw werkdag?",
+   "invalshoek": "keuzehulp",
+   "vraag": "Rugtas of schoudertas?",
+   "waarom": "Claire, Caithy en Simone naast elkaar met hun prijs, zodat kiezen makkelijk wordt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Twijfel? Geregeld.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als hij niet bevalt?",
+   "waarom": "Links de twijfels, rechts jullie antwoord: retour binnen 30 dagen, gratis verzending vanaf €49,95 en voor 15:00 besteld, dezelfde dag verzonden."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M09",
+   "type": "Kleurblokken",
+   "onderwerp": "Jouw werkdag, in leer.",
+   "kop": "Jouw werkdag, in leer.",
+   "tekst": "Een welkomstmail voor 'Join our club!': jullie studiofoto, drie blokken over FMME. in jullie pink latte kleur, vier werktassen en de service.",
+   "punten": [
+    "FMME. in drie blokken",
+    "Vier werktassen met prijs",
+    "Verzending en retour"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Gebruikskaarten",
+   "onderwerp": "Eén tas voor je hele werkdag",
+   "kop": "Eén tas voor je hele werkdag",
+   "tekst": "Een productmail per moment van de dag: onderweg, aan je bureau, op reis en bij het afrekenen, met het verhaal van Floor.",
+   "punten": [
+    "Welke tas wanneer",
+    "Het verhaal achter de punt",
+    "Gratis verzending en retour"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P08",
+   "P01",
+   "P27",
+   "P23",
+   "P16"
+  ],
+  "mails": [
+   "M09",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
