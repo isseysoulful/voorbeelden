@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "fitdepot-rehq5",
+ "merk": "Fit Depot",
+ "domein": "fitdepot.nl",
+ "lead_id": "SP-fitdepot.nl",
+ "lane": "fitness",
+ "accent": "#003865",
+ "kop": "Zes advertenties voor Fit Depot, klaar om te testen.",
+ "kop_kort": "Fit Depot in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Schoonhoven, Doorn en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Fit Depot, wat opvalt op jullie site is hoe precies jullie het eerste bezoek beschrijven: welkom bij naam, een polsbandje dat alles klaarzet, een coach op de vloer en koffie in de lounge. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde clubs in Schoonhoven en Doorn",
+ "product": {
+  "naam": "Fit Depot",
+  "tekst": "Dezelfde premium health clubs, zes verschillende redenen om een gratis proefweek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Premium health clubs in Schoonhoven (sinds 2019) en Doorn, Official Partner van Technogym, met 4.9/5 op Google en een derde club in Gouda die in het voorjaar van 2027 opent.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl de gratis proefweek, personal training en de opening in Gouda goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Train met aandacht.", "invalshoek": "het gevoel", "vraag": "Hoe voelt trainen bij Fit Depot?", "waarom": "Jullie eigen belofte als grote kop over jullie foto van een coach die meetraint, zonder kader eromheen."},
+  {"fase": "TOF", "ref": "P12", "titel": "Neem geen sportschoolabonnement.", "invalshoek": "herkenning", "vraag": "Is dit een gewone sportschool?", "waarom": "Een omgekeerde kop met een voorwaarde: tenzij ze je bij naam begroeten en een coach met je meeloopt, met jullie welkomstfoto."},
+  {"fase": "MOF", "ref": "P02", "titel": "Zo werkt je eerste training", "invalshoek": "transparantie", "vraag": "Wat gebeurt er tijdens een training?", "waarom": "Lijntjes naar het polsbandje, de coach, het BIOCIRCUIT van 30 minuten en de lounge, op jullie trainingsfoto."},
+  {"fase": "MOF", "ref": "P16", "titel": "Elders of bij Fit Depot", "invalshoek": "vergelijken", "vraag": "Wat is er anders?", "waarom": "Wat jullie site zelf noemt als verschil: geen pasje bij de balie, geen apparaten zelf instellen, geen wachtrijen."},
+  {"fase": "BOF", "ref": "P24", "titel": "Een uur je eigen coach", "invalshoek": "varianten", "vraag": "Wat kost personal training?", "waarom": "De rittenkaarten van jullie tarievenpagina als prijskaartje over jullie PT-foto."},
+  {"fase": "BOF", "ref": "P05", "titel": "Een week gratis", "invalshoek": "een goede deal", "vraag": "Kan ik het eerst proberen?", "waarom": "De drie begeleide afspraken van de gratis proefweek als meldingen op een telefoon."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Stappen in een raster", "onderwerp": "Train met aandacht", "kop": "Train met aandacht.", "tekst": "Een welkomstmail die het eerste bezoek in vier stappen laat zien, van welkom tot lounge, met een echte Google-review.", "punten": ["Gratis proefweek", "Eerste bezoek in vier stappen", "Echte review"]},
+  {"ref": "M02", "type": "Afwisselend beeld en tekst", "onderwerp": "Een uur je eigen coach", "kop": "Een uur je eigen coach.", "tekst": "Een mail over personal training met de echte rittenkaarten, duo-training en de lounge.", "punten": ["Vanaf €52,50 per sessie", "Duo vanaf €78,50", "Rittenkaarten 12 maanden geldig"]}
+ ],
+ "refs": {"ads": ["P33", "P12", "P02", "P16", "P24", "P05"], "mails": ["M12", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
