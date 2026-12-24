@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "cuperus-c7bzk",
+ "merk": "Cuperus",
+ "domein": "cuperuskoffie.be",
+ "lead_id": "SP-cuperuskoffie.be",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#d62128",
+ "kop": "Zes advertenties voor Cuperus, klaar om te testen.",
+ "kop_kort": "Koffie en thee uit Antwerpen, sinds 1823, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Cuperus, een koffiebranderij en theepakkerij die al sinds 1823 bestaat, in 1965 de allereerste koffiebar van Antwerpen opende en nu zelf naar de boer gaat om in te kopen: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "specialty koffie, vers gebrand in de eigen branderij in Deurne, en thee, via de webshop en in de koffiebars",
+ "product": {
+  "naam": "Cuperus",
+  "tekst": "Dezelfde branderij, zes verschillende redenen om een zak koffie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24-12-2026 geen advertenties van Cuperus, en de nieuwsbrief in de footer geeft geen reden om je in te schrijven.",
+ "waarom_jullie": "Een koffiebranderij en theepakkerij die sinds 1823 bestaat, in 1965 de allereerste koffiebar van Antwerpen opende, 100% direct trade werkt en vandaag drie koffiebars en een webshop heeft.",
+ "kans": "Jullie verhaal en jullie koffie staan op de site, maar er draaien geen advertenties en de nieuwsbrief vraagt alleen om een e-mailadres. Advertenties die het verhaal van de branderij en de boer laten zien, en een nieuwsbrief met een duidelijke reden om je in te schrijven, liggen voor de hand.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Vers gebrand in Deurne.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat staat er vandaag op het menu?",
+   "waarom": "De Gera Yirgacheffe als nummer in een muziekspeler, in jullie rood: zo voelt een verse zak koffie die net uit de branderij komt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Sinds 1823 in koffie en thee.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Drie bogen met Horsey, Stark en Bar Boulaar, en het verhaal van jullie site: in 1965 de allereerste koffiebar van Antwerpen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Drie koffies, drie landen.",
+   "invalshoek": "varianten",
+   "vraag": "Welke koffie past bij mij?",
+   "waarom": "Een latte uit Bar Boulaar met drie zakken eronder: Gera Yirgacheffe, OyO en Dona Cida, met land en prijs."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wij kopen zelf in, bij de boer.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar komt mijn koffie vandaan?",
+   "waarom": "Direct trade als etiket: zelf op origine, rechtstreeks contact met de boer, geen koffietoerisme, gebrand in Deurne. Alles van jullie verhaal-pagina."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Koop deze box niet,",
+   "invalshoek": "cadeau",
+   "vraag": "Wat geef ik cadeau?",
+   "waarom": "De Legends in Coffee Gift Box van € 37 met een knipoog: tenzij je hem zelf wilt houden. Jullie eigen omschrijving zegt het al: cadeau geven of jezelf verwennen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Gratis ophalen in onze bars.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat kost de verzending?",
+   "waarom": "De tuin van Cuperus Stark over het hele beeld, met de regels van jullie site: gratis ophalen, thuislevering gratis vanaf € 60 in België."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Sinds 1823 in koffie en thee",
+   "kop": "Sinds 1823 in koffie en thee",
+   "tekst": "Een mail over jullie geschiedenis: van Friesland naar de Boerentoren, de koffiebars sinds 1965, zelf naar de boer en drie verse koffies met prijs.",
+   "punten": [
+    "Het verhaal sinds 1823",
+    "Zelf naar de boer",
+    "Drie koffies met prijs"
+   ]
+  },
+  {
+   "ref": "M09",
+   "type": "Kleurblokken met stickers",
+   "onderwerp": "Een gift box, barista worden en matcha",
+   "kop": "Legends in Coffee Gift Box",
+   "tekst": "Een mail in rood, roze en zwart: de gift box, de barista-opleiding en de Baru matcha set in drie blokken met stickers.",
+   "punten": [
+    "Gift box € 37",
+    "Opleiding Barista € 140",
+    "Baru matcha set € 42"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P31",
+   "P22",
+   "P23",
+   "P27",
+   "P12",
+   "P33"
+  ],
+  "mails": [
+   "M09",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
