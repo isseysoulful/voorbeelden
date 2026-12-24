@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "beanbrothers-sm73b",
+"merk": "BeanBrothers",
+"domein": "beanbrothers.nl",
+"lead_id": "SP-beanbrothers.nl",
+"lane": "retail",
+"accent": "#286eb1",
+"kop": "Zes advertenties voor BeanBrothers, klaar om te testen.",
+"kop_kort": "Vers gebrand in Eindhoven, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team BeanBrothers, een eigen Stadsbranderij in Eindhoven, iedere week vers gebrand, en koffieboeren die jullie koffiebroers noemen: dat is een verhaal dat in een advertentie meteen werkt. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde verse koffie",
+"product": {"naam": "Classic Brazil", "tekst": "Dezelfde koffie, zes verschillende redenen om hem te bestellen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: koffie is een herhaalaankoop, maar op de homepage en de over-ons-pagina staat geen aanmelding voor een nieuwsbrief. Wie een keer bestelt of in de espressobar langskomt, kan dus nog niet zomaar terugkomen via jullie eigen mail. Een kleinigheid die ook opviel: de melding bovenaan noemt gratis verzending vanaf 30 euro, de FAQ noemt meer dan 50 euro.",
+"waarom_jullie": "Een eigen Stadsbranderij in Eindhoven waar iedere week vers wordt gebrand, een espressobar die van vrijdag tot en met zondag open is en een 4,8 uit 5 op basis van 321 reviews.",
+"kans": "Geen nieuwsbriefaanmelding op de homepage en over-ons-pagina, terwijl koffie elke paar weken opnieuw gekocht wordt; en twee verschillende drempels voor gratis verzending op de site.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Bitter, maar dan beter.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik deze koffie proberen?", "waarom": "Jullie eigen slogan, Making bitter better, in het Nederlands over jullie mooiste latte-foto. Kort, herkenbaar en meteen met wat jullie onderscheidt: iedere week vers gebrand in Eindhoven."},
+{"fase": "TOF", "ref": "N06", "titel": "Geen koffieboer. Een koffiebroer.", "invalshoek": "de makers", "vraag": "Wie maakt deze koffie eigenlijk?", "waarom": "Jullie woordgrap van de homepage, groot in beeld met een foto van de plantage. Het vertelt in twee woorden dat jullie de boeren kennen en een eerlijke prijs betalen."},
+{"fase": "MOF", "ref": "N09", "titel": "Waar mijn Classic Brazil vandaan komt", "invalshoek": "transparantie", "vraag": "Wat zit er precies in mijn zak koffie?", "waarom": "Een notitie zoals een klant die zelf zou maken: de boer, de plantage, de hoogte en de smaak, allemaal van jullie productpagina."},
+{"fase": "MOF", "ref": "N12", "titel": "4,8 uit 5", "invalshoek": "bewijs", "vraag": "Is het echt zo goed als ze zeggen?", "waarom": "Jullie score van 321 reviews als blikvanger, met een echte quote van de homepage eronder."},
+{"fase": "BOF", "ref": "N07", "titel": "400 gram of 1 kg?", "invalshoek": "varianten", "vraag": "Welke maat neem ik?", "waarom": "Classic Brazil met de echte prijzen per maat en de keuze tussen gemalen of hele bonen, zodat de laatste twijfel voor het bestellen weg is."},
+{"fase": "BOF", "ref": "N17", "titel": "Vers is een datum.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik dat mijn koffie vers is?", "waarom": "Wat jullie zelf beloven, op plakbriefjes: de branddatum staat op de zak en de koffie is het lekkerst tussen 1 en 4 weken na branden."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkomstmail", "onderwerp": "Bitter, maar dan beter", "kop": "Bitter, maar dan beter.", "tekst": "De eerste mail voor nieuwe aanmeldingen, bijvoorbeeld via een kaartje in de espressobar of bij een bestelling: de branderij, hoe je jouw koffie kiest en wanneer je kunt komen proeven.", "punten": ["Iedere week vers gebrand in Eindhoven", "Zetmethode, smaakprofiel en malen", "Openingstijden van de espressobar"]},
+{"ref": "M05", "type": "Productspotlight", "onderwerp": "Welke koffie past bij jouw ochtend?", "kop": "Welke koffie past bij jouw ochtend?", "tekst": "Een mail met vier koffies uit de shop met echte prijzen en smaken, plus koffie voor kantoor en horeca.", "punten": ["Classic Brazil, Brotherhood, Bugisu en Decafé", "4,8 uit 5 op basis van 321 reviews", "Ook voor kantoor en horeca"]}
+],
+"refs": {"ads": ["P33", "P11", "P09", "P13", "P01", "P10"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
