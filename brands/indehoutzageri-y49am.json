@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "indehoutzageri-y49am",
+ "merk": "In de Houtzagerij",
+ "domein": "indehoutzagerij.nl",
+ "lead_id": "SP-indehoutzagerij.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#5b6139",
+ "kop": "Zes advertenties voor In de Houtzagerij, klaar om te testen.",
+ "kop_kort": "Een plek aan de rivier, echte klantquotes en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team In de Houtzagerij, een vergader- en teamlocatie aan de Merwede, met zalen voor 2 tot 75 personen en veertien klantquotes op jullie homepage. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde locatie",
+ "product": {
+  "naam": "Vergaderen, teamdagen en borrels aan de Merwede",
+  "tekst": "Dezelfde locatie, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie twee advertenties, allebei over de locatie zelf. Het verhaal van Rosalie, de klantquotes van jullie site en wat een zaal kost zag ik daar nog niet terug.",
+ "waarom_jullie": "Een familielocatie aan de Merwede in Hardinxveld-Giessendam, sinds 2019 van Rosalie van Loon, met zalen voor 2 tot 75 personen, een eigen haven en een vaste gastvrouw bij elke bijeenkomst.",
+ "kans": "Op jullie homepage staan veertien klantquotes met naam en organisatie, en in de footer staat een nieuwsbrief-aanmelding: die quotes en een mail voor terugkerende teamdagen komen nu nog niet in jullie advertenties of mails terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Vergaderen met de rivier als uitzicht.", "invalshoek": "het gevoel", "vraag": "Is dit een plek voor ons?", "waarom": "Drie bogen met jullie eigen foto's: de zaal, het balkon aan de Merwede en buiten vergaderen. Het gevoel van de plek eerst, de details later."},
+  {"fase": "TOF", "ref": "N06", "titel": "Hier stond haar wieg in 1995.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Rosalie groot in beeld, met haar eigen verhaal van jullie over-pagina: opgegroeid aan het eind van de dijk, naast de houthandel van haar opa. Een familieplek verkoopt zichzelf via de mensen."},
+  {"fase": "MOF", "ref": "N14", "titel": "Kwartiers II, voor 13 tot 75 personen.", "invalshoek": "kenmerken", "vraag": "Heeft de zaal wat wij nodig hebben?", "waarom": "Lijntjes naar wat een office manager wil weten: glas aan weerszijden, een scherm van 86 inch, Barco Clickshare en 120m2. Allemaal van jullie zalenpagina."},
+  {"fase": "MOF", "ref": "N12", "titel": "Wat teams na afloop zeggen.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Drie echte quotes van jullie homepage als briefjes rond een foto van een lunch buiten. Geen score verzonnen: alleen wat klanten zelf schreven, met hun naam."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost een zaal?", "invalshoek": "prijs", "vraag": "Wat kost het?", "waarom": "Jullie vier zalen met de echte dagdeelprijzen van de prijzenpagina, als een etiket. Wie al twijfelt, ziet in één blik wat past."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alles geregeld, de hele dag.", "invalshoek": "alles-in-één", "vraag": "Wat zit erbij?", "waarom": "Een prijskaartje bij jullie karaf: het vergaderarrangement van € 26 p.p. met wat erin zit. Zonder korting of tijdsdruk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom aan de rivier", "kop": "Welkom aan de rivier.", "tekst": "Een welkomstmail voor nieuwe aanmeldingen: wat de locatie biedt, het verhaal van Rosalie, het team en hoe je een dag regelt.", "punten": ["Vier iconen: buitenterrein, gastvrouw, 2 tot 75 personen, maatwerk", "Het verhaal van Rosalie", "Zo regel je een dag bij ons"]},
+  {"ref": "M03", "type": "Teamdag en zalen", "onderwerp": "Een teamdag die blijft hangen", "kop": "Een teamdag die blijft hangen.", "tekst": "Een mail voor bedrijven die vaker een teamdag houden: klantquotes als handgeschreven notities, de zalen met prijzen en de catering.", "punten": ["Wat teams over hun dag schreven", "Kies jullie zaal", "Lunch, barbecue en arrangement"]}
+ ],
+ "refs": {"ads": ["P22", "P33", "P02", "P10", "P27", "P24"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
