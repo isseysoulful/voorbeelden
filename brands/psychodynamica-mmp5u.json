@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "psychodynamica-mmp5u",
+"merk": "Academie voor Psychodynamica",
+"domein": "psychodynamica.nl",
+"lead_id": "SP-psychodynamica.nl",
+"lane": "opleidingen",
+"accent": "#983a50",
+"prijzen": "aanvraag",
+"kop": "Zes advertenties voor de Academie voor Psychodynamica, klaar om te testen.",
+"kop_kort": "Van de eerste twijfel tot de introductiedag, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de lesdagen, het team en het landgoed, en de informatie van jullie site.",
+"noot": "Hoi team Psychodynamica, jullie leiden al meer dan 20 jaar therapeuten, coaches en trainers op in Scherpenzeel. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de opleiding tot Psychodynamisch therapeut HBO, jullie 8,8 uit 230 reviews en de introductiedag, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Opleidingen van de Academie voor Psychodynamica",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om de eerste stap te zetten. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu vier advertenties van jullie, rond de vraag welke opleiding bij je past en betekenisvol werk. Op de site staat geen aanmelding voor een nieuwsbrief, wel de gratis studiegids en de studiekeuzetest.",
+"waarom_jullie": "Meer dan 20 jaar ervaring, veertien opleidingen, een gemiddelde van 8,8 uit 230 reviews, het NRTO-keurmerk en lessen in het kasteel en het koetshuis van Landgoed Huize Scherpenzeel.",
+"kans": "Jullie hebben vier advertenties voor veertien opleidingen. De site heeft genoeg om meer te laten zien: de 8,8 van studenten, wat je in de opleiding leert, hoe je hem naast je baan doet, de vroegboekkorting en de introductiedag.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Waar jouw twee wensen samenkomen", "invalshoek": "probleem en oplossing", "vraag": "Kan ik mensen helpen zonder mijn baan op te zeggen?", "waarom": "Een Venn-diagram met de twee wensen van een omscholer, mensen helpen en het naast je baan doen, en jullie studenten in het midden. Eronder de lesgroepen in het weekend of doordeweeks."},
+{"fase": "TOF", "ref": "N05", "titel": "Therapeut worden naast je baan?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is dit te doen naast mijn werk?", "waarom": "De vraag die een twijfelaar zelf stelt als kop, met vier plakbriefjes uit jullie site rond een foto van een lesdag: 22 lesdagen, weekend of doordeweeks, 4 tot 6 uur studie, geen voorkennis."},
+{"fase": "MOF", "ref": "N12", "titel": "Zo beoordelen studenten ons", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie 8,8 uit 230 reviews groot in beeld, met de quote van Danyael Sugawara van de homepage en een foto van een lesgroep in de kring."},
+{"fase": "MOF", "ref": "N14", "titel": "Dit leer je als therapeut", "invalshoek": "kenmerken", "vraag": "Wat leer ik er echt?", "waarom": "Een notitie op de telefoon met vier onderdelen uit het lesprogramma van de HBO-opleiding, met een foto van een oefensessie, op de achtergrond het landgoed."},
+{"fase": "BOF", "ref": "N18", "titel": "Je eerste jaar, helder geregeld", "invalshoek": "een goede deal", "vraag": "Wat kost het en kan ik spreiden?", "waarom": "Het lesgeld van het eerste jaar als het grote getal op een vergrendelscherm, met drie meldingen die op jullie site staan: € 300 vroegboekkorting, betalen in vier termijnen en het UWV als scholingspartner."},
+{"fase": "BOF", "ref": "N17", "titel": "Kom eerst kennismaken", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het bij me past?", "waarom": "Het landgoed met handgeschreven pijlen naar het kasteel en het koetshuis en het gratis parkeren, en de introductiedag als veilige eerste stap."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Opleidingen", "onderwerp": "Het mooiste wat je kunt worden is jezelf", "kop": "Het mooiste wat je kunt worden is jezelf", "tekst": "Een mail die opent met jullie eigen zin in grote letters en de groepsfoto voor het kasteel, daarna drie opleidingen, de quote van een student en het landgoed.", "punten": ["Therapeut, Coach en Kindercoach", "8,8 uit 230 reviews", "NRTO, CRKBO en UWV"]},
+{"ref": "M05", "type": "Voor twijfelaars", "onderwerp": "Twijfel je nog over je opleiding?", "kop": "Twijfel je nog over je opleiding?", "tekst": "Een mail voor wie de studiegids al heeft maar nog twijfelt: vier stappen in beeld, van de studiekeuzetest tot de start in een lesgroep, en directeur Cor van Ewijk.", "punten": ["Studiekeuzetest, studiegids, introductiedag", "Vaste mentor op elke lesdag", "4 tot 6 uur studie per week"]}
+],
+"refs": {"ads": ["P17", "P10", "P13", "P09", "P05", "P01"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
