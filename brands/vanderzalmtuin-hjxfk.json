@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "vanderzalmtuin-hjxfk",
+ "merk": "Van der Zalm Tuinen",
+ "domein": "vanderzalmtuinen.nl",
+ "lead_id": "SP-vanderzalmtuinen.nl",
+ "lane": "verbouw",
+ "accent": "#99A116",
+ "kop": "Zes advertenties voor Van der Zalm Tuinen, klaar om te testen.",
+ "kop_kort": "Van der Zalm Tuinen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen tussen Gorinchem en Oosterhout die aan een nieuwe tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Van der Zalm Tuinen, koffie in de tuin als eerste stap, twee eigenaren die het over rond of vierkant oneens mogen zijn en een eigen stadskwekerij in Zaltbommel: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud uit Almkerk",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om iemand op de koffie te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, en op de site geen nieuwsbrief voor mensen die nog aan het oriënteren zijn. Wel veel mooie projectfoto's en verhalen bij elke tuin.",
+ "waarom_jullie": "Een hoveniersbedrijf uit Almkerk, sinds 2001, dat ontwerpt, aanlegt en onderhoudt van Gorinchem tot Oosterhout en een eigen stadskwekerij in Zaltbommel heeft.",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, en ik vond geen advertenties of nieuwsbrief die oriënteerders vasthouden. Zes verschillende redenen houden jullie in beeld tot iemand jullie op de koffie vraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Buiten zijn.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "Jullie eigen tuinfoto over het hele beeld met de twee woorden waar jullie filosofie om draait: het gevoel van buiten zijn, niet het werk ervoor."},
+  {"fase": "TOF", "ref": "N06", "titel": "Bastijn zegt rond, Herbert zegt vierkant.", "invalshoek": "de makers", "vraag": "Wie maakt mijn tuin?", "waarom": "Het verhaal van jullie eigen site over de twee eigenaren, met een doorgestreept woord en jullie foto voor de schuur: mensen kiezen een hovenier om wie er komt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eerst koffie. Dan het ontwerp.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Jullie stappenplan als label over een foto van een tuinontwerp: koffie in de tuin, ontwerp, presentatie, beplantingsplan, aan de slag."},
+  {"fase": "MOF", "ref": "N09", "titel": "Bij Onno en Janneke, aan de dijk.", "invalshoek": "transparantie", "vraag": "Wat voor tuinen maken ze?", "waarom": "Handgeschreven pijlen op een van jullie projecten naar wat jullie site erover vertelt: de trap vanaf de dijk, borders in cortenstaal, weelderig in bloei."},
+  {"fase": "BOF", "ref": "N17", "titel": "Pas als alles klopt, begint de aanleg.", "invalshoek": "zekerheid", "vraag": "Wat als het ontwerp me niet bevalt?", "waarom": "Drie meldingen met de laatste stappen van jullie werkwijze: presentatie, eventuele aanpassingen en 'is alles naar wens?' voordat er gegraven wordt."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén adres voor je hele tuin.", "invalshoek": "alles in één", "vraag": "Kunnen jullie alles doen?", "waarom": "Vier van jullie foto's in een raster: ontwerp, aanleg, onderhoud en sedumdak, met het werkgebied van Gorinchem tot Oosterhout."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Een tuin waar je buiten bent", "kop": "Een tuin waar je buiten bent", "tekst": "Een welkomstmail met wat jullie maken in drie cirkels (tuinontwerp, sedumdak, tuinkamer), de werkwijze in vier stappen en Herbert en Bastijn.", "punten": ["Tuinontwerp, sedumdak, tuinkamer", "Werkwijze in vier stappen", "De twee eigenaren"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Buiten kijken bij vier tuinen", "kop": "Buiten kijken bij vier tuinen", "tekst": "Een mail met vier van jullie projecten in een fotoraster, de Stadskwekerij en jullie jaartallen sinds 2001.", "punten": ["Dijk, polder, stad, bedrijf", "De Stadskwekerij", "Sinds 2001"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P24", "P01", "P05", "P29"], "mails": ["M04", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

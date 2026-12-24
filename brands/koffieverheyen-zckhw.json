@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "koffieverheyen-zckhw",
+ "merk": "Koffie Verheyen",
+ "domein": "koffie-verheyen.be",
+ "lead_id": "SP-koffie-verheyen.be",
+ "lane": "retail",
+ "accent": "#B28D74",
+ "kop": "Zes advertenties voor Koffie Verheyen, klaar om te testen.",
+ "kop_kort": "Zelf gebrand sinds 1923, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Koffie Verheyen, een familiebranderij die al sinds 1923 zelf brandt, maalt en verpakt, met een eigen winkel in Deurne en Amberes als eerste Vlaams streekproduct: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "ambachtelijk gebrande koffie uit Deurne, in de eigen winkel, bij verkooppunten en via de webshop",
+ "product": {
+  "naam": "Koffie Verheyen",
+  "tekst": "Dezelfde koffie, zes verschillende redenen om een zak te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24-12-2026 geen eigen advertenties van Koffie Verheyen, en op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een familiebranderij in de vierde generatie die sinds 1923 zelf brandt, maalt en verpakt, met een eigen winkel in Deurne, de koffietour aan huis en Amberes als eerste koffie met het label Vlaams Streekproduct.",
+ "kans": "Er draaien geen eigen advertenties en er is geen nieuwsbrief, terwijl koffie iets is wat mensen steeds opnieuw kopen. Advertenties per smaak en een nieuwsbrief die klanten terug naar de shop brengt liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1923 branden we zelf, in Antwerpen.", "invalshoek": "de maker", "vraag": "Wie brandt deze koffie?", "waarom": "Een groot jaartal over jullie eigen foto van de Probat-brander. Vier generaties in één beeld, met Johan sinds 2014 aan het roer."},
+  {"fase": "TOF", "ref": "N04", "titel": "Hoe drink jij je koffie het liefst?", "invalshoek": "herkenning", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen vraag van de site (zwart, met melk of met suiker) als plakbriefjes rond een zak Amberes. Iedereen herkent zichzelf in één van de drie."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in een zak Amberes?", "invalshoek": "transparantie", "vraag": "Waarom is deze koffie anders?", "waarom": "Handgeschreven pijltjes naar de feiten van jullie site: Zuid-Amerikaanse en Afrikaanse bonen, langzaam gebrand in Deurne, streekproduct sinds 2005, € 7,41 per 250 g."},
+  {"fase": "MOF", "ref": "N07", "titel": "Drie koffies uit onze winkel in Deurne.", "invalshoek": "varianten", "vraag": "Welke koffie past bij mij?", "waarom": "Jullie winkelfoto met drie zakken eronder en hun prijs: Amberes, Moka royal en Florian. Kiezen voelt als aan de toonbank."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vers gebrand en snel bij je thuis.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het en wat kost de levering?", "waarom": "Een prijskaartje over jullie Amberes-kop met de leverfeiten van de shop: gratis vanaf € 50 in Antwerpen, binnen 2 werkdagen in het centrum."},
+  {"fase": "BOF", "ref": "N18", "titel": "Zelf halen scheelt 10%.", "invalshoek": "een goede deal", "vraag": "Kan het voordeliger?", "waarom": "Jullie branderijfoto vol beeld met de afhaalkorting van de shop. Een reden om langs te komen in Deurne, met persoonlijk advies erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Het verhaal van het merk", "onderwerp": "Sterk, in zachtheid. Sinds 1923.", "kop": "Sterk, in zachtheid. Sinds 1923.", "tekst": "Een welkomstmail met een grote kop: hoe je jouw koffie kiest in drie stappen, de jaartallen 1923, 2005 en 2006, de winkel in Deurne en Amberes om mee te beginnen.", "punten": ["Kies je koffie in drie stappen", "De winkel in Deurne", "Amberes, streekproduct sinds 2005"]},
+  {"ref": "M05", "type": "Producten per moment", "onderwerp": "Een koffie voor elk moment", "kop": "Een koffie voor elk moment", "tekst": "Een productmail die vier koffies koppelt aan een moment van de dag, met prijzen per 250 g, Fairtrade per kilo en de leverfeiten.", "punten": ["Ochtend, elke dag, na het eten, 's avonds", "Bonen of gemalen, zelfde prijs", "Gratis levering vanaf € 50 in Antwerpen"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P01", "P23", "P24", "P33"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
