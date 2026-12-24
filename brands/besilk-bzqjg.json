@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "besilk-bzqjg",
+ "merk": "Be Silk",
+ "domein": "besilk.nl",
+ "lead_id": "SP-besilk.nl",
+ "lane": "diensten",
+ "accent": "#b5658c",
+ "kop": "Zes advertenties voor Be Silk, klaar om te testen.",
+ "kop_kort": "Jullie suiker verdient weer advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Be Silk, sinds 2012 sugaring in Rotterdam, Dordrecht en Leiden, met suikerpasta uit jullie eigen lab en nu ook laser, elektrisch epileren en EpilFree. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde salons",
+ "product": {
+  "naam": "Sugaring, brazilian wax, laserontharing en EpilFree",
+  "tekst": "Dezelfde drie salons, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar 41 advertenties van jullie, de laatste reeks in oktober, over onder meer de brazilian wax en een gratis intake met proefbehandeling. Op dit moment draait er geen enkele.",
+ "waarom_jullie": "Een ontharingskliniek met drie salons in de binnenstad van Rotterdam, Dordrecht en Leiden, sinds 2012, met eigen suikerpasta, intern opgeleide sugar sisters en vier methoden van direct glad tot definitief.",
+ "kans": "Sugaring is een behandeling waarvoor mensen elke 4 tot 6 weken terugkomen, maar de advertenties staan sinds oktober stil en een nieuwsbriefaanmelding zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ontharen met suiker.", "invalshoek": "het gevoel", "vraag": "Wat is sugaring eigenlijk?",
+   "waarom": "Jullie eigen foto van de suikerpasta die van de spatel loopt, over het hele beeld. Meer uitleg is niet nodig: suiker uit jullie eigen lab, in drie steden."},
+  {"fase": "TOF", "ref": "N03", "titel": "Stoppels. Ingegroeide haartjes. Gewoon glad.", "invalshoek": "probleem en oplossing", "vraag": "Is scheren niet makkelijker?",
+   "waarom": "Doorgestreept wat iedereen kent van scheren, en dan jullie antwoord in een handgeschreven regel, met jullie foto van een sugaring-behandeling."},
+  {"fase": "MOF", "ref": "N15", "titel": "Direct glad of voorgoed minder haar?", "invalshoek": "hoe het werkt", "vraag": "Welke methode past bij mij?",
+   "waarom": "Een simpel diagram van jullie eigen belofte, van direct glad tot definitief: sugaring aan de ene kant, laser en EpilFree aan de andere, en de intake om samen te kiezen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Laserontharing, eerlijk uitgelegd.", "invalshoek": "transparantie", "vraag": "Hoeveel behandelingen heb ik nodig?",
+   "waarom": "Een etiket met wat er op jullie laserpagina staat: een gratis intake met proefbehandeling, gemiddeld 6 tot 10 behandelingen en een evaluatie na elke drie."},
+  {"fase": "BOF", "ref": "N07", "titel": "Brazilian wax, vanaf €66.", "invalshoek": "varianten met prijs", "vraag": "Wat kost het, en hoe gaat de eerste keer?",
+   "waarom": "Een prijskaartje met jullie echte vanafprijs, het korte intakegesprek bij de eerste keer en de bijwerksessie met 40% korting binnen 4 weken."},
+  {"fase": "BOF", "ref": "N06", "titel": "Je gratis intake voor laser.", "invalshoek": "drempel weg", "vraag": "Doet het pijn, en zit ik ergens aan vast?",
+   "waarom": "Twee meldingen op een telefoon: de gratis intake waarin je meteen een proefbehandeling krijgt, en dat alle salons doordeweeks tot 21.00 uur open zijn."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Terugkomen", "onderwerp": "Klaar voor je volgende sugaring?", "kop": "Klaar voor je volgende sugaring?",
+   "tekst": "Een mail voor klanten die toe zijn aan hun volgende afspraak: de brazilian wax-behandelingen als menukaart, met jullie echte vanafprijzen.",
+   "punten": ["De brazilian wax-behandelingen met vanafprijzen", "Altijd dezelfde medewerkster als je dat wilt", "Bijwerksessie binnen 4 weken: 40% korting"]},
+  {"ref": "M04", "type": "Waarom Be Silk", "onderwerp": "Waarom suiker?", "kop": "Waarom suiker?",
+   "tekst": "Een mail die laat zien wat Be Silk anders doet: eigen suikerpasta, eigen producten, intern opgeleid, en de stap naar definitief ontharen.",
+   "punten": ["Suikerpasta en producten uit eigen lab", "Intern opgeleide medewerksters", "Laser, elektrisch epileren en EpilFree"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P17", "P27", "P24", "P05"], "mails": ["M07", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
