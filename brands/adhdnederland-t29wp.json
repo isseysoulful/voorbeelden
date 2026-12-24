@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "adhdnederland-t29wp",
+"merk": "ADHD-Nederland",
+"domein": "adhd-nederland.nl",
+"lead_id": "SP-adhd-nederland.nl",
+"lane": "opleidingen",
+"accent": "#fdb612",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor ADHD-Nederland, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de opleidingen, met jullie trainers, deelnemers en de startdata, infoavonden en prijzen van jullie site.",
+"noot": "Hoi team ADHD-Nederland, jullie leiden sinds 2004 coaches op met de mensgerichte aanpak, in Leusden en Zoetermeer. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de opleiding ADHD-coach, met de infoavond van 18 januari in Leusden en de start op 8 maart. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "De opleiding ADHD-coach en de andere opleidingen",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie zeven actieve advertenties, allemaal rond de infoavond van de opleiding ADHD-coach. Voor de andere opleidingen, zoals Effectief met ADHD en NLP Practitioner voor Neurodiversiteit, zag ik geen advertenties.",
+"waarom_jullie": "Sinds 2004 een eigen, mensgerichte aanpak van Cathelijne Wildervanck, een CPION-erkende post-hbo opleiding ADHD-coach van 20 dagen op locatie, en een opleiding die bewust niet schools maar speels is.",
+"kans": "Elke opleiding heeft eigen startdata en infoavonden, dus elke start kan een eigen korte reeks advertenties krijgen, met een paar mails voor wie zich voor de infoavond aanmeldt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Niet schools, maar speels", "invalshoek": "het gevoel", "vraag": "Is dit weer zo'n schoolse opleiding?", "waarom": "Jullie eigen belofte 'niet schools, maar speels' als doorgestreept woord over een foto van drie deelnemers die samen oefenen."},
+{"fase": "TOF", "ref": "N01", "titel": "Je leert ook veel over jezelf", "invalshoek": "iemand zoals ik", "vraag": "Wat heeft het anderen gebracht?", "waarom": "Drie boogvensters met foto's uit de opleiding en de letterlijke quote van Anouk, deelnemer ADHD-coach, van jullie site."},
+{"fase": "MOF", "ref": "N05", "titel": "Veel ADHD in je werk?", "invalshoek": "vraag en antwoord", "vraag": "Is deze opleiding ook iets voor mijn werk?", "waarom": "Links het onderwijs, de zorg en re-integratie, zoals jullie site ze noemt, rechts de opleiding ADHD-coach met een foto van twee trainers."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo word je ADHD-coach", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet het traject eruit?", "waarom": "Vier stappen van infoavond naar 20 opleidingsdagen in blokken van 2, het certificaat Professioneel ADHD Coach en een eigen profiel op ADHDcoach.nl."},
+{"fase": "BOF", "ref": "N10", "titel": "Alles zit erin", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een prijskaartje over jullie groepsfoto: € 3.950 met 20 opleidingsdagen, lunches, koffie en thee, reader, WhatsApp-groep en betalen in 4 termijnen."},
+{"fase": "BOF", "ref": "N17", "titel": "Schrijf je nog niet in", "invalshoek": "zekerheid", "vraag": "Durf ik dit zomaar te kiezen?", "waarom": "Een omgekeerde kop die naar de vrijblijvende infoavond van 18 januari in Leusden stuurt, met de online avond van 11 februari en het gratis adviesgesprek, met trainer Heleen Langeveld."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "Kennismaakmail", "onderwerp": "Omdat jezelf zijn werkt", "kop": "Omdat jezelf zijn werkt.", "tekst": "Een welkomstmail met jullie slogan, vier opleidingen als menukaart met startdatum en prijs, en een quote van Kim over Effectief met ADHD.", "punten": ["Slogan en foto uit de opleiding", "Vier opleidingen met start en prijs", "Quote van deelnemer Kim"]},
+{"ref": "M05", "type": "Infoavondmail", "onderwerp": "Eerst sfeer proeven?", "kop": "Eerst sfeer proeven?", "tekst": "Een mail met de infoavonden in Leusden, online en Zoetermeer, hoe het opleidingsjaar eruitziet en een quote van Cathelijne Wildervanck.", "punten": ["Drie infoavonden en de start op 8 maart", "Het jaar in drie stappen", "Prijs en termijnen zoals op de site"]}
+],
+"refs": {"ads": ["P11", "P22", "P16", "P17", "P24", "P12"], "mails": ["M07", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
