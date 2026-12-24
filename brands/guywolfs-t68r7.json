@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "guywolfs-t68r7",
+ "merk": "Guy Wolfs Hoveniers",
+ "domein": "guywolfs.nl",
+ "lead_id": "SP-guywolfs.nl",
+ "lane": "verbouw",
+ "accent": "#6e7166",
+ "kop": "Zes advertenties voor Guy Wolfs Hoveniers, klaar om te testen.",
+ "kop_kort": "Guy Wolfs Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe of vernieuwde tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Guy Wolfs, sinds 1974 tuinen vanuit Eijsden, een eigen werkplaats voor rvs en hardsteen en een 4.8 uit 34 recensies: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud uit Eijsden",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een kennismakingsgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien op dit moment advertenties van jullie, vooral rond tuinadvies en jullie jaren vakmanschap. De 4.8 uit 34 recensies en jullie projecten zag ik daar niet terug, en op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1974 tuinarchitecten en hoveniers onder één dak in Eijsden, met een eigen werkplaats voor rvs-pergola's en hardstenen bloembakken, ontwerpen in 3D en een 4.8 uit 34 recensies.",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een gesprek plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een daktuin voor lange avonden.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "Jullie daktuin in Maastricht bij avond, als nummer in een muziekspeler: het moment dat je er 's avonds nog zit, niet de bestrating."},
+  {"fase": "TOF", "ref": "N06", "titel": "Tuinarchitecten en hoveniers onder één dak.", "invalshoek": "de makers", "vraag": "Wie doet wat?", "waarom": "Ontwerpen, maken, aanleggen en onderhouden als vier modi over een van jullie tuinen, met Mathijs en zijn team van ca. 17 vakmensen."},
+  {"fase": "MOF", "ref": "N03", "titel": "Liever niet / Bij ons", "invalshoek": "probleem en oplossing", "vraag": "Waar zie ik tegenop?", "waarom": "Verrassingen achteraf en losse vakmensen links, rechts jullie werkwijze: eerst een ontwerp in 3D, daarna legt het eigen team alles aan."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in deze tuin zit.", "invalshoek": "transparantie", "vraag": "Wat krijg ik eigenlijk?", "waarom": "Jullie achtertuin in Berg en Terblijt als etiket: vijver met waterwand, natuursteen, lounge op een vlonder, stapstenen en bloeiende borders."},
+  {"fase": "BOF", "ref": "N17", "titel": "Plan dit gesprek niet,", "invalshoek": "zekerheid", "vraag": "Zit ik dan meteen ergens aan vast?", "waarom": "Mathijs in beeld, met wat jullie site belooft: een kennismaking zonder kosten, garantie van de VHG en een echte review van Ernst."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud.", "invalshoek": "alles in één", "vraag": "Kunnen jullie alles doen?", "waarom": "De designtuin in Stein groot, met daaronder ontwerp, aanleg en onderhoud, en jullie werkgebied in heel Nederland en België."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Guy Wolfs Hoveniers", "kop": "Welkom bij Guy Wolfs Hoveniers.", "tekst": "Een welkomstmail met vier iconen voor jullie werkwijze, Mathijs en het eigen team, jullie cijfers in het kort en twee projecten.", "punten": ["Vier iconen", "Mathijs en het team", "In het kort: 1974, ca. 17, 4.8"]},
+  {"ref": "M03", "type": "Kennismaken", "onderwerp": "Klaar voor een tuin met karakter?", "kop": "Klaar voor een tuin met karakter?", "tekst": "Een mail rond het kennismakingsgesprek, met drie echte reviews als handgeschreven notities, de eigen werkplaats en onderhoud na de aanleg.", "punten": ["Gesprek plannen", "Drie echte reviews", "Gemaakt in Eijsden"]}
+ ],
+ "refs": {"ads": ["P31", "P06", "P16", "P27", "P12", "P23"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

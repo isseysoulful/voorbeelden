@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "betergroen-bx56s",
+ "merk": "Beter Groen",
+ "domein": "betergroen.nl",
+ "lead_id": "SP-betergroen.nl",
+ "lane": "verbouw",
+ "accent": "#162013",
+ "kop": "Zes advertenties voor Beter Groen, klaar om te testen.",
+ "kop_kort": "Beter Groen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin, een zwembad of zwemvijver denken, gemaakt met foto's, 3D-beelden en informatie van jullie eigen site.",
+ "noot": "Hoi team Beter Groen, al meer dan 35 jaar exclusieve tuinen vanuit Udenhout, een tuinplan op maat met 3D-beelden en tarieven die gewoon op de site staan: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Udenhout",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een intake te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 16 advertenties van jullie, allemaal vacatures rond april 2026, en nu staat er niets actief. Advertenties voor mensen die een tuin willen laten maken zag ik niet, en op de site vond ik geen nieuwsbrief.",
+ "waarom_jullie": "Al meer dan 35 jaar unieke tuinen met een exclusieve, natuurlijke uitstraling, een team van 15 en elk tuinplan op maat, met 3D-beelden vooraf.",
+ "kans": "Jullie gebruiken Meta nu alleen om mensen te werven. Een tuin of zwemvijver kiest iemand niet in een week: zes verschillende redenen houden jullie in beeld bij mensen in de regio tot ze een intake plannen, en een nieuwsbrief houdt oriënteerders warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Uw droomtuin, onze passie.", "invalshoek": "het gevoel", "vraag": "Hoe zou mijn tuin kunnen zijn?", "waarom": "Jullie eigen motto over een volle foto van een zwembadtuin, met ontwerp, zwembad of zwemvijver en onderhoud als keuzes eronder."},
+  {"fase": "TOF", "ref": "N06", "titel": "35+ jaar tuinen waarin tuindromen tot leven komen.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Eén groot getal, meer dan 35 jaar, met jullie team van 15 en een hovenier aan het werk: de mensen achter de tuinen."},
+  {"fase": "MOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud in één hand.", "invalshoek": "alles-in-één", "vraag": "Moet ik alles zelf regelen?", "waarom": "Drie bogen: een 3D-ontwerp, een aangelegde tuin en onderhoud aan een haag. Van het eerste idee tot de nazorg, zoals jullie het zelf zeggen."},
+  {"fase": "MOF", "ref": "N05", "titel": "Zwembad of zwemvijver?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat past bij mijn tuin?", "waarom": "De vraag die veel tuinbezitters googelen als kop, met een zwembad en een zwemvijver van jullie eigen site eronder: jullie leggen ze allebei aan."},
+  {"fase": "BOF", "ref": "N07", "titel": "Uw tuinontwerp in 2D of 3D.", "invalshoek": "varianten met prijs", "vraag": "Wat kost het?", "waarom": "Jullie eigen tarieven naast elkaar: 2D vanaf 675 euro, 3D vanaf 1.450 euro, met een van jullie 3D-beelden eronder."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst koffie, dan uw tuin.", "invalshoek": "zekerheid", "vraag": "Wat is de eerste stap?", "waarom": "De intake als drie briefjes: op jullie kantoor in Udenhout, met een moodboard, daarna inmeten. Een kleine, duidelijke eerste stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Wij volgen niet, wij creëren", "kop": "Wij volgen niet, wij creëren", "tekst": "Een welkomstmail met een grote kop: een tuinplan op maat, eerst zien in 3D, Martijn over ontzorgen van idee tot nazorg, een zwembad met poolhouse en zwemvijvers.", "punten": ["Tuinplan op maat", "3D-beelden vooraf", "Echt project"]},
+  {"ref": "M05", "type": "Werkwijze", "onderwerp": "Van droom tot uitvoering", "kop": "Van droom tot uitvoering", "tekst": "Een mail in vier momenten: intake, inmeten, ontwerp en aanleg, met de echte vanafprijzen voor 2D en 3D, bedrijfstuinen en onderhoud.", "punten": ["Vier stappen", "Vanafprijzen", "Ook voor bedrijven"]}
+ ],
+ "refs": {"ads": ["P06", "P13", "P22", "P01", "P17", "P10"], "mails": ["M11", "M05"]},
+ "prijzen": "aanvraag",
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
