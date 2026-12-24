@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "wisse-snd8y",
+ "merk": "Versatelier Wisse",
+ "domein": "versvanwisse.nl",
+ "lead_id": "SP-versvanwisse.nl",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#cb5b47",
+ "kop": "Zes advertenties voor Versatelier Wisse, klaar om te testen.",
+ "kop_kort": "Slagerij, traiteur, kaas en lunch in Huijbergen, een familiebedrijf sinds 1908, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Versatelier Wisse, een nieuwe winkel aan het Canadaplein, vlees dat jullie elke dag zelf uitkiezen, eigen worst, een lunchhoek en broodjes die jullie online laten bestellen en bezorgen: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "vlees uit eigen atelier, eigen worst, dagverse maaltijden, kaas en belegde broodjes, in de winkel in Huijbergen en online te bestellen om op te halen of te laten bezorgen",
+ "product": {
+  "naam": "Versatelier Wisse",
+  "tekst": "Dezelfde winkel, zes verschillende redenen om langs te komen of online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stond op 24-12-2026 één actieve advertentie van Slagerij Wisse. Over de broodjes die jullie bezorgen of de nieuwe lunchhoek ging er geen.",
+ "waarom_jullie": "Een familiebedrijf dat in 1908 begon, nu met de vijfde generatie in een nieuwe winkel aan het Canadaplein, met vlees dat elke dag zelf wordt uitgekozen, eigen worst en broodjes die online te bestellen zijn.",
+ "kans": "Er draait nu één advertentie, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl de lunchbezorging en de vaste klanten van de nieuwe winkel zich daar goed voor lenen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Wie haalt er vandaag broodjes?",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Wie haalt de lunch?",
+   "waarom": "De vraag die op elk kantoor valt, met een handgeschreven antwoord: niemand, ze worden bezorgd. Van maandag tot en met zaterdag tussen 11.30 en 12.00 uur."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Vijf generaties slagers, sinds 1908.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zijn dit eigenlijk?",
+   "waarom": "Een herinnering op het vergrendelscherm, vlees halen bij Wisse, over een foto van jullie team achter de toonbank, met het verhaal sinds 1908."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo bestelt u uw lunch.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe werkt dat bestellen?",
+   "waarom": "Drie plakbriefjes rond jullie club kip: online kiezen, minimaal 1 uur van tevoren, ophalen of laten bezorgen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Vlees, zelf uitgekozen.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar komt het vlees vandaan?",
+   "waarom": "Besteld wordt doorgestreept: jullie kiezen het vlees elke dag zelf uit, zoveel mogelijk van boeren uit de buurt, boven een foto van de nieuwe toonbank."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Lunch voor de hele ploeg.",
+   "invalshoek": "varianten",
+   "vraag": "Wat kost een lunch voor een overleg?",
+   "waarom": "Een prijskaartje aan jullie assortiment broodjes: enkelvoudig belegd voor € 34,95, luxe belegd voor € 39,95."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Ophalen of laten bezorgen, u kiest.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan het ook bezorgd worden?",
+   "waarom": "De winkel boven, drie favorieten met hun prijs eronder, en de bezorgafspraken van de site: tussen 11.30 en 12.00 uur, vanaf € 20,00."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Routine in stappen",
+   "onderwerp": "Uw lunch, zonder gedoe",
+   "kop": "Lunch bestellen in drie stappen",
+   "tekst": "Een mail die laat zien hoe makkelijk de lunch geregeld is: drie stappen, vier favorieten met prijs, het assortiment voor overleggen en de lunchhoek in de winkel.",
+   "punten": [
+    "Drie stappen van kiezen tot bezorgen",
+    "Vier broodjes met prijs",
+    "Lunchhoek met koffie van Chatwick"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Vijf generaties, één vak",
+   "kop": "Van huisslachter in 1908 tot het Canadaplein",
+   "tekst": "Een mail over het familiebedrijf: de vijfde generatie, vlees dat elke dag zelf wordt uitgekozen, worst uit eigen atelier en de nieuwe winkel.",
+   "punten": [
+    "Sinds 1908, eerste winkel in 1978",
+    "Zelf uitgekozen, van boeren uit de buurt",
+    "Slagerij, traiteur, kaas en lunch onder één dak"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P30",
+   "P05",
+   "P10",
+   "P11",
+   "P24",
+   "P23"
+  ],
+  "mails": [
+   "M01",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
