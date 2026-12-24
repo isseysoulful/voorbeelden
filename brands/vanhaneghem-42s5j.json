@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "vanhaneghem-42s5j",
+ "merk": "Van Haneghem",
+ "domein": "vanhaneghem.nl",
+ "lead_id": "SP-vanhaneghem.nl",
+ "lane": "verbouw",
+ "accent": "#105736",
+ "kop": "Zes advertenties voor Van Haneghem, klaar om te testen.",
+ "kop_kort": "Van Haneghem, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin of terras denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Van Haneghem, sinds 1965 een familiebedrijf in Heiloo, met de derde generatie inmiddels in het team en tuinen van de stad tot de kust: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg, onderhoud en de winkel in Heiloo",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een gesprek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu advertenties van jullie per meubelmerk. Voor de tuinen zelf zag ik er geen, en op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1965 een familiebedrijf in Heiloo, nu met de derde generatie in het team, één aanspreekpunt en specialisten van tekenaar tot boomverzorger.",
+ "kans": "Een nieuwe tuin kiest niemand in een week. Zes verschillende redenen houden jullie in beeld tot iemand een gesprek aanvraagt, en een nieuwsbrief houdt oriënteerders en bestaande klanten warm tot het voorjaar.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een tuin die met de seizoenen meebeweegt.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe voelt zo'n tuin?",
+   "waarom": "Jullie eigen zin uit de werkwijze, met een foto van een landschappelijke tuin die vanaf de rand het beeld in schuift."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Elke tuin is een unicum.",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Past dit ook bij mijn plek?",
+   "waarom": "Stad, kust en landschap in drie bogen: drie van jullie projecten laten zien dat elke plek een eigen ontwerp krijgt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Vloeiend samenspel van elementen.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat zit er in zo'n tuin?",
+   "waarom": "Jullie project met aantekeningen: de zwemfaciliteiten, de gelaagde borders en de villa die deel wordt van de tuin."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Aan de kust: robuust en natuurlijk.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Kan dat bij wind en zout?",
+   "waarom": "Links wat een kusttuin lastig maakt (wind, zout, zon), rechts jullie onderhoudsarme kusttuin als antwoord."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N06",
+   "titel": "Generaties groen.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Jullie familieportret als post: sinds 1965 een familiebedrijf, inmiddels met de derde generatie in het team."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Begin niet aan uw tuin, tenzij...",
+   "invalshoek": "zekerheid",
+   "vraag": "Weet ik vooraf waar ik aan toe ben?",
+   "waarom": "Een omgekeerde kop met jullie werkwijze als belofte: eerst een schetsontwerp, daarna een gespecificeerde prijsopgave en één aanspreekpunt."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Welkom",
+   "onderwerp": "Uw droomtuin begint met een gesprek",
+   "kop": "Uw droomtuin begint met een gesprek",
+   "tekst": "Een welkomstmail met jullie werkwijze in drie iconen (ontwerp, aanleg, onderhoud), één aanspreekpunt, het dakterras boven de stad en een uitnodiging voor de winkel in Heiloo.",
+   "punten": [
+    "Ontwerp, aanleg, onderhoud",
+    "Eén aanspreekpunt",
+    "Kom langs in Heiloo"
+   ]
+  },
+  {
+   "ref": "M04",
+   "type": "Inspiratie",
+   "onderwerp": "Elke tuin is een unicum",
+   "kop": "Elke tuin is een unicum",
+   "tekst": "Een inspiratiemail met stad, kust en landschap in drie cirkels, de kussens op maat uit jullie atelier en de merken uit de winkel.",
+   "punten": [
+    "Stad, kust of landschap",
+    "Kussens op maat",
+    "Merken in de winkel"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P35",
+   "P22",
+   "P01",
+   "P16",
+   "P08",
+   "P12"
+  ],
+  "mails": [
+   "M10",
+   "M04"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
