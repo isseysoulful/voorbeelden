@@ -1,0 +1,119 @@
+{
+"v": 9,
+"slug": "counselling-t73hq",
+"merk": "Academie voor Coaching en Counselling",
+"domein": "counselling.nl",
+"lead_id": "SP-counselling.nl",
+"lane": "opleidingen",
+"accent": "#C9362A",
+"kop": "Zes advertenties voor de Academie voor Coaching en Counselling, klaar om te testen.",
+"kop_kort": "Van de eerste twijfel tot de start in maart, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's, de woorden van jullie studenten en de informatie van jullie site.",
+"noot": "Hoi team ACC, jullie leiden sinds 1996 coaches en counsellors op, klassikaal in Amsterdam, Rotterdam en Utrecht en live online. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond Coaching en Counselling Jaar 1, de open dag van 6 februari en de start in maart, met jullie eigen docentfoto's en de woorden van jullie studenten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Coaching en Counselling Jaar 1",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+2,
+6
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu twaalf advertenties van jullie, allemaal voor de open dag, de online open avond en de online infosessie, een deel in het Engels. Op de site kun je je aanmelden voor jullie nieuwsbrief en een studiegids aanvragen.",
+"waarom_jullie": "Een NRTO-keurmerk en CRKBO-registratie, een post-hbo Jaar 1 dat door de SKB is geaccrediteerd, vaste docenten per groep en lessen in drie steden en live online.",
+"kans": "Jullie advertenties gaan nu over de open dag en infosessies. Jullie site heeft genoeg om ook de opleiding zelf te laten zien: de lesdagen, de vaste startdata in maart, de prijs met alles erin en wat studenten zeggen, zoals \"Ik voel mij geen nummer\".",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N06",
+"titel": "Het is de therapeut, niet de therapie.",
+"invalshoek": "de maker",
+"vraag": "Is coachen iets voor mij?",
+"waarom": "Docent Liesbeth Groen-Gitz groot in beeld, met de quote die jullie zelf op de site gebruiken: in Jaar 1 ontdek je eerst wie jij bent als coach."
+},
+{
+"fase": "TOF",
+"ref": "N03",
+"titel": "Herken je dit?",
+"invalshoek": "probleem en oplossing",
+"vraag": "Past deze opleiding bij waar ik nu sta?",
+"waarom": "De drie soorten studenten die jullie zelf noemen, de switchers, de begeleiders en de hulpverleners, tegenover Jaar 1, met de studiegids als volgende stap."
+},
+{
+"fase": "MOF",
+"ref": "N15",
+"titel": "11 lesdagen",
+"invalshoek": "hoe het werkt",
+"vraag": "Wat leer ik precies?",
+"waarom": "Vier lesdagen uit jullie programma als een rij schermknoppen op jullie open-dagfoto, van houding van de coach tot het praktijkexamen."
+},
+{
+"fase": "MOF",
+"ref": "N09",
+"titel": "Zo ziet Jaar 1 eruit",
+"invalshoek": "transparantie",
+"vraag": "Kan ik dit naast mijn werk?",
+"waarom": "Docent Roos de Haan met handgeschreven pijltjes naar de feiten: groepen van 10 tot 18, post-hbo, 8-10 uur per week en de SKB-accreditatie."
+},
+{
+"fase": "BOF",
+"ref": "N17",
+"titel": "Schrijf je niet in, tenzij...",
+"invalshoek": "zekerheid",
+"vraag": "Hoe weet ik of het klikt?",
+"waarom": "Een omgekeerde kop die naar de gratis open dag van zaterdag 6 februari 2027 in Utrecht stuurt, met docent Susanne Graf."
+},
+{
+"fase": "BOF",
+"ref": "N10",
+"titel": "Alles zit erin",
+"invalshoek": "alles-in-één",
+"vraag": "Wat kost het echt?",
+"waarom": "De prijs van € 3.897 op een label, met de drie termijnen en wat er allemaal bij inbegrepen is, op een foto van docent Geesje Bluijssen."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M11",
+"type": "Welkom",
+"onderwerp": "Sinds 1996 leiden we coaches op",
+"kop": "Sinds 1996 leiden we coaches op",
+"tekst": "Een welkomstmail die opent met grote letters en jullie open dag, met Jaar 1 in drie getallen, drie stappen om te beginnen en twee docenten.",
+"punten": [
+"Jaar 1 in drie getallen",
+"Studiegids, open dag, groep kiezen",
+"Marjolein Knijn: \"Ik voel mij geen nummer\""
+]
+},
+{
+"ref": "M05",
+"type": "Kies je groep",
+"onderwerp": "Kies je groep voor het voorjaar",
+"kop": "Kies je groep voor het voorjaar",
+"tekst": "Een mail met de vier groepen die in maart starten, elk met de eigen docent, en daaronder de prijs, een studentquote en de open dag.",
+"punten": [
+"Amsterdam, Rotterdam, Utrecht en live online",
+"€ 3.897, in drie termijnen",
+"Open dag op 6 februari 2027"
+]
+}
+],
+"refs": {
+"ads": [
+"P33",
+"P16",
+"P06",
+"P01",
+"P12",
+"P24"
+],
+"mails": [
+"M11",
+"M05"
+]
+},
+"prijzen": "aanvraag",
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
