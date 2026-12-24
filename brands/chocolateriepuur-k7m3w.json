@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "chocolateriepuur-k7m3w",
+ "merk": "Chocolaterie Puur",
+ "domein": "chocolateriepuur.be",
+ "lead_id": "SP-chocolateriepuur.be",
+ "lane": "retail",
+ "accent": "#272727",
+ "kop": "Zes advertenties voor Chocolaterie Puur, klaar om te testen.",
+ "kop_kort": "Helemaal van nul, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Chocolaterie Puur, een chocolaterie en ijssalon die sinds 2007 alles zelf maakt, met twee eigen winkels in Geel en Turnhout en een e-shop die pralines thuis bezorgt: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "huisgemaakte pralines, chocolade en ijs uit Geel en Turnhout, in de eigen winkels en via de e-shop",
+ "product": {
+  "naam": "Chocolaterie Puur",
+  "tekst": "Dezelfde pralines, zes verschillende redenen om een doosje te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vonden we op 24-12-2026 geen eigen advertenties van Chocolaterie Puur, en op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een chocolaterie en ijssalon die sinds 2007 elke dag pralines, chocolade en ijs helemaal van nul maakt, met de meest pure en natuurlijke grondstoffen, in twee eigen winkels in Geel en Turnhout.",
+ "kans": "Er draaien geen eigen advertenties en er is geen nieuwsbrief, terwijl jullie elk feestseizoen nieuwe producten hebben en pralines iets zijn wat mensen steeds opnieuw kopen en cadeau doen. Advertenties rond de geschenkpakketten en de twee winkels, en een nieuwsbrief voor de vaste klanten, liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Ik neem er één, nog eentje.", "invalshoek": "herkenning", "vraag": "Is dit iets voor mij?", "waarom": "Een doorgestreept woord dat iedereen herkent die ooit een doos pralines opende, boven jullie eigen foto van een schaal vol pralines."},
+  {"fase": "TOF", "ref": "N02", "titel": "Puur. Echt.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik hier stoppen?", "waarom": "Jullie eigen zin van de homepage, groot over jullie foto van een chocoladetaart. Geen uitleg nodig, alleen zin krijgen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Hoe wij onze pralines maken.", "invalshoek": "transparantie", "vraag": "Wat maakt deze pralines anders?", "waarom": "Plakbriefjes rond de zeevruchten met wat jullie site zegt: helemaal van nul, pure en natuurlijke grondstoffen, elke dag vers en door Steve, bakker met chocolade als specialisatie."},
+  {"fase": "MOF", "ref": "N07", "titel": "Wat wordt uw favoriet?", "invalshoek": "varianten", "vraag": "Wat kies ik?", "waarom": "Jullie vitrine bovenaan en drie producten uit de e-shop met hun echte prijs: Snoezen, orangettes en caramel chocopasta."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een pakketje vol lekkers.", "invalshoek": "cadeau", "vraag": "Wat geef ik cadeau?", "waarom": "Een prijskaartje aan Geschenkpakket 3 uit de e-shop: € 33,80, huisgemaakt en netjes aan de deur geleverd."},
+  {"fase": "BOF", "ref": "N17", "titel": "Liever eerst proeven?", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst zien en proeven?", "waarom": "Drie boogvensters met jullie winkel en ijs. Wie twijfelt, springt binnen in Geel of Turnhout, dinsdag tot en met zaterdag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Helemaal van nul. Helemaal echt.", "kop": "Helemaal van nul. Helemaal echt.", "tekst": "Een welkomstmail die opent met een grote kop en jullie pralines, dan Steve en Kaara en de winkel, drie pralines met prijs en een uitnodiging om binnen te springen.", "punten": ["Wie Steve en Kaara zijn", "250 gr pralines, zeevruchten en Snoezen", "Koffie en iets lekkers in de winkel"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Iets lekkers voor elk moment", "kop": "Iets lekkers voor elk moment", "tekst": "Een productmail per moment: bij de koffie, als cadeau, na het eten en voor uzelf, met het bedrijfsaanbod en het ijs om mee te nemen.", "punten": ["Vier momenten met echte prijzen", "Pralines met uw logo voor bedrijven", "Literdoos ijs om mee te nemen"]}
+ ],
+ "refs": {"ads": ["P11", "P33", "P10", "P23", "P24", "P22"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
