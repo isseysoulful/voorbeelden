@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "korenbloem-x5mx5",
+ "merk": "De Korenbloem & Schaafsma",
+ "domein": "korenbloemschaafsma.nl",
+ "lead_id": "SP-korenbloemschaafsma.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#5d7a4f",
+ "kop": "Zes advertenties voor De Korenbloem & Schaafsma, klaar om te testen.",
+ "kop_kort": "Banketbakker in Sneek en Franeker, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team De Korenbloem & Schaafsma, twee banketbakkerijen met een bakkerscafé, een eigen bakkerij en een prijswinnende oranjekoek: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "taart, gebak, brood en Friese specialiteiten uit de eigen bakkerij, in de winkels in Sneek en Franeker en via de webshop",
+ "product": {
+  "naam": "De Korenbloem & Schaafsma",
+  "tekst": "Dezelfde bakkerij, zes verschillende redenen om iets lekkers te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren al op Meta, en de nieuwsbrief in de footer vraagt alleen om een e-mailadres, zonder te zeggen wat je ervoor terugkrijgt.",
+ "waarom_jullie": "Sinds 2006 de banketbakker van Franeker, sinds 2018 ook in Sneek, met alles uit eigen bakkerij volgens eigen receptuur, een prijswinnende oranjekoek en een bakkerscafé op beide plekken.",
+ "kans": "Jullie hebben twee winkels vol vaste klanten en een webshop die de volgende werkdag levert. Advertenties rond Sneek en Franeker en een nieuwsbrief met een duidelijke reden om je in te schrijven, maken van winkelklanten ook online klanten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N08", "titel": "Nieuw in de vitrine.", "invalshoek": "nieuw", "vraag": "Wat is er nieuw bij de bakker?",
+   "waarom": "De maritozzi staat als nieuw op jullie site. Als nummer in een muziekspeler, in jullie groen: het nieuwe broodje dat je even moet proberen, voor € 3,50."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2006 de bakker van Franeker.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Drie bogen met jullie eigen producten en het verhaal van jullie over-ons-pagina: Romke en Jantina sinds 2006, Sneek erbij in 2018, Jan Bert sinds 2025."},
+  {"fase": "MOF", "ref": "N09", "titel": "Uit eigen bakkerij.", "invalshoek": "transparantie", "vraag": "Is het echt zelf gemaakt?",
+   "waarom": "Een kop met de hazelnootschuimpunt en de oranjekoek tussen de woorden, en jullie eigen zin: alles wordt in eigen bakkerij gemaakt, volgens eigen receptuur."},
+  {"fase": "MOF", "ref": "N15", "titel": "Vandaag besteld, morgen klaar.", "invalshoek": "hoe het werkt", "vraag": "Hoe snel heb ik het?",
+   "waarom": "Jullie bestelregel als drie focusmodi: vóór 13.00 bestellen, de volgende werkdag klaar in Sneek of Franeker, of bezorgd."},
+  {"fase": "BOF", "ref": "N12", "titel": "Prijswinnende oranjekoek.", "invalshoek": "bewijs", "vraag": "Waarom juist bij deze bakker?",
+   "waarom": "Jullie oranjekoek won meerdere keren een prijs. Een groot woord in jullie groen achter de oranjekoektaart, met de prijs per stuk en als taart."},
+  {"fase": "BOF", "ref": "N17", "titel": "Friese koek, ook per post.", "invalshoek": "zekerheid", "vraag": "Kan ik het ook laten opsturen?",
+   "waarom": "Suikerbrood bovenaan en Fryske dúmkes, pompeblêdsjes en kaatsballen met prijs eronder: een deel van jullie assortiment gaat ongekoeld met Post.nl, dus ook buiten Friesland."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Redactionele mail", "onderwerp": "Ambacht uit Sneek en Franeker", "kop": "Ambacht uit Sneek en Franeker",
+   "tekst": "Een mail als een tijdschrift: het bakkerscafé, de Friese klassiekers en het Patisserie College, elk met een eigen foto, plus jullie geschiedenis in drie jaartallen.",
+   "punten": ["Bakkerscafé met bakkersontbijt", "Fryske dúmkes en pompeblêdsjes", "2006, 2018, 2025"]},
+  {"ref": "M12", "type": "Seizoenscollectie", "onderwerp": "De klassiekers van de bakker", "kop": "De klassiekers van de bakker",
+   "tekst": "Een mail voor elk feest: vier taarten in tegels met prijs en knop, de nieuwe maritozzi en waarom bij jullie bestellen.",
+   "punten": ["Hazelnoottaart € 16,95", "Oranjekoektaart vanaf € 17,95", "Nieuw: maritozzi € 3,50"]}
+ ],
+ "refs": {"ads": ["P31", "P22", "P34", "P06", "P19", "P23"], "mails": ["M02", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
