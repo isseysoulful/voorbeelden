@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "sukerbuyc-tghxa",
+ "merk": "Sukerbuyc",
+ "domein": "sukerbuyc.be",
+ "lead_id": "SP-sukerbuyc.be",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#8a3b2a",
+ "kop": "Zes advertenties voor Sukerbuyc, klaar om te testen.",
+ "kop_kort": "Pralines uit het atelier aan de Katelijnestraat, sinds 1977, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Sukerbuyc, een familiezaak in de derde generatie, een chef die Belgische chocolade op twee Wereldtentoonstellingen vertegenwoordigde, een winkel die 7 dagen per week open is en een webshop met dozen vanaf € 10: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "handgemaakte pralines, truffels en repen uit het eigen atelier in Brugge, in de winkel aan de Katelijnestraat en via de webshop",
+ "product": {
+  "naam": "Sukerbuyc",
+  "tekst": "Hetzelfde atelier, zes verschillende redenen om een doos te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23-12-2026 zes eerdere advertenties van Sukerbuyc, maar geen enkele actief, en op de site vond ik geen plek om je in te schrijven voor een nieuwsbrief.",
+ "waarom_jullie": "Een chocolaterie in hartje Brugge die in 1977 begon en nu door Elise, de derde generatie, en chef Kristoff wordt geleid, erkend door Gault&Millau, met alles met de hand gemaakt in het eigen atelier.",
+ "kans": "Er komen elke dag bezoekers in de winkel, maar wie thuis is, hoort daarna niets meer van jullie: er is geen nieuwsbrief en er draaien geen advertenties. Advertenties die naar de dozen in de webshop leiden en een nieuwsbrief voor wie al eens langs is geweest liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Derde generatie chocolatiers, sinds 1977.", "invalshoek": "de maker", "vraag": "Wie maakt deze pralines?", "waarom": "Elise en chef Kristoff voor de winkel, als foto in een wit kader op jullie bordeauxrood. Het verhaal van de drie generaties staat op jullie over-ons-pagina."},
+  {"fase": "TOF", "ref": "N02", "titel": "Een hap chocolade is een vleugje geschiedenis.", "invalshoek": "het gevoel", "vraag": "Waarom deze chocolade?", "waarom": "De zin uit jullie eigen footer, met PRALINE groot in bordeaux boven de open Luxedoos. Rustig, in jullie letters EB Garamond en Zen Kaku Gothic."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waarom onze pralines anders smaken", "invalshoek": "transparantie", "vraag": "Wat maakt het anders?", "waarom": "Een notitie met vier feiten van jullie site: met de hand in het eigen atelier, kleine hoeveelheden, Gault&Millau en sinds 1977, met de rijen pralines eronder."},
+  {"fase": "MOF", "ref": "N14", "titel": "Brugge in een blik: de Zwaan doos.", "invalshoek": "kenmerken", "vraag": "Wat zit erin?", "waarom": "De open Zwaan doos met lijntjes naar wat hem bijzonder maakt: de zwaan op het deksel, 9 handgemaakte pralines, Chef's choice. Met prijs en knop."},
+  {"fase": "BOF", "ref": "N07", "titel": "4, 20 of 36 pralines.", "invalshoek": "varianten", "vraag": "Welke doos past?", "waarom": "De drie Luxedozen met hun prijs naast elkaar: 4 stuks voor € 10, 20 voor € 30, 36 voor € 50. Kiezen wordt makkelijk."},
+  {"fase": "BOF", "ref": "N17", "titel": "Winkel dicht? De webshop niet.", "invalshoek": "zekerheid", "vraag": "Kan ik ook online bestellen?", "waarom": "Jullie eigen zin over de webshop, als focusmodus-lijst over een foto van de winkel: open 7/7, de webshop en verzending met DHL."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Luxedoos, Zwaan doos of botertruffels?", "kop": "De Luxedoos", "tekst": "Een mail in bordeaux, zand en zwart: de Luxedoos, de Zwaan doos en de botertruffels in drie blokken met stickers.", "punten": ["Luxedoos vanaf € 10", "Zwaan doos € 18", "Botertruffels € 15"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Sinds 1977 aan de Katelijnestraat", "kop": "Sinds 1977 aan de Katelijnestraat", "tekst": "Een mail over Elise en chef Kristoff: drie generaties, kleine hoeveelheden en drie dozen uit de winkel met prijs.", "punten": ["Het verhaal van drie generaties", "Chef Kristoff", "Drie dozen met prijs"]}
+ ],
+ "refs": {"ads": ["P21", "P19", "P09", "P02", "P34", "P06"], "mails": ["M09", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
