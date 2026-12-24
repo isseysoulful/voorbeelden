@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "toplijn-uhtuy",
+ "merk": "Toplijn",
+ "domein": "toplijn.nl",
+ "lead_id": "SP-toplijn.nl",
+ "lane": "verbouw",
+ "accent": "#8c5f3c",
+ "kop": "Zes advertenties voor Toplijn, klaar om te testen.",
+ "kop_kort": "Toplijn, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe keuken of maatwerk in huis denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Toplijn, sinds 1980 keukens bouwen in jullie eigen werkplaats in Den Bosch, met elf vakmensen van ontwerp tot montage: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde keukens",
+ "product": {
+  "naam": "Keukens en interieur op maat uit 's-Hertogenbosch",
+  "tekst": "Dezelfde keukens en dezelfde werkplaats, zes verschillende redenen om langs te komen in de showroom. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu vijf keukenadvertenties van jullie, carrousels die sinds juli en september draaien. Een nieuwsbrief voor mensen die nog aan het oriënteren zijn, zag ik niet op de site.",
+ "waarom_jullie": "Sinds 1980 keukens en meubels op maat uit jullie eigen werkplaats in 's-Hertogenbosch, met een vast montageteam en een heldere prijsopbouw.",
+ "kans": "Een keuken kiest niemand in een week. Zes verschillende redenen houden jullie in beeld tot iemand een showroombezoek plant, en een nieuwsbrief houdt mensen warm die nog aan het oriënteren zijn.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Tot op de millimeter.", "invalshoek": "het gevoel", "vraag": "Hoe voelt een keuken op maat?", "waarom": "Jullie eigen woorden over vakmanschap als grote kop, over de koffiecorner uit het project Zachte lijnen, zonder kader of paneel."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1980 gebouwd in onze eigen werkplaats.", "invalshoek": "de maker", "vraag": "Wie bouwt mijn keuken?", "waarom": "Twee meldingen op een telefoon uit jullie eigen stappenplan, productie en plaatsing, boven een foto uit jullie werkplaats."},
+  {"fase": "MOF", "ref": "N09", "titel": "Warm noten, tot in de nerf.", "invalshoek": "transparantie", "vraag": "Waar is hij van gemaakt?", "waarom": "Het project Warm noten met vier details uit jullie projectbeschrijving: het fineer, de wijnkast, de nissen en het werkblad van composiet marmer."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van schets tot keuken, in acht stappen.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Een opgeleverde keuken met vier van jullie acht stappen eronder, met de zin die vertrouwen geeft: pas als je 100% achter alle keuzes staat, gaan jullie bouwen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Een eerlijke prijs, zonder verrassingen.", "invalshoek": "zekerheid", "vraag": "Wat gaat het kosten?", "waarom": "Een label over de high-end keuken met wat jullie zelf beloven: heldere prijsopbouw, een vast montageteam en een eigen werkplaats, met de knop naar een showroombezoek."},
+  {"fase": "BOF", "ref": "N10", "titel": "Keuken en interieur in één stijl.", "invalshoek": "alles in één", "vraag": "Kan de rest van mijn huis erbij?", "waarom": "Eén groot woord boven het project Luxe woonbeleving: keuken en interieur uit dezelfde werkplaats, met één aanspreekpunt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Keukens met karakter", "kop": "Keukens met karakter", "tekst": "Een welkomstmail met een rij beloftes (eigen werkplaats, vast montageteam, materialen, eerlijke prijs), vier nieuwe projecten, het team en het stappenplan.", "punten": ["Vier projecten met eigen foto's", "De makers van jouw keuken", "Het stappenplan in vier regels"]},
+  {"ref": "M07", "type": "Interieur", "onderwerp": "Eén stijl, door je hele huis", "kop": "Eén stijl, door je hele huis.", "tekst": "Een interieurmail als menukaart: tv-meubel, badkamermeubel, koffiecorner en wijnkast, met de keuze tussen maatwerk en Nolte en een uitnodiging voor de showroom.", "punten": ["Maatwerk voor elke ruimte", "Maatwerk of Nolte", "Uitnodiging voor de showroom"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P29", "P23", "P24", "P19"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
