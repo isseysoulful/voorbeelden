@@ -1,0 +1,119 @@
+{
+"v": 9,
+"slug": "jongepier-f3ank",
+"merk": "Jongepier Opleidingen",
+"domein": "jongepier.nl",
+"lead_id": "SP-jongepier.nl",
+"lane": "opleidingen",
+"accent": "#1D6FA5",
+"prijzen": "aanvraag",
+"kop": "Zes advertenties voor Jongepier Opleidingen, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van het team en van geslaagde cursisten, en met de routes, startdata en kosten van jullie site.",
+"noot": "Hoi team Jongepier Opleidingen, jullie leiden sinds 1981 rijinstructeurs op, nu met de tweede generatie aan het roer. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de opleiding rijinstructeur auto, met de meeloopdag en de starts in januari. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "De opleiding rijinstructeur auto",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om de stap te zetten. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+4,
+5
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie elf actieve advertenties, aangemaakt op 20 en 21 november en 5 december. Op de site vond ik geen aanmelding voor een nieuwsbrief, terwijl de studiegids en het adviesgesprek precies de mensen opleveren die nog twijfelen.",
+"waarom_jullie": "Sinds 1981 een familiebedrijf dat maar één ding doet, rijinstructeurs opleiden, met vaste docenten per fase, groepen van maximaal vijftien en alle kosten vooraf op een rij.",
+"kans": "Elke startdatum kan een eigen korte reeks advertenties krijgen, met een paar mails voor wie de studiegids aanvroeg of na de meeloopdag nog twijfelt.",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N06",
+"titel": "Twee generaties, één vak",
+"invalshoek": "de maker",
+"vraag": "Wie zit erachter?",
+"waarom": "Simon Jongepier over het hele beeld bij de lesauto, met het verhaal dat jullie zelf vertellen: sinds 1981, nu de tweede generatie."
+},
+{
+"fase": "TOF",
+"ref": "N03",
+"titel": "Toe aan ander werk?",
+"invalshoek": "probleem en oplossing",
+"vraag": "Is dit iets voor mij?",
+"waarom": "Handgeschreven briefjes met wat jullie eigen 'Herken je dit?' noemt, rond een foto van een geslaagde cursist, met de gratis meeloopdag als knop."
+},
+{
+"fase": "MOF",
+"ref": "N15",
+"titel": "Zo word je rijinstructeur",
+"invalshoek": "hoe het werkt",
+"vraag": "Hoe ziet de opleiding eruit?",
+"waarom": "Lijntjes naar de stappen van jullie route: fase 1, fase 2, 40 uur stage en de WRM-pas, met de duur van regulier en spoed."
+},
+{
+"fase": "MOF",
+"ref": "N09",
+"titel": "Dit zijn je docenten",
+"invalshoek": "transparantie",
+"vraag": "Van wie krijg ik les?",
+"waarom": "Rien groot in beeld en Ilse, Arjen en Ronald eronder, met hun fase uit jullie teampagina en de groepen van maximaal 15."
+},
+{
+"fase": "BOF",
+"ref": "N10",
+"titel": "Examens zitten erin",
+"invalshoek": "alles-in-één",
+"vraag": "Wat kost het echt?",
+"waarom": "De totaalprijs vanaf 1 januari groot in beeld, opgesplitst in cursus en IBKI-examens, zonder inschrijfgeld en met betalen in termijnen."
+},
+{
+"fase": "BOF",
+"ref": "N17",
+"titel": "Eerst meelopen",
+"invalshoek": "zekerheid",
+"vraag": "Zit ik meteen vast?",
+"waarom": "Twee meldingen over de gratis meeloopdag: je zit bij een echte les en ze bellen je niet na. Precies wat jullie zelf beloven."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M11",
+"type": "Welkomstmail",
+"onderwerp": "Sinds 1981 één vak",
+"kop": "Sinds 1981 één vak.",
+"tekst": "Een welkomstmail die opent met grote letters en Simon bij de lesauto, daarna de route in vier stappen, een geslaagde cursist en het adviesgesprek met Simon.",
+"punten": [
+"De route in vier stappen",
+"Je gesprek met Simon",
+"1981, maximaal 15, 40 uur stage"
+]
+},
+{
+"ref": "M04",
+"type": "Routemail",
+"onderwerp": "Kies de route die bij je leven past",
+"kop": "Kies de route die bij je leven past.",
+"tekst": "Een mail met de drie routes naast elkaar, de docenten in cirkels en de totaalprijs met examens.",
+"punten": [
+"Spoed, regulier of zelfstudie",
+"Je docenten",
+"Gratis meeloopdag"
+]
+}
+],
+"refs": {
+"ads": [
+"P33",
+"P10",
+"P02",
+"P23",
+"P34",
+"P05"
+],
+"mails": [
+"M11",
+"M04"
+]
+},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
