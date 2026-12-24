@@ -1,0 +1,85 @@
+{
+ "v": 9,
+ "slug": "fysiomedix-5n47s",
+ "merk": "Fysiomedix",
+ "domein": "fysiomedix.nl",
+ "lead_id": "SP-fysiomedix.nl",
+ "lane": "diensten",
+ "accent": "#192c4d",
+ "kop": "Zes advertenties voor Fysiomedix, klaar om te testen.",
+ "kop_kort": "Fysiomedix Fit verdient ook advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Fysiomedix, sinds 2018 twee praktijken, in Heerhugowaard en in 't Veld, met sportfysiotherapie, flywheel training en jullie eigen Fysiomedix Fit. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Fysiotherapie, sportfysiotherapie, flywheel training en Fysiomedix Fit",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu drie advertenties, over fysio zonder wachtlijst, knieklachten en sportfysiotherapie voor 55-plussers. Fysiomedix Fit, fitness onder begeleiding van een fysiotherapeut voor € 35,00 per maand, kwam ik in geen van jullie 17 advertenties van dit jaar tegen.",
+ "waarom_jullie": "Een fysiotherapiepraktijk met twee vestigingen, in Heerhugowaard en 't Veld, met twee sportfysiotherapeuten, flywheel training, contracten met alle zorgverzekeraars en een eigen fitnessaanbod onder begeleiding.",
+ "kans": "Jullie advertenties gaan nu alleen over klachten, terwijl Fysiomedix Fit een abonnement is dat patiënten na hun behandeling kan vasthouden, en een nieuwsbriefaanmelding zag ik niet op de site.",
+ "advertenties": [
+  {
+   "fase": "TOF", "ref": "N03",
+   "titel": "Zelf maar wat proberen. Trainen met een fysio erbij.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Kan ik wel sporten met mijn klachten?",
+   "waarom": "Twee doorgestreepte regels die iedereen herkent die na een blessure maar wat probeert, en dan jullie antwoord: Fysiomedix Fit, met een schema dat past bij je klachten."
+  },
+  {
+   "fase": "TOF", "ref": "N02",
+   "titel": "Samen weer in beweging.",
+   "invalshoek": "het gevoel",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie eigen foto van een fysiotherapeut die naast iemand meeloopt, over het hele beeld, met jullie slogan in andere woorden: samen weer fit."
+  },
+  {
+   "fase": "MOF", "ref": "N15",
+   "titel": "Zo werkt Fysiomedix Fit.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat zo'n training?",
+   "waarom": "Plakbriefjes rond jullie oefenzaal met wat er op jullie Fit-pagina staat: een schema voor jouw klachten, kleine groepen op vaste tijden, begeleid door een fysiotherapeut."
+  },
+  {
+   "fase": "MOF", "ref": "N09",
+   "titel": "Flywheel training in 't Veld.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat is dat apparaat eigenlijk?",
+   "waarom": "Handgeschreven aantekeningen bij jullie foto van de FyzzioKinetic BOX: weerstand in eigen hand, de hele spierketen in één beweging. Iets wat alleen jullie in 't Veld hebben."
+  },
+  {
+   "fase": "BOF", "ref": "N07",
+   "titel": "Fysiomedix Fit, € 35,00 per maand.",
+   "invalshoek": "varianten met prijs",
+   "vraag": "Wat kost het?",
+   "waarom": "Een prijskaartje met jullie echte tarieven: € 35,00 per maand voor 1x per week, € 45,00 voor 2x, en een opzegtermijn van een maand."
+  },
+  {
+   "fase": "BOF", "ref": "N17",
+   "titel": "Goed om te weten over Fysiomedix.",
+   "invalshoek": "zekerheid",
+   "vraag": "Moet ik eerst naar de huisarts, en wordt het vergoed?",
+   "waarom": "Een notitie met wat mensen laat twijfelen: contracten met alle zorgverzekeraars, sportfysiotherapie zonder verwijsbrief, tot 21:00 open in Heerhugowaard. Met jullie teamfoto erbij."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11", "type": "Welkom",
+   "onderwerp": "Welkom bij Fysiomedix",
+   "kop": "Samen krijgen we u weer fit.",
+   "tekst": "Een welkomstmail voor nieuwe patiënten: van klacht tot fit in drie stappen, Fysiomedix Fit en flywheel training.",
+   "punten": ["Van klacht tot fit in drie stappen", "Fysiomedix Fit en flywheel training", "Twee praktijken, alle zorgverzekeraars"]
+  },
+  {
+   "ref": "M05", "type": "Voor elk moment",
+   "onderwerp": "Na de behandeling: blijf in beweging",
+   "kop": "Na de behandeling: blijf in beweging.",
+   "tekst": "Een mail voor bestaande patiënten: van blessure tot fit blijven, met de echte prijzen van Fysiomedix Fit.",
+   "punten": ["Sportfysio, taping, longrevalidatie en Fit", "Prijzen van Fysiomedix Fit", "MSU echografie in de praktijk"]
+  }
+ ],
+ "refs": {"ads": ["P11", "P33", "P10", "P01", "P24", "P09"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
