@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "tafelarsenaal-vzwgm",
+ "merk": "Tafelarsenaal",
+ "domein": "tafelarsenaal.nl",
+ "lead_id": "SP-tafelarsenaal.nl",
+ "lane": "retail",
+ "accent": "#232524",
+ "kop": "Zes advertenties voor Tafelarsenaal, klaar om te testen.",
+ "kop_kort": "Handgemaakte tafels uit Cruquius: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Tafelarsenaal, Willem maakt sinds 1990 tafels van massief hout in jullie atelier in Cruquius, van hout uit de regio, met ruim 120 tafels en tafelbladen op voorraad. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tafels",
+ "product": {
+  "naam": "Handgemaakte tafels van massief hout",
+  "tekst": "Dezelfde tafels, zes verschillende redenen om bij jullie te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: jullie hebben een showroom met ruim 120 tafels, maatwerk en levering binnen 1 tot 3 weken voor showroomtafels, maar op de site zag ik geen inschrijving voor een nieuwsbrief om dat soort nieuws aan bezoekers te laten weten.",
+ "waarom_jullie": "Willem Overzee begon in 1990 voor zichzelf en maakt in Cruquius handgemaakte tafels van massief hout uit de regio, met ruim 120 tafels en tafelbladen op voorraad in de showroom.",
+ "kans": "Jullie hebben veel verhalen voor losse advertenties: het atelier waar je mag kijken, hout uit de regio, zelf kiezen van maat, blad en onderstel, en showroomtafels die binnen 1 tot 3 weken thuis staan.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een arsenaal aan tafels.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waar kan ik veel tafels in het echt zien?",
+   "waarom": "Jullie kloostertafel van iepenhout groot in beeld, met een kop die speelt met jullie naam en de ruim 120 tafels op voorraad."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Willem maakt al sinds 1990 tafels.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt mijn tafel eigenlijk?",
+   "waarom": "Twee meldingen op een telefoonscherm voor jullie pand in Cruquius, met Willem als app-icoon: kom kijken in het atelier, en hout uit de regio."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Jij bepaalt hoe hij wordt.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat kan ik zelf kiezen?",
+   "waarom": "De Deens ovale eettafel met handgeschreven pijlen naar wat je bij jullie kiest: maat, tafelblad, houtsoort en onderstel. Met de echte prijs."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Hout uit de regio: aan.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar komt het hout vandaan?",
+   "waarom": "Drie schakelaars onder jullie foto uit het atelier: massaproductie uit, hout uit de regio aan, handgemaakt aan."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Tussen kerst en oud en nieuw open.",
+   "invalshoek": "seizoen",
+   "vraag": "Kan ik tussen de feestdagen nog langskomen?",
+   "waarom": "Een prijskaartje aan de eettafel van populierenhout uit de showroom, met de dagen die op jullie homepage staan: 27, 28, 29 en 30 december open."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Maanden wachten? 1 tot 3 weken.",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe snel staat mijn tafel thuis?",
+   "waarom": "Lang wachten doorgestreept, met in handschrift jullie levertijd voor showroomtafels, en de 2 jaar garantie en bezorging met montage."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M04",
+   "type": "Welkom",
+   "onderwerp": "Welkom aan tafel",
+   "kop": "Welkom aan tafel",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers: vier houtsoorten in grote cirkels, hoe je je tafel samenstelt, de quote van Carolina B en een uitnodiging voor het atelier.",
+   "punten": [
+    "Eiken, iepen, noten, populier",
+    "Zo stel je je tafel samen",
+    "Kom kijken in het atelier"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Collectie",
+   "onderwerp": "Direct uit de showroom",
+   "kop": "Direct uit de showroom",
+   "tekst": "Een collectiemail met zes tafels uit de showroom met prijs, ingedeeld in eettafels en rond en ovaal, plus de levertijd van 1 tot 3 weken.",
+   "punten": [
+    "Vier eettafels met prijs",
+    "Rond en ovaal",
+    "Thuis bezorgd en gemonteerd"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P05",
+   "P01",
+   "P03",
+   "P24",
+   "P11"
+  ],
+  "mails": [
+   "M04",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

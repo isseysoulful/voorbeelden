@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "willemsteinhov-4bwqj",
+ "merk": "Willemstein Hoveniers",
+ "domein": "willemsteinhoveniers.nl",
+ "lead_id": "SP-willemsteinhoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#566C0F",
+ "kop": "Zes advertenties voor Willemstein Hoveniers, klaar om te testen.",
+ "kop_kort": "Willemstein Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Waddinxveen, Boskoop en Gouda die aan een nieuwe of duurzamere tuin denken, gemaakt met tuinfoto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Willemstein, sinds 1985 levende tuinen, twee keer uitgeroepen tot Duurzaamste Hovenier van Nederland en een duidelijke keuze voor eik, robinia en kastanje in plaats van tropisch hardhout: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Duurzaam tuinontwerp, aanleg en onderhoud vanuit Waddinxveen en Boskoop",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een gesprek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan twee advertenties van jullie eigen pagina, gestart in januari en april 2026, en op dit moment geen actieve. Jullie verhaal over natuurlijke materialen en de prijzen voor de duurzaamste hovenier kwam ik er niet als advertentie in tegen.",
+ "waarom_jullie": "Hoveniersbedrijf sinds 1985 met een aanleg- en een onderhoudsteam, uitgeroepen tot Duurzaamste Hovenier van Nederland in 2013 en 2017, aangesloten bij NL Greenlabel en Wilde Weelde, en een transparante prijsopgave bij elk schetsontwerp.",
+ "kans": "Een tuin kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld bij mensen in het Groene Hart tot ze een offerte aanvragen, en jullie maandelijkse nieuwsbrief kan oriënteerders en onderhoudsklanten daarna warm houden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een tuin die zelf leeft.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "Drie tuinen in boogvensters: de gevlochten wilgenwand met ligstoelen, lavendel langs de vlonder en een bloemenweide. Het gevoel van een levende tuin, met één regel over hoe jullie werken."},
+  {"fase": "TOF", "ref": "N03", "titel": "Strak gazon. Bloemenweide.", "invalshoek": "probleem en oplossing", "vraag": "Kan het ook met minder maaien?", "waarom": "Jullie eigen advies van de aanlegpagina: een weidemengsel in plaats van een strak gazon, met maar drie keer maaien per jaar. Het doorgestreepte woord valt op tussen gewone tuinadvertenties."},
+  {"fase": "MOF", "ref": "N09", "titel": "Welk hout komt er in uw tuin?", "invalshoek": "transparantie", "vraag": "Waar is het van gemaakt?", "waarom": "Eik, robinia, lariks en kastanje aangevinkt, tropisch hardhout uitgezet, over jullie kastanjehouten overkapping. Laat in één beeld zien waar jullie wel en niet voor kiezen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van eerste gesprek tot levende tuin.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Jullie vier stappen van de site als stroomschema: inventarisatie, schetsontwerp, prijsopgave en aanleg, boven het vlonderpad met rudbeckia."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vooraf weten waar u aan toe bent.", "invalshoek": "zekerheid", "vraag": "Komen er nog verrassingen?", "waarom": "Wat jullie echt beloven: een transparante prijsopgave bij het schetsontwerp, meerwerk apart vermeld en een jaar garantie op materialen en werkzaamheden."},
+  {"fase": "BOF", "ref": "N12", "titel": "Twee keer de duurzaamste.", "invalshoek": "bewijs", "vraag": "Zijn ze echt goed in duurzaam?", "waarom": "Geen verzonnen sterren, maar de prijzen die jullie zelf noemen: Duurzaamste Hovenier van Nederland in 2013 en 2017, over een weelderige border van jullie eigen site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Materialen", "onderwerp": "Hout uit de buurt, niet uit het regenwoud", "kop": "Hout uit de buurt, niet uit het regenwoud", "tekst": "Een mail over jullie materialen: kastanje, wilgenhout, eik en lariks in cirkels, daarna groen dak, waterpasserende bestrating, weidemengsel en inheemse beplanting, en een uitnodiging voor jullie eigen tuin in Waddinxveen.", "punten": ["Ons hout", "Meer natuurlijke keuzes", "Kom kijken in onze eigen tuin"]},
+  {"ref": "M07", "type": "Tuintip", "onderwerp": "Laat het blad maar liggen", "kop": "Laat het blad maar liggen", "tekst": "Een tuintip uit jullie onderhoudspagina als menukaart: wacht tot februari, knip in stukjes, snoei met beleid en voed de bodem, met het onderhoudsschema op maat als vervolgstap.", "punten": ["Zo pakt u het aan", "Liever uit handen geven?", "Twee teams"]}
+ ],
+ "refs": {"ads": ["P22", "P11", "P06", "P17", "P02", "P33"], "mails": ["M04", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
