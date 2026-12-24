@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "dancecentre-sbkj7",
+ "merk": "Dance Centre Amersfoort",
+ "domein": "dancecentreamersfoort.nl",
+ "lead_id": "SP-dancecentreamersfoort.nl",
+ "lane": "fitness",
+ "accent": "#C92F80",
+ "kop": "Zes advertenties voor Dance Centre Amersfoort, klaar om te testen.",
+ "kop_kort": "Dance Centre Amersfoort in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe dansers in Amersfoort en Nijkerk, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team DCA, wat opvalt op jullie site is hoe breed het aanbod is: van peuterdans tot Zumba en Barre Workout voor adults, acht wedstrijdteams en in januari een Open Huis waarin alle lessen gratis zijn. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde dansschool aan de Kosmonaut",
+ "product": {
+  "naam": "Dance Centre Amersfoort",
+  "tekst": "Dezelfde dansschool in Amersfoort en Nijkerk, zes verschillende redenen om een proefles te doen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een dansschool die sinds 2008 bestaat, met lessen voor peuters, jeugd en adults op meerdere locaties in Amersfoort en Nijkerk en acht wedstrijdteams die geregeld prijzen winnen.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl het Open Huis van 4 t/m 17 januari en het vervallen inschrijfgeld in januari goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Niemand is te oud om te bewegen", "invalshoek": "herkenning", "vraag": "Ben ik niet te oud om te gaan dansen?", "waarom": "Te oud doorgestreept en vervangen door jullie eigen zin dat niemand te oud is om te bewegen, met een foto van lachende adults uit de les."},
+  {"fase": "TOF", "ref": "P10", "titel": "Welke dansstijl past bij jou?", "invalshoek": "zoekvraag en antwoord", "vraag": "Welke les moet ik kiezen?", "waarom": "Plakbriefjes met vier van jullie lessen voor adults rond een foto uit de les, met de gratis proefles als knop."},
+  {"fase": "MOF", "ref": "P09", "titel": "Open Huis bij DCA", "invalshoek": "hoe het werkt", "vraag": "Hoe kan ik het eerst proberen?", "waarom": "Het Open Huis als notitie op een telefoon in drie stappen, met een foto van jullie studio."},
+  {"fase": "MOF", "ref": "P13", "titel": "8 wedstrijdteams onder één dak", "invalshoek": "transparantie", "vraag": "Is dit een serieuze dansschool?", "waarom": "Het aantal wedstrijdteams als groot getal over jullie eigen podiumfoto, zonder kader eromheen."},
+  {"fase": "BOF", "ref": "P05", "titel": "Begin in januari, zonder inschrijfgeld", "invalshoek": "een goede deal", "vraag": "Wat kost het om te beginnen?", "waarom": "Jullie januari-actie (geen inschrijfgeld en zelf de startdatum kiezen) als twee meldingen op een slotscherm."},
+  {"fase": "BOF", "ref": "P01", "titel": "Kies hoe vaak je danst", "invalshoek": "varianten", "vraag": "Welk abonnement past bij mij?", "waarom": "De drie maandabonnementen voor adults met hun echte prijzen als handgeschreven pijlen naar een foto uit de les."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Benieuwd of dansen iets voor jou is?", "kop": "Benieuwd of dansen iets voor jou is?", "tekst": "Een Open Huis-mail: zo werkt het in drie stappen, lessen voor adults, de wedstrijdteams, waarom januari een goed moment is en workshops en feestjes.", "punten": ["Open Huis in drie stappen", "Geen inschrijfgeld in januari", "Workshops en feestjes"]},
+  {"ref": "M05", "type": "Lessen per moment", "onderwerp": "Jouw week bij DCA", "kop": "Jouw week bij DCA.", "tekst": "Een mail voor adults: vier soorten lessen (dans, fit, kracht en rust) en de drie maandabonnementen met echte prijzen.", "punten": ["Vier soorten lessen", "Abonnement vanaf € 42,00 p/m", "Proefles gratis"]}
+ ],
+ "refs": {"ads": ["P11", "P10", "P09", "P13", "P05", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

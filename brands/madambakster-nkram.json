@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "madambakster-nkram",
+ "merk": "Madam Bakster",
+ "domein": "madambakster.be",
+ "lead_id": "SP-madambakster.be",
+ "lane": "retail",
+ "accent": "#672514",
+ "kop": "Zes advertenties voor Madam Bakster, klaar om te testen.",
+ "kop_kort": "Plantaardig gebakken in Gent, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Madam Bakster, een bakkerij in Gent die desserts maakt zonder room, boter, geraffineerde suiker of tarwe, helemaal plantaardig, met taarten die elk een eigen naam hebben: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "plantaardige taarten, koekjes, granola en bakmixen uit Gent, af te halen in het koffiehuis of met bpost",
+ "product": {
+  "naam": "Madam Bakster",
+  "tekst": "Dezelfde bewuste bakkerij, zes verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vonden we op 24-12-2026 geen eigen advertenties van Madam Bakster. Op de site staat wel een inschrijving voor de nieuwsbrief.",
+ "waarom_jullie": "Een artisanale bakkerij in Gent die alles plantaardig bakt, zonder room, boter, geraffineerde suiker of tarwe, enkel op bestelling, met een eigen koffiebar aan de Brabantdam.",
+ "kans": "Er draaien geen eigen advertenties, terwijl jullie producten zich goed laten zien: taarten met een eigen naam, een koekjesmix en granola die ook met bpost verstuurd worden. Advertenties rond die producten en een nieuwsbrief voor wie zich al inschreef liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "100% plantaardig.", "invalshoek": "probleem en oplossing", "vraag": "Kan taart zonder room en boter?", "waarom": "Eén groot getal van jullie site naast jullie Raymond-taart: taart zonder room, boter of geraffineerde suiker, gebakken in Gent."},
+  {"fase": "TOF", "ref": "N04", "titel": "Mag ik je voorstellen: Daisy.", "invalshoek": "herkenning", "vraag": "Is dit iets voor mij?", "waarom": "Jullie taarten hebben een naam, dus stellen we er een voor. Plakbriefjes rond Daisy met wat de site zegt: banaan-kokos, 2 tot 10 personen, plantaardig."},
+  {"fase": "MOF", "ref": "N09", "titel": "Onze desserts, kort.", "invalshoek": "transparantie", "vraag": "Wat zit er wel en niet in?", "waarom": "Een notitie in de vorm van een telefoon-app met wat jullie zelf schrijven: zonder room en boter, zonder geraffineerde suiker, zonder tarwe, helemaal plantaardig."},
+  {"fase": "MOF", "ref": "N15", "titel": "Wij bakken enkel op bestelling.", "invalshoek": "hoe het werkt", "vraag": "Hoe bestel ik?", "waarom": "De foto van Laura van jullie homepage over het hele beeld, met hoe bestellen werkt: online bestellen, afhalen aan de Brabantdam of granola en zoetigheden met bpost."},
+  {"fase": "BOF", "ref": "N10", "titel": "Als je niet kan kiezen.", "invalshoek": "alles in één", "vraag": "Wat zit er in de koekjesmix?", "waarom": "Jullie eigen zin bij de koekjesmix, met pijlen naar wat erin zit: 6x Arthur, 6x Basiel en 6x Ludo, voor € 35."},
+  {"fase": "BOF", "ref": "N07", "titel": "Waar heb jij zin in?", "invalshoek": "varianten", "vraag": "Wat past bij mij?", "waarom": "Een klein stroomschema van moment naar product, met de echte prijzen uit de shop: Arthur € 2,50, granola € 11 en de bakmix € 7,50."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij de bewuste bakkerij", "kop": "Welkom bij de bewuste bakkerij.", "tekst": "Een welkomstmail die opent met een grote kop en de foto van Laura, drie iconen, vier taarten, hoe bestellen werkt en de koffiebar in Gent.", "punten": ["100% plantaardig, op bestelling", "Raymond, Camille, Heidi en Jacqueline", "Langskomen aan de Brabantdam"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Voor elk moment iets lekkers", "kop": "Voor elk moment iets lekkers.", "tekst": "Een mail per moment: bij de koffie, bij het ontbijt, aan tafel en zelf bakken, met de zoetigheden en hun prijs en de koekjesmix.", "punten": ["Arthur, granola, Daisy en de bakmix", "Basiel, Ludo en Charlie", "De koekjesmix voor € 35"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P33", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

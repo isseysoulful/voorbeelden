@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "atlasgezondhei-djnfa",
+ "merk": "Atlas Gezondheid",
+ "domein": "atlasgezondheid.nl",
+ "lead_id": "SP-atlasgezondheid.nl",
+ "lane": "diensten",
+ "accent": "#28744d",
+ "kop": "Zes advertenties voor Atlas Gezondheid, klaar om te testen.",
+ "kop_kort": "Zes praktijken, één intake en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Atlas Gezondheid, zes praktijken van Gorinchem tot Leiden, een intake met InBody-meting en Wellness Score, en geen verwijzing nodig. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen praktijkfoto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde intake",
+ "product": {
+  "naam": "Uitgebreide intake bij Atlas Chiropractie",
+  "tekst": "Dezelfde praktijken, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu 2 advertenties van Atlas Gezondheid, met een algemene titel om een afspraak te maken. Voor zes praktijken, vier disciplines en een intake die veel uitlegt, is daar nog veel ruimte.",
+ "waarom_jullie": "Zes eigen praktijken van Gorinchem tot Leiden, chiropractie, fysiotherapie, fitness en yoga onder één naam, een uitgebreide intake met InBody-meting en Wellness Score, en een 4,8/5 klantenbeoordeling.",
+ "kans": "Op atlasgezondheid.nl zag ik geen nieuwsbrief-aanmelding, terwijl een behandeltraject uit meerdere afspraken bestaat: een welkomstmail en een mail over de eerste weken houden nieuwe cliënten dichtbij.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "6 praktijken. Een chiropractor bij u in de buurt?", "invalshoek": "de zoekvraag", "vraag": "Is er een bij mij in de buurt?", "waarom": "Eén groot getal, de zes praktijken, met de plaatsnamen erbij. Wie 'chiropractor in de buurt' zoekt, ziet meteen of Atlas dichtbij zit."},
+  {"fase": "TOF", "ref": "N03", "titel": "Waar komt u mee binnen?", "invalshoek": "herkenning", "vraag": "Is dit iets voor mijn klacht?", "waarom": "Plakbriefjes met hulpvragen die jullie zelf op de site noemen, rond jullie eigen behandeltafel in Dordrecht. Geen belofte, wel herkenning."},
+  {"fase": "MOF", "ref": "N14", "titel": "Wat meten we bij uw intake?", "invalshoek": "kenmerken", "vraag": "Wat gebeurt er bij de intake?", "waarom": "Handgeschreven pijltjes bij jullie InBody-meter: wat er gemeten wordt, en dat de houdingsanalyse en Wellness Score er ook bij horen."},
+  {"fase": "MOF", "ref": "N09", "titel": "U weet vooraf wat er gebeurt.", "invalshoek": "transparantie", "vraag": "Waar begin ik aan?", "waarom": "Twee meldingen op een telefoon over jullie receptie in Utrecht: de intake van 30 tot 45 minuten, en daarna een tweede afspraak voor de bevindingen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Geen verwijzing nodig.", "invalshoek": "zekerheid", "vraag": "Moet ik eerst naar de huisarts?", "waarom": "Jullie behandelkamer in Utrecht over het hele beeld, met één drempel minder in de kop: u plant zelf online een afspraak."},
+  {"fase": "BOF", "ref": "N10", "titel": "Uitgebreide intake: € 85.", "invalshoek": "alles-in-één", "vraag": "Wat kost het?", "waarom": "Een prijskaartje met het gewone intaketarief, wat erin zit en wat een behandeling daarna kost. Zonder de eindejaarsactie, zodat hij ook in januari klopt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij Atlas", "kop": "Welkom bij Atlas.", "tekst": "Een welkomstmail voor nieuwe cliënten: hoe de start verloopt, jullie cijfers en wat er naast chiropractie nog is.", "punten": ["Zo verloopt uw start", "6 praktijken, 4 disciplines", "Fitness en yoga erbij"]},
+  {"ref": "M05", "type": "Eerste weken", "onderwerp": "Uw eerste weken in vier stappen", "kop": "Eerst begrijpen, dan behandelen.", "tekst": "Een mail die de eerste weken uitlegt, van binnenkomen tot de bevindingen, met de tarieven erbij.", "punten": ["Vier stappen met foto's", "Wat het kost", "Rafi de giraf"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P01", "P05", "P33", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
