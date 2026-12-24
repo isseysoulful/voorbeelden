@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "academieverbis-jf5x8",
+"merk": "Academie Verbist",
+"domein": "academieverbist.be",
+"lead_id": "SP-academieverbist.be",
+"lane": "opleidingen",
+"accent": "#940855",
+"kop": "Zes advertenties voor Academie Verbist, klaar om te testen.",
+"kop_kort": "Van eerste knipbeurt tot infodag, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de academie en het salon, en de informatie van jullie site.",
+"noot": "Hoi team Academie Verbist, sinds 1962 leiden jullie kappers op met echte klanten in plaats van oefenhoofden, nu in de nieuwe academie aan het Falconplein. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond Level 1, de barbieropleiding en de infodag van 23 januari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Opleidingen van Academie Verbist",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen ongeveer 15 advertenties van jullie, op een handvol koppen zoals 'Kapper worden?' en 'Start jouw kapperscarrière'. Op beide sites vond ik geen inschrijving voor een nieuwsbrief, terwijl de infodagen de grote stap naar een aanmelding zijn.",
+"waarom_jullie": "Een kappersacademie sinds 1962 met 90% praktijk op echte klanten in een eigen salon, docenten met elk een eigen specialiteit, en bij elke opleiding de inhoud, startdata en prijs op de site.",
+"kans": "Jullie advertenties draaien nu op een paar koppen. Jullie site en fotoshoot geven genoeg voor meer variatie: per opleiding, met de prijs, de startmaanden en de infodag van 23 januari.",
+"advertenties": [
+{"fase": "TOF", "ref": "N04", "titel": "Niet hele dagen hoofden wassen", "invalshoek": "herkenning", "vraag": "Leer ik er echt knippen?", "waarom": "Een herkenbare zin uit jullie eigen site als kop, op een foto van een student die krullen zet: bij jullie draai je mee in het salon in plaats van alleen te wassen."},
+{"fase": "TOF", "ref": "N06", "titel": "Echte klanten maken echte kappers", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Jullie eigen zin als kop en een label met de geschiedenis: opgericht in 1962 door Henri Verbist, sinds 2022 in een volledig nieuwe academie in Antwerpen."},
+{"fase": "MOF", "ref": "N14", "titel": "Dit leer je in Level 1", "invalshoek": "kenmerken", "vraag": "Wat leer ik precies?", "waarom": "Een foto uit de les met drie onderdelen van Level 1 eronder: brushing, balayages en verzorgingen, plus de duur en dat je geen vooropleiding nodig hebt."},
+{"fase": "MOF", "ref": "N05", "titel": "Kapper worden zonder vooropleiding?", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik zomaar beginnen?", "waarom": "De vraag die mensen stellen als kop, met de antwoorden van jullie site op plakbriefjes: instappen in september of maart, 90% praktijk en een getuigschrift met praktijkuren."},
+{"fase": "BOF", "ref": "N10", "titel": "Barbier in 6 maanden", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Jullie barberstoel met lijntjes naar wat je leert, de start in januari en de prijs van de site: € 450 inschrijving en € 2.250 lesgeld."},
+{"fase": "BOF", "ref": "N16", "titel": "Infodag op 23 januari", "invalshoek": "moment", "vraag": "Wanneer kan ik komen kijken?", "waarom": "De datum van de eerstvolgende infodag groot in jullie paars, met docenten op de foto: kennismaken en rondkijken in een kleine groep."}
+],
+"nieuwsbrieven": [
+{"ref": "M08", "type": "Verhaal van de makers", "onderwerp": "Echte klanten maken echte kappers", "kop": "Echte klanten maken echte kappers", "tekst": "Een persoonlijke mail van Nathalie en Thomas over de academie, het nieuwe salon en drie opleidingen met prijs.", "punten": ["Van Henri Verbist in 1962 tot nu", "Level 1, barbier en Nederlandse studenten", "Infodag op 23 januari 2027"]},
+{"ref": "M04", "type": "Waarom bij ons", "onderwerp": "Leer het vak in een echt salon", "kop": "Leer het vak in een echt salon", "tekst": "Drie cirkels over wat je bij jullie anders leert, drie stappen om te beginnen en een review van een vaste salonklant.", "punten": ["Echte klanten, topproducten, docenten", "Infodag, opleiding kiezen, starten", "Review van Brigitte Pollie"]}
+],
+"refs": {"ads": ["P30", "P24", "P23", "P10", "P02", "P19"], "mails": ["M08", "M04"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
