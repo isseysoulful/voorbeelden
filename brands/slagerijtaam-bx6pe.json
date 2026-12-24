@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "slagerijtaam-bx6pe",
+ "merk": "Slagerij Taam",
+ "domein": "slagerijtaam.nl",
+ "lead_id": "SP-slagerijtaam.nl",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#1a171b",
+ "kop": "Zes advertenties voor Slagerij Taam, klaar om te testen.",
+ "kop_kort": "Vlees uit de streek, winkels in Edam en Landsmeer en bezorging op dezelfde dag, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Slagerij Taam, slager sinds 1965, met winkels in Edam en Landsmeer, een eigen worstmakerij en een webshop die dezelfde dag nog bezorgt: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "eerlijk vlees van boeren uit de streek, huisgemaakte worst en vleeswaren, beleg en maaltijden, in de winkels in Edam en Landsmeer en in een webshop die dezelfde dag nog bezorgt",
+ "product": {
+  "naam": "Slagerij Taam",
+  "tekst": "Hetzelfde vlees als in jullie winkels, zes verschillende redenen om langs te komen of online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stond op 24-12-2026 één actieve advertentie van Slagerij Taam, 'Smakelijk tafelen met Slagerij Taam!', gestart op 21-12-2026. Over de herkomst van het vlees, de worstmakerij of de bezorging op dezelfde dag ging er geen.",
+ "waarom_jullie": "Een slager sinds 1965 met twee winkels, een eigen worstmakerij en vlees waarvan de herkomst bij elk stuk in de webshop staat: rund uit Twente, varken uit Limburg, scharrelkip uit Midden-Nederland.",
+ "kans": "Er draait nu één advertentie, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl jullie klanten elke week in de winkel of online terugkomen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Sinds 1965 uw slager in Edam en Landsmeer.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zijn dit eigenlijk?",
+   "waarom": "Het jaartal uit jullie eigen logo groot in beeld, met de worstmakerij erbij en een handgeknoopte rollade eronder. Wie in de buurt woont, ziet meteen: dit is een echte slager."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N04",
+   "titel": "Even langs bij de slager.",
+   "invalshoek": "herkenning",
+   "vraag": "Wanneer kan ik langskomen?",
+   "waarom": "Een zaterdagochtend om half acht, met een herinnering op het scherm: mini slavinken halen. Iedereen kent dat lijstje, en jullie winkel in Edam gaat dan net open."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Zo hoort een entrecote te zijn.",
+   "invalshoek": "kenmerken",
+   "vraag": "Waarom hier en niet in de supermarkt?",
+   "waarom": "Plakbriefjes rond jullie entrecote met wat jullie site er zelf over zegt: runderlende uit Twente, mooi gemarmerd, 4 minuten bakken, van boeren uit de streek."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo maakt u onze varkensfiletrollade.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe maak ik dit klaar?",
+   "waarom": "Een notitie in drie stappen, van handgeknoopt in Limburg tot 20 minuten braden per pond. Wie twijfelt over een rollade, weet zo wat hem te doen staat."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Een gevulde kip, ovenklaar.",
+   "invalshoek": "alles in één",
+   "vraag": "Wat zit erin?",
+   "waarom": "Pijltjes naar wat er in jullie gevulde scharrelkip zit: kipgehakt, pistache, rozijnen en honing, met groentes en kruidenboter in de braadzak. Plus de bereidingstijd van jullie site."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Vandaag besteld, vandaag bezorgd.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wanneer heb ik het?",
+   "waarom": "Een groot VERS achter jullie scharrelkip, met de belofte van jullie homepage: online besteld, dezelfde dag nog bezorgd. Of ophalen in Edam of Landsmeer."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Grote kop als opening",
+   "onderwerp": "Wij weten waar ons vlees vandaan komt",
+   "kop": "Het verhaal achter het vlees",
+   "tekst": "Een mail die opent met een grote kop over jullie boeren en leveranciers, daarna de herkomst per vleessoort, de handgeknoopte rollade en jullie scharrelkip, elk met een eigen foto.",
+   "punten": [
+    "Herkomst per vleessoort",
+    "Ruimte en rust, korte reistijden",
+    "Sinds 1965, eigen worstmakerij"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Momenten",
+   "onderwerp": "Wat eet u deze week?",
+   "kop": "Voor elk moment iets lekkers",
+   "tekst": "Een weekmail met per moment een stuk vlees uit jullie webshop: doordeweeks, zondag, barbecue en feestelijk, met jullie eigen omschrijving en foto.",
+   "punten": [
+    "Vier momenten met foto",
+    "Haasbiefstuk tot carpaccio rollade",
+    "Online besteld, dezelfde dag bezorgd"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P05",
+   "P10",
+   "P09",
+   "P01",
+   "P19"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
