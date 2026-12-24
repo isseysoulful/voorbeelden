@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "yourliving-cuwrf",
+ "merk": "Yourliving",
+ "domein": "yourliving.nl",
+ "lead_id": "SP-yourliving.nl",
+ "lane": "verbouw",
+ "accent": "#073e50",
+ "kop": "Zes advertenties voor Yourliving, klaar om te testen.",
+ "kop_kort": "Yourliving, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren die aan een zwembad of spa in de eigen tuin denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Yourliving, jullie projecten van Dronten tot Enschede, een eigen montageteam en 65 Google-recensies met het oordeel uitstekend: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die deze winter een zwembad voor de zomer plannen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde zwembad",
+ "product": {
+  "naam": "Bouwkundige, keramische en PP-zwembaden en spa's uit Elburg",
+  "tekst": "Hetzelfde zwembad en hetzelfde team, zes verschillende redenen om een showroombezoek of offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien op dit moment vier advertenties van jullie, allemaal gestart op 23 december. Op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Meer dan 15 jaar expertise, 53 projecten door het hele land, een eigen montageteam met onderhoudsservice voor daarna en 65 Google-recensies met het oordeel uitstekend.",
+ "kans": "Een zwembad kiest iemand niet in een week, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een showroombezoek plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Zwemmen in eigen tuin.", "invalshoek": "het gevoel", "vraag": "Wat levert een zwembad mij op?", "waarom": "'Op de camping' doorgestreept en vervangen door 'in eigen tuin', in jullie kleuren, met het zwembad in Bosch en Duin eronder."},
+  {"fase": "TOF", "ref": "N01", "titel": "“Super gelukkig met ons zwembad!”", "invalshoek": "iemand zoals ik", "vraag": "Zijn mensen zoals ik er blij mee?", "waarom": "De woorden van klant Melany van Gaalen uit een Google-review in handschrift over jullie zwembad in Appelscha."},
+  {"fase": "MOF", "ref": "N09", "titel": "PP-zwembad in Enschede.", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "Jullie project in Enschede met handgeschreven pijlen naar de tuinverlichting, de randstenen en de maat van 7 × 3,5 meter."},
+  {"fase": "MOF", "ref": "N12", "titel": "65 Google-recensies.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Eén groot getal: 65 Google-recensies met het oordeel uitstekend, een quote van Hossein Bakhtiari Pak en een luchtfoto van een project eronder."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zorgeloos zwemmen, ook na de aanleg.", "invalshoek": "zekerheid", "vraag": "Wie helpt me na de aanleg?", "waarom": "Jullie eigen montageteam en onderhoudsservice als twee cirkels, met 25 jaar fabrieksgarantie op PP-zwembaden en het showroombezoek als volgende stap."},
+  {"fase": "BOF", "ref": "N16", "titel": "Zwembad voor de zomer", "invalshoek": "seizoen", "vraag": "Is dit het moment om te beginnen?", "waarom": "Een notitie met de stappen van jullie site: experience center bezoeken, gratis 3D-ontwerp en offerte, afwerking kiezen en plaatsing door het eigen team."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Een zwembad begint met een gesprek", "kop": "Een zwembad begint met een gesprek.", "tekst": "Een welkomstmail met een grote kop: jullie drie stappen van eerste idee tot plaatsing, het experience center in Elburg, een echte review en het project in Enschede.", "punten": ["Drie stappen naar een helder plan", "Experience center Elburg", "Echte Google-review"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Van een idee naar een eigen plek", "kop": "Recent gerealiseerd.", "tekst": "Een projectenmail: zwembaden in Espel en Bosch en Duin, een minipool in Biddinghuizen en een spa in Elburg, met een review over een zwembad dat in de winter startte.", "punten": ["Vier projecten", "Echte review", "PP-zwembad met 25 jaar garantie"]}
+ ],
+ "refs": {"ads": ["P11", "P10", "P01", "P13", "P17", "P09"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
