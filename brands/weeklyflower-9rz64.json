@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "weeklyflower-9rz64",
+ "merk": "Weekly Flower",
+ "domein": "weeklyflower.nl",
+ "lead_id": "2026-12-16-weeklyflower.nl",
+ "lane": "niche",
+ "accent": "#b8434e",
+ "kop": "Zes advertenties voor Weekly Flower, klaar om te testen.",
+ "kop_kort": "Verse boeketten, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en wat jullie site zelf belooft.",
+ "noot": "Hoi team Weekly Flower, een bloemenabonnement rechtstreeks van de kweker, in twee stijlen en drie formaten, voor jezelf of als cadeau: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van het veldboeket in de woonkamer tot Petit, Original en Grande naast elkaar. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde bloemenabonnement van Weekly Flower",
+ "product": {
+  "naam": "Het bloemenabonnement van Weekly Flower",
+  "tekst": "Dezelfde boeketten en dezelfde webshop, zes verschillende redenen om een abonnement te starten. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: jullie actieve advertenties in de advertentiebibliotheek van Meta gaan nu vooral over de gratis vaas t/m 31 december en het cadeau-abonnement.",
+ "waarom_jullie": "Een familiebedrijf midden in het bloemengebied in Honselersdijk, opgericht door Celesta, dat elke 2, 3 of 4 weken een vers seizoensboeket rechtstreeks van de kweker bezorgt.",
+ "kans": "De gratis vaas loopt t/m 31 december, en daar draait een groot deel van jullie advertenties nu om. Daarna is een andere reden nodig. Ook noemt de bovenbalk van de site 4,7 op Trustpilot, terwijl het blok op de home 4,5 uit 175 reviews laat zien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Staat jouw vaas vaker leeg?", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik een abonnement nemen?", "waarom": "De zin van jullie eigen site, 'voor wie de vaas vaker leeg staat', als kop op jullie woonkamerfoto, met een tweede foto als polaroid ernaast."},
+  {"fase": "TOF", "ref": "N02", "titel": "Telkens een ander boeket.", "invalshoek": "het gevoel", "vraag": "Wat krijg ik dan elke keer?", "waarom": "Drie boogvensters met drie verschillende boeketten van jullie site. Zo zie je in één beeld dat het elke levering anders is."},
+  {"fase": "MOF", "ref": "N09", "titel": "Van de kweker naar jouw tafel.", "invalshoek": "transparantie", "vraag": "Waarom zijn deze bloemen verser?", "waarom": "Lijntjes naar vier feiten van jullie site rond één veldboeket: rechtstreeks van de kweker, met de hand geschikt, verpakt met een waterzakje en bezorgd op woensdag, donderdag of vrijdag."},
+  {"fase": "MOF", "ref": "N07", "titel": "Petit, Original of Grande.", "invalshoek": "varianten", "vraag": "Welk formaat past bij mij?", "waarom": "De drie formaten tussen de woorden van de kop, met de echte prijzen eronder: € 20,99, € 22,99 en € 28,99 per boeket."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeau dat terugkomt.", "invalshoek": "cadeau", "vraag": "Is dit iets om cadeau te geven?", "waarom": "Een grote 3x boven jullie cadeaufoto: 3 boeketten cadeau vanaf € 64, en daarna stopt het abonnement vanzelf. Dat staat zo op jullie site."},
+  {"fase": "BOF", "ref": "N17", "titel": "Je zit nergens aan vast.", "invalshoek": "zekerheid", "vraag": "Wat als ik even geen bloemen wil?", "waarom": "Een venndiagram met pauzeren of overslaan en gratis bezorging, met jullie boeket in het midden. Stoppen kan altijd, en de 100% Glimlach Garantie staat eronder in jullie eigen woorden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Merkverhaal", "onderwerp": "Bloemen die rechtstreeks van de kweker komen", "kop": "Bloemen die rechtstreeks van de kweker komen", "tekst": "Een welkomstmail over Celesta, de kwekers en waarom elke levering anders is, met afwisselend foto en tekst en een echte klantquote.", "punten": ["Celesta en het exportbedrijf van haar vader", "Drie kwekers in cirkels", "Een quote van Christa via Trustpilot"]},
+  {"ref": "M12", "type": "Cadeaumail", "onderwerp": "Geef iets dat steeds terugkomt", "kop": "Geef iets dat steeds terugkomt", "tekst": "Een cadeaumail met het veldboeket, het klassieke boeket en de cadeaubon naast elkaar, en in vier stappen hoe een cadeau-abonnement werkt.", "punten": ["Drie cadeaus met echte prijzen", "Zo werkt een cadeau, in vier stappen", "Gratis bezorgd, drie bezorgdagen"]}
+ ],
+ "refs": {"ads": ["P21", "P22", "P02", "P34", "P19", "P17"], "mails": ["M02", "M12"]},
+ "ai_sfeer": false,
+ "prijzen": "zichtbaar",
+ "gemaakt": "2026-12-24"
+}
