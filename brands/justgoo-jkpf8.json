@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "justgoo-jkpf8",
+ "merk": "JustGoo",
+ "domein": "justgoo.nl",
+ "lead_id": "SP-justgoo.nl",
+ "lane": "fitness",
+ "accent": "#e52d28",
+ "kop": "Zes advertenties voor JustGoo, klaar om te testen.",
+ "kop_kort": "JustGoo in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe lopers en wandelaars in Maastricht, Meerssen en Valkenburg, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team JustGoo, wat opvalt op jullie site is jullie motto: you don't have to go fast, you just have to goo. Samen met StartRunning, twee weken gratis meetrainen en trainen in de natuur rond Maastricht maakt dat het heel laagdrempelig. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde groepstrainingen in de natuur",
+ "product": {
+  "naam": "JustGoo",
+  "tekst": "Dezelfde trainingen in Maastricht, Meerssen en Valkenburg, zes verschillende redenen om mee te gaan trainen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "waarom_jullie": "Een hardloop- en wandelorganisatie die sinds 2005 traint, met meer dan 30 trainers per week, ruim 40 groepstrainingen per week en drie locaties in Zuid-Limburg.",
+ "kans": "Jullie nieuwsbrief JustNews verscheen dit jaar ongeveer eens per kwartaal, en in de advertentiebibliotheek van Meta stonden 12 actieve advertenties, terwijl januari de maand is waarin veel mensen willen beginnen met hardlopen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "You don't have to go fast", "invalshoek": "het gevoel", "vraag": "Ben ik niet te langzaam?", "waarom": "Jullie eigen motto als grote kop over jullie foto van een lachende groep lopers, met de drie locaties eronder."},
+  {"fase": "TOF", "ref": "P25", "titel": "Nu loop ik bijna 10 km", "invalshoek": "ervaring van een deelnemer", "vraag": "Lukt dat mij ook?", "waarom": "De letterlijke zin van Paulien van jullie StartRunning-pagina als kop, met jullie foto van een groep in het herfstbos in een boog."},
+  {"fase": "MOF", "ref": "P01", "titel": "De omgeving is je sportschool", "invalshoek": "transparantie", "vraag": "Wat doe je bij Running Bootcamp?", "waarom": "Jullie foto van de push-ups in het bos met handgeschreven pijlen naar het eigen lichaamsgewicht en de eigen intensiteit, zoals jullie het zelf beschrijven."},
+  {"fase": "MOF", "ref": "P17", "titel": "Wandelen of hardlopen?", "invalshoek": "vergelijken", "vraag": "Welke training past bij mij?", "waarom": "Wandelen en hardlopen als twee cirkels met jullie groepsfoto in het midden, en de ruim 40 groepstrainingen per week eronder."},
+  {"fase": "BOF", "ref": "P27", "titel": "Wat zit er in Gold?", "invalshoek": "alles op een rij", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Het Gold-abonnement als etiket met de prijs, de drie locaties, het jaarcontract en de twee weken gratis meetrainen, boven jullie foto van een groep op een bospad."},
+  {"fase": "BOF", "ref": "P24", "titel": "Begin in januari met hardlopen", "invalshoek": "startmoment", "vraag": "Wanneer kan ik beginnen?", "waarom": "StartRunning als label over jullie foto van een loopster langs de weg, met de startdatum, 8 weken, de Eindrun van 2,5 km en het JG-hardloopshirt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Grote cirkels", "onderwerp": "You don't have to go fast", "kop": "You don't have to go fast.", "tekst": "Een welkomstmail voor nieuwe lopers: jullie motto, de drie locaties in cirkels, drie stappen om te beginnen en een Google-review van een lid.", "punten": ["Twee weken gratis meetrainen", "Drie locaties in beeld", "Drie stappen om te beginnen"]},
+  {"ref": "M12", "type": "Seizoensraster", "onderwerp": "Dit jaar ga je hardlopen", "kop": "Dit jaar ga je hardlopen.", "tekst": "Een januarimail voor StartRunning met jullie cijfers, de abonnementen in een raster met echte prijzen en het shirt en de schoenkorting voor wie nog twijfelt.", "punten": ["StartRunning vanaf 15 januari", "Abonnementen met prijs", "Jullie cijfers in tegels"]}
+ ],
+ "refs": {"ads": ["P33", "P25", "P01", "P17", "P27", "P24"], "mails": ["M04", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
