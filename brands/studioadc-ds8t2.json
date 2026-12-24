@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "studioadc-ds8t2",
+ "merk": "Studio ADC",
+ "domein": "studioadc.nl",
+ "lead_id": "SP-studioadc.nl",
+ "lane": "fitness",
+ "accent": "#9E0059",
+ "kop": "Zes advertenties voor Studio ADC, klaar om te testen.",
+ "kop_kort": "Studio ADC in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe dansers in De Meern en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Studio ADC, wat opvalt op jullie site is hoe laagdrempelig jullie het maken: elk niveau en elk lichaam welkom, een proefles van €12,99 en twee studio's vol palen en aerial. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde twee studio's in De Meern",
+ "product": {
+  "naam": "Studio ADC",
+  "tekst": "Dezelfde studio's aan de Damzigt, zes verschillende redenen om een proefles te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een paaldans- en aerialstudio die Amanda in 2016 opende, met twee studio's in De Meern, les in Kamerik, een zusterstudio in Brabant en 5.0 uit 47 Google-beoordelingen op de site.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl de proefles, de 5-week Intro To Pole van 7 januari en de workshops goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Ontdek hoe sterk je écht bent", "invalshoek": "het gevoel", "vraag": "Is paaldansen iets voor mij?", "waarom": "Jullie eigen zin over kracht als grote kop over jullie foto van een paaldanseres, zonder kader eromheen."},
+  {"fase": "TOF", "ref": "P10", "titel": "Moet ik al iets kunnen?", "invalshoek": "zoekvraag en antwoord", "vraag": "Moet ik al iets kunnen?", "waarom": "De vragen uit jullie FAQ als plakbriefjes rond een foto: wat je aantrekt, wat je meeneemt en welke les je eerste is."},
+  {"fase": "MOF", "ref": "P01", "titel": "Kijk binnen in Studio 1", "invalshoek": "transparantie", "vraag": "Hoe ziet de studio eruit?", "waarom": "Jullie foto van Studio 1 met handgeschreven pijlen naar de palen van ruim 3,20 meter en de ophangpunten voor aerial."},
+  {"fase": "MOF", "ref": "P17", "titel": "Krachttraining of dansles? Allebei.", "invalshoek": "vergelijken", "vraag": "Is het sport of dans?", "waarom": "Kracht en flow als twee cirkels met paaldansen als overlap, met jullie eigen omschrijving eronder."},
+  {"fase": "BOF", "ref": "P24", "titel": "Je eerste les staat klaar", "invalshoek": "een goede deal", "vraag": "Wat kost een eerste les?", "waarom": "De trial class van €12,99 als prijskaartje over jullie lesfoto, met de voorwaarden van de site."},
+  {"fase": "BOF", "ref": "P11", "titel": "Begin 2027 niet in de sportschool", "invalshoek": "seizoen", "vraag": "Wanneer kan ik starten?", "waarom": "Een knipoog naar goede voornemens, met de startdatum van de 5-week Intro To Pole op 7 januari en jullie teamfoto."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Sterker dan je denkt", "kop": "Sterker dan je denkt.", "tekst": "Een welkomstmail voor nieuwe dansers: grote kop, de leskaarten om te beginnen met echte prijzen, een Google-review en een kijkje in Studio 1.", "punten": ["Proefles €12,99", "Vier manieren om te beginnen", "Echte review"]},
+  {"ref": "M05", "type": "Momenten in een raster", "onderwerp": "Vier het aan de paal", "kop": "Vier het aan de paal.", "tekst": "Een workshopmail per gelegenheid: vrijgezellen, verjaardag, bedrijfsuitje of zomaar, met de vaste groepsprijzen en het welkomstdrankje.", "punten": ["Workshop per moment", "Vaste prijs per groep", "Bruid gratis vanaf 16 personen"]}
+ ],
+ "refs": {"ads": ["P33", "P10", "P01", "P17", "P24", "P11"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
