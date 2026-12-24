@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "movewell-jmpcf",
+ "merk": "MoveWell",
+ "domein": "movewell.nl",
+ "lead_id": "SP-movewell.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#184383",
+ "kop": "Zes advertenties voor MoveWell, klaar om te testen.",
+ "kop_kort": "Binnen 24 uur geholpen, en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team MoveWell, chiropractie, fysiotherapie en fitness onder één dak, in Hilversum en in Zeist, met een 4,9 uit 151 Google-reviews. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Chiropractie, fysiotherapie, rugrevalidatie en fitness",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu vier advertenties, vooral over de EGYM Serie 3 en een gratis kennismaking. Over chiropractie en fysiotherapie zag ik er geen, en ook de 4,9 uit 151 Google-reviews en de hulp binnen 24 uur bij acute klachten kwam ik daar niet tegen.",
+ "waarom_jullie": "Een praktijk voor chiropractie en fysiotherapie met fitness onder één dak, in Medisch Centrum Dudokpark in Hilversum en in Zeist, met een groot team, contracten met alle verzekeraars en een 4,9 uit 151 Google-reviews.",
+ "kans": "Jullie advertenties gaan nu over fitness, terwijl chiropractie en fysio de kern zijn, en een nieuwsbrief-inschrijving om patiënten na hun behandeling te blijven helpen zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Afwachten en hopen. Binnen 24 uur geholpen.", "invalshoek": "probleem en oplossing", "vraag": "Moet ik wachten tot het overgaat?", "waarom": "Twee doorgestreepte regels die iedereen met rugpijn herkent, en dan jullie eigen belofte van de homepage: bij acute en hevige klachten binnen 24 uur geholpen, zonder verwijzing."},
+  {"fase": "TOF", "ref": "N02", "titel": "Chiro, fysio en fitness onder één dak.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Drie bogen met jullie eigen foto's: de chiropractor, de fysiotherapeut en de fitnesszaal. Zo zie je in één beeld wat jullie anders maakt dan een losse praktijk."},
+  {"fase": "MOF", "ref": "N15", "titel": "In 3 stappen beter.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik kom?", "waarom": "Jullie eigen plan, mobiliseren, stabiliseren en functioneren, als handgeschreven aantekeningen bij een foto uit jullie behandelkamer."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,9 uit 151 Google-reviews.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie Google-score groot in beeld, met jullie teamfoto en een review van Wouter T. zoals die op jullie site staat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Goed om te weten.", "invalshoek": "zekerheid", "vraag": "Wat kost het mij en moet ik eerst naar de huisarts?", "waarom": "Plakbriefjes rond jullie balie met wat mensen laat twijfelen: geen verwijzing nodig, chiropractie gaat niet af van je eigen risico, contracten met alle verzekeraars en open tot 21.00."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost een afspraak bij MoveWell?", "invalshoek": "varianten met prijs", "vraag": "Wat kost een consult?", "waarom": "Een notitie met de echte tarieven van jullie site, voor chiropractie en fysiotherapie, met jullie gebouw in Dudokpark erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij MoveWell", "kop": "Move well, feel better.", "tekst": "Een welkomstmail voor nieuwe patiënten: het plan in drie stappen, chiro en fysio onder één dak, en de BeweegBeter podcast.", "punten": ["In 3 stappen beter", "Chiropractie en fysio onder één dak", "Luister de BeweegBeter podcast"]},
+  {"ref": "M05", "type": "Voor elk moment", "onderwerp": "Na de behandeling: blijf in beweging", "kop": "Na de behandeling: blijf in beweging.", "tekst": "Een mail voor bestaande patiënten: van acute klacht tot fit blijven op de EGYM Serie 3, met de echte tarieven.", "punten": ["Chiropractie, fysio, rugrevalidatie en EGYM", "Tarieven van de site", "Zelf online inboeken"]}
+ ],
+ "refs": {"ads": ["P11", "P22", "P01", "P13", "P10", "P09"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
