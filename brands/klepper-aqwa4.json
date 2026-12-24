@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "klepper-aqwa4",
+ "merk": "Klepper & Klepper",
+ "domein": "klepperenklepper.nl",
+ "lead_id": "SP-klepperenklepper.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#1A3A3F",
+ "kop": "Zes advertenties voor Klepper & Klepper, klaar om te testen.",
+ "kop_kort": "Meer speciaalzaken met drop van Klepper & Klepper, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor eigenaren van delicatessen-, snoep- en cadeauwinkels, gemaakt met jullie eigen foto's en de informatie van klepperenklepper.nl.",
+ "noot": "Hoi team Klepper & Klepper, jullie drop begon op de markt van Alkmaar en ligt nu in zo'n 2500 winkels, bewust niet in de supermarkt. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor winkels die verkooppunt kunnen worden, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zes smaken, voor de speciaalzaak",
+ "product": {
+  "naam": "Klepper & Klepper voor winkels",
+  "tekst": "Dezelfde glutenvrije drop zonder gelatine, zes verschillende redenen voor een winkelier om verkooppunt te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van Klepper & Klepper, terwijl de Meta-pixel wel op jullie site staat. Nieuwe verkooppunten komen nu binnen via het formulier op de site en de vakbeurs. Jullie verhaal, van de marktkraam tot zes smaken zonder gluten en gelatine, laat al zien waarom een winkel jullie drop wil hebben.",
+ "waarom_jullie": "Jullie maken sinds 2015 glutenvrije drop zonder gelatine, met honing uit de Biesbosch en Keltisch zeezout, verkrijgbaar in zo'n 2500 winkels en niet in de supermarkt.",
+ "kans": "Ik zag geen actieve advertenties, terwijl de Meta-pixel al op de site staat. Advertenties per stap in de beslissing van een winkelier, plus een nieuwsbrief voor de verkooppunten, kunnen het aanmeldformulier voor nieuwe verkooppunten voeden.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Begonnen op de markt in Alkmaar.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Jullie eigen foto van de maker aan de pan, met het begin in 1990 en de zo'n 2500 winkels van nu. Een winkelier koopt eerst het verhaal."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Hoor je het ook eens van een ander.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Verkoopt het wel?",
+   "waarom": "Een echte reactie van jullie site, over de best verkochte producten, in een Instagram-post met de honingdrop."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Lees het etiket maar.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat zit erin?",
+   "waarom": "Een etiket met wat er wel en niet in zit: geen gluten, geen gelatine, 12% honing uit de Biesbosch, Keltisch zeezout, composteerbare verpakking."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Zes smaken, geen gluten.",
+   "invalshoek": "varianten",
+   "vraag": "Wat kan ik inkopen?",
+   "waarom": "De zes zakjes tussen de woorden van de kop, zodat het hele assortiment in één beeld staat."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Verkoop dit niet, tenzij...",
+   "invalshoek": "zekerheid",
+   "vraag": "Wordt er met de prijs gestunt?",
+   "waarom": "Een omgekeerde kop met jullie keuze om niet in de supermarkt te liggen: voor een winkelier de zekerheid dat de drop iets bijzonders blijft."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Volgend jaar in het kerstpakket?",
+   "invalshoek": "seizoen en cadeau",
+   "vraag": "Wanneer verkoop ik het meest?",
+   "waarom": "Jullie kerstzakje met een label: sinds 2020 in de kerstpakketten voor het zorgpersoneel en een blik met The Packaging Award, plus de knop om verkooppunt te worden."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M07",
+   "type": "Menulijst",
+   "onderwerp": "Zes smaken, één marktkraam als begin",
+   "kop": "Zes smaken, één marktkraam als begin.",
+   "tekst": "Een mail met de zes smaken als menukaart, elk met een regel over wat erin zit, en het verhaal van de dozen in de achterbak.",
+   "punten": [
+    "Zes smaken als menu",
+    "Quote uit een kerstpakket",
+    "Van de markt naar de speciaalzaak"
+   ]
+  },
+  {
+   "ref": "M04",
+   "type": "Ingrediënten",
+   "onderwerp": "Waar onze drop van gemaakt is",
+   "kop": "Waar onze drop van gemaakt is.",
+   "tekst": "Een mail voor verkooppunten met de ingrediënten in grote cirkels, de cijfers van het merk en het team erachter.",
+   "punten": [
+    "Honing, zeezout, aardappelzetmeel",
+    "2500 winkels, 11 landen",
+    "Een klein team"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P08",
+   "P27",
+   "P34",
+   "P12",
+   "P24"
+  ],
+  "mails": [
+   "M07",
+   "M04"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
