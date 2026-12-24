@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "masterthemix-gfbux",
+"merk": "Master The Mix Academy",
+"domein": "masterthemix.com",
+"lead_id": "SP-masterthemix.com",
+"lane": "opleidingen",
+"accent": "#5271ff",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor Master The Mix Academy, klaar om te testen.",
+"kop_kort": "Van je eerste track tot de open dag, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de studio's, de DJ-lessen, de diploma-uitreiking en de open dag, en de informatie van jullie site.",
+"noot": "Hoi team Master The Mix, jullie begeleiden al bijna 25 jaar producers, artiesten en DJ's in Hilversum. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de Beginnerscursus, de Music Producer-opleiding, de DJ Academy en de open dag op vrijdag, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Opleidingen van Master The Mix Academy",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om de eerste stap te zetten. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu 22 advertenties van jullie, en 9 van de 10 bovenste gebruiken dezelfde linktitel 'Details weergeven'. Op de site staat geen aanmelding voor een nieuwsbrief, wel de open dag, de online kennismaking en de intake.",
+"waarom_jullie": "Opgericht in 2002, jaarlijks honderden studenten, 4.8 op Google, CRKBO-geregistreerd met NRTO-keurmerk, en studio's in de oude kluis van een voormalige bank in Hilversum.",
+"kans": "Jullie draaien 22 advertenties, maar bijna allemaal met dezelfde linktitel. De site heeft genoeg om per stap iets anders te laten zien: de drie niveaus, het vakdiploma, wat er in de DJ Academy zit, de 10 plekken voor februari en de open dag.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Van idee naar je eerste track", "invalshoek": "het gevoel", "vraag": "Kan ik dit ook, zonder ervaring?", "waarom": "Een muziekspeler met 'Jouw eerste track' boven een foto uit jullie studio: het gevoel van je eigen muziek horen, met de Beginnerscursus van 12 weken waarin je vanaf 0 begint."},
+{"fase": "TOF", "ref": "N05", "titel": "Serieus met muziek aan de slag?", "invalshoek": "vraag en antwoord", "vraag": "Welke kant wil ik op?", "waarom": "Een Instagram-vraagsticker met de vier keuzes uit jullie eigen menu, van muziek produceren tot DJ worden, op een foto van een DJ-les. Dat nodigt uit om te kiezen in plaats van te scrollen."},
+{"fase": "MOF", "ref": "N07", "titel": "Je begint vanaf 0, of je produceert al", "invalshoek": "varianten", "vraag": "Welk niveau past bij mij?", "waarom": "Twee helften naast elkaar: de Beginnerscursus van 12 weken en de Music Producer-opleiding van 1 jaar, zodat iemand direct ziet waar hij instapt."},
+{"fase": "MOF", "ref": "N09", "titel": "Je vakdiploma, gewoon in handen", "invalshoek": "transparantie", "vraag": "Is dit een echte opleiding?", "waarom": "Een foto van jullie eigen diploma-uitreiking, met het Vakdiploma DJ in beeld, en eronder de CRKBO-registratie en het NRTO-keurmerk."},
+{"fase": "BOF", "ref": "N10", "titel": "Alles erin, in 6 maanden", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een prijskaartje aan een foto van een DJ-les: de DJ Academy voor € 3495 of in termijnen, met wat erin zit, van 21 lessen tot les in een echte club."},
+{"fase": "BOF", "ref": "N17", "titel": "Kom eerst even langs", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het bij me past?", "waarom": "Een vergrendelscherm op vrijdag 16:00 met drie meldingen van jullie site: de open dag zonder verkooppraatjes, nog 10 plekken in februari en de tip om je muziek mee te nemen."}
+],
+"nieuwsbrieven": [
+{"ref": "M09", "type": "Opleidingen", "onderwerp": "Welke kant wil jij op?", "kop": "Van beginner naar club-ready DJ", "tekst": "Een mail met drie kleurblokken met stickers, voor de DJ Academy, de Music Producer-opleiding en de Beginnerscursus, daarna de studio's in de oude bankkluis.", "punten": ["DJ Academy, Music Producer, Beginnerscursus", "8 studio's en 2 DJ ruimtes", "CRKBO en NRTO-keurmerk"]},
+{"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Hoi, ik ben Jochem", "kop": "Hoi, ik ben Jochem", "tekst": "Een persoonlijke mail van Jochem over waarom hij in 2002 begon, met de vier stappen van de intake die hij normaal zelf doet en de open dag op vrijdag.", "punten": ["Opgericht in 2002", "Intake van ± 20 minuten", "Open dag iedere vrijdag vanaf 16:00"]}
+],
+"refs": {"ads": ["P31", "P07", "P32", "P25", "P24", "P05"], "mails": ["M09", "M08"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
