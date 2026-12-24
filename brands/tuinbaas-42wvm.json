@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "tuinbaas-42wvm",
+ "merk": "Tuinbaas",
+ "domein": "tuinbaas.nl",
+ "lead_id": "SP-tuinbaas.nl",
+ "lane": "verbouw",
+ "accent": "#0F4229",
+ "kop": "Zes advertenties voor Tuinbaas, klaar om te testen.",
+ "kop_kort": "Tuinbaas, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Roosendaal, Breda, Etten-Leur en Bergen op Zoom die aan een nieuwe tuin of een overkapping denken, gemaakt met projectfoto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Tuinbaas, sinds 2014 in Roosendaal, een 3D-ontwerp waarin klanten zelfs bij avond door hun tuin lopen en projecten als de mediterrane tuin in Dinteloord: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en buitenverblijven vanuit Roosendaal",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een gesprek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan vier advertenties van mei tot november 2026, allemaal gepromote Instagram-posts of een WhatsApp-link. Jullie offerteformulier met budgetkeuze kwam ik er niet in tegen, en een nieuwsbrief-inschrijving vond ik op de site ook niet.",
+ "waarom_jullie": "Hoveniersbedrijf sinds 2014 met een team van hoveniers en tuinontwerpers, ontwerp in 2D en 3D, buitenverblijven die jullie zelf ontwerpen en plaatsen, en VHG-garantievoorwaarden.",
+ "kans": "Een tuin kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld bij mensen in West-Brabant tot ze het offerteformulier invullen, en een nieuwsbrief houdt oriënteerders en onderhoudsklanten warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Hier begint uw zomer.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het?", "waarom": "De mediterrane tuin met zwembad en loungeterras in Dinteloord over het hele beeld, met alleen een korte kop. Het moment, niet de werkzaamheden."},
+  {"fase": "TOF", "ref": "N05", "titel": "Heeft u al een tuinontwerp?", "invalshoek": "zoekvraag", "vraag": "Kan ik ook met mijn eigen plan bij ze terecht?", "waarom": "De vraag die jullie zelf op de homepage stellen, met de twee antwoorden als plakbriefjes rond de tuin in Oudenbosch: uitvoering van een bestaand plan, of een ontwerp in 2D of 3D."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw tuin tot stand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Jullie vier stappen van kennismaking tot oplevering als notitie op de telefoon, met een foto van het team aan het werk."},
+  {"fase": "MOF", "ref": "N14", "titel": "Zie uw tuin voordat hij er ligt.", "invalshoek": "kenmerken", "vraag": "Weet ik vooraf wat ik krijg?", "waarom": "Het 3D-ontwerp met nacht-view en beplanting per jaargetijde is iets wat niet elke hovenier biedt. Als melding op een vergrendelscherm, boven de verlichte staptegels."},
+  {"fase": "BOF", "ref": "N10", "titel": "Tuin en overkapping in één plan.", "invalshoek": "alles in één", "vraag": "Moet ik voor de overkapping iemand anders zoeken?", "waarom": "De overkapping in Dinteloord met handgeschreven pijlen naar wat jullie leverden: de overkapping op maat, de verticale latten en het licht dat al in het plan zat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Hovenier in Roosendaal sinds 2014.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Geen verzonnen sterren, maar wat jullie echt hebben: opgericht in 2014, VHG-garantievoorwaarden, vooraf een overzichtelijke offerte en een team van hoveniers en tuinontwerpers."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Van eerste schets tot laatste plant", "kop": "Van eerste schets tot laatste plant", "tekst": "Een welkomstmail die opent met een grote kop en de tuin in Dinteloord, daarna de vier stappen, vier gerealiseerde tuinen en wat te doen als je al een ontwerp hebt.", "punten": ["Zo werken we", "Gerealiseerde tuinen", "Al een ontwerp?"]},
+  {"ref": "M05", "type": "Buitenverblijven", "onderwerp": "Lang tafelen, ook als het regent", "kop": "Lang tafelen, ook als het regent", "tekst": "Een mail over overkappingen: houten overkapping, hout met lamellendak, tuinkamer en wellness naast elkaar, en hoe het buitenverblijf aansluit op de woning.", "punten": ["Welke past bij u?", "Eén geheel met uw tuin", "Vooraf geregeld"]}
+ ],
+ "refs": {"ads": ["P33", "P10", "P09", "P05", "P01", "P13"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
