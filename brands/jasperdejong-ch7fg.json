@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "jasperdejong-ch7fg",
+ "merk": "Hoveniersbedrijf Jasper de Jong",
+ "domein": "jasperdejong.nl",
+ "lead_id": "SP-jasperdejong.nl",
+ "lane": "verbouw",
+ "accent": "#C1C80A",
+ "kop": "Zes advertenties voor Hoveniersbedrijf Jasper de Jong, klaar om te testen.",
+ "kop_kort": "Jasper de Jong, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin of tuinonderhoud denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Jasper de Jong, op zijn achttiende een eigen hoveniersbedrijf, sinds 2001 in Montfoort en nu met 22 vakmensen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Montfoort",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een kennismaking te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar advertenties van jullie, maar die gaan over vacatures, niet over tuinen. Op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Jasper de Jong begon zijn hoveniersbedrijf op zijn achttiende, zit sinds 2001 in Montfoort en werkt nu met 22 vakmensen, met Groenkeur, VCA** en lid van de VHG.",
+ "kans": "Een tuin kiest iemand niet in een week, en jullie advertenties gaan nu vooral over werving. Zes verschillende redenen houden jullie in beeld bij mensen met tuinplannen tot ze een kennismaking plannen, en een nieuwsbrief houdt oriënteerders warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ik ben even buiten.", "invalshoek": "het gevoel", "vraag": "Hoe voelt een tuin die af is?", "waarom": "Eén korte zin over thuiskomen, boven een zomerse foto van jullie eigen tuinpad tussen siergrassen en hortensia's."},
+  {"fase": "TOF", "ref": "N06", "titel": "Hij was 18 toen hij begon.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Het verhaal van Jasper zelf: op zijn achttiende begonnen, sinds 2001 in Montfoort, nu met 22 vakmensen, met zijn eigen portret."},
+  {"fase": "MOF", "ref": "N14", "titel": "Amsterdam, van dichtbij.", "invalshoek": "kenmerken", "vraag": "Wat zit er in zo'n tuin?", "waarom": "Jullie stadstuin in Amsterdam met aantekeningen: het gezicht in de klimopwand, de luxe buitenkeuken en de vlonders van duurzaam bamboe."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werken we.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?", "waarom": "Jullie drie stappen, kennismaking, ontwerp en realisatie, naast de tuin aan de IJssel, met de knop om een kennismaking te plannen."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén tuin, één team.", "invalshoek": "alles in één", "vraag": "Moet ik alles los regelen?", "waarom": "Alles wat jullie doen in één lijst: ontwerp, aanleg, onderhoud, tuinverlichting, beregening en hekwerken, boven een tuin met cortenstaal."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vakwerk, met papieren.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Een Instagram-post met Residence Papenhoef en jullie keurmerken: Groenkeur, VCA**, ISO en lid van de VHG."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Van wens tot droomtuin", "kop": "Van wens tot droomtuin", "tekst": "Een welkomstmail met ontwerp, aanleg en onderhoud door hetzelfde team, jullie drie stappen en de stadstuin in Amsterdam.", "punten": ["Alles in één hand", "Zo werken we", "Stadstuin in Amsterdam"]},
+  {"ref": "M08", "type": "Verhaal", "onderwerp": "Begonnen op zijn achttiende", "kop": "Begonnen op zijn achttiende.", "tekst": "Een verhaalmail over Jasper: begonnen op zijn achttiende, nog altijd in Montfoort, de visie op thuiskomen en duurzame materialen, met de tuin aan de IJssel.", "punten": ["Het verhaal van Jasper", "Uit de eigen visie", "Gemaakt voor jaren"]}
+ ],
+ "refs": {"ads": ["P30", "P19", "P02", "P17", "P27", "P08"], "mails": ["M01", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
