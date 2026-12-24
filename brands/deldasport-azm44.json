@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "deldasport-azm44",
+ "merk": "Delda Sport",
+ "domein": "deldasport.nl",
+ "lead_id": "SP-deldasport.nl",
+ "lane": "fitness",
+ "accent": "#df1427",
+ "kop": "Zes advertenties voor Delda Sport, klaar om te testen.",
+ "kop_kort": "Delda Sport in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Landsmeer en Amsterdam Noord, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Delda Sport, wat opvalt op jullie site is hoe goed jullie het passend maken naast werk en gezin: 30 of 60 minuten met een eigen trainer, kleine groepen van maximaal 8 en een gratis intake. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde studio aan het Zuideinde",
+ "product": {
+  "naam": "Delda Sport",
+  "tekst": "Dezelfde studio in Landsmeer, zes verschillende redenen om een gratis intake aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een studio voor personal training, Small Group Training en kickboksen die Danny Delvers in 2007 in Landsmeer begon, met 31 groepslessen per week, jeugdtrainingen van 5 t/m 17 jaar en 4,9 van 5 op Google.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl de gratis intake, de jeugdlessen en de 8 Weken Challenge van 18 januari goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P09", "titel": "Altijd moeite met doorzetten?", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "De zin uit een echte Google-review als titel van een notitie, met de manieren van trainen die jullie site noemt eronder."},
+  {"fase": "TOF", "ref": "P22", "titel": "Danny staat sinds zijn 15e in de ring", "invalshoek": "de maker", "vraag": "Wie zijn de trainers?", "waarom": "Danny, het team en een training op de pads in drie bogen, met het verhaal van de studio sinds 2007."},
+  {"fase": "MOF", "ref": "P13", "titel": "4,9 van 5 op Google", "invalshoek": "bewijs", "vraag": "Wat vinden leden ervan?", "waarom": "Jullie Google-score als groot getal over jullie groepsfoto, met een echte review eronder."},
+  {"fase": "MOF", "ref": "P16", "titel": "Zo begin je, op jouw tempo", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "Drie stappen van gratis intake tot trainen met je coach, naast jullie foto van een training met een oudere sporter."},
+  {"fase": "BOF", "ref": "P27", "titel": "8 Weken Challenge: wat erin zit", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik in acht weken?", "waarom": "De onderdelen van de challenge als etiket, met de start op 18 januari en de actie 1+1 gratis van jullie site."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kennismaken is gratis", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "De gratis intake en de gratis proefles voor kinderen, met personal training, vrije fitness en jeugd als foto's op een rij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken met sticker", "onderwerp": "Weer fit naast werk en gezin", "kop": "Weer fit naast werk en gezin.", "tekst": "Een welkomstmail die in drie kleurblokken laat zien hoe je kunt trainen: personal training, Small Group Training en kickboksen voor je kind, met een echte review.", "punten": ["Gratis intake", "Drie manieren van trainen", "Echte review"]},
+  {"ref": "M06", "type": "Kaarten onder elkaar", "onderwerp": "Begin 18 januari samen", "kop": "Begin 18 januari samen.", "tekst": "Een mail over de 8 Weken Challenge met 1+1 gratis: ieder een eigen plan, hulp bij voeding en kickboksen als keuze, elk op een eigen kaart.", "punten": ["Start 18 januari", "Je maatje traint gratis mee", "Krachttraining of kickboksen"]}
+ ],
+ "refs": {"ads": ["P09", "P22", "P13", "P16", "P27", "P23"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
