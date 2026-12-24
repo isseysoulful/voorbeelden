@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "fysiowv-u7svt",
+ "merk": "Fysiotherapie Wateringse Veld",
+ "domein": "fysiotherapiewateringseveld.nl",
+ "lead_id": "SP-fysiotherapiewateringseveld.nl",
+ "lane": "diensten",
+ "accent": "#9b1c52",
+ "kop": "Zes advertenties voor Fysiotherapie Wateringse Veld, klaar om te testen.",
+ "kop_kort": "Fysio, ergo en FysioFitness, en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Fysiotherapie Wateringse Veld, fysio, ergo en oefentherapie onder één dak, op de Laan, bij VELO en in Basic-Fit, en FysioFitness in groepjes van zes. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Fysiotherapie, ergotherapie, oefentherapie en FysioFitness",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait nu één advertentie van jullie, over de gratis proeftraining FysioFitness. Over starten zonder verwijzing, Mijn Dossier of fysio voor ouderen kwam ik daar nu niets tegen.",
+ "waarom_jullie": "Een praktijk in Den Haag en Wateringen sinds 2004, met fysio, ergo en oefentherapie onder één dak op drie locaties en FysioFitness in groepen van zes.",
+ "kans": "Er draait nu één advertentie voor drie locaties, en een nieuwsbrief-inschrijving om cliënten na hun behandeling te blijven zien zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Weer bewegen zonder dat klachten je beperken.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen oefenzaal over het hele beeld, met de zin van jullie homepage en in één regel dat fysio, ergo en oefentherapie onder één dak zitten."},
+  {"fase": "TOF", "ref": "N03", "titel": "Eerst naar de huisarts? Vaak niet.", "invalshoek": "bezwaar wegnemen", "vraag": "Moet ik eerst een verwijzing?", "waarom": "De vraag die veel mensen tegenhoudt, doorgestreept, met wat jullie zelf zeggen: vaak kun je zonder verwijzing starten, op drie locaties."},
+  {"fase": "MOF", "ref": "N15", "titel": "Je oefeningen gewoon op je telefoon.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het na de afspraak?", "waarom": "Twee meldingen van Mijn Dossier: persoonlijke oefenvideo's met heldere uitleg en de intakelijst die je thuis invult."},
+  {"fase": "MOF", "ref": "N14", "titel": "Fysio voor als je ouder wordt.", "invalshoek": "kenmerken", "vraag": "Kunnen ze mij ook helpen?", "waarom": "Een eigen foto van een oefening op de step met drie handgeschreven pijlen: geriatriefysiotherapie, ook bij je thuis, en valpreventie."},
+  {"fase": "BOF", "ref": "N18", "titel": "6 personen per groep bij FysioFitness.", "invalshoek": "een goede deal", "vraag": "Wat kost het en hoe druk is het?", "waarom": "Het getal groot in beeld: groepen van zes met een therapeut erbij, de eerste keer gratis en daarna 11,50 euro per les."},
+  {"fase": "BOF", "ref": "N17", "titel": "Wat kost het je?", "invalshoek": "zekerheid", "vraag": "Wordt het vergoed?", "waarom": "Plakbriefjes met wat er op jullie tarievenpagina staat: contract met alle zorgverzekeraars, vooraf de polis nakijken, ergo in het basispakket."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Fijn dat je er bent", "kop": "Fijn dat je er bent.", "tekst": "Een welkomstmail voor nieuwe cliënten met een grote kop: de drie manieren om te beginnen, Mijn Dossier en waarom je vaak zonder verwijzing kunt starten.", "punten": ["Klachten, revalideren of sterker worden", "Mijn Dossier met oefenvideo's", "Contract met alle zorgverzekeraars"]},
+  {"ref": "M05", "type": "Groepen", "onderwerp": "Sporten met een therapeut erbij", "kop": "Sporten met een therapeut erbij.", "tekst": "Een mail met de week in momenten: FysioFitness op de Laan en bij VELO en de hardlooptraining, met de echte prijzen en de gratis eerste keer.", "punten": ["FysioFitness op vier momenten", "11,50 euro per les of 149 euro per kwartaal", "Eerste keer gratis"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P05", "P01", "P13", "P10"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
