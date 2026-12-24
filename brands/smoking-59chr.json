@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "smoking-59chr",
+ "merk": "Rokerij Smoking",
+ "domein": "rokerijsmoking.nl",
+ "lead_id": "SP-rokerijsmoking.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#B4502A",
+ "kop": "Zes advertenties voor Rokerij Smoking, klaar om te testen.",
+ "kop_kort": "Meer chefs met jullie koud gerookte vis en dry-aged groenten op de kaart, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor chefs en groothandels, gemaakt met jullie eigen foto's en de informatie van rokerijsmoking.nl.",
+ "noot": "Hoi Mathieu, jullie roken koud op een manier die ik nog niet eerder zag, en zijn in Nederland pionier met dry-aged groenten en fruit. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor chefs en groothandels die jullie nog niet kennen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde ambachtelijk koud gerookte zalm en dry-aged groenten uit Enkhuizen",
+ "product": {
+  "naam": "Rokerij Smoking voor de horeca",
+  "tekst": "Dezelfde koud gerookte zalm en dry-aged groenten, zes verschillende redenen voor een chef om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van Rokerij Smoking, terwijl de Meta-pixel wel op jullie site staat. Jullie site vertelt een sterk verhaal: zalm die bij lage temperatuur wordt gerookt en nooit verwarmd, schone long sliced zalm in vaste porties, dry-aged groenten waarmee jullie genomineerd zijn voor de Horecava Sustainability Awards 2025, en een samenwerking met Bidfood voor Jordy's keuken.",
+ "waarom_jullie": "Jullie roken zalm, vlees en zelfs groenten en fruit koud in Enkhuizen, leveren zalm schoon en in vaste porties, en ontwikkelen ready-to-use gerechten met Bidfood voor Jordy's keuken.",
+ "kans": "Ik zag geen actieve advertenties van Rokerij Smoking in de bibliotheek van Meta, terwijl de pixel er al staat. Chefs en inkopers zitten wel op Instagram en Facebook, en advertenties per stap in de beslissing laten daar zien waarom jullie zalm en dry-aged groenten anders zijn.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Koud gerookte zalm. Zacht, verfijnd en teder.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit proeven?", "waarom": "Het woord KOUD groot achter jullie eigen bak red label zalm. Eén woord dat jullie rookproces uitlegt: langdurig op lage temperatuur, nooit verwarmd."},
+  {"fase": "TOF", "ref": "N02", "titel": "Gewone biet? Dry-aged biet.", "invalshoek": "verrassing", "vraag": "Wat is er nieuw?", "waarom": "Een doorgestreept woord laat in één tel zien wat jullie anders doen: groenten die gedroogd en daarna koud gerookt worden, op jullie eigen foto van de dry-aged rode biet."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in de bak?", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "Productinfo als etiket, met de feiten van jullie horecapagina: schoon geleverd, geen bruine randen, 100% bruikbaar en vaste porties per laag."},
+  {"fase": "MOF", "ref": "N15", "titel": "Welke smaak zet jij op de kaart?", "invalshoek": "keuze", "vraag": "Wat past bij mijn kaart?", "waarom": "Jullie foto van zalm op het rookrek, met drie smaken eronder: red label, V2C gin & tonic en Chinese 5 spices."},
+  {"fase": "BOF", "ref": "N16", "titel": "Elke portie even zwaar.", "invalshoek": "zekerheid", "vraag": "Klopt mijn kostprijs?", "waarom": "Een prijskaartje op jullie eigen zalmfoto, met het argument dat voor een chef telt: porties van 65g tot 100g, geen verlies en een kostencalculatie die altijd klopt."},
+  {"fase": "BOF", "ref": "N15", "titel": "Druk in de keuken? Ready-to-use.", "invalshoek": "probleem en oplossing", "vraag": "Hoe helpt dit mijn keuken?", "waarom": "Links de problemen van een drukke keuken, rechts jullie vis tompouce. Hetzelfde verhaal als jullie samenwerking met Bidfood: minder mise-en-place, sneller uitserveren."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Waar het allemaal mee begon", "kop": "Waar het allemaal mee begon", "tekst": "Een mail over jullie gerookte zalm: vier smaken als menukaart met prijs, een foto uit de rokerij en de woorden van Jordy's keuken.", "punten": ["Vier smaken zalm", "Uit de rokerij in Enkhuizen", "Topniveau kwaliteit in een handomdraai"]},
+  {"ref": "M04", "type": "Verhaal in cirkels", "onderwerp": "Smaak met een missie", "kop": "Smaak met een missie", "tekst": "Een mail over de dry-aged lijn: vier groenten en fruit in cirkels, hoe Mathieu het koud roken ontdekte en wat er op maat kan.", "punten": ["Vier dry-aged producten", "Hoe het begon", "Op maat voor jouw keuken"]}
+ ],
+ "refs": {"ads": ["P19", "P11", "P27", "P23", "P24", "P16"], "mails": ["M07", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
