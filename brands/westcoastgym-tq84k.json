@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "westcoastgym-tq84k",
+ "merk": "WestCoastGym",
+ "domein": "westcoastgym.nl",
+ "lead_id": "SP-westcoastgym.nl",
+ "lane": "fitness",
+ "accent": "#F7A600",
+ "kop": "Zes advertenties voor WestCoastGym, klaar om te testen.",
+ "kop_kort": "WestCoastGym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Monster en het Westland, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team WestCoastGym, wat opvalt op jullie site is hoe vroeg jullie opengaan en hoeveel er te doen is: elke dag van 05:00 tot 23:00, een nieuwe HYROX-zone en een gratis intake met proefles. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Vlotlaan",
+ "product": {
+  "naam": "WestCoastGym",
+  "tekst": "Dezelfde sportschool in Monster, zes verschillende redenen om een proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool in Monster waar de eigenaar zelf in de zaak staat, elke dag open van 05:00 tot 23:00, met 1600 m² binnenruimte, een uitbreiding van 1000 m² en partner van HYROX.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl de gratis-sporten-deal tot 14 februari, de gratis proefles en de nieuwe HYROX-zone goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Om 05:00 staat de deur al open", "invalshoek": "het gevoel", "vraag": "Past sporten in mijn dag?", "waarom": "Jullie openingstijden als grote kop over jullie eigen foto uit de HYROX-zone, zonder kader eromheen."},
+  {"fase": "TOF", "ref": "P03", "titel": "Het matje mag terug in de kast", "invalshoek": "probleem en oplossing", "vraag": "Waarom niet gewoon thuis sporten?", "waarom": "Schakelaars die thuis sporten uitzetten en samen trainen met een coach op de vloer aanzetten, naar jullie eigen tekst over het matje onder het bed."},
+  {"fase": "MOF", "ref": "P01", "titel": "Kijk binnen in de HYROX-zone", "invalshoek": "transparantie", "vraag": "Hoe ziet de gym eruit?", "waarom": "Jullie foto van de nieuwe zone met handgeschreven pijlen naar het neonbord en de 1000 m² uitbreiding."},
+  {"fase": "MOF", "ref": "P05", "titel": "Wat leden zeggen", "invalshoek": "bewijs", "vraag": "Is het er fijn?", "waarom": "Drie echte reviews van jullie site als meldingen op een telefoon, met de openingstijd van 05:00 op het slotscherm."},
+  {"fase": "BOF", "ref": "P24", "titel": "Sport gratis tot 14 februari", "invalshoek": "een goede deal", "vraag": "Wat kost het om te beginnen?", "waarom": "Jullie Banger Xmas Deal als prijskaartje over een foto uit de les, met de knop van jullie site."},
+  {"fase": "BOF", "ref": "P11", "titel": "Eerst proberen", "invalshoek": "zekerheid", "vraag": "Moet ik meteen tekenen?", "waarom": "Eerst tekenen doorgestreept en vervangen door eerst proberen, met jullie gratis intake en proefles en een foto van een training."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Kaarten per les", "onderwerp": "Welke les past bij jou?", "kop": "Welke les past bij jou?", "tekst": "Een welkomstmail voor nieuwe sporters: vier kaarten om mee te beginnen (HYROX, paaldansen, kracht en personal training), een review van een lid en de ruimte in cijfers.", "punten": ["Vier manieren om te beginnen", "Echte review", "Open van 05:00 tot 23:00"]},
+  {"ref": "M04", "type": "Materialen in cirkels", "onderwerp": "Train voor je eerste HYROX", "kop": "Train voor je eerste HYROX.", "tekst": "Een HYROX-mail: waar je mee traint in de nieuwe zone, samen naar events in Rotterdam, Amsterdam en Duitsland, en de lidmaatschappen met echte prijzen.", "punten": ["SkiErg, RowErg en gewichten", "Samen naar HYROX-events", "Lidmaatschap vanaf € 46,80"]}
+ ],
+ "refs": {"ads": ["P33", "P03", "P01", "P05", "P24", "P11"], "mails": ["M06", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
