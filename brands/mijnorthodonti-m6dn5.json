@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "mijnorthodonti-m6dn5",
+ "merk": "Orthodontiepraktijk Putten",
+ "domein": "mijnorthodontistputten.nl",
+ "lead_id": "SP-mijnorthodontistputten.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#006faa",
+ "kop": "Zes advertenties voor Orthodontiepraktijk Putten, klaar om te testen.",
+ "kop_kort": "Nooit te oud voor een beugel, zelf aanmelden en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Orthodontiepraktijk Putten, een praktijk aan de Dorpsstraat sinds 2008, met een orthodontist die zelf in Putten is opgegroeid en een motto dat zelfs op jullie kleding staat. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Orthodontie voor kinderen, tieners en volwassenen",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om je aan te melden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu twee advertenties voor patiënten (\"Een beugel is niet alleen voor kinderen\" en \"Geen wachtlijst\") en twee vacatures. De werkwijze in vijf stappen, Lydia's verhaal en de keuze tussen metaal en keramisch zag ik daar nog niet terug.",
+ "waarom_jullie": "Een orthodontiepraktijk in Putten sinds 2008, met Lydia de Vries als orthodontist en praktijkhouder sinds 2014, een vaste werkwijze in vijf stappen en geen verwijzing nodig om je aan te melden.",
+ "kans": "Op de site zag ik geen nieuwsbrief-aanmelding, terwijl een beugeltraject zo'n twee jaar duurt met vaste momenten: een welkomstmail en een mail per doelgroep helpen ouders en volwassenen de stap te zetten.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Nooit te oud voor een beugel.",
+   "invalshoek": "het probleem",
+   "vraag": "Is dit wel iets voor mij?",
+   "waarom": "Jullie eigen foto van een lach in de handspiegel, met de zin van jullie site voor volwassenen in twee regels. Daaronder: een verwijzing is niet nodig."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Terug waar ze opgroeide.",
+   "invalshoek": "de mensen",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Lydia de Vries over het hele beeld, met haar eigen verhaal: uit Putten, tandheelkunde, het ACTA en sinds 2014 orthodontist van de praktijk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Metaal of keramisch?",
+   "invalshoek": "vergelijken",
+   "vraag": "Welke beugel past bij mij?",
+   "waarom": "Twee cirkels met het verschil uit jullie eigen uitleg: bij metaal kies je zelf de kleur elastiekjes, keramisch is tandkleurig. Met de foto van jullie elastiekjes eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo gaat een beugeltraject.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat staat me te wachten?",
+   "waarom": "Jullie werkwijze als etiket: kennismaking 15 minuten, onderzoek en behandelplan elk 45 minuten, een beugel gemiddeld zo'n twee jaar, controle elke 4 à 6 weken."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Zelf aanmelden kan gewoon.",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat kost de eerste stap?",
+   "waarom": "Een kaartje bij jullie balie met het eerste consult van de tarievenlijst: € 28,51, ongeveer 15 minuten bij de orthodontist, zonder verwijzing."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Life is always better with a smile.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wanneer kan ik langskomen?",
+   "waarom": "Een melding op een vergrendelscherm voor de kennismaking aan de Dorpsstraat, over jullie eigen foto met het motto op de rug van de praktijkkleding."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Orthodontiepraktijk Putten",
+   "kop": "Voor een glimlach die bij je past.",
+   "tekst": "Een welkomstmail voor nieuwe aanmeldingen: de werkwijze in vijf stappen, kennismaken met Lydia en wat het onderzoek inhoudt.",
+   "punten": [
+    "Zo werken we, in 5 stappen",
+    "Je orthodontist: Lydia de Vries",
+    "Kies zelf de kleur van je elastiekjes"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Per doelgroep",
+   "onderwerp": "Een beugel op elke leeftijd",
+   "kop": "Een beugel op elke leeftijd.",
+   "tekst": "Een mail met een kaart per vraag: voor ouders van kinderen rond de 10 jaar, voor volwassenen en voor wie liever geen opvallende beugel wil.",
+   "punten": [
+    "Mijn kind is 10 of 11",
+    "Ben ik te oud?",
+    "Keramische slotjes"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P20",
+   "P33",
+   "P17",
+   "P27",
+   "P24",
+   "P05"
+  ],
+  "mails": [
+   "M11",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

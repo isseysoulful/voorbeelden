@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "swijnenburg-qya3m",
+ "merk": "Swijnenburg",
+ "domein": "swijnenburg.com",
+ "lead_id": "SP-swijnenburg.com",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#00354E",
+ "kop": "Zes advertenties voor Swijnenburg, klaar om te testen.",
+ "kop_kort": "Trouwen, vergaderen en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Swijnenburg, vijf locaties, ruim 500 bijeenkomsten per jaar en meer dan zestig ervaringen van gasten op jullie site. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde locaties",
+ "product": {
+  "naam": "Trouwen, vieren en bijeenkomen op vijf locaties",
+  "tekst": "Dezelfde locaties, zes verschillende redenen om een locatiebezoek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen actieve advertenties op swijnenburg.com. Jullie ervaringen van bruidsparen en bedrijven, en de vergaderprijzen die gewoon op de site staan, zag ik daardoor nog nergens in een advertentie terug.",
+ "waarom_jullie": "Sinds 2006 op Buitenplaats Amerongen, inmiddels ook Buitenplaats Sparrendaal, Huis Scherpenzeel, LIZ Restobar en Union House in Utrecht. Officiële trouwlocaties, aangesloten bij de Dutch Venue Association, met ruim 500 bijeenkomsten per jaar.",
+ "kans": "Een bruiloft of bedrijfsevent wordt maanden vooruit gepland, en jullie hebben al een nieuwsbrief-inschrijving voor particulier en zakelijk. Met advertenties die naar een locatiebezoek leiden, en mails die het verhaal daarna vertellen, wordt die lange beslistijd een voordeel.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Waar momenten herinneringen worden.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe voelt een dag op zo'n plek?",
+   "waarom": "Jullie eigen slogan in het Nederlands, met drie momenten uit jullie eigen foto's in boogvensters: het jawoord, de openingsdans en het diner."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Trouwen in een kasteel, in Midden-Nederland?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Waar kan ik in een kasteel trouwen?",
+   "waarom": "De vraag die een bruidspaar googelt, met Huis Scherpenzeel als antwoord en lijntjes naar wat jullie zelf noemen: 16e-eeuws, een park eromheen, officiële trouwlocatie, binnen én buiten."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "500+ bijeenkomsten per jaar.",
+   "invalshoek": "transparantie",
+   "vraag": "Wie zitten erachter en weten ze wat ze doen?",
+   "waarom": "Jullie eigen cijfer groot op jullie donkerblauw, met wie de eigenaren zijn en sinds wanneer, en een foto van het Poortgebouw in Amerongen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Kies je trouwlocatie niet op foto's.",
+   "invalshoek": "vergelijken",
+   "vraag": "Kan ik niet gewoon online kiezen?",
+   "waarom": "Een omgekeerde kop: foto's tegenover zelf rondlopen. Met de woorden van Marit en Devlin uit jullie ervaringen, 'Dit is hem', en hun foto in een boog."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Vergaderen op een buitenplaats.",
+   "invalshoek": "varianten met echte prijzen",
+   "vraag": "Wat kost een vergadering bij jullie?",
+   "waarom": "Jullie drie vergaderarrangementen met de prijzen van jullie eigen site op een label: 4, 8 en 12 uur, per persoon ex btw, over jullie zaal in Amerongen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "De hele dag op één plek.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Moeten onze gasten de hele dag heen en weer?",
+   "waarom": "Een vergrendelscherm boven jullie luchtfoto van Amerongen, met ceremonie, diner en feest op één locatie, zoals jullie het zelf beschrijven. De tijden zijn een voorbeeld."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Swijnenburg",
+   "kop": "Iedereen moet zich af en toe vorstelijk kunnen voelen.",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers: jullie drie buitenplaatsen op een rij, met jullie eigen cijfers en de woorden van een bruidspaar.",
+   "punten": [
+    "Sparrendaal, Scherpenzeel en Amerongen",
+    "500+ bijeenkomsten per jaar",
+    "Sinds 2006"
+   ]
+  },
+  {
+   "ref": "M01",
+   "type": "Trouwen",
+   "onderwerp": "Jullie trouwdag, zonder zorgen",
+   "kop": "Jullie trouwdag, zonder zorgen.",
+   "tekst": "Een mail voor bruidsparen die zich inschreven: in drie stappen van locatiebezoek naar voorstel naar de dag zelf.",
+   "punten": [
+    "Locatiebezoek, voorstel, jullie dag",
+    "Buiten trouwen in de kasteeltuinen",
+    "Binnen of buiten dineren"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P22",
+   "P02",
+   "P13",
+   "P12",
+   "P24",
+   "P05"
+  ],
+  "mails": [
+   "M10",
+   "M01"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
