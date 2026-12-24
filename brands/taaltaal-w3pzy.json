@@ -1,0 +1,119 @@
+{
+  "v": 9,
+  "slug": "taaltaal-w3pzy",
+  "merk": "TaalTaal",
+  "domein": "taaltaal.nl",
+  "lead_id": "SP-taaltaal.nl",
+  "lane": "opleidingen",
+  "accent": "#cd1265",
+  "prijzen": "aanvraag",
+  "kop": "Zes advertenties voor TaalTaal, klaar om te testen.",
+  "kop_kort": "Van 20 talen tot de open dag, zes advertenties.",
+  "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de les en de informatie van jullie site.",
+  "noot": "Hoi team TaalTaal, jullie geven sinds 2008 les in Den Haag, in 20 talen, in de klas en online. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond het nieuwe seizoen van 18 januari, de gratis intake en de open dag van 9 januari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+  "product_zin": "Dezelfde taalcursussen",
+  "product": {
+    "naam": "Taalcursussen van TaalTaal",
+    "tekst": "Dezelfde cursussen, zes verschillende redenen om in januari te beginnen. Elke reden wordt een eigen advertentie."
+  },
+  "fan": [
+    1,
+    3,
+    5
+  ],
+  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu 7 advertenties van jullie, grotendeels in het Engels en vooral over Nederlands leren. De andere talen, zoals Spaans, Frans en Italiaans voor Nederlandstaligen, krijgen geen eigen advertentie. Op de site staat geen aanmelding voor een nieuwsbrief, wel de gratis intake en de open dag.",
+  "waarom_jullie": "Sinds 2008 in Den Haag, 20 talen in de klas en online, groepen vanaf 3 deelnemers en na afloop een certificaat met je ERK-niveau.",
+  "kans": "Jullie advertenties gaan bijna alleen over Nederlands voor expats. De andere 19 talen, het nieuwe seizoen van 18 januari en de open dag van 9 januari geven genoeg om per stap iets anders te laten zien.",
+  "advertenties": [
+    {
+      "fase": "TOF",
+      "ref": "N01",
+      "titel": "20 talen. Ook die ene die jij altijd al wilde leren.",
+      "invalshoek": "iemand zoals ik",
+      "vraag": "Kan ik die taal hier ook leren?",
+      "waarom": "Eén groot getal, 20 talen, boven een foto van een lachende groep cursisten uit jullie eigen les. Mensen die al jaren een taal willen leren, zien meteen dat hun taal er waarschijnlijk bij zit."
+    },
+    {
+      "fase": "TOF",
+      "ref": "N02",
+      "titel": "Vandaag in de les. Morgen op je werk.",
+      "invalshoek": "het gevoel",
+      "vraag": "Heb ik er meteen iets aan?",
+      "waarom": "Jullie eigen zin van de cursuspagina, met plakbriefjes zoals op jullie site: morgen in het café, op een verjaardag, op de markt. Het laat het moment zien waarop je de taal gebruikt, niet de les zelf."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N09",
+      "titel": "Zo leer je bij ons een taal",
+      "invalshoek": "transparantie",
+      "vraag": "Hoe gaat dat bij jullie?",
+      "waarom": "Een notitie met de punten van jullie eigen 'Waarom TaalTaal': ervaren docenten, groepen vanaf 3 deelnemers, in Den Haag of online en een certificaat met je ERK-niveau. Voor wie twijfelt tussen taalscholen."
+    },
+    {
+      "fase": "MOF",
+      "ref": "N15",
+      "titel": "Zo begin je in januari.",
+      "invalshoek": "hoe het werkt",
+      "vraag": "Wat is de eerste stap?",
+      "waarom": "Drie meldingen op een telefoonscherm: de open dag op 9 januari, de gratis intake met een docent en de start van je groep in de week van 18 januari. Zo ziet de volgende stap er klein en concreet uit."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N10",
+      "titel": "Dit krijg je voor €385.",
+      "invalshoek": "alles-in-één",
+      "vraag": "Wat krijg ik voor mijn geld?",
+      "waarom": "Handgeschreven pijlen op jullie foto van een docent met cursisten: een docent die je verbetert, les in een kleine groep en 11 weken met één les per week, voor Nederlands Basis 1."
+    },
+    {
+      "fase": "BOF",
+      "ref": "N16",
+      "titel": "Ooit eens 18 januari Spaans leren.",
+      "invalshoek": "seizoen en deadline",
+      "vraag": "Waarom nu beginnen?",
+      "waarom": "'Ooit eens' doorgestreept en vervangen door 18 januari, de start van het nieuwe seizoen. Een echte datum maakt van een voornemen een plan, en inschrijven kan nu al."
+    }
+  ],
+  "nieuwsbrieven": [
+    {
+      "ref": "M11",
+      "type": "Welkom",
+      "onderwerp": "Een taal leer je om mee te doen",
+      "kop": "Een taal leer je om mee te doen.",
+      "tekst": "Een welkomstmail die opent met jullie eigen zin over meedoen, daarna drie getallen, drie stappen naar januari, de docenten en privéles.",
+      "punten": [
+        "Sinds 2008, 20 talen, groepen vanaf 3",
+        "Gratis intake, start week van 18 januari",
+        "Sociale activiteiten gratis voor cursisten"
+      ]
+    },
+    {
+      "ref": "M05",
+      "type": "Cursusaanbod",
+      "onderwerp": "Welk tempo past bij jou?",
+      "kop": "Welk tempo past bij jou?",
+      "tekst": "Een mail met vier manieren om te leren: regulier, versneld, privé en Turbo, met de prijzen per module en de route naar de Maanweg.",
+      "punten": [
+        "Regulier, versneld, privé en Turbo",
+        "Spaans €275, Nederlands Basis 1 €385, Turbo €595",
+        "Gratis intake op locatie of online"
+      ]
+    }
+  ],
+  "refs": {
+    "ads": [
+      "P13",
+      "P10",
+      "P09",
+      "P05",
+      "P01",
+      "P11"
+    ],
+    "mails": [
+      "M11",
+      "M05"
+    ]
+  },
+  "ai_sfeer": false,
+  "gemaakt": "2026-12-24"
+}
