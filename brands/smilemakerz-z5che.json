@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "smilemakerz-z5che",
+ "merk": "Smilemakerz",
+ "domein": "smilemakerz.nl",
+ "lead_id": "SP-smilemakerz.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#274b16",
+ "kop": "Zes advertenties voor Smilemakerz, klaar om te testen.",
+ "kop_kort": "Kunstgebitten, klikgebitten en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Smilemakerz, negen praktijken, een 3D-mondscan zonder happen en een 4,8 uit 268 Google-reviews. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijken",
+ "product": {
+  "naam": "Kunstgebit, klikgebit en noodgebit",
+  "tekst": "Dezelfde praktijken, zes verschillende redenen om een mondcheck te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu advertenties per locatie, onder andere met de vraag of je kunstgebit al vijf jaar oud is. Jullie 4,8 uit 268 Google-reviews en de vergoedingen die op jullie site staan, zag ik in de titels die ik bekeek nog niet terug.",
+ "waarom_jullie": "Tandprothetici en eigen technici in negen praktijken, van Zwolle tot Amsterdam, met een digitale werkwijze: een 3D-mondscan in plaats van happen, en vaak een nieuw kunstgebit in 2 tot 4 afspraken. Op Google een 4,8 uit 268 reviews.",
+ "kans": "Een kunstgebit gaat gemiddeld ongeveer vijf jaar mee, en de basisverzekering vergoedt elke vijf jaar een nieuw. Een nieuwsbrief-inschrijving om patiënten op dat moment terug te zien zag ik niet op de site.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Happen. Afdrukken. Gewoon scannen.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Moet ik weer in die vieze afdrukmassa bijten?",
+   "waarom": "Wat mensen het minst leuk vinden, doorgestreept, met jullie 3D-mondscan als antwoord. Met een foto uit jullie eigen behandelkamer."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "De mensen die jouw gebit maken.",
+   "invalshoek": "de makers",
+   "vraag": "Wie gaan er aan mijn gebit werken?",
+   "waarom": "Jullie eigen kop van de site, met jullie teamfoto en handgeschreven pijltjes: tandprothetici en eigen technici, van eerste scan tot nazorg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "4,8 uit 268 Google-reviews.",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn anderen tevreden?",
+   "waarom": "Jullie Google-score groot op jullie donkergroen, met de review van jullie homepage over het fijne en lieve personeel."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo krijg je een nieuw kunstgebit.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe lang ben ik ermee bezig?",
+   "waarom": "Jullie werkwijze op drie briefjes rond jullie scanner: kosteloze mondcheck, 3D-scan zonder happen, en vaak klaar in 2 tot 4 afspraken."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Geen verrassingen achteraf.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat gaat het me kosten?",
+   "waarom": "De vergoedingen van jullie eigen site op een label: 75% voor een volledig kunstgebit elke vijf jaar, minimaal 83% voor een klikgebit, en jullie rekentool als knop."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Koop geen nieuw kunstgebit.",
+   "invalshoek": "een goede deal",
+   "vraag": "Heb ik eigenlijk wel een nieuwe nodig?",
+   "waarom": "Een omgekeerde kop die eerlijk is: pas na vijf jaar of als hij niet meer zit. Met jullie kosteloze mondcheck als de deal."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M08",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Smilemakerz",
+   "kop": "Jouw kunstgebit, met zorg gemaakt.",
+   "tekst": "Een welkomstmail in de vorm van een verhaal van de makers: het team, de digitale werkwijze en waarom je niet hoeft te happen.",
+   "punten": [
+    "Het team en de 3D-mondscan",
+    "4,8 uit 268 Google-reviews",
+    "Zonder oordeel"
+   ]
+  },
+  {
+   "ref": "M09",
+   "type": "Vijf jaar",
+   "onderwerp": "Zit je kunstgebit nog goed?",
+   "kop": "Zit je kunstgebit nog goed?",
+   "tekst": "Een mail voor patiënten van wie het gebit rond de vijf jaar is: opvullen, vernieuwen of een klikgebit, met de vergoedingen in kleurblokken.",
+   "punten": [
+    "75%, 83%+ en 90% vergoed",
+    "Wat past bij jou, in drie vragen",
+    "Kosteloze mondcheck"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P01",
+   "P13",
+   "P10",
+   "P24",
+   "P12"
+  ],
+  "mails": [
+   "M08",
+   "M09"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
