@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "koushoveniers-pa9tp",
+ "merk": "Kous Hoveniers",
+ "domein": "koushoveniers.nl",
+ "lead_id": "SP-koushoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#76B82A",
+ "kop": "Zes advertenties voor Kous Hoveniers, klaar om te testen.",
+ "kop_kort": "Kous Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe of vernieuwde tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Kous Hoveniers, Harmen en Aart als gezichten van het bedrijf, ruim 30 jaar ervaring en klanten die op jullie site vertellen dat Aart dezelfde middag nog kwam kijken: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Leeftuinen: ontwerp, aanleg en onderhoud uit Voorthuizen",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een kennismaking aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: sinds kort draaien er een paar advertenties voor jullie leeftuincheck in de advertentiebibliotheek van Meta. Op de site vond ik veel echte projecten en reviews, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een hoveniersbedrijf uit Voorthuizen met ruim 30 jaar ervaring, Vhg-kwaliteitsgarantie en 25+ vakmensen, met Harmen en Aart als gezichten.",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een kennismaking aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Thuis in groen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "Drie van jullie tuinen in boogvormen, met jullie eigen motto als kop: het gevoel van een leeftuin, niet de bestrating of de planten."},
+  {"fase": "TOF", "ref": "N06", "titel": "Harmen en Aart.", "invalshoek": "de makers", "vraag": "Wie zit erachter?", "waarom": "Jullie eigen portret van Harmen en Aart over het hele beeld, met wat jullie site over het team zegt: ruim 25 jaar thuis in groen en 25+ vakmensen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Een Kempische tuin in Deil.", "invalshoek": "transparantie", "vraag": "Wat krijg ik eigenlijk?", "waarom": "Jullie project in Deil met labels: hoge haag, haag in wolkvorm, Symphytum en Geranium 'Rozanne', precies zoals de projectpagina ze noemt."},
+  {"fase": "MOF", "ref": "N12", "titel": "Waarom klanten ons een 9,8 geven.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Het cijfer van jullie site en drie echte reviews met naam en plaats, als notitie op een telefoon boven een van jullie tuinen."},
+  {"fase": "BOF", "ref": "N10", "titel": "Van eerste schets tot onderhoud.", "invalshoek": "alles in één", "vraag": "Kunnen jullie alles doen?", "waarom": "Eén grote projectfoto en drie kleine voor ontwerp, aanleg en onderhoud, met jullie thuisbasis in Voorthuizen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Aart komt vrijblijvend langs.", "invalshoek": "zekerheid", "vraag": "Zit ik dan meteen ergens aan vast?", "waarom": "De kop wisselt woorden af met kleine foto's, met jullie eigen belofte: een kennismaking bij een bakje koffie en samen door de tuin lopen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Kous Hoveniers", "kop": "Welkom bij Kous Hoveniers.", "tekst": "Een welkomstmail met vier iconen voor waar jullie voor staan, Harmen en Aart, jullie cijfers in het kort en twee projectfoto's.", "punten": ["Vier iconen", "Harmen en Aart", "In het kort: 30 jaar, 25+, 9,8"]},
+  {"ref": "M03", "type": "Kennismaking", "onderwerp": "Plannen voor uw tuin?", "kop": "Plannen voor uw tuin?", "tekst": "Een mail rond de vrijblijvende kennismaking, met drie echte reviews als notities, Gerben en het 2D- of 3D-ontwerp en jullie houtbouw.", "punten": ["Kennismaking bij koffie", "Drie echte reviews", "Ontwerp in 2D of 3D"]}
+ ],
+ "refs": {"ads": ["P22", "P33", "P02", "P09", "P23", "P34"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
