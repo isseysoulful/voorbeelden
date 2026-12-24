@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "curiositeas-n68dg",
+ "merk": "The Cabinet of Curiositeas",
+ "domein": "curiositeas.com",
+ "lead_id": "SP-curiositeas.com",
+ "lane": "niche",
+ "accent": "#CE3961",
+ "kop": "Zes advertenties voor Curiositeas, klaar om te testen.",
+ "kop_kort": "Thee en cadeautjes uit Rotterdam, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en giftboxes.",
+ "noot": "Hoi team Curiositeas, kleurrijke thee, chai en Mocktail Sticks uit Rotterdam, met liefde gemaakt op sociale werkplaatsen: daar valt veel mee te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van Get well soon tot The Sparkler. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde giftboxes van Curiositeas",
+ "product": {
+  "naam": "De giftboxes van Curiositeas",
+  "tekst": "Dezelfde webshop en dezelfde giftboxes, zes verschillende redenen om iets liefs te sturen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta liepen op 24 december vier advertenties, alle vier met dezelfde kop: Sparkle your bubble.",
+ "waarom_jullie": "Een eigen tea & gifting brand uit Rotterdam, bedacht door twee theefanaten, met 68 producten, eigen giftboxes per gelegenheid en verkoop via winkels in Nederland en daarbuiten.",
+ "kans": "Alle vier lopende advertenties vertellen hetzelfde verhaal, terwijl jullie per gelegenheid iets hebben: beterschap, een knuffel, alcoholvrij proosten. Bij de producten staan nog geen reviews.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Wie ken jij?", "invalshoek": "humor en herkenning", "vraag": "Is dit iets voor iemand die ik ken?", "waarom": "Drie banen in de kleuren van jullie eigen giftboxes: Get well soon, Man Flu en A Big Hug, elk met een herkenbaar type. In jullie eigen toon, met echte prijzen."},
+  {"fase": "TOF", "ref": "N02", "titel": "Een glas vol glitter.", "invalshoek": "het gevoel", "vraag": "Wat is dit voor merk?", "waarom": "Drie boogvensters met jullie eigen foto's van The Sparkler en de Kir Royal sticks. Het moment van proosten, met of zonder alcohol."},
+  {"fase": "MOF", "ref": "N10", "titel": "Wat zit er in de brievenbus?", "invalshoek": "alles in één", "vraag": "Wat krijg ik precies?", "waarom": "Lijntjes naar wat er in The Sparkler zit: vier sticks met eetbare gouden glitters, een kaartje en een doos die door de brievenbus past. Met de echte prijs."},
+  {"fase": "MOF", "ref": "N09", "titel": "Bedacht in Rotterdam.", "invalshoek": "transparantie", "vraag": "Wie maakt dit?", "waarom": "Een groot woord achter de Chocolate Chai giftbox, net als in de hero van jullie site, met wat jullie zelf vertellen: bedacht in Rotterdam en met liefde gemaakt op sociale werkplaatsen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Iets liefs sturen?", "invalshoek": "cadeau", "vraag": "Wat geef ik?", "waarom": "Kopregels met jullie giftboxes ertussen: cadeautjes vanaf € 7,95 en brievenbuscadeaus vanaf € 1,95 verzending."},
+  {"fase": "BOF", "ref": "N17", "titel": "Voor 16:00 besteld, morgen in huis.", "invalshoek": "zekerheid", "vraag": "Is het op tijd?", "waarom": "Jullie eigen levertijd als kop, een sfeerfoto van A Big Hug en drie giftboxes met prijs op een rij. Gratis verzending vanaf € 20 in Nederland."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Productmail", "onderwerp": "Iemand een beetje ziek?", "kop": "Iemand een beetje ziek?", "tekst": "Een beterschapsmail met de drie giftboxes en jullie eigen zinnen als handgeschreven notities.", "punten": ["Get well soon, Man Flu en A Big Hug met prijs", "Big Hug Candywrap erbij", "Morgen in huis, gratis verzending vanaf € 20"]},
+  {"ref": "M10", "type": "Welkomstmail", "onderwerp": "Thee saai? Niet bij ons.", "kop": "Thee saai? Niet bij ons.", "tekst": "Een welkomstmail met een rij voordelen, vier producten om mee te beginnen en het verhaal van twee theefanaten.", "punten": ["Binnen 48 uur verzonden en brievenbuscadeaus", "The Sparkler, Kir Royal, Spice Chai en A Big Hug", "Met liefde gemaakt op sociale werkplaatsen"]}
+ ],
+ "refs": {"ads": ["P28", "P22", "P02", "P19", "P34", "P23"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "prijzen": "aanvraag",
+ "gemaakt": "2026-12-24"
+}
