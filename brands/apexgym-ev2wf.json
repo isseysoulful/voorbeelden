@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "apexgym-ev2wf",
+ "merk": "APEX Gym",
+ "domein": "apexgym.nl",
+ "lead_id": "SP-apexgym.nl",
+ "lane": "fitness",
+ "accent": "#3F60EC",
+ "kop": "Zes advertenties voor APEX Gym, klaar om te testen.",
+ "kop_kort": "APEX in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor sporters in Meppel en Almelo, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi Brian en Luuk, wat opvalt op jullie site is hoe duidelijk de keuzes zijn: Hammer Strength, een bewust beperkt aantal leden, 12 weken gratis personal training en 24/7 open in twee vestigingen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym",
+ "product": {
+  "naam": "APEX Gym",
+  "tekst": "Dezelfde gym, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu twee advertenties van APEX, allebei dezelfde proefweek in Meppel. Voor Almelo zag ik geen eigen advertentie.",
+ "waarom_jullie": "Een gym die Brian en Luuk bouwden zoals ze zelf wilden trainen: Hammer Strength, genoeg ruimte, 12 weken gratis PT en 24/7 open in Meppel en Almelo.",
+ "kans": "Jullie hebben twee vestigingen en één proefweek-advertentie. Een eigen reeks per vestiging, met de proefweek als laatste stap, en een paar mails tijdens die gratis week kunnen van een rondleiding sneller een lid maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Apex betekent top", "invalshoek": "de makers", "vraag": "Wie zit er achter deze gym?", "waarom": "Jullie eigen foto door vier stroken met de naam er groot overheen, en het verhaal van Brian en Luuk eronder."},
+  {"fase": "TOF", "ref": "P07", "titel": "Wanneer train jij het liefst?", "invalshoek": "herkenning", "vraag": "Past sporten wel in mijn week?", "waarom": "Een Instagram-poll over je trainingsmoment, met als antwoord: kan allemaal, want APEX is 24/7 open."},
+  {"fase": "MOF", "ref": "P02", "titel": "Apparatuur voor serieuze doelen", "invalshoek": "kenmerken", "vraag": "Wat voor apparatuur staat er?", "waarom": "Lijntjes naar wat jullie onderscheidt: Hammer Strength, ATX en Life Fitness, dumbbells tot 60 kg en een beperkt aantal leden."},
+  {"fase": "MOF", "ref": "P23", "titel": "Dit zit er in Premium", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn lidmaatschap?", "waarom": "Een groepsfoto met eronder drie tegels: 24/7 toegang, 12 weken gratis PT en twee vestigingen, met de prijs per 4 weken."},
+  {"fase": "BOF", "ref": "P05", "titel": "7 dagen gratis", "invalshoek": "zekerheid", "vraag": "Wat als het me niet bevalt?", "waarom": "Een vergrendelscherm met meldingen van de APEX-app: je gratis week is begonnen. De proefweek voelt zo al echt."},
+  {"fase": "BOF", "ref": "P27", "titel": "Lees het etiket", "invalshoek": "een goede deal", "vraag": "Welk lidmaatschap is het voordeligst?", "waarom": "Ultimate als voedingsetiket: €34,99 per 4 weken, gratis inschrijven, 12 weken PT en beide vestigingen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom bij APEX", "onderwerp": "Welkom bij APEX", "kop": "Welkom bij APEX", "tekst": "Een welkomstmail met Brian en Luuk, drie keuzes die jullie bewust maakten en hun eigen woorden over waarom APEX bestaat.", "punten": ["Het verhaal van de oprichters", "Drie bewuste keuzes", "24/7, twee vestigingen"]},
+  {"ref": "M10", "type": "Je gratis week", "onderwerp": "Je gratis week begint met een rondleiding", "kop": "Je gratis week begint met een rondleiding", "tekst": "Een mail voor wie de proefweek boekt: wat erbij zit, hoe het werkt in drie stappen en een uitnodiging om Almelo te bekijken.", "punten": ["Wat erbij zit", "Zo werkt het", "Al in Almelo geweest?"]}
+ ],
+ "refs": {"ads": ["P22", "P07", "P02", "P23", "P05", "P27"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
