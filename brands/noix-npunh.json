@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "noix-npunh",
+ "merk": "NOIX Notenatelier",
+ "domein": "noix.nl",
+ "lead_id": "SP-noix.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#B06432",
+ "kop": "Zes advertenties voor NOIX Notenatelier, klaar om te testen.",
+ "kop_kort": "Meer speciaalzaken met NOIX in de toonbank, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor eigenaren van kaaswinkels, delicatessenzaken, boerderijwinkels en horeca, gemaakt met jullie eigen foto's en de informatie van noix.nl.",
+ "noot": "Hoi team NOIX, jullie noten liggen bij ruim 300 verkooppunten en bewust niet in de supermarkt, en jullie klanten vertellen zelf waarom ze blijven. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor speciaalzaken en horeca die jullie nog niet kennen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgebrande noten uit het atelier in De Meern",
+ "product": {
+  "naam": "NOIX voor speciaalzaken en horeca",
+  "tekst": "Dezelfde handgebrande noten, cups en pindarotsen, zes verschillende redenen voor een winkelier om een proeverij aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van NOIX. Jullie site vertelt een sterk verhaal: begonnen in 2020 op een studentenkamer, nu ruim 300 verkooppunten, een eigen FSSC-gecertificeerd pand, een eigen notenkoerier en klanten die met naam zeggen waarom ze blijven. Nieuwe zaken vinden jullie nu vooral via beurzen en proeverijen.",
+ "waarom_jullie": "Jullie branden noten met de hand in kleine batches in een eigen FSSC 22000-gecertificeerd pand in Utrecht, leveren ruim 300 speciaalzaken met een eigen notenkoerier en liggen bewust niet in de supermarkt.",
+ "kans": "Ik zag geen actieve advertenties van NOIX in de bibliotheek van Meta. Kaas- en delicatessenwinkeliers zitten wel op Instagram en Facebook, en advertenties per stap in de beslissing, met een nieuwsbrief voor vaste afnemers, laten het verhaal van het atelier daar zien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Niet te koop in de supermarkt.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Waarom zou ik overstappen?",
+   "waarom": "Wat een winkelier zoekt: iets wat de supermarkt niet heeft. Groot over jullie eigen foto van noten die uit de brander komen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Begonnen op een studentenkamer.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Jasper voor de bus, in een Instagram-kader, met zijn eigen zin van de site over hoe NOIX in 2020 begon."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Van brander tot cup, alles in eigen huis.",
+   "invalshoek": "transparantie",
+   "vraag": "Hoe wordt het gemaakt?",
+   "waarom": "Jullie cup op lei met pijltjes in handschrift: kleine batches, per stuk te bestellen, verpakt en geëtiketteerd in Utrecht."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Zonder of met NOIX.",
+   "invalshoek": "vergelijken",
+   "vraag": "Wat verandert er in mijn winkel?",
+   "waarom": "Links wat een winkelier kent, rechts jullie pindarotsen met cups per stuk, een vaste leverdag en bestellen in InOne."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Koop geen noten in, tenzij je ze eerst geproefd hebt.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet bevalt?",
+   "waarom": "Jullie eigen belofte, proeven kan altijd, met een laag franco orderbedrag en een vaste leverdag eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Eén leverancier voor het hele notenschap.",
+   "invalshoek": "varianten",
+   "vraag": "Wat kan ik allemaal bestellen?",
+   "waarom": "Jullie toonbankfoto met drie echte producten op rij: pindarotsen, rijstzoutjes en Medjoul dadels, en de knop voor een kennismaking."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M04",
+   "type": "Assortiment in cirkels",
+   "onderwerp": "Eén leverancier voor het hele notenschap",
+   "kop": "Handgebrand, samen genieten.",
+   "tekst": "Een welkomstmail voor nieuwe afnemers: zes productgroepen in cirkels, de drie stappen naar een eerste levering en de woorden van een vaste klant.",
+   "punten": [
+    "Zes productgroepen",
+    "Zo kom je in de toonbank",
+    "Quote van Valk Versmarkt"
+   ]
+  },
+  {
+   "ref": "M03",
+   "type": "Notities uit het atelier",
+   "onderwerp": "Een toonbank die verkoopt",
+   "kop": "Een toonbank die verkoopt.",
+   "tekst": "Een mail voor speciaalzaken met drie producten en een handgeschreven notitie erbij, wat jullie naast de levering doen en hoe jullie alles zelf verpakken.",
+   "punten": [
+    "Drie producten met notitie",
+    "Marge, acties, proeven",
+    "Quote van Kaasboer Niek"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P08",
+   "P01",
+   "P16",
+   "P12",
+   "P23"
+  ],
+  "mails": [
+   "M04",
+   "M03"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
