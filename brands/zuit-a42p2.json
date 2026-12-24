@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "zuit-a42p2",
+ "merk": "ZUITNL",
+ "domein": "zuit.nl",
+ "lead_id": "SP-zuit.nl",
+ "lane": "fitness",
+ "accent": "#085942",
+ "kop": "Zes advertenties voor ZUITNL, klaar om te testen.",
+ "kop_kort": "ZUITNL in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor sporters, ouders en bedrijven rond Etten-Leur, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team ZUITNL, wat opvalt op jullie site is hoeveel er onder één dak zit: tennis onder een dak dat open kan, 8 padelbanen, squash, bowling, fitness met fysiotherapeuten en een brasserie. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, niet alleen de fitness. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcomplex",
+ "product": {
+  "naam": "ZUITNL",
+  "tekst": "Hetzelfde complex aan het Trivium, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu zeven advertenties van jullie, allemaal over fitness. Padel, bowling, tennis en de bedrijfsarrangementen zag ik er niet in terug, en een aanmelding voor een nieuwsbrief vond ik niet op de site.",
+ "waarom_jullie": "Een sportcomplex in Etten-Leur met tennis onder een open roof system, 8 padelbanen, 4 squashbanen, zes bowlingbanen en fitness met personal trainers en fysiotherapeuten onder één dak.",
+ "kans": "Jullie advertenties gaan nu alleen over fitness. Aparte advertenties voor padel, bowling en bedrijfsuitjes, en een nieuwsbrief voor leden en baanhuurders, kunnen de rest van het complex net zo zichtbaar maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P21", "titel": "Tennis onder een dak dat open kan", "invalshoek": "het gevoel", "vraag": "Kan ik ook in de winter op gravel spelen?", "waarom": "Jullie gravelbaan in een wit kader op het groen en de strepen uit jullie logo, met het dak dat in 4 minuten open en dicht gaat."},
+  {"fase": "TOF", "ref": "P34", "titel": "Regen? Padel. Squash. Bowlen.", "invalshoek": "probleem en oplossing", "vraag": "Wat doen we als het regent?", "waarom": "Een herkenbaar probleem als eerste woord, met fotootjes van jullie banen tussen de regels en de aantallen eronder."},
+  {"fase": "MOF", "ref": "P02", "titel": "Topsport als recreant", "invalshoek": "kenmerken", "vraag": "Hoe ziet de fitness eruit?", "waarom": "Jullie eigen zin als kop, labels op jullie foto die wijzen naar wat er echt staat, en de nulmeting waarmee elk traject begint."},
+  {"fase": "MOF", "ref": "P19", "titel": "Bowlen, friet en een raket-ijsje", "invalshoek": "alles-in-één", "vraag": "Wat zit er in een kinderfeestje?", "waarom": "Een groot woord achter jullie interactieve bowlingbaan, met wat er in het Classic-feestje zit en de prijs per kind van jullie site."},
+  {"fase": "BOF", "ref": "P06", "titel": "Kies hoe jij traint", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Small Group Training, Personal Training en fysiotherapie als keuzes, zoals de focusmodi op een telefoon, met de vanafprijzen per maand."},
+  {"fase": "BOF", "ref": "P09", "titel": "Waarom je nergens aan vastzit", "invalshoek": "zekerheid", "vraag": "Zit ik dan een jaar vast?", "waarom": "Een notitie met wat jullie site belooft: maandelijks opzegbaar, pauzeren kan, eerst een vrijblijvende intake, met jullie team erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom met kleurblokken", "onderwerp": "Welkom bij ZUITNL", "kop": "Welkom bij ZUITNL.", "tekst": "Een welkomstmail voor nieuwe leden en baanhuurders: per sport een eigen blok in jullie kleuren, de twee manieren van trainen met prijs en Brasserie Break.", "punten": ["Tennis, padel en bowling in blokken", "Small Group en Personal Training", "Maandelijks opzegbaar"]},
+  {"ref": "M02", "type": "Redactioneel, voor bedrijven", "onderwerp": "Eerst vergaderen, dan padel", "kop": "Eerst vergaderen, dan padel.", "tekst": "Een mail voor bedrijven: vergaderzaal, sport en brasserie als drie korte verhalen, met hoe je een arrangement samenstelt.", "punten": ["Vergaderzaal en spreekkamer", "Padel, squash of bowlen erna", "Halve of hele dag"]}
+ ],
+ "refs": {"ads": ["P21", "P34", "P02", "P19", "P06", "P09"], "mails": ["M09", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
