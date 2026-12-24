@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "vanrooijen-scy48",
+ "merk": "Van Rooijen Hoveniers",
+ "domein": "vanrooijenhoveniers.nl",
+ "lead_id": "SP-vanrooijenhoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#467C45",
+ "kop": "Zes advertenties voor Van Rooijen Hoveniers, klaar om te testen.",
+ "kop_kort": "Van Rooijen Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in het Gooi en de Utrechtse Heuvelrug die aan een nieuwe of betere tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Van Rooijen Hoveniers, een vast aanspreekpunt, standaard natuurlijke bodemverbetering en een eigen podcast met 32 afleveringen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinen in het Gooi en de Utrechtse Heuvelrug",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24 december geen advertenties van jullie. Op de site staat ook geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een hoveniersbedrijf uit Eemnes dat sinds 2012 tuinen ontwerpt, aanlegt en onderhoudt in het Gooi en de Utrechtse Heuvelrug, met een vast aanspreekpunt per klant en een eigen podcast over tuinieren.",
+ "kans": "Jullie werkgebied, van Laren en Blaricum tot Zeist en Bilthoven, is goed te bereiken met advertenties, en een tuin laat iemand niet in een week aanleggen: zes verschillende redenen en een nieuwsbrief houden jullie in beeld tot het voorjaar.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Tuinieren, uitgelegd door uw hovenier.", "invalshoek": "de maker", "vraag": "Wie maakt mijn tuin?", "waarom": "Jullie podcast Tuinierkwartier als muziekspeler: Joost van Rooijen en Petra Vijverberg in 32 afleveringen over bodem, beplanting, vijvers en onderhoud. Zo leert iemand de hovenier kennen voordat hij belt."},
+  {"fase": "TOF", "ref": "N02", "titel": "Welke tuin past bij u?", "invalshoek": "het gevoel", "vraag": "Hoe ziet mijn tuin eruit?", "waarom": "Drie tuinwensen van jullie ontwerppagina als schakelaars op een telefoon, boven een van jullie vijvers: kindvriendelijk, met een (zwem)vijver of onderhoudsarm."},
+  {"fase": "MOF", "ref": "N09", "titel": "Een goede basis, van onder tot boven.", "invalshoek": "transparantie", "vraag": "Hoe pakken ze het aan?", "waarom": "Labels op een van jullie tuinen naar wat jullie site noemt als basis: erfafscheiding, beplanting, bodem en beregening, met eigen materieel en kwaliteitsproducten."},
+  {"fase": "MOF", "ref": "N13", "titel": "Leg geen nieuwe tuin aan, tenzij de bodem eerst goed is.", "invalshoek": "vergelijken", "vraag": "Waarom zij en niet een ander?", "waarom": "Een prikkelende kop over wat jullie standaard doen en lang niet elke tuin krijgt: natuurlijke bodemverbetering voordat er geplant wordt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eén vast aanspreekpunt, van afspraak tot factuur.", "invalshoek": "zekerheid", "vraag": "Waar ben ik aan toe?", "waarom": "Eén groot woord, VAST, met de zekerheden van jullie site eronder: werk vooraf besproken en geoffreerd, en een duidelijk gespecificeerde factuur."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud.", "invalshoek": "alles in één", "vraag": "Kunnen jullie dit ook?", "waarom": "Een tuin met drie kleine foto's eronder voor ontwerp, aanleg en onderhoud, en de knop die jullie site zelf gebruikt: maak een afspraak."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Welkom", "onderwerp": "Een tuin die jaarrond spannend blijft", "kop": "Een tuin die jaarrond spannend blijft", "tekst": "Een welkomstmail als verhaal: hoe Joost na Rob Verlinden Exclusieve Tuinen in 2012 voor zichzelf begon, hoe jullie een tuin opbouwen, een review en de podcast.", "punten": ["Sinds 2012 zelfstandig hovenier", "Vooraf besproken, vast aanspreekpunt", "Luister mee: Tuinierkwartier"]},
+  {"ref": "M12", "type": "Projecten", "onderwerp": "Vier tuinen om bij weg te dromen", "kop": "Vier tuinen om bij weg te dromen", "tekst": "Een inspiratiemail met vier van jullie projecten in een fotoraster, het digitale tuinontwerp en een voorjaarsbeeld.", "punten": ["Vier tuinen, elk met een eigen karakter", "Eerst zien, dan aanleggen", "Groen in de hoofdrol"]}
+ ],
+ "refs": {"ads": ["P31", "P06", "P02", "P12", "P19", "P23"], "mails": ["M08", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
