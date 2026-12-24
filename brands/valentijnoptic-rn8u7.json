@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "valentijnoptic-rn8u7",
+ "merk": "Valentijn Opticiens",
+ "domein": "valentijnopticiens.nl",
+ "lead_id": "SP-valentijnopticiens.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#283479",
+ "kop": "Zes advertenties voor Valentijn Opticiens, klaar om te testen.",
+ "kop_kort": "Een bril binnen een uur, een gratis gehoortest en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Valentijn, een opticien in Ter Aar sinds 1984, met optometristen, contactlensspecialisten en een eigen geluidsarme meetruimte voor de gehoortest onder één dak. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde winkel",
+ "product": {
+  "naam": "Oogmeting, brillen, lenzen en een gratis gehoortest",
+  "tekst": "Dezelfde winkel, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat nu één advertentie van jullie, over het jaar afsluiten met scherp zicht. De 1-uurs service, het Kidsplan en de gratis gehoortest zag ik daar nog niet terug.",
+ "waarom_jullie": "Een zelfstandige opticien in Ter Aar sinds 1984, met alle disciplines in huis (optometristen, opticiens, contactlensspecialisten), een 1-uurs service voor een nieuwe bril en sinds 2009 een gehoortest bij Oorwerk Audiciens in het eigen souterrain.",
+ "kans": "Op de site zag ik geen nieuwsbrief-aanmelding, terwijl een bril, lenzen en een gehoortest vaste momenten hebben om weer langs te komen: een welkomstmail en een mail per levensfase houden klanten dichtbij.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Uw nieuwe bril, binnen 1 uur.", "invalshoek": "het probleem", "vraag": "Kan het snel?", "waarom": "Een doorgestreept 'volgende week' en daaronder 'binnen 1 uur': jullie 1-uurs service in één beeld, met de glazen van Rodenstock die meteen geslepen worden."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1984 in Ter Aar.", "invalshoek": "de mensen", "vraag": "Wie zit erachter?", "waarom": "Jullie eigen foto van het passen van een bril, over het hele beeld. Met het verhaal in één zin: Jeroen Valentijn begon in 1984, Jesper is sinds 2020 eigenaar."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in één winkel zit.", "invalshoek": "transparantie", "vraag": "Kan ik daar ook terecht voor…?", "waarom": "Een notitie met wat je bij een gewone brillenwinkel niet verwacht: optometristen, een gratis gehoortest in de eigen meetruimte, myopie controle en diabetesscreening."},
+  {"fase": "MOF", "ref": "N13", "titel": "Oogmeting of oogonderzoek?", "invalshoek": "vergelijken", "vraag": "Wat heb ik nodig?", "waarom": "Twee plakbriefjes bij jullie meetkamer: een oogmeting voor uw sterkte, een oogonderzoek door de optometrist bij klachten. Zo kiest iemand zelf de juiste afspraak."},
+  {"fase": "BOF", "ref": "N18", "titel": "€ 100 korting op een complete kinderbril.", "invalshoek": "een goede deal", "vraag": "Wat kost het?", "waarom": "Een prijskaartje bij jullie monturenwand met het Kidsplan van de site: € 100 korting op een complete kinderbril, voor kinderen tot 12 jaar, ook op elke volgende bril."},
+  {"fase": "BOF", "ref": "N17", "titel": "Een gehoortest bij ons is gratis.", "invalshoek": "zekerheid", "vraag": "Waarom zou ik nu gaan?", "waarom": "Eén groot getal uit jullie eigen tekst: een derde van de mensen met gehoorklachten loopt er zes tot acht jaar mee rond. Daaronder het antwoord: de gehoortest is gratis."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij Valentijn Opticiens", "kop": "Brilmode voor iedereen.", "tekst": "Een welkomstmail voor nieuwe aanmeldingen: hoe een oogmeting gaat, het verhaal sinds 1984 en wat er onder één dak zit.", "punten": ["Zo gaat een oogmeting", "40 jaar optiek in Ter Aar", "Klachten aan uw ogen? De optometrist"]},
+  {"ref": "M05", "type": "Per levensfase", "onderwerp": "Voor elke levensfase een passende bril", "kop": "Voor elke levensfase een passende bril.", "tekst": "Een mail per moment: kinderen, op kantoor, lenzen en horen, met het Kidsplan en de 1-uurs service.", "punten": ["Kidsplan: € 100 korting", "Beeldschermbril en lenzen op maat", "Gratis gehoortest"]}
+ ],
+ "refs": {"ads": ["P11", "P01", "P09", "P10", "P24", "P13"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

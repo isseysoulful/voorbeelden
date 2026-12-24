@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "iznaiz-vyab9",
+ "merk": "IZ NAIZ",
+ "domein": "iznaiz.nl",
+ "lead_id": "SP-iznaiz.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#303133",
+ "kop": "Zes advertenties voor IZ NAIZ, klaar om te testen.",
+ "kop_kort": "Meer modewinkels met IZ NAIZ in het rek, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor modewinkels die nieuwe damesmode zoeken, gemaakt met jullie eigen foto's en de informatie van iznaiz.nl.",
+ "noot": "Hoi team IZ NAIZ, jullie ontwerpen zelf, laten produceren in Italië en brengen om de drie weken nieuwe prints uit, al bij meer dan 250 verkooppunten in de Benelux. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor winkeliers, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Stijlvol & betaalbaar, nieuwe prints iedere drie weken",
+ "product": {
+  "naam": "De IZ NAIZ-collectie voor modewinkels",
+  "tekst": "Nieuwe prints elke drie weken, stijlvol en betaalbaar, eigen ontwerp uit Italië, alles wat een winkelier moet weten, morgen geleverd en de stap naar reseller: zes verschillende redenen om interesse te tonen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van IZ NAIZ zelf, wel een advertentie van een winkelier die jullie merk noemt. Jullie site heeft de knop Reseller worden al klaarstaan, met showrooms in Almere en Brussel. Een aanmelding voor een nieuwsbrief zag ik niet, terwijl er elke drie weken iets nieuws binnenkomt.",
+ "waarom_jullie": "Jullie ontwerpen de collectie zelf, laten die produceren in Italië, leveren direct uit eigen magazijn en zijn al te koop bij meer dan 250 verkooppunten in de Benelux.",
+ "kans": "Winkeliers adverteren al met jullie merk, maar IZ NAIZ zelf nog niet. Advertenties die modewinkels naar Reseller worden sturen, plus een nieuwsbrief voor bestaande winkeliers bij elke nieuwe collectie, sluiten aan op het ritme van drie weken dat jullie al hebben.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Nieuwe prints. Elke drie weken.", "invalshoek": "het ritme", "vraag": "Wat maakt dit merk anders?", "waarom": "Jullie eigen belofte groot over de bosfoto uit de premium-shoot, met alleen kop en logo."},
+  {"fase": "TOF", "ref": "N02", "titel": "Stijlvol & betaalbaar.", "invalshoek": "de stijl", "vraag": "Past het bij mijn klanten?", "waarom": "Drie looks uit jullie studioshoot in bogen, met jullie eigen slogan erboven."},
+  {"fase": "MOF", "ref": "N09", "titel": "Eigen ontwerp. Uit voorraad.", "invalshoek": "kenmerken", "vraag": "Waar komt het vandaan?", "waarom": "Handgeschreven pijltjes naar een look: eigen team, geproduceerd in Italië, direct uit voorraad."},
+  {"fase": "MOF", "ref": "N15", "titel": "Goed om te weten voor je winkel.", "invalshoek": "voor de winkelier", "vraag": "Hoe werkt inkopen?", "waarom": "Plakbriefjes rond een look met de feiten die een winkelier wil weten, van levertijd tot verzending."},
+  {"fase": "BOF", "ref": "N02", "titel": "Weken wachten. Morgen in je winkel.", "invalshoek": "snelheid", "vraag": "Hoe snel heb ik het?", "waarom": "Weken wachten doorgestreept: op werkdagen vóór 15:00 besteld is de volgende dag geleverd."},
+  {"fase": "BOF", "ref": "N13", "titel": "Word geen reseller.", "invalshoek": "de stap", "vraag": "Waarom nu reseller worden?", "waarom": "Een omgekeerde kop: word geen reseller, tenzij je elke drie weken nieuwe prints in je winkel wilt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Looks voor je rek", "onderwerp": "Net binnen in het magazijn", "kop": "Net binnen in het magazijn.", "tekst": "Een mail voor bestaande winkeliers bij elke nieuwe collectie: vier looks op een rij, wat er geregeld is rond levering en een herinnering aan gratis verzending vanaf € 200.", "punten": ["Vier looks in een raster", "Morgen geleverd", "Eigen ontwerp uit Italië"]},
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Nieuw in je winkel, elke drie weken", "kop": "Nieuw in je winkel, elke drie weken.", "tekst": "Een mail voor winkeliers die interesse tonen: wie IZ NAIZ is, de cijfers en in drie stappen hoe je reseller wordt, met de showrooms in Almere en Brussel.", "punten": ["IZ NAIZ in cijfers", "Reseller in drie stappen", "Showrooms Almere en Brussel"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P01", "P10", "P11", "P12"], "mails": ["M05", "M11"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
