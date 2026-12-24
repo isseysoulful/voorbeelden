@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "boostclubs-kkk7s",
+ "merk": "BOOSTClubs",
+ "domein": "boostclubs.nl",
+ "lead_id": "SP-boostclubs.nl",
+ "lane": "fitness",
+ "accent": "#FF5500",
+ "kop": "Zes advertenties voor BOOSTClubs, klaar om te testen.",
+ "kop_kort": "BOOSTClubs in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Naarden, De Meern, Zeist en Amstelveen die fitter en sterker willen worden, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team BOOSTClubs, wat opvalt op jullie site is dat jullie niet verkopen dat mensen gewoon meer moeten sporten, maar body, mind en life samen nemen, met een intake en nulmeting voor iedereen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde aanpak",
+ "product": {
+  "naam": "BOOSTClubs",
+  "tekst": "Dezelfde persoonlijke aanpak in vier clubs, zes verschillende redenen om een intake te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien 24 advertenties van jullie, vrijwel allemaal met de titel 'Plan je vrijblijvende proefsessie' of de naam van een club, en een losse aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Personal training en coaching in vier clubs, elk geleid door een mede-eigenaar, met een 4,9 op Google uit 185 reviews.",
+ "kans": "Januari is het moment waarop mensen willen beginnen. Advertenties met elk een eigen reden (de aanpak, de vormen en prijzen, de intake) en mails voor wie de Fitheid Check deed maar nog geen intake plande, kunnen die vraag opvangen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Niet gewoon meer sporten, sterker worden", "invalshoek": "herkenning", "vraag": "Is meer sporten genoeg?", "waarom": "Jullie eigen zin dat gewoon meer sporten het niet oplost, doorgestreept en met de hand verbeterd, boven een eigen foto van een coach die meekijkt."},
+  {"fase": "TOF", "ref": "P03", "titel": "Body, mind en life staan aan", "invalshoek": "het gevoel", "vraag": "Waar draait het om?", "waarom": "Drie schakelaars zoals op een telefoon over een eigen trainingsfoto, met jullie slogan Everybody leaves with a BOOST."},
+  {"fase": "MOF", "ref": "P05", "titel": "4,9 op Google en Marit vertelt", "invalshoek": "bewijs van anderen", "vraag": "Is het daar fijn?", "waarom": "Twee meldingen op een vergrendelscherm: de Google-score en een echte zin van Marit uit De Meern, met de eerlijke regel dat resultaten verschillen."},
+  {"fase": "MOF", "ref": "P23", "titel": "Drie manieren om te trainen", "invalshoek": "transparantie", "vraag": "Wat past bij mij en wat kost het?", "waarom": "Personal Training, Quattro PT en Circuit Training naast elkaar met eigen foto's en de vanafprijzen per maand van jullie site."},
+  {"fase": "BOF", "ref": "P24", "titel": "Eerst kennismaken: vrijblijvende intake", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Een label met de intake van 20 minuten aan een foto van de intakeplek, met wat je in die tijd doet."},
+  {"fase": "BOF", "ref": "P10", "titel": "Wat er in jouw traject zit", "invalshoek": "wat je krijgt", "vraag": "Hoe gaat het na de intake?", "waarom": "Vier briefjes rond een eigen foto: intake en nulmeting, persoonlijk plan, training en coaching, evalueren en bijsturen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Drie vormen naast elkaar", "onderwerp": "Welke vorm past bij jou?", "kop": "Welke vorm past bij jou?", "tekst": "Voor wie nog twijfelt: Personal Training, Quattro PT en Circuit Training elk met eigen foto, uitleg en vanafprijs, en de zin van Marit.", "punten": ["Drie vormen met prijs", "Quote van een lid", "Knop naar de intake"]},
+  {"ref": "M04", "type": "Body, Mind en Life", "onderwerp": "Geen losse onderdelen", "kop": "Geen losse onderdelen, maar de verbinding ertussen.", "tekst": "Jullie aanpak uitgelegd in drie cirkels, de drie startstappen en een knop naar de Fitheid Check.", "punten": ["Body, Mind en Life", "Iedereen start op dezelfde manier", "Fitheid Check van 2 minuten"]}
+ ],
+ "refs": {"ads": ["P11", "P03", "P05", "P23", "P24", "P10"], "mails": ["M06", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
