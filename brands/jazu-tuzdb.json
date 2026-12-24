@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "jazu-tuzdb",
+ "merk": "Jazu Jewellery",
+ "domein": "jazu-jewellery.com",
+ "lead_id": "2026-12-16-jazu-jewellery.com",
+ "lane": "mode",
+ "prijzen": "aanvraag",
+ "accent": "#305252",
+ "kop": "Zes advertenties voor Jazu, klaar om te testen.",
+ "kop_kort": "Met de hand gemaakt, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Jazu, handgemaakte sieraden uit een eigen atelier in het Oude Noorden, sinds 2008, met een Grieks tintje en 107 verkooppunten: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie van Jazu",
+ "product": {
+  "naam": "Wood Collection, Melissa, Katara en de cadeaubon",
+  "tekst": "Dezelfde sieraden, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  2,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stond op 24 december één actieve advertentie van Jazu, met de titel 'Sieraden die niemand anders heeft'. Eén boodschap, terwijl jullie verhaal veel meer invalshoeken heeft.",
+ "waarom_jullie": "Een eigen sieradenmerk van Carin van Es, sinds 2008, met de hand gemaakt in een eigen atelier in het Oude Noorden in Rotterdam, twee collecties per jaar en 107 verkooppunten in Nederland, Duitsland en verder.",
+ "kans": "Jullie hebben een sterk makersverhaal, 28 reviews en snelle verzending binnen 1 werkdag, maar op Meta zag ik nu één advertentie en in het menu opent 'Over Jazu' de contactpagina en 'Contact' het blog; met zes invalshoeken en twee nieuwsbrieven komt dat verhaal ook bij mensen die jullie nog niet kennen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Jouw stijl, jouw verhaal, jouw sieraad.",
+   "invalshoek": "het gevoel",
+   "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie eigen foto van armbandjes om een pols tegen een rots, over het hele beeld, met jullie eigen slogan als kop en één regel: met de hand gemaakt in Rotterdam."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Van hobby naar eigen atelier.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Een vergrendelscherm met twee meldingen vertelt jullie verhaal in een paar seconden: begonnen na een reis naar Athene, de eerste collectie in 2008, alles met de hand gemaakt in het Oude Noorden."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Massa met de hand gemaakt.",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom kost dit meer dan bij een keten?",
+   "waarom": "'Massa' doorgestreept en vervangen door een handgeschreven 'met de hand', in jullie petrol en oudroze, boven de ketting met de gouden vis: eigen atelier sinds 2013, twee collecties per jaar."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Eén armband, vier details.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat krijg ik precies?",
+   "waarom": "Vier plakbriefjes rond de houten armband met charm, met de woorden van jullie productpagina: diepzwarte houten kralen, een kraal van gerecycled glas, een gold plated muntbedel en stevig elastiek. Prijs erbij: €44,50."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Twijfel je nog? Geef een cadeaubon.",
+   "invalshoek": "cadeau",
+   "vraag": "Wat geef ik als ik haar smaak niet ken?",
+   "waarom": "Een hangtag op jullie eigen foto van gestapelde armbanden: de Jazu Cadeaubon vanaf €15, met gratis verzenden vanaf €50. Voor wie twijfelt welk sieraad past."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Binnen 1 werkdag verstuurd.",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe snel heb ik het, en als het niet bevalt?",
+   "waarom": "Jullie homepagefoto met drie stukken uit de Melissa-lijn eronder, met echte prijzen, en wat jullie productpagina belooft: binnen 1 werkdag verstuurd, 30 dagen retourgarantie, gratis verzenden vanaf €50."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Layered in warmth",
+   "onderwerp": "Zo stapel je je sieraden in vier stappen",
+   "kop": "Layered in warmth.",
+   "tekst": "Jullie eigen slogan als routine in vier stappen: ketting, armband, nog een armband en oorbellen, daarna de Katara-lijn, een review van Olga en jullie service in één strook.",
+   "punten": [
+    "Vier stappen met echte prijzen",
+    "Katara-lijn als productraster",
+    "Binnen 1 werkdag verstuurd, 30 dagen retour"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Van hobby naar eigen atelier",
+   "kop": "Van hobby naar eigen atelier.",
+   "tekst": "Een brief-achtige mail over Carin en het atelier: de reis naar Athene, de eerste collectie in 2008, het Griekse tintje in de Wood Collection en Jazu in cijfers.",
+   "punten": [
+    "Foto uit het atelier en van Carin",
+    "Wood Collection met prijzen",
+    "2008, 107 verkooppunten, 2 collecties per jaar"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P05",
+   "P11",
+   "P10",
+   "P24",
+   "P23"
+  ],
+  "mails": [
+   "M01",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
