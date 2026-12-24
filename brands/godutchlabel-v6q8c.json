@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "godutchlabel-v6q8c",
+ "merk": "Go Dutch Label",
+ "domein": "go-dutch-label.nl",
+ "lead_id": "SP-go-dutch-label.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#9A7A2C",
+ "kop": "Zes advertenties voor Day&Eve, klaar om te testen.",
+ "kop_kort": "Meer winkels met Day&Eve in de vitrine, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor boetieks, modezaken en sieradenwinkels, gemaakt met jullie eigen Day&Eve-foto's en de informatie van go-dutch-label.nl en dayandeve.com.",
+ "noot": "Hoi team Go Dutch Label, jullie brengen elk seizoen een complete nieuwe collectie uit en Day&Eve heeft net een eigen pagina voor winkeliers met een collectiepreview. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor winkels die Day&Eve nog niet verkopen, met jullie eigen foto's van de wintershoot. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde Day&Eve-collectie, voor dagdromers en showstelers",
+ "product": {
+  "naam": "Day&Eve voor winkeliers",
+  "tekst": "Dezelfde collectie, zes verschillende redenen voor een winkelier om Day&Eve te gaan verkopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 4],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van Go Dutch Label zelf. Ondertussen heeft Day&Eve een duidelijke pagina voor winkeliers, met een collectiepreview van 100 modellen, een reseller-aanvraag in drie stappen en een storefinder met verkooppunten in Nederland en Duitsland.",
+ "waarom_jullie": "Jullie maken sinds 2014 sieraden, brengen elk seizoen een nieuwe collectie uit en hebben met Day&Eve, Aliza en Early drie eigen labels, plus een showroom in 's-Hertogenbosch.",
+ "kans": "Day&Eve heeft alles klaarstaan voor nieuwe winkeliers, maar ik zag geen eigen advertenties die boetieks en modezaken naar de collectiepreview of de reseller-aanvraag sturen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Voor dagdromers en showstelers.", "invalshoek": "het gevoel", "vraag": "Wat is Day&Eve?", "waarom": "Jullie eigen slogan boven een grote oorbel uit de wintershoot, met briefjes in handschrift: een ringetje voor elke dag, een opvallend paar voor de avond."},
+  {"fase": "TOF", "ref": "N08", "titel": "100 modellen uit de nieuwe wintercollectie", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?", "waarom": "Eén groot getal op jullie foto van de blauwe fluwelen look: de collectiepreview van 100 modellen, als reden om nu te kijken."},
+  {"fase": "MOF", "ref": "N05", "titel": "Past Day&Eve bij mijn winkel?", "invalshoek": "zoekvraag en antwoord", "vraag": "Past het bij mijn zaak?", "waarom": "De vraag die elke winkelier zich stelt, als notitie op de telefoon, met jullie eigen antwoord en de display met gouden oorbellen."},
+  {"fase": "MOF", "ref": "N14", "titel": "Gemaakt om te combineren.", "invalshoek": "kenmerken", "vraag": "Wat maakt de collectie sterk?", "waarom": "Jullie foto van de armbandkussens, met pijltjes in handschrift: oorbellen, kettingen en armbanden, kleuren stapelen en duurzame metalen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Gokken op een nieuw merk? Eerst 100 modellen per mail.", "invalshoek": "zekerheid", "vraag": "Wat als het niet past?", "waarom": "Een doorgestreepte twijfel en daaronder jullie antwoord: eerst de collectiepreview, pas daarna een reseller-aanvraag."},
+  {"fase": "BOF", "ref": "N15", "titel": "Zo kom je in drie stappen aan Day&Eve.", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "De drie stappen van jullie reseller-pagina als focusmodi: aanvragen, kennismaken en samenwerken, met één knop naar de aanvraag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "De wintercollectie van Day&Eve", "kop": "Keep on shining", "tekst": "Een mail voor verkooppunten en hun klanten: de wintercollectie in grote letters en oorbellen, kettingen en armbanden uitgelicht.", "punten": ["De nieuwe wintercollectie", "Oorbellen, kettingen en armbanden", "Bekijk de collectie"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Een kleurrijke match voor je winkel", "kop": "Een kleurrijke match voor je winkel", "tekst": "Een mail voor winkeliers die de collectiepreview aanvroegen: van dag tot avond in de vitrine, de drie stappen en het verhaal sinds 2014.", "punten": ["Van dag tot avond in je vitrine", "Zo werkt het", "Sinds 2014"]}
+ ],
+ "refs": {"ads": ["P10", "P13", "P09", "P01", "P11", "P06"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

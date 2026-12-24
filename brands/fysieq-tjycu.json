@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "fysieq-tjycu",
+ "merk": "FysieQ",
+ "domein": "fysieq.nl",
+ "lead_id": "SP-fysieq.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#1F2933",
+ "kop": "Zes advertenties voor FysieQ, klaar om te testen.",
+ "kop_kort": "Fysio, fitness en beauty, en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team FysieQ, fysiotherapie, EGYM-fitness en een schoonheidssalon onder één dak in Zutphen, met afspraken die jullie direct na elkaar plannen. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Fysiotherapie, fitness op de EGYM cirkel en beautybehandelingen",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu drie advertenties, gestart in december, over pijn en fit worden. Over de schoonheidssalon zag ik er geen, en ook de gratis proeftraining en jullie avonduren kwam ik daar niet tegen.",
+ "waarom_jullie": "Een praktijk in Zutphen met 7 fysiotherapeuten, 5 fitcoaches en een eigen schoonheidssalon, gespecialiseerd in manuele therapie en bekkenfysiotherapie, met een EGYM cirkel en op maandag open tot 21.00.",
+ "kans": "Jullie advertenties gaan nu over fysio en fit worden, terwijl de salon een eigen publiek heeft, en een nieuwsbrief-inschrijving om cliënten na hun behandeling te blijven zien zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Fysio, fitness en beauty onder één dak.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen sportzaal in beeld met in één zin wat jullie anders maakt dan een losse praktijk, en dat je ook zonder fysio-afspraak kunt sporten."},
+  {"fase": "TOF", "ref": "N09", "titel": "Alles na elkaar, onder één dak.", "invalshoek": "herkenning", "vraag": "Past dit in mijn week?", "waarom": "Twee meldingen op een telefoon met wat jullie zelf aanbieden: fysio en pedicure direct na elkaar plannen, en duo-afspraken met je partner of vriendin."},
+  {"fase": "MOF", "ref": "N12", "titel": "2x30 min. per week op de EGYM cirkel.", "invalshoek": "hoe het werkt", "vraag": "Hoeveel tijd kost het?", "waarom": "Het getal groot in beeld met jullie EGYM-zaal: 8 toestellen die zich met je polsbandje instellen, en een gratis proeftraining als eerste stap."},
+  {"fase": "MOF", "ref": "N06", "titel": "7 fysiotherapeuten, 5 fitcoaches en een eigen salon.", "invalshoek": "de mensen", "vraag": "Bij wie kom ik terecht?", "waarom": "Drie bogen met jullie teamfoto's, van fysio, fitness en de salon, zodat je ziet wie je aan de balie en op de behandeltafel tegenkomt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Wat kost het bij FysieQ?", "invalshoek": "zekerheid", "vraag": "Wat kost het mij?", "waarom": "Plakbriefjes met de echte tarieven van jullie site: een zitting fysio, een ontspanningsmassage en de pedicure, en de contracten met zorgverzekeraars."},
+  {"fase": "BOF", "ref": "N03", "titel": "Alleen overdag? Ma tot 21.00.", "invalshoek": "bezwaar wegnemen", "vraag": "Kan ik na mijn werk?", "waarom": "Twee doorgestreepte regels en dan jullie openingstijden: maandag tot 21.00 en zaterdagochtend, voor wie overdag werkt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Welkom bij FysieQ", "kop": "Welkom bij FysieQ.", "tekst": "Een welkomstmail voor nieuwe cliënten: fysio, fitness en beauty in drie cirkels, de gratis proeftraining op de EGYM cirkel en jullie openingstijden.", "punten": ["Fysio, fitness en beauty onder één dak", "Gratis proeftraining", "Maandag open tot 21.00"]},
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Tijd voor jezelf", "kop": "Tijd voor jezelf.", "tekst": "Een mail als menukaart voor de salon: ME-time, Glow en de brow treatment met de echte tarieven, en sporten zonder fysio-afspraak.", "punten": ["Behandelingen met tarieven", "Producten van Salonnepro Amsterdam", "Bekkenfysiotherapie bij Myrthe"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P13", "P22", "P10", "P11"], "mails": ["M04", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

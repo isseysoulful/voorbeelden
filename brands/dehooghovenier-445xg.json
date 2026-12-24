@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "dehooghovenier-445xg",
+ "merk": "De Hoog Hoveniers",
+ "domein": "dehooghoveniers.nl",
+ "lead_id": "SP-dehooghoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#bb9929",
+ "kop": "Zes advertenties voor De Hoog Hoveniers, klaar om te testen.",
+ "kop_kort": "De Hoog Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin of tuinonderhoud denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team De Hoog Hoveniers, begonnen met één tractor en een aanhangwagen, nu een team van 33 in Balgoij met eigen tuinontwerpers: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Balgoij",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om advies aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan twaalf advertenties van jullie uit januari tot november 2026, maar nu draait er geen. Op de site vond ik een blog, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Begonnen met één tractor en een aanhangwagen, nu een vast team van 33 vakmensen in Balgoij, met twee eigen tuinontwerpers die in 2D en 3D tekenen.",
+ "kans": "Een tuin kiest iemand niet in een week, en sinds november draaien er geen advertenties meer. Zes verschillende redenen houden jullie in beeld tot iemand advies aanvraagt, en een nieuwsbrief houdt vaste onderhoudsklanten en oriënteerders warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Zaterdag: wieden. In de tuin zitten.", "invalshoek": "het gevoel", "vraag": "Wat levert onderhoud uitbesteden op?", "waarom": "Een doorgestreept woord: niet wieden maar in de tuin zitten, boven een avondfoto van jullie project met loungebedden aan het zwembad."},
+  {"fase": "TOF", "ref": "N06", "titel": "33 vakmensen, van ontwerper tot hovenier.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Eén groot getal uit jullie teampagina, met het verhaal van de ene tractor en aanhangwagen en een hovenier van jullie aan het werk."},
+  {"fase": "MOF", "ref": "N14", "titel": "Compact in formaat, groot in beleving.", "invalshoek": "kenmerken", "vraag": "Wat zit er in zo'n tuin?", "waarom": "Jullie eigen project met aantekeningen: de vlonder van robiniahout, de grote keramische tegels en de beplanting rond het zwembad."},
+  {"fase": "MOF", "ref": "N05", "titel": "Hoe ziet uw nieuwe tuin eruit?", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik mijn tuin vooraf zien?", "waarom": "De vraag die iedereen heeft, beantwoord met een 3D-ontwerp, een 2D-tekening en een opgeleverde tuin in drie bogen."},
+  {"fase": "BOF", "ref": "N12", "titel": "Waarom De Hoog?", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Drie korte zinnen uit echte reviews op jullie site, met naam, als notitie op een telefoon."},
+  {"fase": "BOF", "ref": "N17", "titel": "Uw tuin, het hele jaar verzorgd.", "invalshoek": "zekerheid", "vraag": "Kan ik het onderhoud uit handen geven?", "waarom": "Het onderhoudscontract als label: voorjaars- en najaarsbeurt, snoeien en bemesten, gazon, wekelijks of een paar keer per jaar, met de knop naar advies."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Een tuin die bij u past", "kop": "Een tuin die bij u past.", "tekst": "Een welkomstmail met een grote kop, jullie tuinontwerpers en 2D/3D-ontwerp, een review van Maarten Moors, het project met de cortenstalen wand en kindvriendelijke buitenruimtes.", "punten": ["Eerst zien, dan aanleggen", "Echte review", "Kindvriendelijke buitenruimtes"]},
+  {"ref": "M05", "type": "Onderhoud", "onderwerp": "Een verzorgde tuin, elk seizoen", "kop": "Een verzorgde tuin, elk seizoen", "tekst": "Een onderhoudsmail per seizoen: voorjaarsbeurt, gazon en snoei, najaarsbeurt en terras reinigen, met het onderhoudscontract en een review van Nardie Janssen.", "punten": ["Een jaar in vier momenten", "Onderhoudscontract", "Ook zakelijk"]}
+ ],
+ "refs": {"ads": ["P11", "P13", "P01", "P22", "P09", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
