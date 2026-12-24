@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "activeclub-v5d3t",
+ "merk": "Active Club",
+ "domein": "activeclub.nl",
+ "lead_id": "SP-activeclub.nl",
+ "lane": "fitness",
+ "prijzen": "aanvraag",
+ "accent": "#366C87",
+ "kop": "Zes advertenties voor Active Club, klaar om te testen.",
+ "kop_kort": "Active Club in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Amsterdam en Eindhoven die persoonlijke begeleiding zoeken, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Active Club, wat opvalt op jullie site is hoe concreet het verschil met een gewone sportschool is: maximaal acht mensen tegelijk op de vloer, fysiotherapeuten en personal trainers onder één dak, en een intake voordat je begint. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Active Club",
+  "tekst": "Dezelfde club, zes verschillende redenen om een proefsessie te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie advertenties voor Amsterdam en Eindhoven met hetzelfde leadformulier, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Persoonlijke begeleiding sinds 2009, in twee clubs met maximaal acht mensen op de vloer en fysiotherapie, medische fitness en voedingsadvies onder één dak.",
+ "kans": "Jullie hebben verschillende soorten leden: wie fitter wil worden, wie herstelt na een blessure en wie via de werkgever traint. Een eigen advertentie per groep en mails na de kennismaking kunnen elk van hen gerichter aanspreken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P32", "titel": "Sporten zonder drukte", "invalshoek": "probleem en oplossing", "vraag": "Waarom niet gewoon een sportschool?", "waarom": "Twee helften naast elkaar: een drukke zaal en Active Club met maximaal acht mensen op de vloer, zonder iemand bij naam te noemen."},
+  {"fase": "TOF", "ref": "P16", "titel": "Jouw vraag, ons antwoord", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik hier beginnen na een blessure?", "waarom": "De vragen die mensen zich stellen voor ze beginnen, naast een foto van een training met jullie fysiotherapeut."},
+  {"fase": "MOF", "ref": "P01", "titel": "Zo train je bij Active Club", "invalshoek": "transparantie", "vraag": "Hoe gaat een training hier?", "waarom": "Een echte foto uit de club met handgeschreven pijltjes naar de coach, de intake en de maandelijkse evaluatie."},
+  {"fase": "MOF", "ref": "P08", "titel": "Wat leden zeggen", "invalshoek": "bewijs", "vraag": "Wat vinden anderen ervan?", "waarom": "Een Instagram-post met de woorden van Marjan van jullie site, letterlijk overgenomen."},
+  {"fase": "BOF", "ref": "P06", "titel": "Je eerste keer", "invalshoek": "zekerheid", "vraag": "Wat gebeurt er bij de proefsessie?", "waarom": "De drie stappen van de gratis proefsessie als rij op de foto van jullie voordeur aan de Keizersgracht."},
+  {"fase": "BOF", "ref": "P12", "titel": "Neem geen abonnement, tenzij", "invalshoek": "alles-in-één", "vraag": "Zit ik dan lang vast?", "waarom": "Een omgekeerde kop die eindigt bij de keuze: 3, 6 of 12 maanden, of een strippenkaart."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom bij Active Club", "onderwerp": "Welkom bij Active Club", "kop": "Trainen met aandacht.", "tekst": "Een welkomstmail na de aanvraag: de drie stappen van de kennismaking, een quote van een lid en fysiotherapie onder hetzelfde dak.", "punten": ["Zo begin je", "Fysiotherapie onder één dak", "Amsterdam en Eindhoven"]},
+  {"ref": "M05", "type": "Wat zoek jij?", "onderwerp": "Fitter, herstellen of via je werk", "kop": "Wat zoek jij?", "tekst": "Een mail met het aanbod per doel: personal training, medische fitness, bedrijfsfitness en online coaching.", "punten": ["Vier manieren om te trainen", "Voeding hoort erbij", "Vaak vergoed"]}
+ ],
+ "refs": {"ads": ["P32", "P16", "P01", "P08", "P06", "P12"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
