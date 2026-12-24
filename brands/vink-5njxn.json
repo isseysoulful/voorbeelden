@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "vink-5njxn",
+ "merk": "Vink Fruitboerderij",
+ "domein": "vinkfruitboerderij.nl",
+ "lead_id": "SP-vinkfruitboerderij.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#D54D12",
+ "kop": "Zes advertenties voor Lekker Puur, klaar om te testen.",
+ "kop_kort": "Meer winkels met Lekker Puur in het schap, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor winkels en speciaalzaken die Lekker Puur nog niet verkopen, gemaakt met jullie eigen foto's en de informatie van vinkfruitboerderij.nl.",
+ "noot": "Hoi team Vink, jullie maken van fruit uit de eigen boomgaard jam, sap en sauzen onder Lekker Puur, en leveren die zonder groothandel aan winkels. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor winkels die nog geen verkooppunt zijn, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Lekker Puur, van boom tot pot en fles",
+ "product": {
+  "naam": "Lekker Puur voor winkels",
+  "tekst": "Herkomst, ambacht, bereik en cadeauverpakkingen: zes verschillende redenen voor een winkel om de prijslijst aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van Vink Fruitboerderij. Jullie site vertelt veel: een boomgaard van 22 hectare, een eigen productiekeuken, sap zonder concentraat, 381 verkooppunten op de kaart en promotiepakketten voor winkels. Nieuwe verkooppunten melden zich nu via het formulier of bij Iris en Manon.",
+ "waarom_jullie": "Jullie telen appels, peren, pruimen en bramen op 22 hectare bij Kraggenburg en verkopen Lekker Puur speciaal aan de detailhandel, zonder tussenkomst van een groothandel.",
+ "kans": "Er staan al 381 verkooppunten op jullie kaart, maar ik zag geen advertenties die nieuwe winkels werven. Advertenties per stap in de beslissing, van herkomst tot cadeauverpakking, plus een nieuwsbrief voor bestaande verkooppunten, laten Lekker Puur zien aan precies die winkeliers.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Van boom tot pot en fles.", "invalshoek": "de makers", "vraag": "Wie maakt dit?", "waarom": "Jullie eigen productiekeuken in beeld, met daaronder jam, sap en saus op een rij."},
+  {"fase": "TOF", "ref": "N03", "titel": "Lekker Puur in je schap, zonder groothandel.", "invalshoek": "probleem en oplossing", "vraag": "Hoe kom ik aan streekproducten?", "waarom": "Plakbriefjes rond jullie jams in de boomgaard: rechtstreeks van de teler, fruit van eigen bodem en promotiepakketten erbij."},
+  {"fase": "MOF", "ref": "N12", "titel": "381 verkooppunten staan al op de kaart.", "invalshoek": "bewijs", "vraag": "Verkoopt dit wel?", "waarom": "Eén groot getal van jullie eigen verkooppuntenkaart over de gedekte tafel in de boomgaard."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in een pot Lekker Puur zit.", "invalshoek": "transparantie", "vraag": "Wat maakt het anders?", "waarom": "De aardbeienjam met handgeschreven pijlen: fruit van eigen bodem, langzaam gekookt, stukjes fruit en weinig poespas."},
+  {"fase": "BOF", "ref": "N16", "titel": "Lekker Puur ook als cadeau.", "invalshoek": "cadeau", "vraag": "Wat verkoop ik rond de feestdagen?", "waarom": "Een groot woord achter jullie cadeauverpakking met drie sappen, met de vier cadeauvormen die jullie aanbieden."},
+  {"fase": "BOF", "ref": "N17", "titel": "Jouw winkel en ons fruit.", "invalshoek": "zekerheid", "vraag": "Sta ik er alleen voor?", "waarom": "Een venndiagram met de bramenjam in het midden: jouw klanten en ons fruit, met promotiepakketten erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "Kijk uit, puur fruit", "kop": "Kijk uit, puur fruit.", "tekst": "Een mail voor nieuwe verkooppunten: jullie eigen slogan groot, het vaste assortiment, van boom tot pot in drie stappen en de cijfers van jullie site.", "punten": ["Jullie slogan als opening", "Van boom tot pot en fles", "22 ha, 381, 8"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Lekker Puur, het hele jaar door", "kop": "Lekker Puur, het hele jaar door.", "tekst": "Een mail voor bestaande verkooppunten: vier momenten van ontbijt tot borrel, de cadeauverpakkingen en de promotiepakketten.", "punten": ["Vier momenten", "Ook als cadeau", "Promotiepakketten"]}
+ ],
+ "refs": {"ads": ["P23", "P10", "P13", "P01", "P19", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

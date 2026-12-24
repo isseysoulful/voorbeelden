@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "mastercoaching-7jsgg",
+"merk": "Mastercoaching International",
+"domein": "mastercoaching.nl",
+"lead_id": "SP-mastercoaching.nl",
+"lane": "opleidingen",
+"accent": "#4f6bad",
+"kop": "Zes advertenties voor Mastercoaching International, klaar om te testen.",
+"kop_kort": "Van de eerste twijfel tot het adviesgesprek, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Mastercoaching, jullie leiden sinds 2003 coaches op, met lessen in Den Bosch, Eindhoven en Utrecht en NOBCO/EMCC-gecertificeerde opleidingen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de BeroepsCoach jaaropleiding, de BusinessCoach en jullie vrijblijvende advies, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "BeroepsCoach jaaropleiding",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 2, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu drie advertenties van jullie, alle drie voor het gratis downloaden van een brochure. Een aanmelding voor een nieuwsbrief zag ik niet op jullie site.",
+"waarom_jullie": "Opgericht in 2003, NOBCO/EMCC-gecertificeerde coachopleidingen van vier lesdagen tot twee jaar, lessen in Den Bosch, Eindhoven en Utrecht, en erkend scholingspartner van het UWV.",
+"kans": "Jullie advertenties vragen nu allemaal om een brochure. Jullie site heeft genoeg om ook de opleidingen zelf te laten zien: dat de jaaropleiding naast je werk kan, wat er precies in zit, de BusinessCoach voor wie ook een eigen praktijk wil, en het vrijblijvende advies binnen 3 werkdagen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Verander naar beter. Begin bij jezelf.", "invalshoek": "het gevoel", "vraag": "Is coachen iets voor mij?", "waarom": "Jullie eigen slogan 'veranderen naar beter' als grote kop over een foto van een van jullie lesdagen, met persoonlijk leiderschap als belofte."},
+{"fase": "TOF", "ref": "N03", "titel": "Eerst je baan opzeggen. Gewoon ernaast.", "invalshoek": "probleem en oplossing", "vraag": "Kan dat wel naast mijn werk?", "waarom": "De grootste twijfel doorgestreept: jullie zeggen zelf dat de jaaropleiding goed samengaat met een drukke baan of praktijk."},
+{"fase": "MOF", "ref": "N09", "titel": "Zo ziet een jaar BeroepsCoach eruit", "invalshoek": "transparantie", "vraag": "Wat houdt de opleiding in?", "waarom": "Drie echte foto's in boogvensters, met de kern uit jullie programma: 10 lesdagen, 2 keer supervisie en minimaal 36 coachuren."},
+{"fase": "MOF", "ref": "N15", "titel": "Coach én ondernemer worden?", "invalshoek": "hoe het werkt", "vraag": "Kan ik ook mijn eigen praktijk starten?", "waarom": "Een Venn-diagram dat de MCI BusinessCoach uitlegt: coachen en ondernemen tegelijk, met 1 jaar bedrijfsbegeleiding."},
+{"fase": "BOF", "ref": "N10", "titel": "Alles op één etiket", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies?", "waarom": "De BeroepsCoach jaaropleiding als etiket: studie-uren, lesdagen, supervisie, coachuren, lestijden en het literatuurpakket, alles van jullie site."},
+{"fase": "BOF", "ref": "N17", "titel": "Twijfel je welke opleiding past?", "invalshoek": "zekerheid", "vraag": "Welke opleiding moet ik kiezen?", "waarom": "Een telefoonmelding over jullie kantoor: je adviesaanvraag is binnen en jullie nemen uiterlijk binnen 3 werkdagen contact op."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Mastercoaching International", "kop": "Welkom bij Mastercoaching International", "tekst": "Een welkomstmail met vier iconen, drie stappen om te beginnen, het leren in een groep en wat er na je diploma kan.", "punten": ["Eigen leerplan en eigen MCI Coach", "Brochure, advies, opleiding kiezen", "Leercommunity na je diploma"]},
+{"ref": "M07", "type": "Opleidingen", "onderwerp": "Welke opleiding past bij jou?", "kop": "Welke opleiding past bij jou?", "tekst": "Een mail met jullie vier coachopleidingen als menukaart, van vier dagen tot twee jaar, met de jaaropleiding in drie getallen.", "punten": ["Masterclass, BeroepsCoach, BusinessCoach, Master Coach", "150 studie-uren, 10 lesdagen, 36 coachuren", "Advies binnen 3 werkdagen"]}
+],
+"refs": {"ads": ["P33", "P11", "P22", "P17", "P27", "P05"], "mails": ["M10", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

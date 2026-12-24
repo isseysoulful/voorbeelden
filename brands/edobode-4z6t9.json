@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "edobode-4z6t9",
+ "merk": "Edobode",
+ "domein": "edobode.nl",
+ "lead_id": "SP-edobode.nl",
+ "lane": "verbouw",
+ "accent": "#171715",
+ "kop": "Zes advertenties voor Edobode, klaar om te testen.",
+ "kop_kort": "Edobode, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een stalen trap of deur op maat denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Edobode, jullie trappen en deuren, de eigen fabriek in Middelstum en de zin 'honderden trappen gebouwd, geen twee hetzelfde': daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan maatwerk in staal denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde fabriek",
+ "product": {
+  "naam": "Stalen trappen en deuren op maat, uit de eigen fabriek in Middelstum",
+  "tekst": "Dezelfde fabriek en hetzelfde vakmanschap, zes verschillende redenen om een adviesgesprek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu zo'n twintig advertenties van Edobode, vooral rond het downloaden van de brochure. Een nieuwsbriefinschrijving voor wie zich oriënteert zag ik op de site niet.",
+ "waarom_jullie": "Een staalmaker sinds 1986 met een eigen fabriek en showroom in Middelstum, die trappen, deuren en hekwerken zelf ontwerpt, uitwerkt, maakt en monteert.",
+ "kans": "Een stalen trap of deur op maat is een beslissing waar mensen lang over nadenken. Advertenties die elk een andere reden geven, en een nieuwsbrief voor wie de brochure aanvraagt, houden jullie in beeld tot iemand een adviesgesprek aanvraagt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een trap gebruik je elke dag.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe voelt een trap op maat?",
+   "waarom": "Jullie rode wenteltrap als 'nummer' in een muziekspeler, met jullie eigen zin dat je een trap elke dag gebruikt. Een vorm die opvalt tussen gewone woonadvertenties."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Catalogus of Edobode.",
+   "invalshoek": "de maker",
+   "vraag": "Waarom maatwerk in plaats van standaard?",
+   "waarom": "Links wat je bij standaard tegenkomt, rechts jullie werkplaats: ontwerp, engineering en productie in eigen huis."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Welke trap past bij jouw ruimte?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Welke trap past bij mijn huis?",
+   "waarom": "De vraag van jullie eigen trappenpagina als kop, met de vier vormen die jullie het vaakst maken als keuzelijst."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat erin zit.",
+   "invalshoek": "transparantie",
+   "vraag": "Waarin verschilt een Edobode-deur?",
+   "waarom": "Een stalen binnendeur als etiket: uitsluitend staal, eigen deurlijsten, elke RAL-kleur, gemaakt in Middelstum. Precies wat iemand wil weten die kwaliteit zoekt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Koop geen trap uit een catalogus, tenzij…",
+   "invalshoek": "zekerheid",
+   "vraag": "Past hij straks echt?",
+   "waarom": "Een omgekeerde kop die blijft hangen, met jullie eigen werkwijze als zekerheid: 3D-tekening vooraf, lasergesneden onderdelen en eigen montage."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Van schets tot montage.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Moet ik alles zelf regelen?",
+   "waarom": "Een van jullie trappen over het hele beeld met de zes stappen van ontwerpen tot monteren, en een uitnodiging voor de showroom in Middelstum."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M07",
+   "type": "Welkom",
+   "onderwerp": "Maatwerk in staal, gemaakt voor jouw ruimte",
+   "kop": "Maatwerk in staal.",
+   "tekst": "Een welkomstmail met een van jullie wenteltrappen, wat Edobode anders maakt, de vier trapvormen als menukaart en de fabriek in Middelstum.",
+   "punten": [
+    "Vier trapvormen",
+    "Eigen fabriek",
+    "Honderden trappen gebouwd"
+   ]
+  },
+  {
+   "ref": "M04",
+   "type": "Stalen deuren",
+   "onderwerp": "Het verschil zit in de lijsten",
+   "kop": "Het verschil zit in de lijsten.",
+   "tekst": "Een mail over stalen deuren: de eigen deurlijsten, drie afwerkingen, het traject in vier stappen en kamer en suite.",
+   "punten": [
+    "Drie afwerkingen",
+    "Vier stappen",
+    "Kamer en suite"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P31",
+   "P16",
+   "P06",
+   "P27",
+   "P12",
+   "P33"
+  ],
+  "mails": [
+   "M07",
+   "M04"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "brouwerijkees-e2vnq",
+ "merk": "Brouwerij KEES",
+ "domein": "brouwerijkees.nl",
+ "lead_id": "SP-brouwerijkees.nl",
+ "lane": "niche",
+ "accent": "#E4002B",
+ "kop": "Zes advertenties voor Brouwerij KEES, klaar om te testen.",
+ "kop_kort": "Bier uit Middelburg, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's, blikken en de Bubberman 2026.",
+ "noot": "Hoi team KEES, een eigen brouwerij in Middelburg sinds 2015, als eerste volledig op blik en elk blik een eigen ontwerp: daar valt veel mee te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van de brouwzaal tot het Winterpakket en de Bubberman. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bieren van Brouwerij KEES",
+ "product": {
+  "naam": "De bieren van Brouwerij KEES",
+  "tekst": "Dezelfde brouwerij en dezelfde webshop, zes verschillende redenen om een doos te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaiden jullie advertenties van eind september tot half november. Op 24 december stond er niets actief.",
+ "waarom_jullie": "Een eigen brouwerij in Middelburg sinds 2015, in het eerste jaar op Ratebeer.com verkozen tot een van de beste nieuwkomers, met bekroonde bieren en sinds 2018 volledig op blik.",
+ "kans": "Op dit moment loopt er geen advertentie, terwijl het Winterpakket in de aanbieding staat en de Bubberman 2026 pas in 2028 een opvolger krijgt. Kleinigheid: de bovenbalk noemt gratis verzending boven € 60, de verzendpagina vanaf € 50.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "In KEES of emergency.", "invalshoek": "humor en herkenning", "vraag": "Wie is dit merk?", "waarom": "Jullie eigen woordgrap over een berg kleurrijke blikken uit jullie fotoshoot. Geen uitleg nodig: de blikken zijn de blikvanger."},
+  {"fase": "TOF", "ref": "N06", "titel": "Vakmanschap met lef.", "invalshoek": "de maker", "vraag": "Wie brouwt dit bier?", "waarom": "Een foto uit jullie brouwzaal in een Instagram-kader, met jullie eigen zin over klassieke stijlen met een eigen twist. Voelt als een post, niet als reclame."},
+  {"fase": "MOF", "ref": "N07", "titel": "Klassiek of experiment?", "invalshoek": "varianten", "vraag": "Welk bier past bij mij?", "waarom": "Twee helften op de kleuren van jullie eigen packshots: Mosaic Hop uit de core range naast Late Harvest, de collab met Jopen, met echte prijzen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waarom alles in blik?", "invalshoek": "transparantie", "vraag": "Waarom geen flesjes?", "waarom": "Wat jullie site over blik zegt als vier regels: geen licht, geen lucht, de koelcel en dat jullie in 2018 als eerste volledig overstapten."},
+  {"fase": "BOF", "ref": "N18", "titel": "Koop dit niet.", "invalshoek": "een goede deal", "vraag": "Is er nu iets bijzonders te halen?", "waarom": "Een omgekeerde kop bij het Winterpakket, dat nu € 45,45 kost in plaats van € 53,50, met van elk bier twee blikken."},
+  {"fase": "BOF", "ref": "N16", "titel": "Pas weer in 2028.", "invalshoek": "seizoen en schaarste", "vraag": "Waarom nu bestellen?", "waarom": "De Bubberman 2026 op zijn eigen rood: gebrouwen één keer in de twee jaar, 22 maanden op bourbonvat, doos van 3 x 75 cl voor € 90 inclusief verzending."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Merkverhaal", "onderwerp": "Vakmanschap met lef", "kop": "Vakmanschap met lef", "tekst": "Een welkomstmail met de core range als menukaart, het verhaal achter blik en de barrel projects.", "punten": ["Vier bieren uit de core range met prijs", "Waarom alles in blik", "Barrel projects op houten vaten"]},
+  {"ref": "M09", "type": "Productmail", "onderwerp": "Nieuw uit de brouwerij", "kop": "Nieuw uit de brouwerij", "tekst": "Een mail in kleurblokken met de one-offs van deze winter, het Winterpakket en de Bubberman 2026.", "punten": ["Late Harvest, Winter Haze en What the Tripel!", "Winterpakket € 45,45", "Bubberman 2026, pas weer in 2028"]}
+ ],
+ "refs": {"ads": ["P33", "P08", "P32", "P06", "P12", "P16"], "mails": ["M07", "M09"]},
+ "ai_sfeer": false,
+ "prijzen": "aanvraag",
+ "gemaakt": "2026-12-24"
+}
