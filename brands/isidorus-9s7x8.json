@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "isidorus-9s7x8",
+ "merk": "Isidorus Hoeve",
+ "domein": "isidorus-hoeve.nl",
+ "lead_id": "SP-isidorus-hoeve.nl",
+ "lane": "verbouw",
+ "accent": "#46772e",
+ "kop": "Zes advertenties voor Isidorus Hoeve, klaar om te testen.",
+ "kop_kort": "Isidorus Hoeve, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Twello, Apeldoorn, Deventer en Vorden die aan een nieuwe tuin of zwemvijver denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Isidorus Hoeve, jullie eigen projecten, de zwemvijvers met een helofytenfilter, een team van zo'n 20 vakmensen en alles in eigen beheer: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe tuin denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hovenier",
+ "product": {
+  "naam": "Tuinontwerp, tuinaanleg, tuinonderhoud en zwemvijvers vanuit Twello en Vorden",
+  "tekst": "Dezelfde hovenier en dezelfde tuinen, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait op dit moment één advertentie van Isidorus Hoeve, en een eerdere advertentie ging over werving. Jullie zwemvijvers, het ontwerpwerk en het gratis advies zag ik er niet als eigen invalshoek in terug.",
+ "waarom_jullie": "Een familiebedrijf met vestigingen in Twello en Vorden, een team van zo'n 20 hoveniers, ontwerpers en werkvoorbereiders dat alles in eigen beheer doet, van tuinontwerp tot zwemvijver.",
+ "kans": "Op jullie site verschijnen regelmatig tuintips en blogs, maar er is geen nieuwsbrief. En jullie schrijven zelf dat de winter hét moment is om een nieuwe tuin te plannen: advertenties die nu zes verschillende redenen geven, houden jullie in beeld tot iemand een kennismakingsgesprek plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Zelf de heg knippen: uit.", "invalshoek": "probleem en oplossing", "vraag": "Moet ik mijn tuin echt zelf bijhouden?", "waarom": "Twee schakelaars over twee van jullie eigen foto's: zelf de heg knippen uit, genieten van je tuin aan. Met jullie periodieke onderhoud, ook tijdens de vakantie."},
+  {"fase": "TOF", "ref": "N02", "titel": "Zwemmen in je eigen tuin.", "invalshoek": "het gevoel", "vraag": "Kan dat, zwemmen in mijn eigen tuin?", "waarom": "Een van jullie zwemvijvers door drie bogen, met het helofytenfilter in één zin: schoon water dat planten zuiveren, zonder chloor."},
+  {"fase": "MOF", "ref": "N14", "titel": "Alles in eigen beheer aangelegd.", "invalshoek": "kenmerken", "vraag": "Wat doen jullie allemaal zelf?", "waarom": "Labels op een van jullie aangelegde tuinen: houtwerk, beplanting, gazon en sierbestrating, met de zin van Jeroen dat jullie alles in eigen beheer doen als basis."},
+  {"fase": "MOF", "ref": "N15", "titel": "Een mooie tuin begint op papier.", "invalshoek": "hoe het werkt", "vraag": "Hoe begint zo'n tuin?", "waarom": "Jullie vier ontwerpplannen als een rij focusmodi op een foto van het tekenwerk: ontwerpplan, beplantingsplan, verlichtingsplan en beregeningsplan."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud.", "invalshoek": "alles-in-één", "vraag": "Heb ik dan verschillende bedrijven nodig?", "waarom": "De drie diensten als kop met jullie eigen foto's ertussen, en het kennismakingsgesprek als volgende stap."},
+  {"fase": "BOF", "ref": "N17", "titel": "Gratis advies voor je tuin.", "invalshoek": "zekerheid", "vraag": "Wat kost het om eens te praten?", "waarom": "Een groot 'ADVIES' boven de foto van Jeroen, met jullie gratis advies en een vrijblijvend kennismakingsgesprek in Twello of Vorden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Jouw tuin, het hele jaar", "kop": "Jouw tuin, het hele jaar.", "tekst": "Een welkomstmail met jullie zekerheden in iconen, de vier diensten met eigen foto's en een stukje over ons uit jullie eigen woorden.", "punten": ["Eigen beheer, elektrisch", "Vier diensten", "Gratis advies"]},
+  {"ref": "M02", "type": "Seizoen", "onderwerp": "De winter is hét moment om vooruit te kijken", "kop": "Plan nu je tuin.", "tekst": "Een redactionele wintermail op basis van jullie eigen blog: eerst een helder plan, volgende zomer zwemmen, vijvers en boomverzorging.", "punten": ["Uit jullie blog", "Zwemvijver en vijvers", "Kennismakingsgesprek"]}
+ ],
+ "refs": {"ads": ["P03", "P22", "P02", "P06", "P34", "P19"], "mails": ["M10", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
