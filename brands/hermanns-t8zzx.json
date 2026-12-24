@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "hermanns-t8zzx",
+ "merk": "Gildeslagerij Hermanns",
+ "domein": "slagerijhermanns.nl",
+ "lead_id": "SP-slagerijhermanns.nl",
+ "lane": "retail",
+ "accent": "#B20E10",
+ "kop": "Zes advertenties voor Gildeslagerij Hermanns, klaar om te testen.",
+ "kop_kort": "Ruim 70 jaar slager in Nederweert, hammen uit eigen kelder en elke dag een aanbieding, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Hermanns, ruim 70 jaar slager in Nederweert, een eigen worstmakerij, de Peelham die rijpt in de kelders onder de winkel en elke dag een andere aanbieding: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "vlees van halve runderen en halve varkens, worst en vleeswaren uit de eigen worstmakerij, de Peelham uit eigen kelder, gourmet-, BBQ- en happy pan-pakketten, in de winkel aan de Kerkstraat en in een webshop die 7 dagen per week open is",
+ "product": {
+  "naam": "Gildeslagerij Hermanns",
+  "tekst": "Hetzelfde vlees als in jullie winkel, zes verschillende redenen om langs te komen of online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: volgens het onderzoek van 24-12-2026 stond er in de advertentiebibliotheek van Meta één eigen advertentie van jullie, gestart in november 2026. Op de homepage zag ik geen aanmelding voor een nieuwsbrief, terwijl er elke dag een andere aanbieding is.",
+ "waarom_jullie": "Ruim 70 jaar slager in Nederweert, met een eigen worstmakerij, halve runderen en halve varkens in de uitsnijderij en de Peelham, die minimaal een jaar rijpt, deels in de kelders onder de winkel.",
+ "kans": "Er draait nu één advertentie, en de vaste aanbiedingen zoals woensdag gehaktdag staan alleen op de homepage; een nieuwsbrief om ze te delen zag ik niet.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Ruim 70 jaar uw slager in Nederweert.", "invalshoek": "de maker", "vraag": "Wie zijn dit eigenlijk?", "waarom": "Het getal dat jullie zelf op de site zetten groot in beeld, met de worstmakerij erbij en jullie braadworst jalapeño cheddar eronder. Wie in de buurt woont, ziet meteen: dit is een echte slager."},
+  {"fase": "TOF", "ref": "N04", "titel": "Onze hammen rijpen onder de winkel.", "invalshoek": "herkenning", "vraag": "Wat is er bijzonder aan deze slager?", "waarom": "Een zaterdag met een herinnering op het scherm, Peelham halen, boven jullie eigen foto van de hammen in de kelder. Het verhaal dat jullie op de homepage vertellen, in één beeld."},
+  {"fase": "MOF", "ref": "N07", "titel": "Woensdag is gehaktdag.", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Plakbriefjes rond jullie rundergehakt met de drie woensdagprijzen van de homepage: varkensgehakt, half om half en rundergehakt per 100 gram. Een vaste dag om naar uit te kijken."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo bestelt u bij de slager.", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt online bestellen?", "waarom": "Een notitie in drie stappen: 7 dagen per week bestellen, ophalen van dinsdag tot en met zaterdag, en de reclameprijs die in de winkelwagen wordt verrekend. Precies de vraag die nieuwe klanten hebben."},
+  {"fase": "BOF", "ref": "N18", "titel": "Webshop-actie: braadworst en gehakt.", "invalshoek": "een goede deal", "vraag": "Is er nu iets te halen?", "waarom": "Jullie webshop-actie van 2 x 500 gram braadworst en 2 x 500 gram half om half gehakt voor €24, met een pijltje naar de braadworst. Een concrete reden om vandaag te bestellen."},
+  {"fase": "BOF", "ref": "N10", "titel": "Een buffet in één pan.", "invalshoek": "alles in één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Twee cirkels rond jullie kipsaté pan: 35 spiezen en de satésaus, voor 10 tot 12 personen en €45. Wie een feestje geeft, ziet in één oogopslag wat erin zit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Onze hammen rijpen onder de winkel", "kop": "Het verhaal achter de Peelham", "tekst": "Een mail die opent met een grote kop over jullie kelder, daarna in vier stappen hoe de Peelham gemaakt wordt, en producten uit de eigen worstmakerij, elk met een eigen foto.", "punten": ["Vier stappen van zouten tot narijpen", "Braadworst, boterhamworst en Peelridder", "Ruim 70 jaar, eigen worstmakerij"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Wat eet u deze week?", "kop": "Voor elk moment iets lekkers", "tekst": "Een weekmail met per moment iets uit jullie webshop: woensdag gehaktdag, de webshop-actie, een gourmetavond en een feestje met de kipsaté pan, met jullie eigen foto's en prijzen.", "punten": ["Vier momenten met foto", "Gehaktdag tot kipsaté pan", "Reclameprijs ook online"]}
+ ],
+ "refs": {"ads": ["P13", "P05", "P10", "P09", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
