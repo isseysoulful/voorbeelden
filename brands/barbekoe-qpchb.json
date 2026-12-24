@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "barbekoe-qpchb",
+ "merk": "Barbekoe",
+ "domein": "barbekoe.nl",
+ "lead_id": "2026-12-17-barbekoe.nl",
+ "lane": "niche",
+ "accent": "#ce0a00",
+ "kop": "Zes advertenties voor Barbekoe, klaar om te testen.",
+ "kop_kort": "Black Angus van eigen erf, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van het vlees, de boerderijwinkel en de kudde.",
+ "noot": "Hoi team Barbekoe, Black Angus van jullie eigen boerderij in Wintelre, grasgevoerd en antibioticavrij, en elke verpakking met naam en slachtdatum: dat is een verhaal dat zich goed laat zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van stoofweer met sukadelap tot de cadeaubon. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde Black Angus vlees van Barbekoe",
+ "product": {
+  "naam": "Het Black Angus vlees van Barbekoe",
+  "tekst": "Dezelfde boerderij en dezelfde webshop, zes verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta linken bijna al jullie advertenties naar Instagram in plaats van naar de webshop, en op dit moment loopt er geen.",
+ "waarom_jullie": "Twee generaties boeren in Wintelre met eigen Black Angus, grasgevoerd en antibioticavrij, een webshop met 108 producten en een eigen boerderijwinkel.",
+ "kans": "Bijna al jullie advertenties sturen mensen naar Instagram. Advertenties die direct naar de webshop gaan, met de winterstukken, de cadeaubon of de bezorging rond Wintelre, kwam ik niet tegen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Zet de herkomst aan.", "invalshoek": "probleem en oplossing", "vraag": "Waar komt mijn vlees eigenlijk vandaan?", "waarom": "Twee schakelaars: raden waar je vlees vandaan komt staat uit, weten van welke boerderij het komt staat aan. Daaronder jullie eigen foto van de riblap."},
+  {"fase": "TOF", "ref": "N02", "titel": "Stoofweer.", "invalshoek": "het gevoel", "vraag": "Wat eten we als het koud is?", "waarom": "Eén woord over jullie foto van de sukadelap, precies wat jullie zelf aanraden voor winters weer, met de vanafprijs eronder."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er achter je biefstuk zit.", "invalshoek": "transparantie", "vraag": "Wat maakt dit vlees anders?", "waarom": "Handgeschreven pijltjes naar wat jullie site zegt: grasgevoerd uit natuurgebieden en antibioticavrij, plus de verpakking met naam en slachtdatum."},
+  {"fase": "MOF", "ref": "N07", "titel": "Voor winters weer.", "invalshoek": "varianten", "vraag": "Welk stuk past bij een koude dag?", "waarom": "Jullie vier winterstukken met hun echte vanafprijzen naast elkaar, met foto's van het soepvlees en de sukadelap."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef dit niet cadeau,", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand die van lekker eten houdt?", "waarom": "Een omgekeerde kop met een voorwaarde, naast jullie eigen cadeaubon: € 10, € 25 of € 50, digitaal of vanaf € 25 op papier."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo komt het bij je.", "invalshoek": "zekerheid", "vraag": "Hoe werkt vlees online bestellen?", "waarom": "Een Instagram-post met jullie vriezer uit de boerderijwinkel en de echte afspraken: vacuüm verpakt, bezorging tot 25 km rond Wintelre binnen 2 weken, of zelf ophalen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Merkverhaal", "onderwerp": "Een week van de boerderij", "kop": "Een week van de boerderij", "tekst": "Een welkomstmail die per moment van de week een stuk Black Angus laat zien, met de boerderijwinkel en de kudde.", "punten": ["Gehakt, hamburgers, sukadelap en soepvlees per moment", "De boerderijwinkel met openingstijden", "Het kalf in de natuur"]},
+  {"ref": "M11", "type": "Productmail", "onderwerp": "Van ons erf naar jouw vriezer", "kop": "Van ons erf naar jouw vriezer", "tekst": "Een mail met een grote kop over de weg van het vlees in vier stappen, vier producten uit de webshop en wat je van Barbekoe mag verwachten.", "punten": ["Van gras tot bezorging in vier stappen", "Biefstuk, hamburgers, tomahawk en picanha", "25 km, 2 weken en 100% smaakgarantie"]}
+ ],
+ "refs": {"ads": ["P03", "P33", "P01", "P16", "P12", "P08"], "mails": ["M05", "M11"]},
+ "ai_sfeer": false,
+ "prijzen": "aanvraag",
+ "gemaakt": "2026-12-24"
+}
