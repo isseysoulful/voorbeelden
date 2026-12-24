@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "move247-fex68",
+ "merk": "Move 24/7",
+ "domein": "move247.nl",
+ "lead_id": "SP-move247.nl",
+ "lane": "fitness",
+ "accent": "#3CC0F0",
+ "kop": "Zes advertenties voor Move 24/7, klaar om te testen.",
+ "kop_kort": "Move 24/7 in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor sporters in Apeldoorn en Maarssen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Move, wat opvalt op jullie site is hoeveel er in één lidmaatschap zit: vier clubs die 24/7 open zijn, groepslessen zonder extra kosten, gratis koffie en geen contract. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die meer van die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vier clubs",
+ "product": {
+  "naam": "Move 24/7",
+  "tekst": "Dezelfde clubs in Apeldoorn en Maarssen, zes verschillende redenen om een gratis dagpas aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu 22 advertenties van jullie, met 2 invalshoeken: de gratis dagpas en gratis sporten tijdens je opzegtermijn. De groepslessen, jullie eigen vergelijking met andere sportscholen en de clubs zelf zag ik er niet in terug.",
+ "waarom_jullie": "Vier sportscholen in Apeldoorn en Maarssen, 24/7 open, maandelijks opzegbaar, groepslessen van HIIT tot Kickboksen inbegrepen en 4.7 sterren uit meer dan 1.200 reviews op jullie site.",
+ "kans": "Jullie advertenties draaien nu om twee aanbiedingen. Andere hoeken (de drempel, de club van binnen, de vergelijking, de groepslessen, één prijs voor alles) en een nieuwsbrief voor dagpas-aanvragen kunnen meer van jullie aanbod laten werken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P11",
+   "titel": "Geen tijd. Vast aan een contract.",
+   "invalshoek": "herkenning",
+   "vraag": "Waarom lukt het me niet om te gaan sporten?",
+   "waarom": "Drie bekende smoezen doorgestreept, met jullie antwoord eronder: 24/7 open en geen contract, op jullie foto van de kickbokstraining."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P01",
+   "titel": "Binnenkijken bij Move Maarssen",
+   "invalshoek": "de club van binnen",
+   "vraag": "Hoe ziet het er daar uit?",
+   "waarom": "Jullie foto van Move Maarssen met handgeschreven pijltjes naar wat er staat: de sfeer met lampionnen, de cardio-zone en de battle ropes."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P14",
+   "titel": "Zo verschilt Move van een traditionele sportschool",
+   "invalshoek": "vergelijking",
+   "vraag": "Waarom Move en niet een andere sportschool?",
+   "waarom": "Jullie eigen vergelijking van de site als tabel: altijd 24/7, maandelijks opzegbaar, pauzeren bij blessure, live lessen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P17",
+   "titel": "Zelf trainen of samen met een coach?",
+   "invalshoek": "het beste van twee",
+   "vraag": "Is het een gym of een plek met lessen?",
+   "waarom": "Een venndiagram: 24/7 zelf trainen en live groepslessen, met in het midden jullie foto, want bij Move zitten de lessen in elk lidmaatschap."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P12",
+   "titel": "Word nog geen lid.",
+   "invalshoek": "omgekeerde psychologie",
+   "vraag": "Moet ik me meteen vastleggen?",
+   "waarom": "Eerst een dag gratis sporten met rondleiding, op jullie foto van het kettlebellrek. Precies de gratis dagpas, maar dan van de andere kant."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P24",
+   "titel": "Eén prijs. Alles erin.",
+   "invalshoek": "de prijs",
+   "vraag": "Wat kost het precies?",
+   "waarom": "Een prijskaartje met Premium voor €39,90 per 4 weken en wat erbij zit, op jullie foto van Move Centrum."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M04",
+   "type": "Groepslessen",
+   "onderwerp": "Groepslessen zitten er gewoon bij",
+   "kop": "Groepslessen zitten er gewoon bij.",
+   "tekst": "Een mail voor dagpas-aanvragen met vier lessen in cirkels (Kickboksen, Strength & Conditioning, Full Body, Buik Billen Benen) en de gratis dagpas eronder.",
+   "punten": [
+    "Lessen in cirkels",
+    "Gratis dagpas",
+    "Alle 4 clubs"
+   ]
+  },
+  {
+   "ref": "M10",
+   "type": "Overstappen",
+   "onderwerp": "Nog vast aan je oude sportschool?",
+   "kop": "Nog vast aan je oude sportschool?",
+   "tekst": "Een mail over de overstapservice: vier iconen met wat er altijd bij zit, overstappen in drie stappen en Premium met de prijs.",
+   "punten": [
+    "Iconen met wat erbij zit",
+    "Overstap in drie stappen",
+    "Echte prijs"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P01",
+   "P14",
+   "P17",
+   "P12",
+   "P24"
+  ],
+  "mails": [
+   "M04",
+   "M10"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
