@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "geknipt-y9xdt",
+ "merk": "Geknipt voor uw tuin",
+ "domein": "gekniptvooruwtuin.nl",
+ "lead_id": "SP-gekniptvooruwtuin.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#57944D",
+ "kop": "Zes advertenties voor Geknipt voor uw tuin, klaar om te testen.",
+ "kop_kort": "Geknipt voor uw tuin, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio die aan een nieuwe tuin, onderhoud of nieuwe planten denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Geknipt voor uw tuin, een familiebedrijf sinds 2002, stalen pergola's en borders als specialisme en 1000 m² buitenplanten in Lent: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg, onderhoud en plantverkoop in Lent",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een kennismaking te plannen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren zelf al, met 28 advertenties in de advertentiebibliotheek van Meta van juni tot november 2026, vooral over plantadvies, fruitbomen en gratis advies. Acties en aanbiedingen staan volgens jullie site alleen op Facebook en Instagram; een nieuwsbrief voor klanten van de plantverkoop en het onderhoud zag ik niet.",
+ "waarom_jullie": "Een familiebedrijf sinds 2002, met staal als specialisme in de tuinaanleg, een eigen tuinontwerper en een plantverkoop van 1000 m² buitenplanten in Lent.",
+ "kans": "Jullie advertenties draaien al, dus de stap is vooral meer verschillende redenen laten zien (ontwerp, staal, plantverkoop, zekerheid) en de mensen die al eens kochten of een offerte kregen vasthouden met een nieuwsbrief in plaats van alleen social posts.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Uw tuin, op maat geknipt.", "invalshoek": "het gevoel", "vraag": "Hoe kan mijn tuin eruitzien?", "waarom": "Een grote kop over jullie eigen foto van een stalen pergola in een aangelegde tuin: het eindbeeld eerst, met een knipoog naar jullie naam."},
+  {"fase": "TOF", "ref": "N06", "titel": "Ik kom voor een plant goed advies.", "invalshoek": "de maker", "vraag": "Waarom hier en niet bij een tuincentrum?", "waarom": "Een doorgestreept woord boven de foto van Haico tussen de perenboompjes: oprichter sinds 2002 en de plantenkenner achter de plantverkoop."},
+  {"fase": "MOF", "ref": "N09", "titel": "1000 m² aan buitenplanten in Lent.", "invalshoek": "transparantie", "vraag": "Hebben ze wat ik zoek?", "waarom": "Eén groot getal van jullie site met een foto van de plantverkoop, plus dat jullie een plant bestellen als hij er niet staat."},
+  {"fase": "MOF", "ref": "N14", "titel": "Ons specialisme: staal.", "invalshoek": "kenmerken", "vraag": "Wat maakt hun tuinen anders?", "waarom": "Jullie eigen project met labels naar de stalen plantenbakken, het klinkerpad en het terras: het specialisme dat op jullie site staat, zichtbaar gemaakt."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud. Eén team.", "invalshoek": "alles-in-één", "vraag": "Moet ik alles zelf regelen?", "waarom": "Een opgeleverde tuin met daaronder ontwerp, aanleg en onderhoud als drie foto's: één aanspreekpunt van schets tot snoeischaar."},
+  {"fase": "BOF", "ref": "N17", "titel": "Pas klaar als het naar wens is.", "invalshoek": "zekerheid", "vraag": "Wat als het niet wordt wat ik wil?", "waarom": "Vier briefjes rond jullie 3D-ontwerp met wat jullie zelf beloven: vrijblijvend langs, aanpassen tijdens de aanleg, samen nalopen bij oplevering en aanpassen als het niet naar wens is."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Uw droomtuin, samen gemaakt", "kop": "Uw droomtuin, samen gemaakt", "tekst": "Een welkomstmail met vier diensten als iconen, de stappen van kennismaking tot droomtuin, het team sinds 2002 en het 3D-ontwerp.", "punten": ["Vier diensten in één rij", "Van kennismaking tot oplevering", "Sinds 2002 in Lent"]},
+  {"ref": "M05", "type": "Plantverkoop", "onderwerp": "Kies uw planten met Haico", "kop": "Kies uw planten met Haico", "tekst": "Een mail voor de plantverkoop: bomen, vaste planten, schaduwplanten en levering met inplanten, met de openingstijden.", "punten": ["1000 m² buitenplanten", "Niet aanwezig? Wij bestellen", "Wo t/m za open"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P13", "P02", "P23", "P10"], "mails": ["M10", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
