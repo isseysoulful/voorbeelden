@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "looren-wjxvv",
+ "merk": "LOOREN Gifts",
+ "domein": "looren.nl",
+ "lead_id": "SP-looren.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#0094CD",
+ "kop": "Zes advertenties voor LOOREN Gifts, klaar om te testen.",
+ "kop_kort": "Meer bedrijven in de showroom van LOOREN Gifts, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor HR-, office- en marketingmensen die iets te geven hebben, gemaakt met jullie eigen foto's en de informatie van looren.nl.",
+ "noot": "Hoi team LOOREN Gifts, bij jullie is alles maatwerk, van inhoud en verpakking tot een persoonlijke kaart, en jullie klanten zeggen het zelf het mooist. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor bedrijven met een geefmoment, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde geschenken op maat uit Krimpen a/d Lek",
+ "product": {
+  "naam": "LOOREN Gifts voor bedrijven",
+  "tekst": "Dezelfde relatiegeschenken, kerstgeschenken en bedrijfskleding, zes verschillende redenen voor een bedrijf om te komen sparren. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik twee actieve advertenties van LOOREN Gifts, allebei een uitnodiging voor de showroom. Jullie site vertelt veel meer: een aanpak in drie stappen, alles op maat, een gratis adviescall waarin je binnen een half uur weet wat er kan, en klanten die met naam zeggen waarom ze terugkomen. Een nieuwsbriefinschrijving zag ik niet.",
+ "waarom_jullie": "Jullie maken sinds 2006 relatiegeschenken, kerstgeschenken en bedrijfskleding op maat voor bedrijven, organisaties en overheden, met een eigen showroom in Krimpen a/d Lek en een inpakteam dat rond kerst zo'n 30 man groot is.",
+ "kans": "Jullie twee advertenties nodigen uit voor de showroom. De aanpak, de klantreacties en de geefmomenten na kerst komen er nog niet in terug. Advertenties per stap in de beslissing, plus een nieuwsbrief per geefmoment voor vaste klanten, laten dat verhaal het hele jaar zien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Weer een pen met logo? Een geschenk dat écht raakt.", "invalshoek": "probleem en oplossing", "vraag": "Waarom niet gewoon een pen?", "waarom": "Het standaard relatiegeschenk doorgestreept, met jullie eigen zin eronder in handschrift. Onderin de maatwerkpuzzel van jullie site."},
+  {"fase": "TOF", "ref": "N01", "titel": "Relatiegeschenken waar over wordt nagepraat.", "invalshoek": "iemand zoals ik", "vraag": "Wat zeggen andere bedrijven?", "waarom": "Drie echte klantreacties van jullie site als meldingen op een telefoon, over een foto van een sparmoment in de showroom."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo wordt geven een feestje.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?", "waarom": "Jullie drie stappen als notitie op een telefoon: verhaal vertellen in de showroom, voorstel binnen budget, inpakken en bezorgen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wie er achter je geschenk zitten.", "invalshoek": "transparantie", "vraag": "Met wie werk ik?", "waarom": "De teamfoto voor het pand met plakbriefjes: drie vaste collega's, zo'n 30 inpakkers rond kerst, eigen chauffeurs, sinds 2006."},
+  {"fase": "BOF", "ref": "N16", "titel": "Pasen, beurs of jubileum? Alles in jullie huisstijl.", "invalshoek": "seizoen en cadeau", "vraag": "Wat is het volgende geefmoment?", "waarom": "Jullie foto van bidons en bekers met een klantlogo, met pijltjes in handschrift, en de knop voor een gratis adviescall."},
+  {"fase": "BOF", "ref": "N17", "titel": "Binnen een half uur weet je wat kan.", "invalshoek": "zekerheid", "vraag": "Hoeveel tijd kost het mij?", "waarom": "Jullie eigen belofte van de site, groot over een foto van een sparmoment aan de showroomtafel."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "Een geschenk dat écht raakt", "kop": "Een geschenk dat écht raakt.", "tekst": "Een mail die opent met grote letters en jullie kersthoek, daarna vier manieren om te geven en de woorden van een vaste klant.", "punten": ["Grote opening", "Vier soorten geschenken", "Quote van een klant"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Het hele jaar door iets te geven", "kop": "Het hele jaar door iets te geven.", "tekst": "Een mail voor vaste klanten met vier geefmomenten na kerst, elk met een foto van jullie site en één regel, en het team erachter.", "punten": ["Pasen, beurs, jubileum, zomer", "Foto's van jullie site", "Eén team, één taak"]}
+ ],
+ "refs": {"ads": ["P11", "P05", "P09", "P10", "P01", "P33"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

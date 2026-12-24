@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "walhallabh-w32kt",
+ "merk": "Boulderhal Walhalla",
+ "domein": "boulderhalwalhalla.nl",
+ "lead_id": "SP-boulderhalwalhalla.nl",
+ "lane": "fitness",
+ "prijzen": "aanvraag",
+ "accent": "#c22a43",
+ "kop": "Zes advertenties voor Boulderhal Walhalla, klaar om te testen.",
+ "kop_kort": "Boulderen bij Walhalla, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Den Haag die nog nooit geboulderd hebben en voor wie al bij Walhalla klimt, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Walhalla, bij jullie kan iemand die nog nooit geklommen heeft gewoon binnenlopen, krijgt gratis uitleg en klimt binnen een kwartier zelf. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor die eerste keer en de stap daarna, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hal",
+ "product": {
+  "naam": "Boulderen bij Walhalla in Den Haag",
+  "tekst": "Dezelfde hal, zes verschillende redenen om voor het eerst te komen boulderen of terug te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar vijf advertenties van Walhalla, allemaal over de Start to boulder cursus. Over de eerste keer, de strippenkaart of het abonnement vond ik er geen, en op de site zag ik geen plek om je in te schrijven voor de nieuwsbrief.",
+ "waarom_jullie": "Gratis uitleg voor wie voor het eerst komt, geen afspraak nodig, elke maand een nieuwe Start to boulder cursus en één kaart voor vier hallen (Walhalla, De Campus, Nirvana en Revolt).",
+ "kans": "Januari is de maand waarin mensen iets nieuws willen proberen. Advertenties in Den Haag over de eerste keer en de cursus, en een nieuwsbrief voor wie al eens kwam, kunnen die interesse naar de strippenkaart of het abonnement brengen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ik kan niet klimmen. Binnen een kwartier wel.", "invalshoek": "bezwaar wegnemen", "vraag": "Kan ik dat wel, zonder ervaring?",
+   "waarom": "De gedachte van bijna elke beginner, doorgestreept en in handschrift beantwoord met jullie eigen belofte: binnen een kwartier klim je zelf. Eronder jullie foto van een klimmer op de wand."},
+  {"fase": "TOF", "ref": "N12", "titel": "Binnen 15 minuten klim je zelf.", "invalshoek": "één getal", "vraag": "Hoe snel kan ik echt beginnen?",
+   "waarom": "Eén groot getal uit jullie homepage, met de uitleg eronder: gratis instructie en geen afspraak. Drie eigen foto's laten zien hoe het er in de hal uitziet."},
+  {"fase": "MOF", "ref": "N15", "titel": "Start to boulder: leer het goed in 4 lessen.", "invalshoek": "hoe het werkt", "vraag": "Hoe word ik er beter in?",
+   "waarom": "Plakbriefjes rond jullie foto van een groep in de hal: 4 lessen van 1,5 uur, elke maand een nieuwe groep, veilig vallen en techniek, €55 met entree en schoenen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo werkt je eerste keer bij Walhalla", "invalshoek": "praktisch", "vraag": "Wat moet ik regelen voor ik kom?",
+   "waarom": "Een notitie zoals op je eigen telefoon, met wat iemand wil weten voor de eerste keer: geen afspraak, gratis uitleg, schoenen huren voor €4,50 en bus 22 naast de hal."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eén abonnement. 13 boulderhallen.", "invalshoek": "waarde", "vraag": "Is een abonnement de moeite waard?",
+   "waarom": "Handgeschreven pijlen over jullie foto: €58 per maand, ook bij Nirvana, De Campus en Revolt, en de minimale termijn en opzegtermijn eerlijk erbij."},
+  {"fase": "BOF", "ref": "N17", "titel": "Student? Boulder voor €10,25.", "invalshoek": "doelgroepprijs", "vraag": "Is er iets voor studenten?",
+   "waarom": "Drie meldingen op een vergrendelscherm met jullie studentenprijzen: entree €10,25, Walhalla only abonnement €41,25 en de strippenkaart voor €92,75."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Prijzen als menukaart", "onderwerp": "Nog nooit geboulderd?", "kop": "Nog nooit geboulderd?",
+   "tekst": "Een mail die opent met een grote kop over de eerste keer, daarna de kaarten naast elkaar als menukaart (entree, strippenkaart, abonnement, jaarkaart), de vier hallen in tegels en de schoenenhuur.",
+   "punten": ["Gratis uitleg, geen afspraak nodig", "Entree, strippenkaart, abonnement, jaarkaart", "Vier hallen, één kaart"]},
+  {"ref": "M05", "type": "Een week bij Walhalla", "onderwerp": "Een week bij Walhalla", "kop": "Een week bij Walhalla.",
+   "tekst": "Een mail met vier momenten in de week (eerste keer, wekelijkse training, nieuwe boulders op donderdag, Start to boulder), groepen en hoe je er komt.",
+   "punten": ["Wekelijkse training op maandag en woensdag", "Nieuwe boulders elke donderdag", "Start to boulder om 19:30"]}
+ ],
+ "refs": {"ads": ["P11", "P13", "P10", "P09", "P01", "P05"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

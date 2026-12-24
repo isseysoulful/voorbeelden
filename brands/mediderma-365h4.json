@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "mediderma-365h4",
+ "merk": "MediDerma",
+ "domein": "mediderma.nl",
+ "lead_id": "SP-mediderma.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#c4410f",
+ "kop": "Zes advertenties voor MediDerma, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor jullie huidpraktijk.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team MediDerma, vier vestigingen in Noord-Holland, een team van huidtherapeuten uit het Kwaliteitsregister Paramedici en een contract met alle zorgverzekeraars. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en de tarieven van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Huidtherapie, laserontharing, de huidscan en de vier vestigingen",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een consult te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zes advertenties van jullie, allemaal met dezelfde kop (laserontharing, huidverbetering, acne). Het gratis consult, de huidscan, de kortingsactie 2026 en de vergoeding via de zorgverzekeraar staan wel op jullie site, maar nog niet in een eigen advertentie.",
+ "waarom_jullie": "Huidtherapie sinds 28 jaar, met vier vestigingen in Purmerend, Amsterdam Noord, Volendam en Zaandam, 14 geschoolde huidtherapeuten, een gemiddelde van 9,6 op Zorgkaart Nederland en een contract met alle zorgverzekeraars.",
+ "kans": "Jullie zes advertenties hebben nu dezelfde kop. Op de site staat genoeg om ze te laten verschillen: het gratis consult, de OBSERV-huidscan, de beschermde titel huidtherapeut, de avondopening en de kortingsactie 2026. Een aanmelding voor een nieuwsbrief zag ik nog niet.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Lasertherapeut wordt huidtherapeut", "invalshoek": "probleem en oplossing", "vraag": "Wie behandelt mij eigenlijk?", "waarom": "Op jullie site staat dat iedereen zich lasertherapeut mag noemen. Het woord doorgestreept, met huidtherapeut ernaast en jullie foto van een laserbehandeling."},
+  {"fase": "TOF", "ref": "N06", "titel": "Zij staan voor je klaar.", "invalshoek": "de mensen", "vraag": "Bij wie kom ik terecht?", "waarom": "Drie huidtherapeuten van jullie teampagina in boogvensters, met de 14 huidtherapeuten en de vier plaatsen eronder."},
+  {"fase": "MOF", "ref": "N05", "titel": "Welke vestiging past bij jou?", "invalshoek": "zoekvraag", "vraag": "Kan ik ook na mijn werk?", "waarom": "Een keuzeschema met jullie openingstijden: donderdag tot 21.00 in Purmerend en Amsterdam Noord, donderdagochtend Volendam, vrijdagochtend Zaandam."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eerst kijken we naar je huid.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er bij de eerste afspraak?", "waarom": "Jullie foto van de OBSERV-huidscan met lijntjes naar het gratis consult en de huidscan, en daarna een persoonlijke prijsopgave."},
+  {"fase": "BOF", "ref": "N18", "titel": "Kortingsactie 2026", "invalshoek": "een goede deal", "vraag": "Wat kost het?", "waarom": "Drie combinaties uit jullie kortingsactie 2026 als notitie, met de oude en de nieuwe prijs en de gratis oksels."},
+  {"fase": "BOF", "ref": "N17", "titel": "Contract met alle zorgverzekeraars.", "invalshoek": "zekerheid", "vraag": "Wordt het vergoed?", "waarom": "Jullie IPL-foto over het hele beeld, met wat op de site staat: jullie declareren rechtstreeks en laserontharing van het gelaat en acnebehandelingen worden vaak vergoed."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Eerste afspraak", "onderwerp": "Zo werkt je eerste afspraak", "kop": "Zo werkt je eerste afspraak.", "tekst": "Een welkomstmail in drie stappen: gratis consult, huidscan en een persoonlijke prijsopgave, met drie tarieven voor laserontharing.", "punten": ["Consult met de huidtherapeut gratis", "Huidscan met de OBSERV", "Vier vestigingen in Noord-Holland"]},
+  {"ref": "M06", "type": "Huidvragen", "onderwerp": "Waar zit jij mee?", "kop": "Waar zit jij mee?", "tekst": "Een mail met een kaart per huidvraag: ongewenste haren, oedeem en eerst een huidscan, elk met een echte prijs of de vergoeding.", "punten": ["Laserontharing met de Thunder MT", "Oedeemtherapie, vaak vergoed", "Losse huidscan voor 30 euro"]}
+ ],
+ "refs": {"ads": ["P11", "P22", "P17", "P02", "P09", "P33"], "mails": ["M01", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

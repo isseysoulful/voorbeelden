@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "proline-athqq",
+ "merk": "Pro Line",
+ "domein": "prolinecarpproducts.com",
+ "lead_id": "SP-prolinecarpproducts.com",
+ "lane": "niche",
+ "accent": "#8ebd22",
+ "kop": "Zes advertenties voor Pro Line, klaar om te testen.",
+ "kop_kort": "Karperaas uit eigen productie, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Pro Line, sinds 1996 jullie eigen aas draaien in Asten-Heusden en elk recept eerst aan het water testen: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van de Scopex tot de PVA Bombs. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde aas van Pro Line",
+ "product": {
+  "naam": "Het aas van Pro Line",
+  "tekst": "Dezelfde productie en dezelfde webshop, zes verschillende redenen om bij jullie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie zo'n dertig advertenties uit het afgelopen jaar, in vier talen. De titels zijn vooral productlijsten, kortingen en gratis samples.",
+ "waarom_jullie": "Een karperaasmaker die sinds 1996 alles zelf produceert in een eigen productielocatie in Asten-Heusden, met een vernieuwde webshop in vier talen en een dealershop voor hengelsportzaken.",
+ "kans": "Jullie verhaal, 30 jaar eigen productie en elk recept eerst getest aan het water, staat op de site maar zag ik niet terug in de advertenties. En op de site zag ik nog geen klantreviews.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N05", "titel": "Welke boiliemaat moet ik kiezen?", "invalshoek": "zoekvraag en antwoord", "vraag": "15 of 20 mm?", "waarom": "De vraag die karpervissers zich stellen, met het antwoord uit jullie eigen veelgestelde vragen: 15 mm voor klein of druk bevist water, 20 en 24 mm voor grotere vis en verder werpen."},
+  {"fase": "TOF", "ref": "N06", "titel": "Ingekocht. Tussenhandel. Zelf gedraaid.", "invalshoek": "de maker", "vraag": "Wie maakt mijn aas eigenlijk?", "waarom": "Twee woorden doorgestreept, en dan wat jullie zelf zeggen: sinds 1996 maken jullie je eigen aas in Asten-Heusden en elk recept wordt eerst aan het water getest. Met de rij zakken uit jullie productie."},
+  {"fase": "MOF", "ref": "N15", "titel": "Boilies bewaren, zo doe je dat.", "invalshoek": "hoe het werkt", "vraag": "Hoe houd ik mijn aas vers?", "waarom": "Een notitie op de telefoon met jullie eigen bewaartips: koel en droog, shelf-life maanden goed in een gesloten zak, verse boilies binnen een week of invriezen."},
+  {"fase": "MOF", "ref": "N14", "titel": "Scopex, onze gele klassieker.", "invalshoek": "kenmerken", "vraag": "Wat zit er in een Scopex?", "waarom": "De zak Scopex uitgeknipt met handgeschreven pijlen: vezelrijke Birdfood Mix, romige Scopex-flavour, 15, 20 of 25 mm, van 1 tot 50 kg. Readymades 20 mm, 1 kg voor € 10,99."},
+  {"fase": "BOF", "ref": "N18", "titel": "Meer kilo's, lagere prijs.", "invalshoek": "een goede deal", "vraag": "Is groot inkopen voordeliger?", "waarom": "Jullie staffelprijs in beeld: Scopex Readymades 20 mm, 1 kg voor € 10,99 en 50 kg voor € 350,00. Met op voorraad, 1-5 dagen en gratis verzending vanaf € 75."},
+  {"fase": "BOF", "ref": "N17", "titel": "Besteld vandaag, binnen 1-5 dagen aan de waterkant.", "invalshoek": "zekerheid", "vraag": "Heb ik het op tijd voor mijn sessie?", "waarom": "Jullie eigen foto van een visser bij de sluis, met de levertijd en gratis verzending vanaf € 75 in NL, BE, DE en LU, en betalen met iDEAL, Klarna of PayPal."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Lanceringsmail", "onderwerp": "Nieuw voor 2027: Milky Strawberry", "kop": "Nieuw voor 2027: Milky Strawberry.", "tekst": "Een mail met grote kop over de nieuwe smaak, drie boilies uit jullie productie met prijs en Pro Line in drie tegels.", "punten": ["Nieuwe smaak voor 2027", "Drie boilies met prijs", "1996, 15-25 mm, 1-5 dagen"]},
+  {"ref": "M05", "type": "Uitlegmail", "onderwerp": "Zo blijft je aas vers", "kop": "Zo blijft je aas vers.", "tekst": "Een mail met bewaartips en per moment het juiste aas: 15 mm, 20 of 24 mm, PVA Bombs en liquids, plus de video van KWO.", "punten": ["Bewaartips van de site", "Welk aas voor welke sessie", "Op bezoek bij Pro Line"]}
+ ],
+ "refs": {"ads": ["P13", "P11", "P09", "P01", "P12", "P33"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "prijzen": "aanvraag",
+ "gemaakt": "2026-12-23"
+}

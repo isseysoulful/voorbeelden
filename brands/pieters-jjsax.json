@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "pieters-jjsax",
+ "merk": "Pieters Keukens",
+ "domein": "pieterskeukens.nl",
+ "lead_id": "SP-pieterskeukens.nl",
+ "lane": "verbouw",
+ "accent": "#cc262e",
+ "kop": "Zes advertenties voor Pieters Keukens, klaar om te testen.",
+ "kop_kort": "Pieters Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Zeeuws-Vlaanderen die aan een nieuwe keuken denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Pieters Keukens, sinds 1986 keukens op maat uit Heikant, met eigen monteurs en een 4.5 uit meer dan 40 beoordelingen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken denken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Keukens van Pieters Keukens",
+  "tekst": "Dezelfde showroom in Heikant en dezelfde eigen monteurs, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan sinds 2024 zo'n 29 advertenties van jullie, waarvan zes nieuwe rond 20 december over Bosch-apparatuur en maatwerk. Op de site vond ik wel een brochure en een afspraakformulier, maar geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 1986 in Heikant, keukens op maat met kasten die breder of smaller kunnen, eigen monteurs voor plaatsing en service, AGA premium dealer sinds 2014 en een 4.5 uit meer dan 40 beoordelingen.",
+ "kans": "Een keuken koop je niet in één avond, en veel mensen oriënteren zich maanden van tevoren. Advertenties in de regio richting een showroomafspraak of de brochure, en een nieuwsbrief voor wie de brochure aanvraagt, houden Pieters Keukens in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het kloppende hart van uw huis.", "invalshoek": "het gevoel", "vraag": "Waar vind ik een keuken die bij mijn huis past?", "waarom": "Jullie eigen zin over de keuken, groot over de sfeerfoto van jullie homepage. Alleen de kop, het logo en Heikant sinds 1986."},
+  {"fase": "TOF", "ref": "N03", "titel": "Uw ruimte, onze maat.", "invalshoek": "probleem en oplossing", "vraag": "Past een nieuwe keuken wel in mijn lastige ruimte?", "waarom": "Schuine wanden, een hoek die niet precies 90 graden is en een ongebruikt hoekje, naast jullie maatwerkkeuken: kasten breder of smaller, het aanrechtblad op maat."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo past uw keuken precies.", "invalshoek": "hoe het werkt", "vraag": "Wat betekent maatwerk eigenlijk?", "waarom": "Vier aanwijzingen op een projectfoto van jullie site: kasten op maat, het aanrechtblad op maat, ruimte die bergruimte wordt en plaatsing door eigen monteurs."},
+  {"fase": "MOF", "ref": "N12", "titel": "4.5 uit 40+ beoordelingen.", "invalshoek": "bewijs", "vraag": "Zijn andere klanten tevreden?", "waarom": "Een Instagram-post van jullie account met het cijfer van de site en de zin van Carmen over het mooie en originele ontwerp."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen keuken,", "invalshoek": "service", "vraag": "Wie helpt me als er later iets stuk is?", "waarom": "Een prikkelende kop die afloopt op jullie eigen servicemonteurs: wie komt er als er later een scharniertje stuk is. Met een foto van een keuken uit jullie werk."},
+  {"fase": "BOF", "ref": "N10", "titel": "Plan uw adviesgesprek.", "invalshoek": "de volgende stap", "vraag": "Hoe begin ik?", "waarom": "De vier manieren uit jullie afspraakformulier als keuzemenu: in de showroom aan de Vlasstraat, bij u thuis, telefonisch of via e-mail. Met de koffie die altijd klaarstaat."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Pieters Keukens", "kop": "Welkom bij Pieters Keukens.", "tekst": "Een welkomstmail met een grote sfeerfoto, drie redenen voor Pieters Keukens, de vier keukenstijlen, een review van Jasper en een uitnodiging voor de showroom.", "punten": ["Eigen monteurs, AGA premium dealer", "Vind uw stijl", "Kom langs in Heikant"]},
+  {"ref": "M07", "type": "Oriëntatie", "onderwerp": "Welke keuken past bij u?", "kop": "Welke keuken past bij u?", "tekst": "Een mail voor wie zich oriënteert: de vijf stijlen als menu met jullie eigen omschrijvingen, een project uit jullie werk en de brochure.", "punten": ["Modern, landelijk, design, klassiek, maatwerk", "Uit ons werk", "Vraag de brochure aan"]}
+ ],
+ "refs": {"ads": ["P33", "P16", "P02", "P08", "P12", "P06"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

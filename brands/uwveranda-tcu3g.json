@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "uwveranda-tcu3g",
+ "merk": "Uw Veranda Specialist",
+ "domein": "uwverandaspecialist.nl",
+ "lead_id": "SP-uwverandaspecialist.nl",
+ "lane": "verbouw",
+ "accent": "#6E6A35",
+ "kop": "Zes advertenties voor Uw Veranda Specialist, klaar om te testen.",
+ "kop_kort": "Uw Veranda Specialist, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Noord-Holland die aan een veranda of tuinkamer denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Uw Veranda Specialist, een maatwerkbedrijf uit Obdam dat sinds 2010 meer dan 1000 veranda's en tuinkamers bouwde, met een eigen werkplaats en eigen timmermannen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een veranda of tuinkamer denken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde werkplaats",
+ "product": {
+  "naam": "Veranda's en tuinkamers op maat, uit Obdam",
+  "tekst": "Dezelfde werkplaats en hetzelfde team, zes verschillende redenen om een adviesgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van de pagina Uw Veranda Specialist ongeveer 21 advertenties sinds vorig jaar december, de nieuwste over de kerst open dag in de verandatuin. Een carrousel met dezelfde projecttitels draait al sinds november 2025.",
+ "waarom_jullie": "Sinds 2010, 1000+ realisaties, een 9,3 uit 271 reviews op Klantenvertellen, een eigen werkplaats in Obdam en eigen timmermannen zonder onderaannemers.",
+ "kans": "Een veranda koop je één keer en je oriënteert je er maanden op. Advertenties die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie nog twijfelt, houden jullie in beeld tot iemand een adviesgesprek plant. De projecten en reviews op jullie site zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Het hele jaar buiten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat levert een veranda me op?",
+   "waarom": "Jullie eigen belofte van de homepage als kop, met de veranda met braai van Paul en Malou uit Heiloo die van de rand het beeld in schuift."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Iedere tuin, iedere klant, elk project is uniek.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit er tegenover me?",
+   "waarom": "Ferry aan tafel in de showroom, met twee meldingen: het gratis adviesgesprek van 60 minuten en het 3D-ontwerp binnen een week. De kop is wat Ferry en René zelf zeggen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat zit er in een veranda?",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom is dit anders dan een bouwpakket?",
+   "waarom": "Een etiket met wat er echt in zit: hout op maat gezaagd in Obdam, 6 tot 10 weken prefab, 5-10 dagen montage, een eigen team en 10 jaar garantie op de dakbedekking."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "9,3 uit 271 reviews.",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn andere klanten tevreden?",
+   "waarom": "De score van Klantenvertellen met drie echte reviewzinnen als plakbriefjes rond de chique XL tuinkamer uit Spanbroek."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Meerwerk. Vaste prijs.",
+   "invalshoek": "zekerheid",
+   "vraag": "Valt het duurder uit dan gedacht?",
+   "waarom": "Meerwerk doorgestreept, met de hand vervangen door vaste prijs, zoals jullie werkwijze belooft. Met de garantie op dakbedekking en constructie."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Comfort 5 × 3,5 m, vanaf €23.750.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat krijg ik voor mijn geld?",
+   "waarom": "Jullie meest gekozen formaat als prijskaartje, met wat erin zit en dat btw en montage zijn inbegrepen, op een foto van de tuinkamer in Breezand."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Werkwijze",
+   "onderwerp": "Van schets tot sleutelklaar",
+   "kop": "Van schets tot sleutelklaar.",
+   "tekst": "Een mail voor wie een veranda overweegt: de vier stappen van adviesgesprek tot montage, de werkplaats, Ferry en René, de timmermannen en een echte review.",
+   "punten": [
+    "De vier stappen",
+    "Ferry en René",
+    "Een echte review"
+   ]
+  },
+  {
+   "ref": "M12",
+   "type": "Seizoen",
+   "onderwerp": "Nu ontwerpen, in het voorjaar genieten",
+   "kop": "Nu ontwerpen, in het voorjaar genieten.",
+   "tekst": "Een wintermail: de tip dat november tot februari de meeste kans geeft op een vroege startdatum, vier vormen uit het portfolio, het verhaal van Paul en Malou en de vanafprijzen.",
+   "punten": [
+    "Vroeg plannen",
+    "Vier projecten",
+    "De vanafprijzen"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P35",
+   "P05",
+   "P27",
+   "P10",
+   "P11",
+   "P24"
+  ],
+  "mails": [
+   "M01",
+   "M12"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

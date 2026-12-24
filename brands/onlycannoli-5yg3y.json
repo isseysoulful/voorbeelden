@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "onlycannoli-5yg3y",
+ "merk": "Only Cannoli",
+ "domein": "onlycannoli.eu",
+ "lead_id": "SP-onlycannoli.eu",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#B12029",
+ "kop": "Zes advertenties voor Only Cannoli, klaar om te testen.",
+ "kop_kort": "Meer horeca en speciaalzaken met een vitrine van Only Cannoli, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor lunchrooms, koffiebars, bakkers en delicatessenzaken, gemaakt met jullie eigen foto's en de informatie van onlycannoli.eu.",
+ "noot": "Hoi team Only Cannoli, jullie maken sinds 2016 elke week verse cannoli met ingrediënten rechtstreeks uit Italië, en de vitrine komt er in bruikleen bij. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor zaken die iets bij de koffie zoeken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde handgemaakte cannoli uit Uithoorn",
+ "product": {
+  "naam": "Only Cannoli voor horeca en speciaalzaken",
+  "tekst": "Dezelfde cannoli, vitrines en verpakkingen, zes verschillende redenen voor een zaak om ze op de toonbank te zetten. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen actieve advertenties van Only Cannoli, en een inschrijving voor een nieuwsbrief zag ik niet op de site. Jullie site vertelt wel veel: 23 smaken, 8 vitrines in bruikleen met alle toebehoren, levering op donderdag met gekoeld vervoer, en een volle beursagenda met Horecava in januari.",
+ "waarom_jullie": "Jullie cannoleria maakt sinds 2016 elke week verse, handgemaakte cannoli met ingrediënten rechtstreeks uit Italië, in 23 smaken, en levert de vitrine in bruikleen mee aan zaken in heel Nederland.",
+ "kans": "Nieuwe zakelijke klanten komen nu vooral via beurzen zoals Horecava. Advertenties die eigenaren van lunchrooms, koffiebars en speciaalzaken laten zien hoe makkelijk een vitrine cannoli op de bar staat, plus een nieuwsbrief met de smaken voor vaste afnemers, werken ook tussen de beurzen door.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een stukje Sicilië bij de koffie.", "invalshoek": "het gevoel", "vraag": "Waarom cannoli?", "waarom": "Drie bogen met jullie eigen sfeerfoto's in jullie geel: een bord cannoli, de gestapelde cannoli en vier smaken op marmer."},
+  {"fase": "TOF", "ref": "N03", "titel": "Bij de koffie: een vitrine cannoli.", "invalshoek": "probleem en oplossing", "vraag": "Wat zet ik naast de koffie?", "waarom": "Links wat een zaak herkent (steeds hetzelfde koekje, weinig plek op de bar), rechts de Mezzo-vitrine van 34.5 cm breed, in bruikleen."},
+  {"fase": "MOF", "ref": "N07", "titel": "Limoncello, aardbei of karamel zeezout?", "invalshoek": "varianten", "vraag": "Welke smaken zijn er?", "waarom": "De kop afgewisseld met jullie uitgeknipte cannoli in drie smaken, met daaronder dat er 23 smaken zijn, elke week vers."},
+  {"fase": "MOF", "ref": "N10", "titel": "Alles wat bij de vitrine hoort.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik erbij?", "waarom": "De gevulde Mezzo-vitrine met lijntjes naar hardglas, presenteerschalen, afsluitbare plaat en smaakkaartjes, en de eenmalige € 40,00 voor de toebehoren."},
+  {"fase": "BOF", "ref": "N17", "titel": "Maandag besteld, donderdag vers.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het?", "waarom": "Jullie leveringsvoorwaarden als label over de tafelfoto: voor maandag 12 uur besteld is donderdag bezorgd, gekoeld via Leen Menken."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geschenkdozen in blauw of roze.", "invalshoek": "seizoen en cadeau", "vraag": "Kan ik ze ook als cadeau verkopen?", "waarom": "Jullie geschenkdozen voor een groot geel woord op rood, met de uitnodiging om te komen proeven op Horecava in hal 12."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Wat komt er deze week in uw vitrine?", "kop": "Wat komt er deze week in uw vitrine?", "tekst": "Een mail voor vaste afnemers met vier smaken als menukaart, de cannoli van dichtbij en de mixdoos met mini cannoli.", "punten": ["Vier smaken als menu", "Glutenarme varianten", "Najaarmix in 7 smaken"]},
+  {"ref": "M10", "type": "Welkom met iconen", "onderwerp": "Cannoli op uw toonbank", "kop": "Cannoli op uw toonbank.", "tekst": "Een welkomstmail voor nieuwe zaken: levering op donderdag, handgemaakt, ingrediënten uit Italië, de vitrines naast elkaar en hoe je in drie stappen begint.", "punten": ["Drie iconen", "Vier vitrines en doosjes", "In drie stappen beginnen"]}
+ ],
+ "refs": {"ads": ["P22", "P16", "P34", "P02", "P24", "P19"], "mails": ["M07", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

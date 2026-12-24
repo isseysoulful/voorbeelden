@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "tegeltiek-6wg76",
+ "merk": "Tegeltiek",
+ "domein": "tegeltiek.nl",
+ "lead_id": "SP-tegeltiek.nl",
+ "lane": "verbouw",
+ "accent": "#0E7B84",
+ "kop": "Zes advertenties voor Tegeltiek, klaar om te testen.",
+ "kop_kort": "Tegeltiek, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Den Haag en omgeving die aan een nieuwe badkamer of nieuwe tegels denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Tegeltiek, jullie zitten al 50 jaar in Den Haag, met een showroom van 1500 m² en een eigen team dat badkamers van sloop tot installatie verzorgt. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe badkamer denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Badkamers en tegels, van advies tot installatie",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van Tegeltiek nu drie advertenties, waarvan één met \"Bezoek onze showroom\". Op de site zag ik geen aanmelding voor een nieuwsbrief.",
+ "waarom_jullie": "Al 50 jaar een familiebedrijf in Den Haag, een showroom van 1500 m² met shop-in-shops, alles in eigen beheer van advies tot plaatsing, een ontwerp als schets of in 3D, een vaste prijs die vooraf is afgesproken en een nooddouche tijdens de verbouwing.",
+ "kans": "Een nieuwe badkamer koop je zelden en je oriënteert je er lang op. Advertenties die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie nog twijfelt, houden jullie in beeld tot iemand een afspraak maakt. Jullie projectfoto's, de 1500 m² showroom en de vaste prijs zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Maak van uw badkamer een fijne plek.", "invalshoek": "het gevoel", "vraag": "Wat levert een nieuwe badkamer me op?", "waarom": "Een badkamer uit jullie eigen projecten vol in beeld, met jullie eigen zin als kop en in één regel wat jullie doen: ontwerp, tegels en installatie door jullie eigen team."},
+  {"fase": "TOF", "ref": "N01", "titel": "Een hele nieuwe badkamer. Of gewoon een upgrade.", "invalshoek": "iemand zoals ik", "vraag": "Kan ik daar ook terecht voor iets kleins?", "waarom": "Gebouwd op de Google-review van Anita, die geen complete badkamer wilde maar een upgrade, en zich niets opgedrongen voelde. Dat spreekt mensen aan die denken dat een showroom alleen voor grote budgetten is."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw nieuwe badkamer er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n verbouwing in zijn werk?", "waarom": "Vier plakbriefjes rond een gerealiseerde badkamer: koffie en advies in de showroom, een ontwerp als schets of in 3D, een vaste prijs vooraf en sloop tot en met installatie."},
+  {"fase": "MOF", "ref": "N12", "titel": "Een dikke pluim!", "invalshoek": "bewijs", "vraag": "Werken ze netjes?", "waarom": "Twee echte Google-reviews als meldingen op een foto van jullie showroom, over netjes werken en strakke afwerking, precies de zorg van iemand die een verbouwing plant."},
+  {"fase": "BOF", "ref": "N10", "titel": "Uw badkamer, van a tot z.", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf een aannemer en installateur zoeken?", "waarom": "Alles wat bij jullie in de prijs zit als een etiket: advies in de showroom, ontwerp, sloop, installatie, nooddouche en een vaste prijs. Zwart op wit, zodat niemand hoeft te twijfelen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Strakke afwerking, vaste prijs.", "invalshoek": "zekerheid", "vraag": "Valt het straks niet duurder uit?", "waarom": "Het woord 'Vast.' groot achter een van jullie badkamers, met jullie eigen kop eronder en een uitnodiging voor de showroom aan de Escamplaan."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Werkwijze", "onderwerp": "Uw badkamer, in drie stappen", "kop": "Uw badkamer, in drie stappen.", "tekst": "Een mail voor wie een nieuwe badkamer overweegt: de drie stappen van advies tot installatie, de showroom, de nooddouche tijdens de verbouwing en een echte review.", "punten": ["De drie stappen", "De nooddouche", "Een echte review"]},
+  {"ref": "M12", "type": "Showroom", "onderwerp": "Welke stijl past bij u?", "kop": "Welke stijl past bij u?", "tekst": "Een uitnodiging voor de showroom: vier badkamers uit jullie eigen projecten, de tegelcollectie, de shop-in-shops en de openingstijden.", "punten": ["Vier eigen projecten", "De meeste tegels", "Openingstijden"]}
+ ],
+ "refs": {"ads": ["P20", "P11", "P10", "P05", "P27", "P19"], "mails": ["M01", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

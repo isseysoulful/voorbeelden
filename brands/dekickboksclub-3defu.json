@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "dekickboksclub-3defu",
+ "merk": "de Kickboksclub",
+ "domein": "dekickboksclub.nl",
+ "lead_id": "SP-dekickboksclub.nl",
+ "lane": "fitness",
+ "prijzen": "aanvraag",
+ "accent": "#FF631F",
+ "kop": "Zes advertenties voor de Kickboksclub, klaar om te testen.",
+ "kop_kort": "de Kickboksclub in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Haarlem die willen beginnen met kickboksen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team de Kickboksclub, wat opvalt op jullie site is hoeveel moeite jullie doen om beginners op hun gemak te stellen: een introductiecursus van vijf weken, handschoenen inbegrepen en trainers die je naam kennen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "de Kickboksclub",
+  "tekst": "Dezelfde club in Schalkwijk, zes verschillende redenen om een proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan op 24 december vier proefles-advertenties met dezelfde titel en drie voor het Fit Festival, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds januari 2017 bouwen jullie in Schalkwijk aan een club voor jong en oud: nu twee clubs met één abonnement, drie jeugdgroepen en meer dan 45 trainingsmomenten per week.",
+ "kans": "Januari is het moment waarop mensen willen beginnen, en het Fit Festival brengt op 9 januari veel nieuwe gezichten binnen. Proefles-advertenties met meer dan één invalshoek, en mails voor wie op het festival was of een proefles deed, kunnen die mensen vasthouden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Werkweek eruit, zak blijft hangen", "invalshoek": "het gevoel", "vraag": "Wat levert het me op na een lange week?", "waarom": "Een woordgrap groot over jullie eigen foto aan de bokszak, met jullie zin: wel uitdelen, niet krijgen."},
+  {"fase": "TOF", "ref": "P04", "titel": "Opladen doe je hier", "invalshoek": "het gevoel", "vraag": "Heb ik daar na mijn werk nog energie voor?", "waarom": "Twee laadbalken onder een foto uit jullie les: bijna leeg na je werkdag, vol na een uur kickboksen."},
+  {"fase": "MOF", "ref": "P16", "titel": "Je twijfelt, Fundamentals", "invalshoek": "hoe het werkt", "vraag": "Kan ik dit als beginner wel?", "waarom": "De twijfels die jullie zelf op de site noemen naast wat de introductiecursus van vijf weken oplost."},
+  {"fase": "MOF", "ref": "P08", "titel": "Hier kennen ze je naam", "invalshoek": "iemand zoals ik", "vraag": "Word ik daar een nummer?", "waarom": "Een echte Google-review van een lid sinds 2021 als Instagram-post, over een foto van jullie bokszakles."},
+  {"fase": "BOF", "ref": "P12", "titel": "Word geen lid, tenzij", "invalshoek": "zekerheid", "vraag": "Wat als het me niet bevalt?", "waarom": "Een omgekeerde kop die eindigt bij jullie 4 weken tevredenheidsgarantie, met twee clubs en de sportbuddy erbij."},
+  {"fase": "BOF", "ref": "P27", "titel": "Tien jaar in één dag", "invalshoek": "seizoen", "vraag": "Waarom juist nu langskomen?", "waarom": "Het Fit Festival van 9 januari als etiket: tijd, plek, de clinic met Remy Bonjasky en wat er gratis is."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Kies je training", "onderwerp": "Welke training past bij jou?", "kop": "Welke training past bij jou?", "tekst": "Jullie lessen als menukaart met een foto per les, de Focus Week, een review en de twee memberships met de echte prijzen.", "punten": ["Vijf trainingen als menu", "Elke week een Focus Week", "Start en Basis membership"]},
+  {"ref": "M09", "type": "Uitnodiging Fit Festival", "onderwerp": "We bestaan tien jaar", "kop": "We bestaan tien jaar.", "tekst": "Een uitnodiging voor het Fit Festival in felle blokken: de clinic met Remy Bonjasky, de HYROX-simulatie en het Fit Parcours, en daarna een proefles.", "punten": ["Clinic met Remy Bonjasky", "HYROX Training Club Simulatie", "Proefles voor volwassenen en jeugd"]}
+ ],
+ "refs": {"ads": ["P33", "P04", "P16", "P08", "P12", "P27"], "mails": ["M07", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

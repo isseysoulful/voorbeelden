@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "vanenburg-wu8yj",
+ "merk": "Kasteel De Vanenburg",
+ "domein": "kasteeldevanenburg.nl",
+ "lead_id": "SP-kasteeldevanenburg.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#8a7550",
+ "kop": "Zes advertenties voor Kasteel De Vanenburg, klaar om te testen.",
+ "kop_kort": "Een kasteel, een sterke keuken en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Kasteel De Vanenburg, een 17e-eeuws landgoed in Putten met 48 kamers en suites, elk met eigen entree en terras, en sinds dit jaar Restaurant De Vanenburg in de Gault&Millau. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde kasteel",
+ "product": {
+  "naam": "De kamers, Restaurant De Vanenburg, de arrangementen en de extra's",
+  "tekst": "Hetzelfde kasteel, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan voor jullie eigen pagina twee advertenties, uit maart 2024 en oktober 2026. Het kasteel komt wel voorbij in collectieve advertenties van Quality Lodgings, maar jullie eigen arrangementen zag ik er niet in terug.",
+ "waarom_jullie": "Een 4-sterren superior hotel op een landgoed waarvan de naam al in 1389 opduikt, met 48 kamers en suites in vier hofjes rond het kasteel, elk met eigen entree en terras, fine-dining Restaurant De Vanenburg met sinds februari 2026 een eerste vermelding in de Gault&Millau, en door Hotels.nl uitgeroepen tot het beste hotel van de Veluwe.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: Culinair genieten, het VIP-arrangement, Proef & beleef, het relax- en familiearrangement, extra's als champagne en rozenblaadjes en een cadeaubon vanaf 25 euro. De kerstarrangementen waren volgeboekt en vanaf 4 januari gaat het landgoed weer open: een mooi moment om januari en februari te vullen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "12,5 punten Gault&Millau.",
+   "invalshoek": "de maker",
+   "vraag": "Wie kookt er?",
+   "waarom": "Een groot cijfer naast jullie foto van chef-kok Richard Broersma in de keuken: de eerste vermelding in de Gault&Millau, Frans met invloeden van het Oosten tot de Veluwe."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Uw eigen voordeur, midden in de natuur.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe slaap ik daar?",
+   "waarom": "Jullie foto van een van de hofjes, met drie briefjes: eigen entree, eigen terras en vier hofjes rond het kasteel."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waarom De Vanenburg",
+   "invalshoek": "transparantie",
+   "vraag": "Wat voor hotel is het?",
+   "waarom": "Een notitie op jullie foto van het kasteel met de feiten van de site: 17e-eeuws landgoed, 48 kamers, 4 sterren superior, eigen entree en gratis parkeren."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo verloopt uw verblijf.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe ziet een verblijf eruit?",
+   "waarom": "Drie meldingen als een dag op het landgoed: om 15.00 uur de kamer, om 18.00 uur aan tafel met uitzicht op de kasteeltuinen, de volgende ochtend ontbijt in het kasteel."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Iets te vieren?",
+   "invalshoek": "varianten",
+   "vraag": "Kan ik er iets bij boeken?",
+   "waarom": "Pijltjes naar jullie foto van de kamer met rozenblaadjes, met de echte prijzen van de extra's: rozenblaadjes, champagne en wijn."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Direct bij ons geboekt is voordeliger.",
+   "invalshoek": "een goede deal",
+   "vraag": "Waarom direct boeken?",
+   "waarom": "Jullie eigen belofte van het extra voordelige tarief bij direct boeken, met drie arrangementen als keuze: Culinair genieten, VIP en Relax."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Arrangementen",
+   "onderwerp": "Een kasteel op de Veluwe, voor één nacht van u",
+   "kop": "Een kasteel op de Veluwe, voor één nacht van u.",
+   "tekst": "Een mail met de arrangementen als menukaart, daarna de keuken van Richard Broersma en de 17e-eeuwse indeling van het landgoed.",
+   "punten": [
+    "Vier arrangementen op een rij",
+    "Restaurant De Vanenburg als vervolg",
+    "48 kamers, 4 sterren superior"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Verblijf",
+   "onderwerp": "Een verblijf in vier momenten",
+   "kop": "Een verblijf in vier momenten.",
+   "tekst": "Een mail die een verblijf uitlegt in vier momenten, van een wandeling langs de grachten tot het ontbijt in het kasteel, met de cadeaubon als tweede optie.",
+   "punten": [
+    "Landgoed, diner, kamer, ontbijt",
+    "Cadeaubon vanaf 25 euro",
+    "Twee jaar geldig"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P10",
+   "P09",
+   "P05",
+   "P01",
+   "P17"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

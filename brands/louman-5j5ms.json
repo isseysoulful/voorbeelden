@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "louman-5j5ms",
+ "merk": "Louman Jordaan",
+ "domein": "louman-jordaan.nl",
+ "lead_id": "2026-12-23-louman-jordaan.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#0F51A1",
+ "kop": "Zes advertenties voor Louman Jordaan, klaar om te testen.",
+ "kop_kort": "Meer zakelijke klanten voor Louman, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor horeca, groothandels en delicatessenzaken die Louman op hun kaart willen, gemaakt met jullie eigen foto's en de informatie van jullie zakelijke pagina.",
+ "noot": "Hoi team Louman Jordaan, sinds 1890 maken jullie alles zelf en sinds 2003 leveren jullie ook aan derden. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich richten op horecazaken, groothandels en delicatessenzaken die nog niet bij jullie bestellen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde ambacht",
+ "product": {
+  "naam": "Louman zakelijk",
+  "tekst": "Dezelfde worsten en vleeswaren uit de eigen worstmakerij, zes verschillende redenen voor een horecazaak of winkel om een zakelijk account aan te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: ik vond geen advertenties van Louman Jordaan in de bibliotheek van Meta. Jullie zakelijke pagina legt het bestellen helder uit: registreren, inloggen op het B2B-portaal en direct online bestellen, ook als app op de telefoon.",
+ "waarom_jullie": "Sinds 1890 een familiebedrijf uit de Jordaan, met een eigen worstmakerij aan de Kombuisweg, recepten die niet veranderen en 34 verkooppunten op jullie kaart.",
+ "kans": "Jullie hebben al een B2B-portaal waar horeca en groothandels zelf kunnen bestellen, en staan op Horecava 2027, maar ik zag geen advertenties die zakelijke klanten naar dat portaal sturen en geen nieuwsbrief. Advertenties naar horeca en delicatessenzaken en een nieuwsbrief voor zakelijke klanten houden Louman na de beurs in beeld.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1890 maken we alles zelf.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Drie foto's uit jullie eigen worstmakerij in bogen, op jullie crème. Het verhaal van de familie in één zin, voor chefs die willen weten waar hun worst vandaan komt."},
+  {"fase": "TOF", "ref": "N02", "titel": "Amsterdams erfgoed, op uw borrelplank.", "invalshoek": "het product", "vraag": "Wat maakt dit anders?",
+   "waarom": "Het woord OSSENWORST groot in jullie rood, met de gerookte ossenworst vrijstaand eronder. Jullie eigen omschrijving: koud en zachtjes boven beukenhout gerookt, volgens geheim familierecept."},
+  {"fase": "MOF", "ref": "N15", "titel": "Waarom Louman op uw kaart?", "invalshoek": "de redenen", "vraag": "Waarom bij hen bestellen?",
+   "waarom": "De vier redenen van jullie zakelijke pagina als keuzemenu over een foto uit de worstmakerij, met direct online bestellen als laatste stap."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo staat Louman op uw kaart.", "invalshoek": "hoe het werkt", "vraag": "Hoe bestel ik?",
+   "waarom": "Jullie drie stappen als meldingen op een telefoon: registreer uw bedrijf, log in op het B2B-portaal, bestel direct online. Het portaal werkt ook als app, dat past bij dit beeld."},
+  {"fase": "BOF", "ref": "N07", "titel": "Ossenworst, leverworst, rookworst, gehaktbal.", "invalshoek": "het assortiment", "vraag": "Wat kan ik bestellen?",
+   "waarom": "Vier klassiekers vrijstaand tussen de woorden, met een foto van de rookkast eronder en een knop naar het zakelijke account."},
+  {"fase": "BOF", "ref": "N18", "titel": "Zelf doen?", "invalshoek": "de vergelijking", "vraag": "Waarom niet zelf maken?",
+   "waarom": "Zelf worst maken naast de service tegenover Louman: eigen worstmakerij en online bestellen wanneer het u uitkomt. Eindigt met een knop om het bedrijf te registreren."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Notities", "onderwerp": "Uit de worstmakerij, door Frans", "kop": "Voor de menukaart en de borrelplank.",
+   "tekst": "Een mail voor zakelijke klanten: drie producten met jullie eigen omschrijving als handgeschreven notitie, de uitspraak van Frans over kwaliteit, een foto uit de worstmakerij en het verhaal van vader op zoon.",
+   "punten": ["Drie producten met eigen notities", "Frans aan het woord", "Al meer dan 135 jaar een begrip"]},
+  {"ref": "M04", "type": "Cirkels", "onderwerp": "Ossenworst, gerookt of ongerookt", "kop": "Ossenworst, gerookt of ongerookt.",
+   "tekst": "Waar het mee begint in drie cirkels (rundvlees uit Twente, beukenhout, de oven), vier klassiekers om te bestellen en de drie stappen naar het B2B-portaal.",
+   "punten": ["Waar het mee begint", "Vier klassiekers", "In 3 stappen bestellen"]}
+ ],
+ "refs": {"ads": ["P22", "P19", "P06", "P05", "P34", "P16"], "mails": ["M03", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

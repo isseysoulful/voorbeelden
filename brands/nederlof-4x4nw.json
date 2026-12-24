@@ -1,0 +1,118 @@
+{
+"v": 9,
+"slug": "nederlof-4x4nw",
+"merk": "Nederlof Centrum",
+"domein": "nederlofcentrum.nl",
+"lead_id": "SP-nederlofcentrum.nl",
+"lane": "opleidingen",
+"accent": "#2b6cb0",
+"kop": "Zes advertenties voor Nederlof Centrum, klaar om te testen.",
+"kop_kort": "Van een weekend Reiki 1 tot de start in februari, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's, jullie reviews en de informatie van jullie site.",
+"noot": "Hoi team Nederlof Centrum, jullie geven al meer dan 30 jaar Reiki-onderwijs, in Almere, Amsterdam en Spanje. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, vooral rond Reiki 1 en de route naar Practitioner, met jullie eigen foto's en de woorden van jullie cursisten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde cursus",
+"product": {
+"naam": "Reiki 1",
+"tekst": "Dezelfde cursus, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [
+1,
+2,
+6
+],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan veel advertenties van jullie, op 22 december nog drie nieuwe voor de Reiki cursus en Sjamanisme & Channeling. Op de site kun je je inschrijven voor jullie nieuws.",
+"waarom_jullie": "Een erkend instituut (CRKBO) dat al meer dan 30 jaar Reiki-onderwijs geeft, met oprichters die Het Complete Handboek Reiki schreven, drie lesplaatsen en een 9,3 uit 250 reviews bij Feedback Company.",
+"kans": "Jullie cursisten noemen dingen die twijfelaars over de streep kunnen trekken, zoals \"totaal niet zweverig\" en \"praktisch en duidelijk\". Samen met de vaste startdata en de route van Reiki 1 naar Practitioner kan dat in advertenties en mails de keuze makkelijker maken.",
+"advertenties": [
+{
+"fase": "TOF",
+"ref": "N02",
+"titel": "Een weekend voor jezelf.",
+"invalshoek": "het gevoel",
+"vraag": "Past dit in mijn agenda?",
+"waarom": "De twee lesdagen van Reiki 1 als focusmodi op een telefoon, over een foto van jullie behandelruimte, met het certificaat als laatste stap."
+},
+{
+"fase": "TOF",
+"ref": "N01",
+"titel": "“Het was totaal niet zweverig”",
+"invalshoek": "iemand zoals ik",
+"vraag": "Is dit wel iets voor mij?",
+"waarom": "De woorden van cursist Hilde Docter bij een groepsfoto met certificaten, in de vorm van een Instagram-bericht."
+},
+{
+"fase": "MOF",
+"ref": "N10",
+"titel": "Wat zit er in Reiki Practitioner?",
+"invalshoek": "alles-in-één",
+"vraag": "Wat krijg ik voor mijn geld?",
+"waarom": "Jullie lesmap met lijntjes naar de acht lesdagen, de syllabus, de digitale leeromgeving en de gratis praktijkmodule."
+},
+{
+"fase": "MOF",
+"ref": "N09",
+"titel": "Les in Almere, Amsterdam of Spanje",
+"invalshoek": "transparantie",
+"vraag": "Waar krijg ik les?",
+"waarom": "Drie bogen met jullie eigen foto's van de lesplaatsen, met per plek één zin van jullie locatiepagina."
+},
+{
+"fase": "BOF",
+"ref": "N07",
+"titel": "Drie stappen in Reiki",
+"invalshoek": "varianten",
+"vraag": "Wat is de volgende stap?",
+"waarom": "Reiki 1, Reiki 2 en Practitioner naast elkaar met de echte prijzen, zodat je de hele route in één beeld ziet."
+},
+{
+"fase": "BOF",
+"ref": "N16",
+"titel": "Begin niet in februari.",
+"invalshoek": "moment",
+"vraag": "Wanneer kan ik beginnen?",
+"waarom": "Een knipoog als kop, met daaronder de twee februariweekenden van Reiki 1 in Almere en Amsterdam."
+}
+],
+"nieuwsbrieven": [
+{
+"ref": "M02",
+"type": "De route in Reiki",
+"onderwerp": "Je eerste stap in Reiki",
+"kop": "Je eerste stap in Reiki",
+"tekst": "Een redactionele mail die de route laat zien: Reiki 1, Reiki 2 en Practitioner, elk met een eigen foto, datum en prijs.",
+"punten": [
+"Reiki 1, Reiki 2 en Practitioner op een rij",
+"De woorden van cursist Hilde Docter",
+"30 jaar, 9,3 uit 250 reviews, drie lesplaatsen"
+]
+},
+{
+"ref": "M08",
+"type": "Verhaal van de oprichters",
+"onderwerp": "Van de oprichters",
+"kop": "Van de oprichters",
+"tekst": "Een persoonlijke mail over Bas Buis en Sunny Nederlof, Het Complete Handboek Reiki en de Reiki Master-opleiding in Spanje.",
+"punten": [
+"Bas en Sunny voorgesteld",
+"Het Complete Handboek Reiki",
+"Reiki Master in Els Poblets bij Denia"
+]
+}
+],
+"refs": {
+"ads": [
+"P06",
+"P08",
+"P02",
+"P22",
+"P23",
+"P12"
+],
+"mails": [
+"M02",
+"M08"
+]
+},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

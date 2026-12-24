@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "renovar-3w2md",
+ "merk": "Renovar",
+ "domein": "renovar.nl",
+ "lead_id": "SP-renovar.nl",
+ "lane": "verbouw",
+ "accent": "#0b2240",
+ "kop": "Zes advertenties voor Renovar, klaar om te testen.",
+ "kop_kort": "Renovar, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren in Oost-Nederland die aan nieuwe kozijnen, deuren of een schuifpui denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Renovar, jullie projecten van Deventer tot Goor, montage door eigen monteurs en een 4.7 uit 45 Google-recensies: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die in januari plannen maken voor hun huis, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kozijnen",
+ "product": {
+  "naam": "Kunststof en aluminium kozijnen, deuren, schuifpuien en gevelbekleding uit Holten",
+  "tekst": "Dezelfde kozijnen en hetzelfde team, zes verschillende redenen om een showroomafspraak of offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien op dit moment twee advertenties van jullie, allebei gestart op 23 december. Op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Al meer dan 35 jaar kozijnen, deuren en schuifpuien vanuit Holten, als Profel Expert dealer, met montage door eigen monteurs en een 4.7 uit 45 Google-recensies.",
+ "kans": "Nieuwe kozijnen kiest iemand niet in een week, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een offerte aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Meer licht in huis.", "invalshoek": "het gevoel", "vraag": "Wat levert een schuifpui mij op?", "waarom": "Het woord LICHT groot in jullie kleuren, met jullie zwarte aluminium schuifpui uit Holten in een lijst ervoor."},
+  {"fase": "TOF", "ref": "N01", "titel": "“Alles is afgeleverd zoals besproken.”", "invalshoek": "iemand zoals ik", "vraag": "Doen ze dit ook bij woningen zoals de mijne?", "waarom": "Vier tegels: projecten in Deventer, Goor en Epse, en de 4.7 van Google met de woorden van klant Melvin Halkers als kop."},
+  {"fase": "MOF", "ref": "N09", "titel": "Twee buurwoningen, één aanpak.", "invalshoek": "transparantie", "vraag": "Wat wordt er precies vervangen?", "waarom": "Jullie project in Deventer met labels erop: antraciet gevelbekleding, nieuwe kunststof kozijnen en montage door eigen vakmensen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werkt Renovar.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n traject?", "waarom": "Jullie vier stappen als telefoonmodi over een foto van de showroom: advies, offerte, montage in eigen beheer en oplevering."},
+  {"fase": "BOF", "ref": "N17", "titel": "U wilt: / Wij doen:", "invalshoek": "zekerheid", "vraag": "Kan ik op ze rekenen?", "waarom": "Wat een huiseigenaar wil naast jullie eigen 'afspraak is afspraak', met een foto van jullie kantoor in Holten en de offerte als volgende stap."},
+  {"fase": "BOF", "ref": "N16", "titel": "Ook in 2027 subsidie op triple glas.", "invalshoek": "seizoen", "vraag": "Is het nu een goed moment?", "waarom": "De subsidie op triple glas bij aankoop in 2027 van jullie eigen site, met kozijnen uit Doetinchem, Deventer en Schalkhaar tussen de woorden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Een goed kozijn is pas het begin", "kop": "Een goed kozijn is pas het begin.", "tekst": "Een welkomstmail met een grote kop: jullie werkwijze in drie stappen, Rob Smithuis met meer dan 40 jaar in het vak, een echte review en de showroom in Holten.", "punten": ["Werkwijze in drie stappen", "Adviseur Rob Smithuis", "Showroom in Holten"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Projecten uit de regio", "kop": "Recent geplaatst.", "tekst": "Een projectenmail: vier woningen uit Holten, Deventer, Epse en Goor, een review van Hamidreza Zareei en de subsidie op triple glas.", "punten": ["Vier projecten uit de regio", "Echte review", "Subsidie triple glas"]}
+ ],
+ "refs": {"ads": ["P19", "P29", "P02", "P06", "P16", "P34"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "esveld-wkgnu",
+ "merk": "PlantenTuin Esveld",
+ "domein": "esveld.nl",
+ "lead_id": "SP-esveld.nl",
+ "lane": "niche",
+ "prijzen": "aanvraag",
+ "accent": "#4B8645",
+ "kop": "Zes advertenties voor PlantenTuin Esveld, klaar om te testen.",
+ "kop_kort": "Japanse esdoorns uit Boskoop, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team PlantenTuin Esveld, een Aceretum met ruim 1000 verschillende esdoorns, ruim 40 jaar kweken zonder chemische bestrijdingsmiddelen en een webshop vol bijzondere soorten: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen beelden, van 'Nishiki-gawa' tot de tekentafel van Cor. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde planten van PlantenTuin Esveld",
+ "product": {
+  "naam": "De planten van PlantenTuin Esveld",
+  "tekst": "Dezelfde esdoorns en dezelfde kwekerij, zes verschillende redenen om bij jullie te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: op jullie Facebook-pagina staan vooral gepromote berichten; op 23 december vond ik er in de advertentiebibliotheek van Meta één actief.",
+ "waarom_jullie": "Een kwekerij in Boskoop die al ruim 40 jaar kweekt zonder chemische bestrijdingsmiddelen, met een Aceretum van ruim 1000 verschillende esdoorns en een webshop waarin klanten rechtstreeks bij de kweker kopen.",
+ "kans": "De foto's, prijzen, staffelkorting en het tuinadvies staan al op de site. In jullie advertenties zag ik vooral gepromote berichten, nog geen advertenties per product of per reden om te kopen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Volgend najaar, deze kleur.", "invalshoek": "het gevoel", "vraag": "Welke boom kleurt zo in de herfst?", "waarom": "Jullie eigen foto van 'Nishiki-gawa' in een wit kader op donkergroen, met jullie eigen woorden: een prachtige rode herfstkleur, € 20."},
+  {"fase": "TOF", "ref": "N05", "titel": "Welke esdoorn past in een kleine tuin?", "invalshoek": "zoekvraag", "vraag": "Past een Japanse esdoorn in mijn tuin?", "waarom": "De vraag die veel tuinbezitters hebben, met briefjes vol hoogtes uit jullie productbeschrijvingen: 'Koko' 200 cm, 'Little Princess' 150 cm na 10 jaar."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke herfstkleur kiest u?", "invalshoek": "varianten", "vraag": "Welke esdoorn kies ik?", "waarom": "Drie esdoorns in tegels naast elkaar, oranje, rood en warmgeel, elk met de prijs uit jullie webshop."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo kweken wij in Boskoop.", "invalshoek": "transparantie", "vraag": "Waarom hier kopen en niet bij een tuincentrum?", "waarom": "Pijlen naar een foto van jullie kwekerij met wat jullie site belooft: geen chemische bestrijdingsmiddelen, volle grond zonder kunstmest, veenvrije potgrond waar mogelijk."},
+  {"fase": "BOF", "ref": "N18", "titel": "Meer planten, meer korting.", "invalshoek": "een goede deal", "vraag": "Is het voordeliger als ik er meer neem?", "waarom": "Jullie staffelkorting als hangend label: 10% vanaf 5 stuks, oplopend tot 40%, en de webshop rekent het zelf uit."},
+  {"fase": "BOF", "ref": "N17", "titel": "Half uur advies, kosten terug.", "invalshoek": "zekerheid", "vraag": "Wat als ik niet weet wat ik moet kiezen?", "waarom": "Cor aan de tekentafel over het hele beeld: een half uur tuinadvies, en de kosten krijgt u terug als tegoedbon voor het plantencentrum."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Productmail", "onderwerp": "Van warmgeel tot prachtig rood", "kop": "Van warmgeel tot prachtig rood", "tekst": "Een mail over herfstkleur met drie esdoorns en een handgeschreven notitie uit jullie eigen beschrijvingen, de kwekerij in drie tegels en een foto van de percelen.", "punten": ["Drie esdoorns met een notitie", "Aceretum, ruim 40 jaar, 48 uur", "Vrij te bezoeken in Boskoop"]},
+  {"ref": "M08", "type": "Brief van de kwekerij", "onderwerp": "Uit Boskoop", "kop": "Uit Boskoop", "tekst": "Een korte brief in jullie eigen woorden over hoe jullie kweken, gevolgd door het tuinadvies in drie stappen, een uitnodiging voor een bezoek en vier esdoorns met prijs.", "punten": ["Brief in jullie eigen woorden", "Tuinadvies in drie stappen", "Vier esdoorns met prijs"]}
+ ],
+ "refs": {"ads": ["P21", "P10", "P29", "P01", "P24", "P33"], "mails": ["M03", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

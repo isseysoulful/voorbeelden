@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "elhatri-9wxs6",
+ "merk": "Sportcentrum Elhatri",
+ "domein": "elhatri.nl",
+ "lead_id": "SP-elhatri.nl",
+ "lane": "fitness",
+ "accent": "#c2410c",
+ "kop": "Zes advertenties voor Sportcentrum Elhatri, klaar om te testen.",
+ "kop_kort": "Sportcentrum Elhatri in Eindhoven, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Eindhoven die in januari willen beginnen met sporten en voor wie net lid is, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Elhatri, wat opvalt op jullie site is hoe breed het aanbod is: fitness, groepslessen van Powerpump tot Tai Chi, martial arts vanaf 4 jaar en aparte lessen voor dames en 50-plussers, onder één dak aan de Raedeckerstraat. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcentrum",
+ "product": {
+  "naam": "Sportcentrum Elhatri aan de Raedeckerstraat in Eindhoven",
+  "tekst": "Hetzelfde sportcentrum, zes verschillende redenen om een gratis proefles aan te vragen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren nu op Meta met de actie 'sport gratis tot februari'. Een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een sportcentrum voor het hele gezin dat in 2024 veertig jaar bestond, met fitness, groepslessen en martial arts, een eigen leden-app, erkend leerbedrijf en een eigenaar die zelf Shihan is, 7e dan.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die laten zien wat er naast de actie te halen is, zoals de lessen voor het hele gezin, de gratis proefles en de prijzen per maand, plus een welkomstmail voor wie net lid is, kunnen van een aanvraag een lid maken dat blijft.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P10", "titel": "Eén sportschool voor het hele gezin", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor ons?", "waarom": "Plakbriefjes rond jullie foto van de jeugdkarate: judo en karate vanaf 4 jaar, lessen alleen voor dames, 50+ en 65+ fitgym en gratis parkeren."},
+  {"fase": "TOF", "ref": "P13", "titel": "Geen fitnessfabriek, maar een club", "invalshoek": "de maker", "vraag": "Wie zitten erachter?", "waarom": "Een groot getal, 40 jaar Elhatri, naast jullie foto van de dojo, met het verhaal van Appie El Hatri: in 1974 begonnen met karate, nu Shihan, 7e dan."},
+  {"fase": "MOF", "ref": "P09", "titel": "Zo gaat je gratis proefles", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "De proefles als afvinklijstje in de Notities-app: aanvragen, rondleiding, vragen stellen en meedoen met de sport die je kiest, met jullie foto van de fitgym."},
+  {"fase": "MOF", "ref": "P05", "titel": "Geen kleine lettertjes", "invalshoek": "transparantie", "vraag": "Waar zit het addertje?", "waarom": "Drie meldingen op een vergrendelscherm boven jullie foto van de bokszak-training: per maand in plaats van per 4 weken, gratis intake en schema, lockers, wifi en app inbegrepen."},
+  {"fase": "BOF", "ref": "P01", "titel": "Sport gratis tot 1 februari", "invalshoek": "een goede deal", "vraag": "Waarom nu?", "waarom": "Jullie Oud & Nieuw-actie met pijltjes in handschrift over jullie foto van het kickboksen: fitness, groepslessen en vechtsport, contributie pas vanaf februari."},
+  {"fase": "BOF", "ref": "P17", "titel": "Welk abonnement past bij jou?", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Drie keuzes met jullie echte vanafprijzen: onbeperkt groepslessen, lessen plus fitness en all-in met martial arts, elk met een eigen foto uit het sportcentrum."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom nieuw lid", "onderwerp": "Welkom bij Elhatri", "kop": "Welkom bij Elhatri.", "tekst": "Een welkomstmail voor nieuwe leden met de eerste weken in drie stappen, de jeugdlessen en Bring-a-Friend.", "punten": ["Intake, les kiezen, leden-app", "Martial arts voor kinderen vanaf 4 jaar", "Neem iemand mee: tot twee maanden gratis"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Jouw week bij Elhatri", "kop": "Jouw week bij Elhatri.", "tekst": "Een mail met vier momenten in de week: fitgym in de ochtend, jeugd na school, bokszak-training in de avond en yoga of Tai Chi.", "punten": ["Eén abonnement, elke dag iets anders", "Open ma-vr van 8:30 tot 22:00", "Gratis proefles en rondleiding"]}
+ ],
+ "refs": {"ads": ["P10","P13","P09","P05","P01","P17"], "mails": ["M11","M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

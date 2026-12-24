@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "heydehoeve-vp73g",
+ "merk": "Heyde Hoeve",
+ "domein": "heydehoeve.nl",
+ "lead_id": "SP-heydehoeve.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#F27AAB",
+ "kop": "Zes advertenties voor Heyde Hoeve, klaar om te testen.",
+ "kop_kort": "Meer slagers en chefs met Heyde Hoeve Duroc, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor slagers, specialisten en chefs, gemaakt met jullie eigen foto's en de informatie van heydehoeve.nl.",
+ "noot": "Hoi team Heyde Hoeve, jullie Duroc ligt bij slagers die er bewust voor kiezen, en barbecueteams winnen er Europese titels mee. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor slagers en chefs die jullie nog niet kennen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde Duroc-vlees van de boeren uit Gerwen en omgeving",
+ "product": {
+  "naam": "Heyde Hoeve voor slagers en chefs",
+  "tekst": "Hetzelfde fijn gemarmerde Duroc-vlees, zes verschillende redenen voor een slager of chef om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van Heyde Hoeve. Jullie site vertelt een sterk verhaal: een boerderij die sinds 1955 in handen is van de familie Schepers, sinds 2014 het merk Heyde Hoeve, zeven keer de Europees kampioen voorzien van vlees en ambassadeurs die met naam zeggen waarom ze voor jullie kiezen. Nieuwe slagers vinden jullie nu vooral via beurzen en via die ambassadeurs.",
+ "waarom_jullie": "Jullie leveren fijn gemarmerd Duroc-varkensvlees uit een eigen keten van boeren, sinds 2014 onder de naam Heyde Hoeve, en slagers en chefs kiezen er bewust voor om de smaak en de constante levering.",
+ "kans": "Ik zag geen actieve advertenties van Heyde Hoeve in de bibliotheek van Meta. Slagers en chefs zitten wel op Instagram en Facebook, en advertenties per stap in de beslissing, met een nieuwsbrief voor slagers en een voor hun klanten, laten het verhaal van de boeren daar zien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Waarom ik Heyde Hoeve gebruik",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Wie gebruikt het al?",
+   "waarom": "De woorden van ambassadeur Jord Althuizen van de site, als notitie op zijn telefoon, met jullie foto van spek op de grill."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Varkens van de familie Schepers.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Tiny Schepers met een Duroc-ham, met plakbriefjes over de boerderij in Gerwen en hoe de varkens leven."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Dit leg je in je toonbank.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat krijg ik precies?",
+   "waarom": "Jullie koteletrek met labels in handschrift: fijn gemarmerd, het speciale Duroc-kruisingras en van kop tot staart te verwaarden."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "7x Europees kampioen met Heyde Hoeve Duroc.",
+   "invalshoek": "bewijs",
+   "vraag": "Is het echt beter?",
+   "waarom": "Eén groot getal van jullie prijzenpagina, over de tomapork boven het vuur."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Waarom slagers voor Heyde Hoeve kiezen.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik erop rekenen?",
+   "waarom": "Twee cirkels: de smaak en de constante levering die slagers volgens jullie site herkennen, met in het midden de tomapork."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Van spareribs tot tomapork.",
+   "invalshoek": "varianten",
+   "vraag": "Wat kan ik allemaal leggen?",
+   "waarom": "Een toonbank met jullie vlees en drie echte producten op rij: Duroc Tomapork, Duroc Spareribs en Duroc saucijs."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M08",
+   "type": "Brief van de boeren",
+   "onderwerp": "Van Rullen 15 naar jouw toonbank",
+   "kop": "Van Rullen 15 naar jouw toonbank.",
+   "tekst": "Een mail voor slagers en chefs: de boerderij sinds 1955, hoe de varkens leven, de zichtstal en de woorden van een ambassadeur.",
+   "punten": [
+    "Het verhaal sinds 1955",
+    "Hoe de varkens leven",
+    "Quote van Jord Althuizen"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Receptkaarten",
+   "onderwerp": "Low and slow met Duroc",
+   "kop": "Low and slow met Duroc.",
+   "tekst": "Een mail voor de klanten van jullie slagers: vier recepten van jullie site, drie bereidingstips en een knop naar de verkooppunten.",
+   "punten": [
+    "Vier recepten",
+    "Drie bereidingstips",
+    "Naar een verkooppunt"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P09",
+   "P10",
+   "P01",
+   "P13",
+   "P17",
+   "P23"
+  ],
+  "mails": [
+   "M08",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

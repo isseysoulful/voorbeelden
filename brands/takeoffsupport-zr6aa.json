@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "takeoffsupport-zr6aa",
+"merk": "Take Off Support",
+"domein": "takeoffsupport.nl",
+"lead_id": "SP-takeoffsupport.nl",
+"lane": "opleidingen",
+"accent": "#1696db",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor Take Off Support, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de lesdagen, de reviews van cursisten en de cursusdata en prijs van jullie site.",
+"noot": "Hoi team Take Off Support, jullie leiden sinds 2013 therapeuten, coaches en zorgprofessionals op in EMDR, ook zonder BIG-registratie. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de basiscursus EMDR, met de startdata in Dussen, Dalfsen en Ospel. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde cursus",
+"product": {
+"naam": "De basiscursus EMDR",
+"tekst": "Dezelfde cursus, zes verschillende redenen om je in te schrijven. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie negen actieve advertenties, allemaal aangemaakt tussen 25 en 27 oktober. Voor de startdata van januari en februari zag ik geen nieuwe advertenties, en op de site vond ik geen aanmelding voor een nieuwsbrief.",
+"waarom_jullie": "Sinds 2013 een praktische EMDR-cursus van drie dagen plus een terugkomdag, in groepen van maximaal 12, erkend door NRTO en KTNO, en open voor coaches en therapeuten zonder BIG-registratie.",
+"kans": "Elke startdatum en locatie kan een eigen korte reeks advertenties krijgen, met een paar mails voor wie twijfelt of de cursus past.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Drie dagen oefenen", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n cursus?", "waarom": "Jullie eigen zin 'je oefent drie dagen op elkaar' groot over een foto van twee cursisten die samen oefenen."},
+{"fase": "TOF", "ref": "N01", "titel": "Oefenen, niet alleen luisteren", "invalshoek": "iemand zoals ik", "vraag": "Wat vonden anderen ervan?", "waarom": "Een post-kader met een foto uit de lesdag en de letterlijke review van Saskia van Velzen van jullie site."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo zien je vier dagen eruit", "invalshoek": "hoe het werkt", "vraag": "Wat doe ik op die dagen?", "waarom": "Handgeschreven aantekeningen bij een lesfoto: de theorie, theorie en praktijk, een volledige sessie en de terugkomdag met je eigen cliënten."},
+{"fase": "MOF", "ref": "N05", "titel": "EMDR leren zonder BIG?", "invalshoek": "vraag en antwoord", "vraag": "Mag ik dit wel zonder BIG-registratie?", "waarom": "Een notitie met de vraag die jullie zelf het vaakst krijgen en het antwoord van jullie site: kan, met hbo-niveau en eigen cliënten."},
+{"fase": "BOF", "ref": "N10", "titel": "Alles zit in de prijs", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een etiket met wat er in € 1.245 btw-vrij zit: 3 lesdagen en een terugkomdag, maximaal 12 deelnemers, lunch, 159 uur studiebelasting en het certificaat."},
+{"fase": "BOF", "ref": "N17", "titel": "Kies je datum", "invalshoek": "zekerheid", "vraag": "Zit ik meteen vast?", "waarom": "De eerste vier startdata als lijst over een groepsfoto, met jullie belofte dat je eerst gebeld wordt en de factuur pas daarna komt."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkomstmail", "onderwerp": "Welkom bij Take Off Support", "kop": "Welkom bij Take Off Support.", "tekst": "Een welkomstmail met een rij van vier zekerheden, de vier cursusdagen, de trainers en een review van Tom Willems.", "punten": ["NRTO & KTNO, maximaal 12, lunch, btw-vrij", "De cursus in vier dagen", "Trainers en een echte review"]},
+{"ref": "M03", "type": "Reviewmail", "onderwerp": "Wat cursisten na vier dagen schrijven", "kop": "Wat cursisten na vier dagen schrijven.", "tekst": "Een mail met drie reviews als handgeschreven notities, de cijfers van de cursus en de eerste vier startdata met prijs.", "punten": ["Drie reviews van jullie site", "Sinds 2013, maximaal 12, € 1.245", "Vier startdata om uit te kiezen"]}
+],
+"refs": {"ads": ["P33", "P08", "P01", "P09", "P27", "P06"], "mails": ["M10", "M03"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

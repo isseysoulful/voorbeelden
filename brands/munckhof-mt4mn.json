@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "munckhof-mt4mn",
+ "merk": "Tuinhuiscentrum van de Munckhof",
+ "domein": "tuinhuiscentrum.com",
+ "lead_id": "SP-tuinhuiscentrum.com",
+ "lane": "verbouw",
+ "accent": "#003b5f",
+ "kop": "Zes advertenties voor Tuinhuiscentrum van de Munckhof, klaar om te testen.",
+ "kop_kort": "Van de Munckhof, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Brabant en Limburg die aan een tuinhuis, overkapping of poolhouse denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Van de Munckhof, jullie eigen werkplaats in Neerkant, het showterrein van 1000 m² en tuinhuizen die jullie sinds 1983 elk apart bouwen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nu al aan het voorjaar denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinhuizen",
+ "product": {
+  "naam": "Tuinhuizen, overkappingen, poolhouses en tuinkantoren op maat uit Neerkant",
+  "tekst": "Dezelfde tuinhuizen en hetzelfde team, zes verschillende redenen om langs te komen of advies te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien op dit moment 18 advertenties van jullie, vrijwel allemaal met de titel \"Luxe tuinhuis op maat\" of \"Nu bestellen, in het voorjaar genieten\". Jullie eigen werkplaats, het showterrein en de reviews zag ik er niet als eigen invalshoek in terug.",
+ "waarom_jullie": "Sinds 1983 bouwen jullie elk tuinhuis apart in eigen werkplaats in Neerkant, met een showterrein van 1000 m², eigen montage en een 4,5 uit 148 beoordelingen.",
+ "kans": "De aankoop van een tuinhuis kost vaak maanden oriëntatie, maar op de site vond ik geen nieuwsbrief, en jullie advertenties hebben nu twee boodschappen. Zes verschillende redenen houden jullie in beeld tot iemand een adviesgesprek plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Meer dan een tuinhuis.", "invalshoek": "het gevoel", "vraag": "Hoe ziet mijn ideale buitenruimte eruit?", "waarom": "Drie van jullie eigen projecten door drie bogen: een overkapping, een tuinkantoor en een poolhouse, met jullie eigen zin over ontwerp en montage op locatie."},
+  {"fase": "TOF", "ref": "N06", "titel": "Gemaakt in onze eigen werkplaats.", "invalshoek": "de maker", "vraag": "Wie maakt mijn tuinhuis eigenlijk?", "waarom": "Een foto uit jullie werkplaats die het beeld in schuift, met de Brabantse productie sinds 1983 en geen productieserie."},
+  {"fase": "MOF", "ref": "N09", "titel": "Jouw wensen, ons vakmanschap.", "invalshoek": "transparantie", "vraag": "Kan het echt helemaal op maat?", "waarom": "Een Venn-diagram met jouw wensen en jullie werkplaats, en in het midden een van jullie tuinhuizen in houtskeletbouw."},
+  {"fase": "MOF", "ref": "N12", "titel": "Klanten geven ons een 4,5.", "invalshoek": "bewijs", "vraag": "Zijn andere klanten tevreden?", "waarom": "Een echte review van Henriette Koolen in een Instagram-kader, met een van jullie overkappingen en de 148 beoordelingen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zorgeloos een tuinhuis op maat.", "invalshoek": "zekerheid", "vraag": "Waar moet ik op rekenen?", "waarom": "Handgeschreven labels op een van jullie tuinhuizen: op maat gemaakt, montage door jullie eigen team en geen voorrijkosten binnen 60 km."},
+  {"fase": "BOF", "ref": "N16", "titel": "Plan nu voor het voorjaar.", "invalshoek": "seizoen", "vraag": "Is het nu al tijd om te plannen?", "waarom": "Wat iemand wil naast jullie eigen boodschap: voor januari en februari zijn er nog montageplekken, met het gratis adviesgesprek als volgende stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom", "onderwerp": "Meer dan een tuinhuis", "kop": "Meer dan een tuinhuis.", "tekst": "Een welkomstmail in kleurblokken met stickers: jullie eigen werkplaats, het showterrein met meer dan 35 modellen en de montage door jullie eigen team.", "punten": ["Eigen werkplaats", "1000 m² showterrein", "Eigen montage"]},
+  {"ref": "M07", "type": "Seizoen", "onderwerp": "Klaar voor het voorjaar? Plan nu.", "kop": "Plan nu voor het voorjaar.", "tekst": "Een voorjaarsmail met de montageplekken in januari en februari, jullie assortiment als menukaart en een echte review van Saskia Kennis.", "punten": ["Montageplekken januari en februari", "Assortiment als menu", "Gratis adviesgesprek"]}
+ ],
+ "refs": {"ads": ["P22", "P35", "P17", "P08", "P01", "P16"], "mails": ["M09", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

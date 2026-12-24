@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "ambachterie-q9aqb",
+ "merk": "De Ambachterie",
+ "domein": "deambachterie.nl",
+ "lead_id": "SP-deambachterie.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#B5530F",
+ "kop": "Zes advertenties voor De Ambachterie, klaar om te testen.",
+ "kop_kort": "Meer horecazaken met jullie kroketten op de kaart, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor horecaondernemers, gemaakt met jullie eigen foto's en de informatie van deambachterie.nl.",
+ "noot": "Hoi team De Ambachterie, jullie maken alles in eigen huis, van de bouillon tot het paneren, en sinds dit jaar in een nieuwe krokettenfabriek in Breskens. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor horecazaken die jullie nog niet kennen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde ambachtelijke kroketten en bitterballen uit Breskens",
+ "product": {
+  "naam": "De Ambachterie voor de horeca",
+  "tekst": "Dezelfde kroketten en bitterballen, zes verschillende redenen voor een horecaondernemer om een proefpakket aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van De Ambachterie. Jullie site vertelt een sterk verhaal: begonnen in 2010 in de thuiskeuken van Dennis, alles in eigen huis, vier soorten garnalenkroket, Zeker Zeeuws-certificaten en een proefpakket waarmee jullie vrijblijvend langskomen. Nieuwe zaken vinden jullie nu vooral via groothandels, beurzen en dat proefpakket.",
+ "waarom_jullie": "Jullie trekken de bouillon, bereiden de ragout en paneren alles zelf, sinds 2026 in een nieuwe krokettenfabriek in Breskens, en leveren via Hanos, Sligro, Bidfood, VHC Kreko en Horesca.",
+ "kans": "Ik zag geen actieve advertenties van De Ambachterie in de bibliotheek van Meta. Horecaondernemers zitten wel op Instagram en Facebook, en advertenties per stap in de beslissing, die eindigen bij jullie proefpakket, laten het ambacht daar zien.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het borrelmoment waar je gasten voor blijven.", "invalshoek": "het gevoel", "vraag": "Wat levert het mijn zaak op?", "waarom": "Een vrijdagmiddag in een telefoonscherm: de bediening vraagt om nog een plank bitterballen. Op jullie eigen foto van kroketjes met een biertje."},
+  {"fase": "TOF", "ref": "N03", "titel": "Eén garnalenkroket op de kaart? Wij maken er vier.", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik overstappen?", "waarom": "Het grote getal uit jullie eigen site: vier soorten garnalenkroket, waar het ooit allemaal mee begon."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in onze garnalenkroket?", "invalshoek": "transparantie", "vraag": "Hoe wordt het gemaakt?", "waarom": "Een notitie met drie feiten van jullie site: eigen garnalenbouillon, grijze garnalen uit Nederlandse wateren en een panko-korst."},
+  {"fase": "MOF", "ref": "N14", "titel": "Rond en plat, als een boerenkaas.", "invalshoek": "kenmerken", "vraag": "Wat maakt dit product anders?", "waarom": "Jullie kaaskroket op wit, met pijltjes in handschrift: kaas zelf vers geraspt, geselecteerd op leeftijd, met verse bouillon en volle melk."},
+  {"fase": "BOF", "ref": "N17", "titel": "Bestel zoals het jou uitkomt.", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik het binnen?", "waarom": "Twee cirkels: via de eigen groothandel of rechtstreeks via InOne met jullie eigen bezorging. Dat haalt de drempel voor een eerste bestelling weg."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eerst proeven? Wij komen bij je langs.", "invalshoek": "alles-in-één", "vraag": "Hoe begin ik?", "waarom": "Jullie borrelplank met drie briefjes over het proefpakket: kroketten en bitterballen, de assortimentslijst en vrijblijvend langs."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Momenten op de kaart", "onderwerp": "Smaken voor je winterkaart", "kop": "Smaken voor je winterkaart", "tekst": "Een mail voor vaste afnemers: vier producten per moment op de kaart, de nieuwe fabriek in Breskens en de drie manieren om te bestellen.", "punten": ["Vier momenten op de kaart", "De nieuwe krokettenfabriek", "Zo bestel je"]},
+  {"ref": "M10", "type": "Welkom met iconen", "onderwerp": "Welkom bij De Ambachterie", "kop": "Welkom bij De Ambachterie", "tekst": "Een welkomstmail voor nieuwe horecaklanten: drie dingen die jullie anders doen, hoe het in 2010 begon en twee productlijnen om mee te starten.", "punten": ["Alles in eigen huis", "Hoe het begon", "Garnalen en tapaskroketjes"]}
+ ],
+ "refs": {"ads": ["P05", "P13", "P09", "P01", "P17", "P10"], "mails": ["M05", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

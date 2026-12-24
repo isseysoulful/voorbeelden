@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "kaasallin-hctcv",
+ "merk": "Kaasall-in",
+ "domein": "kaasallin.nl",
+ "lead_id": "SP-kaasallin.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#89A709",
+ "kop": "Zes advertenties voor Kaasall-in, klaar om te testen.",
+ "kop_kort": "Meer winkels, markthandelaren en geschenkbedrijven bij Kaasall-in, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor winkels, markthandelaren, webshops en samenstellers van relatiegeschenken, gemaakt met jullie eigen foto's en de informatie van kaasallin.nl.",
+ "noot": "Hoi team Kaasall-in, jullie snijden, verpakken en controleren kaas voor anderen, van punten en schuitjes tot kaas die door de brievenbus past. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor bedrijven die kaas verkopen of weggeven, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kaas op maat uit Veen",
+ "product": {
+  "naam": "Kaasall-in voor bedrijven",
+  "tekst": "Snijden, verpakken, kwaliteit en relatiegeschenken: zes verschillende redenen voor een bedrijf om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van Kaasall-in. Jullie site vertelt veel: twee werkwijzen (eigen kaas laten verwerken of direct uit voorraad), meer dan 100 soorten kaas, COKZ-erkenning, Skal BIO en verpakkingen die tot wel 6 maanden houdbaar zijn. Er wordt een Mailchimp-koppeling geladen, maar een nieuwsbriefinschrijving zag ik niet.",
+ "waarom_jullie": "Jullie begonnen in 2005 op de markt in Amsterdam en snijden en verpakken al ruim 15 jaar kaas in Veen, voor food- en boerderijwinkels, markthandelaren, kaaswebshops, groothandels, exportbedrijven en samenstellers van relatiegeschenken.",
+ "kans": "Wie kaas verkoopt of weggeeft, weet vaak niet dat hij het snijden en verpakken kan uitbesteden. Advertenties per stap in de beslissing, van 'snijd het niet zelf' tot 'tot wel 6 maanden houdbaar', plus een nieuwsbrief voor vaste afnemers, laten dat zien aan precies die bedrijven.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Al ruim 15 jaar kaas op maat.", "invalshoek": "ervaring", "vraag": "Wie zijn jullie?", "waarom": "Een medewerker tussen de rijpende kazen, groot en zonder kader, met in één zin voor wie jullie snijden en verpakken."},
+  {"fase": "TOF", "ref": "N03", "titel": "Snijd uw kaas niet zelf,", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik het uitbesteden?", "waarom": "Een kop die halverwege stopt, met jullie snijmachine ernaast en onderin de drie vormen: punten, schuitjes en platte stukken."},
+  {"fase": "MOF", "ref": "N09", "titel": "Hier wordt uw kaas gecontroleerd.", "invalshoek": "transparantie", "vraag": "Kan ik op de kwaliteit rekenen?", "waarom": "Jullie foto van gesneden stukken met labels in handschrift: elke stap geregistreerd en een onafhankelijke kwaliteitsmedewerker, met COKZ en Skal BIO eronder."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo wordt uw kaas verkoopklaar.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?", "waarom": "Drie stappen als keuzelijst over de snijlijn: aanleveren vanaf 100 kg per soort, op maat snijden, vacuüm verpakt met uw logo."},
+  {"fase": "BOF", "ref": "N16", "titel": "Kaas die door de brievenbus past.", "invalshoek": "seizoen en cadeau", "vraag": "Wat geef ik mijn relaties?", "waarom": "Het brievenbusdoosje midden in de zin, als relatiegeschenk met een etiket in uw huisstijl of een persoonlijke boodschap."},
+  {"fase": "BOF", "ref": "N17", "titel": "Tot wel 6 maanden houdbaar.", "invalshoek": "zekerheid", "vraag": "Blijft het goed?", "waarom": "Jullie eigen belofte van de site, met drie foto's uit de verpakkingslijn in bogen en levering door heel Nederland."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Iconen", "onderwerp": "Uw kaas, precies zoals u het wilt", "kop": "Uw kaas, precies zoals u het wilt.", "tekst": "Een mail voor nieuwe afnemers: vier kenmerken als iconen, de drie stappen, vier kazen uit voorraad en de cijfers van jullie site.", "punten": ["Vier iconen", "Zo werken we", "15+, 100+, 150+"]},
+  {"ref": "M07", "type": "Menu", "onderwerp": "Kaas als relatiegeschenk", "kop": "Kaas als relatiegeschenk.", "tekst": "Een mail voor samenstellers van relatiegeschenken: vijf kazen als een menukaart, maatwerk in uw huisstijl en de houdbaarheid.", "punten": ["Vijf kazen als menu", "Etiket in uw huisstijl", "Tot wel 6 maanden houdbaar"]}
+ ],
+ "refs": {"ads": ["P33", "P12", "P01", "P06", "P34", "P22"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

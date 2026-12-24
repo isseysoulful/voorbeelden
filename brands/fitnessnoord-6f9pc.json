@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "fitnessnoord-6f9pc",
+"merk": "Fitness Educatie Noord",
+"domein": "fitnesseducatienoord.nl",
+"lead_id": "SP-fitnesseducatienoord.nl",
+"lane": "opleidingen",
+"accent": "#e83f40",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor Fitness Educatie Noord, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de lessen, met jullie docenten, cursisten en de opleidingen, startdata en prijzen van jullie site.",
+"noot": "Hoi team Fitness Educatie Noord, jullie geven de NL Actief-opleidingen in Leeuwarden, Drachten, Assen en Groningen, met docenten die zelf nog dagelijks op de fitnessvloer staan. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond Fitnesstrainer A, die op 16 januari in Drachten start, en rond Personal trainer. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Fitnesstrainer A, Personal trainer en de verdiepingscursussen",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [2, 4, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat van jullie één actieve advertentie, voor Fitnesstrainer A in Drachten, terwijl de agenda tot en met maart zes startdata laat zien. Een nieuwsbriefaanmelding heb ik op de site niet gevonden.",
+"waarom_jullie": "Rijks erkende NL Actief-opleidingen op vijf locaties in Noord-Nederland, docenten als Laurens van der Werf (sinds 2002 in de branche) en Feiko Broersma (sinds 2015 docent Fitnesstrainer A en B), en een vaste eerlijke prijs zonder tijdelijke acties.",
+"kans": "Omdat elke opleiding een eigen startdatum en locatie heeft, kan elke start zijn eigen korte reeks advertenties krijgen, met een paar mails voor wie twijfelt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N01", "titel": "Zij gingen je voor", "invalshoek": "iemand zoals ik", "vraag": "Wat heeft het anderen gebracht?", "waarom": "Twee plakbriefjes met echte quotes van oud-cursisten van jullie reviewpagina, Esra Kamstra van Studio FemFit en Skip van der Lande van PT in de Loods, rond een foto uit de les."},
+{"fase": "TOF", "ref": "N03", "titel": "10 lesdagen", "invalshoek": "drempel omlaag", "vraag": "Hoe lang duurt het?", "waarom": "Eén groot getal: Fitnesstrainer A in 10 praktijkgerichte lesdagen, zonder vooropleiding en met een NL Actief-erkend diploma, met de start van 16 januari in Drachten."},
+{"fase": "MOF", "ref": "N09", "titel": "Fitnesstrainer A: wat je leert", "invalshoek": "transparantie", "vraag": "Wat leer ik precies?", "waarom": "Een notitie met de vier onderdelen van Fitnesstrainer A zoals ze op jullie site staan: training geven, trainingsleer, bewegingsanalyse en blessurepreventie."},
+{"fase": "MOF", "ref": "N05", "titel": "Twijfel je? App ons", "invalshoek": "vraag en antwoord", "vraag": "Welke opleiding past bij mij?", "waarom": "Een WhatsApp-melding met de tekst van jullie eigen WhatsApp-knop: 'Hallo, kan ik je ergens mee helpen?'. Voor wie nog twijfelt tussen opleidingen."},
+{"fase": "BOF", "ref": "N10", "titel": "Fitnesstrainer A, alles bij elkaar", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een lesfoto met handgeschreven pijlen: 10 lesdagen, NL Actief-erkend diploma, geen vooropleiding nodig, € 1.445 en de startdata in Drachten en Leeuwarden."},
+{"fase": "BOF", "ref": "N17", "titel": "Vaste prijs, geen acties", "invalshoek": "zekerheid", "vraag": "Komt er straks nog een korting?", "waarom": "Personal trainer als etiket: 8 lesdagen, start 6 maart in Leeuwarden, € 1.545 en jullie eigen belofte dat er geen tijdelijke acties of kortingen komen."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Kennismaakmail", "onderwerp": "Leer het vak op de fitnessvloer", "kop": "Leer het vak op de fitnessvloer.", "tekst": "Een welkomstmail die opent met een grote kop, met de route van Fitnesstrainer A naar Personal trainer, docent Feiko Broersma en een quote van Ekaterina Glas.", "punten": ["Grote kop en lesfoto", "Feiko Broersma stelt zich voor", "Fitnesstrainer A en Personal trainer met prijs"]},
+{"ref": "M05", "type": "Startdatamail", "onderwerp": "De startdata voor 2027 staan erin", "kop": "De startdata voor 2027 staan erin.", "tekst": "Een mail met vier starts tussen januari en maart, elk met locatie, en de prijzen zoals op de site.", "punten": ["Vier startdata met locatie", "Vier opleidingen met prijs", "Sportcity Drachten met gratis parkeren"]}
+],
+"refs": {"ads": ["P10", "P13", "P09", "P05", "P01", "P27"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "ortholinea-kcusm",
+"merk": "Ortho Linea",
+"domein": "ortholinea.nl",
+"lead_id": "SP-ortholinea.nl",
+"lane": "opleidingen",
+"accent": "#4a7790",
+"kop": "Zes advertenties voor Ortho Linea, klaar om te testen.",
+"kop_kort": "Van de open middag tot jaar 1, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de docenten en uit de les, jullie leerjaren en de informatie van jullie site.",
+"noot": "Hoi team Ortho Linea, jullie leiden sinds 2006 orthomoleculair therapeuten op in Nijmegen, onafhankelijk van supplementmerken en met docenten uit de praktijk. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de open middag van 10 januari, de nieuwe groep van 19 maart en de vierjarige beroepsopleiding, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Beroepsopleiding Orthomoleculair Therapeut",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan vijftien advertenties van jullie. Een deel heeft geen linktitel of de titel van jullie homepage, en de advertenties voor de open middag hebben allemaal dezelfde titel.",
+"waarom_jullie": "Een instituut uit 2006 met een beroepsopleiding van vier jaar op hbo-niveau, CPION-geaccrediteerd, onafhankelijk van producenten van supplementen en met docenten die zelf een praktijk of vak hebben.",
+"kans": "De gratis open middag van 10 januari en de nieuwe groep van 19 maart liggen dicht bij elkaar. Met advertenties die naar de open middag leiden en een paar opvolgmails voor wie zich aanmeldt, kan die interesse vaker een plek in jaar 1 worden.",
+"advertenties": [
+{"fase": "TOF", "ref": "N05", "titel": "Orthomoleculair therapeut worden?", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik dit vak leren?", "waarom": "De vraag die mensen zich stellen als grote kop over een foto van Jan Blaauw voor de groep, met het antwoord eronder: vier jaar, hbo-niveau, in Nijmegen."},
+{"fase": "TOF", "ref": "N02", "titel": "Leren van mensen uit de praktijk", "invalshoek": "het gevoel", "vraag": "Bij wie zit ik straks in de les?", "waarom": "Drie boogfoto's van jullie docenten, met wie ze zijn en de gezonde lunch door Ilse uit jullie eigen advertentietekst."},
+{"fase": "MOF", "ref": "N15", "titel": "In vier jaar naar je diploma", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet de opleiding eruit?", "waarom": "De vier leerjaren als tegels met hun naam en EC, onder een foto van jullie netwerkdag, met jaar 1 als begin."},
+{"fase": "MOF", "ref": "N09", "titel": "Geen supplementmerk achter de les", "invalshoek": "transparantie", "vraag": "Is dit onderwijs onafhankelijk?", "waarom": "Lijntjes naar wat jullie zelf noemen: geen binding met producenten, docenten uit de praktijk, wetenschappelijke onderbouwing en de lunch bij het lesgeld."},
+{"fase": "BOF", "ref": "N16", "titel": "Eerst kijken, dan kiezen", "invalshoek": "het moment", "vraag": "Kan ik eerst komen kijken?", "waarom": "Een vergrendelscherm met de melding van de open middag op zondag 10 januari, 13:30, gratis, met de aanmeldknop."},
+{"fase": "BOF", "ref": "N10", "titel": "Begin met jaar 1", "invalshoek": "alles in één", "vraag": "Wat kost de eerste stap?", "waarom": "Een prijskaartje met jaar 1 voor € 1.195,00: zes lesdagen, 20 EC, start 19 maart en ook in termijnen of via UWV."}
+],
+"nieuwsbrieven": [
+{"ref": "M04", "type": "Kennismaakmail", "onderwerp": "Les van mensen uit de praktijk", "kop": "Les van mensen uit de praktijk", "tekst": "Een mail die jullie docenten in ronde portretten voorstelt, elk met één zin over hun vak, met de open middag in de balk bovenaan.", "punten": ["Zes docenten in beeld", "Ortho Linea in het kort", "De netwerkdag van 20 jaar"]},
+{"ref": "M07", "type": "Opvolgmail na de open middag", "onderwerp": "Welke opleiding past bij jou?", "kop": "Welke opleiding past bij jou?", "tekst": "Een mail met de vier leerjaren als menukaart, met per jaar de inhoud en de prijs, en de Summerschool als andere instap.", "punten": ["Vier leerjaren met prijs", "Nieuwe groep vanaf 19 maart", "Termijnen of via UWV"]}
+],
+"refs": {"ads": ["P33", "P22", "P23", "P02", "P05", "P24"], "mails": ["M04", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

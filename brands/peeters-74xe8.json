@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "peeters-74xe8",
+ "merk": "Podotherapie Peeters",
+ "domein": "podotherapiepeeters.nl",
+ "lead_id": "SP-podotherapiepeeters.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#571b8c",
+ "kop": "Zes advertenties voor Podotherapie Peeters, klaar om te testen.",
+ "kop_kort": "Hielpijn, zolen op maat en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Podotherapie Peeters, drie praktijken in Oss, Heesch en Kerkdriel, zes dames in één team en een 4,8 op Google. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Podotherapie, kinderpodotherapie, sportzolen, steunzolen en zolen voor veiligheidsschoenen",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu zeven advertenties, onder andere over een afspraak maken en over skischoenen. Bij drie van de nieuwste staat geen linktitel. De 4,8 op Google, het kinderteam en jullie tarieven met 3 maanden service zag ik daar nog niet terug.",
+ "waarom_jullie": "Een podotherapiepraktijk met drie locaties (Oss, Heesch en Kerkdriel), vier podotherapeuten, sinds 2009 geleid door sportpodotherapeut Jannette Peeters, met een 3D PodoPrinter voor zolen op maat en een 4,8 op Google.",
+ "kans": "Jullie maken zolen voor werk, sport, kinderen en zelfs sandalen, en schrijven geregeld nieuws, maar een nieuwsbrief-inschrijving om bestaande patiënten daarover te vertellen zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Hielpijn, da’s niet fijn.", "invalshoek": "herkenning", "vraag": "Waarom doet mijn hiel pijn?", "waarom": "De titel van jullie eigen blog als kop, op jullie foto van een tape-behandeling. Met de zin van jullie homepage eronder: je hoeft geen verwijzing te hebben."},
+  {"fase": "TOF", "ref": "N02", "titel": "Je voeten dragen je de hele dag.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Drie bogen met jullie eigen foto's: het voetbalveld, de loopanalyse in de gang en een sandaal. Zo ziet iedereen zijn eigen dag terug."},
+  {"fase": "MOF", "ref": "N05", "titel": "Struikelt je kind vaak?", "invalshoek": "zoekvraag", "vraag": "Moet ik met mijn kind naar de podotherapeut?", "waarom": "Links de klachten die op jullie kinderpagina staan, rechts jullie kinderpodotherapeut met een jongen. Met de geruststelling van jullie eigen FAQ: zolen zijn lang niet altijd nodig."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,8 op Google.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie Google-score met de review van Mariska de Regt in een Instagram-post, op een foto uit jullie behandelkamer."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen zolen van de plank.", "invalshoek": "zekerheid", "vraag": "Waarom niet gewoon zolen bij de drogist?", "waarom": "Een omgekeerde kop, met wat jullie zelf zeggen: eerst onderzoek en drukmeting, dan zolen op maat. Geen verwijzing, geen eigen risico en 3 maanden service."},
+  {"fase": "BOF", "ref": "N07", "titel": "Werk of sport. Zolen voor allebei.", "invalshoek": "varianten met prijs", "vraag": "Wat kost het?", "waarom": "Twee helften met de echte tarieven van jullie site: zolen voor veiligheidsschoenen en zolen voor je sport, allebei met onderzoek en 3 maanden service."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Podotherapie Peeters", "kop": "Vrij bewegen begint bij gezonde voeten.", "tekst": "Een welkomstmail voor nieuwe patiënten: wat er bij de eerste afspraak gebeurt, wie het team is en waarom je geen verwijzing nodig hebt.", "punten": ["Geen verwijzing, geen eigen risico", "Zo werkt je eerste afspraak", "Zes dames, één team"]},
+  {"ref": "M07", "type": "Zolen voor elk moment", "onderwerp": "Eén paar zolen is vaak niet genoeg", "kop": "Eén paar zolen is vaak niet genoeg.", "tekst": "Een mail voor bestaande patiënten: zolen voor werk, sport, kinderen en sandalen, met de echte tarieven.", "punten": ["Steunzolen, sportzolen en veiligheidsschoenen", "Kinderzolen in hun eigen kleur", "Ook zolen voor je sandalen"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P16", "P08", "P12", "P15"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

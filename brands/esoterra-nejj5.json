@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "esoterra-nejj5",
+"merk": "Esoterra Opleidingen",
+"domein": "esoterra.nl",
+"lead_id": "SP-esoterra.nl",
+"lane": "opleidingen",
+"accent": "#1b5095",
+"prijzen": "aanvraag",
+"kop": "Zes advertenties voor Esoterra Opleidingen, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de lessen, het team en de docenten, en met de startdata, introductiedagen en reviews van jullie site.",
+"noot": "Hoi team Esoterra Opleidingen, jullie leiden sinds 1998 masseurs, coaches en therapeuten op, in Bilthoven, Amsterdam en Eindhoven. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de Opleiding Masseur, met de introductiedagen in januari en de starts in februari en maart. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "De Opleiding Masseur",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om de stap te zetten. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie zeven actieve advertenties, waarvan vijf de introductiedagen aankondigen. Jullie 166 Google-recensies en de startdata per locatie komen in geen van de advertentieteksten terug.",
+"waarom_jullie": "Sinds 1998 een eigen opleidingsinstituut voor massage en lichaamswerk, met een opleiding op hbo-niveau, vaste mentoren, kleine groepen en uitstekende beoordelingen op Google.",
+"kans": "Elke opleiding en elke startdatum kan een eigen korte reeks advertenties krijgen, met een paar mails voor wie de studiegids of het e-book downloadde en nog twijfelt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Leer voelen wat een lichaam nodig heeft", "invalshoek": "het gevoel", "vraag": "Waarom deze opleiding?", "waarom": "Jullie eigen zin over handen op een rug, met drie handgeschreven notities uit wat je in de opleiding leert: voelen waar iemand zich vasthoudt, werken vanuit rust, afstemmen op de cliënt."},
+{"fase": "TOF", "ref": "N06", "titel": "Begonnen in 1998", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Stefan van Rossum en twee lesfoto's in boogvensters, met het verhaal van jullie eigen site: in 1998 begonnen met korte cursussen, nu drie leslocaties."},
+{"fase": "MOF", "ref": "N13", "titel": "Geen vaste protocollen", "invalshoek": "vergelijken", "vraag": "Wat is hier anders?", "waarom": "Het doorgestreepte woord laat in één oogopslag zien waar jullie in verschillen: geen stappenplan, maar kijken, voelen en luisteren."},
+{"fase": "MOF", "ref": "N12", "titel": "166 recensies", "invalshoek": "bewijs", "vraag": "Is het goed?", "waarom": "Jullie Google-score bovenaan en een echte quote van een geslaagde student onder de foto van een diploma-uitreiking, als Instagram-post."},
+{"fase": "BOF", "ref": "N17", "titel": "Twijfel je nog?", "invalshoek": "zekerheid", "vraag": "Past het bij mij?", "waarom": "Links de vier vragen die jullie zelf op de introductiedagpagina zetten, rechts het antwoord: een proefles en een vrijblijvend intakegesprek voor 20 euro."},
+{"fase": "BOF", "ref": "N10", "titel": "Start in februari of maart", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies?", "waarom": "Een label met wat er in de Opleiding Masseur zit: 25 lesdagen, 10 vakken op hbo-niveau, een vaste mentor en een SNRO-geaccrediteerd diploma."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "Aanbodmail", "onderwerp": "Welke opleiding past bij jou?", "kop": "Welke opleiding past bij jou?", "tekst": "Een mail die jullie aanbod als menukaart laat zien, van de basiscursus tot traumatherapie, met een Google-review, de leslocaties en studieadvies.", "punten": ["Van kennismaken tot beroep", "Hulp bij je keuze", "1998, 1000+ cursisten, 10% korting op cursussen"]},
+{"ref": "M03", "type": "Docentenmail", "onderwerp": "Dit zijn je docenten", "kop": "Dit zijn je docenten.", "tekst": "Een mail met vier docenten van de Opleiding Masseur, elk met hun eigen zin, en het programma van een introductiedag.", "punten": ["In hun eigen woorden", "Zo ziet een introductiedag eruit", "Maximaal 14 deelnemers"]}
+],
+"refs": {"ads": ["P01", "P22", "P11", "P08", "P16", "P24"], "mails": ["M07", "M03"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "hairkappers-9kfmc",
+"merk": "Hair Kappersopleiding",
+"domein": "hairkappersopleiding.nl",
+"lead_id": "SP-hairkappersopleiding.nl",
+"lane": "opleidingen",
+"accent": "#283a96",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor Hair Kappersopleiding, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de barberzaal, de hairstylistzaal en de visagie, en met de opleidingen, lestijden en prijzen van jullie site.",
+"noot": "Hoi team Hair Kappersopleiding, jullie leiden in Utrecht kappers, barbiers en visagisten op, OCW-erkend, in kleine groepen en met een eigen salon. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond wat jullie uniek maakt: jullie regelen de modellen en je start wanneer je wilt. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Barbier Allround en de andere opleidingen",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 4, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat nu één advertentie van jullie, een korting op Barbier Allround, terwijl jullie rond de 25 opleidingen en cursussen hebben. Een nieuwsbriefaanmelding heb ik op de site niet gevonden.",
+"waarom_jullie": "Een OCW-erkende kappersopleiding in Utrecht met MBO, hairstylist, barbier en visagie, groepjes van max. 10, een eigen salon met echte klanten en modellen die jullie zelf voor de lessen regelen.",
+"kans": "Omdat je bij jullie elke dag kunt instromen, kan elke opleiding zijn eigen advertenties krijgen, met een paar opvolgmails voor wie een rondleiding aanvraagt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Wie regelt wat?", "invalshoek": "probleem en oplossing", "vraag": "Moet ik zelf modellen zoeken?", "waarom": "Een tabel jij tegen wij: jullie regelen het model voor elke les en de materialen, de leerling kiest rooster en tempo. Met jullie eigen zin dat je als enige school in Nederland de modellen regelt."},
+{"fase": "TOF", "ref": "N02", "titel": "Je model staat klaar", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om daar les te hebben?", "waarom": "Een telefoonscherm boven de barberzaal met een melding dat het model klaarstaat voor de les van 13:00 tot 15:30."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat zit er in Barbier Allround?", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "De opleiding als etiket: 25 lessen van 2,5 uur, lesdagen, avondles, start wanneer je wilt, modellen en het erkende diploma."},
+{"fase": "MOF", "ref": "N05", "titel": "Beginnen in september morgen", "invalshoek": "zoekvraag en antwoord", "vraag": "Wanneer kan ik beginnen?", "waarom": "September doorgestreept, morgen in handschrift: geen vaste startdatum, met een foto uit jullie barber academy."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst even rondkijken?", "invalshoek": "zekerheid", "vraag": "Durf ik me in te schrijven?", "waarom": "Plakbriefjes over een foto van de hairstylistzaal: gratis rondleiding, intake van gemiddeld 30 minuten en betalen in termijnen zonder extra kosten."},
+{"fase": "BOF", "ref": "N10", "titel": "Alles voor je eerste knipbeurt", "invalshoek": "alles-in-één", "vraag": "Wat heb ik nodig?", "waarom": "Jullie foto van het barbierpakket met aantekeningen bij tondeuse, oefenhoofd, scharen en kapmantel, en de prijs van het materialenpakket."}
+],
+"nieuwsbrieven": [
+{"ref": "M12", "type": "Kennismaakmail", "onderwerp": "Welk vak ga jij leren?", "kop": "Welk vak ga jij leren?", "tekst": "Een mail met een tegel per richting: MBO, hairstylist, barbier en visagie, met wat je leert en de prijs waar die op de site staat.", "punten": ["Vier richtingen in tegels", "Waarom Hair in drie feiten", "De kantine en de zalen"]},
+{"ref": "M01", "type": "Opvolgmail na een rondleidingvraag", "onderwerp": "Zo begin je bij Hair", "kop": "Zo begin je bij Hair", "tekst": "Een mail die het begin in stappen laat zien: rondleiding, intake, eerste les en daarna in je eigen tempo.", "punten": ["Rondleiding, intake, eerste les", "Eerst een oefenhoofd, dan modellen", "Erkend, kleine groepen, termijnen"]}
+],
+"refs": {"ads": ["P14", "P05", "P27", "P11", "P10", "P01"], "mails": ["M12", "M01"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

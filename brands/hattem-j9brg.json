@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "hattem-j9brg",
+ "merk": "Kasteeltje Hattem",
+ "domein": "kasteeltjehattem.nl",
+ "lead_id": "SP-kasteeltjehattem.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#222222",
+ "kop": "Zes advertenties voor Kasteeltje Hattem, klaar om te testen.",
+ "kop_kort": "Het kleinste kasteel van Nederland en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Kasteeltje Hattem, het kleinste kasteel van Nederland in het Roermondse stadspark, met een restaurant voor lunch en diner en acht suites in de oude koetshuizen die in september 2025 helemaal zijn vernieuwd. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde kasteeltje",
+ "product": {
+  "naam": "Het kasteeltje, de suites, het restaurant, zakelijk en de cadeaubonnen",
+  "tekst": "Hetzelfde kasteeltje, zes verschillende redenen om te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van Kasteeltje Hattem zelf, alleen van Quality Lodgings en anderen die jullie noemen. De arrangementen, de cadeaubonnen en de Hattem Business Day staan wel op jullie site, maar nog niet in een advertentie.",
+ "waarom_jullie": "Een kasteeltje uit 1718 in het stadspark van Roermond, sinds 2004 van Frank Keuten en Daan de Ruiter, met een serre uit 2017, acht suites in de voormalige koetshuizen en een tuin met eeuwenoude bomen, pauwen, kippen en hangbuikzwijntje Luuk.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: arrangementen voor twee van 119 tot 798 euro, cadeaubonnen die meteen per e-mail komen, de vernieuwde suites met inloopdouche en de Hattem Business Day voor 65 euro per persoon. Een nieuwsbrief-inschrijving zag ik nog niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het kleinste kasteel van Nederland", "invalshoek": "opvallen", "vraag": "Wat is dit voor plek?", "waarom": "De zin die jullie zelf op de site zetten, met drie boogvensters: het kasteeltje met Luuk op het gras, een witte pauw en de gevel uit 1718."},
+  {"fase": "TOF", "ref": "N01", "titel": "Je buren voor één nacht.", "invalshoek": "herkenbaar moment", "vraag": "Waarom zou ik kijken?", "waarom": "Jullie foto van hangbuikzwijntje Luuk als Instagram-post, met wat er op jullie site staat: met een beetje geluk zie je Luuk, de pauwen en de kippen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Alle suites vernieuwd in september 2025", "invalshoek": "kenmerken", "vraag": "Wat krijg ik?", "waarom": "Jullie foto van een suite met lijntjes naar wat erin zit: boxspringbed, zitje en werkplek, inloopdouche met Rituals, Illy-koffie en minibar, en de Harry van Hattem teddybeer."},
+  {"fase": "MOF", "ref": "N05", "titel": "Vergaderen in Roermond?", "invalshoek": "zoekvraag", "vraag": "Kan ik hier ook zakelijk terecht?", "waarom": "De vraag die bedrijven googelen, met de Hattem Business Day ernaast: 8 uur een eigen zaal, koffie, lunch, beamer en gratis parkeren, voor 65 euro per persoon."},
+  {"fase": "BOF", "ref": "N15", "titel": "Welk cadeau past bij hen?", "invalshoek": "keuzehulp", "vraag": "Welke kies ik?", "waarom": "Drie cadeaubonnen uit jullie webshop als keuzeschema: lunch voor 119, diner voor 219 of het culinaire hotelarrangement voor 418 euro, voor twee personen."},
+  {"fase": "BOF", "ref": "N07", "titel": "€ 239 p.p., alles erin", "invalshoek": "prijs en inhoud", "vraag": "Wat kost het?", "waarom": "Het Gastronomisch Arrangement met pijltjes naar wat erin zit: 4 gangen surprise menu, per gang een wijn en daarna een suite met ontbijt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Januari", "onderwerp": "Januari aan tafel", "kop": "Januari aan tafel.", "tekst": "Een mail voor na de kerstsluiting, met de arrangementen als menukaart en het ontbijt in de serre.", "punten": ["Weer open vanaf 5 januari", "Lunch, diner of overnachten voor twee", "Ontbijt in de serre"]},
+  {"ref": "M04", "type": "De suites", "onderwerp": "Nieuw sinds september", "kop": "Nieuw sinds september.", "tekst": "Een mail over de vernieuwde suites in drie cirkels, met de cadeaubon als tweede optie.", "punten": ["Inloopdouche met Rituals", "Boxspring, zitje en werkplek", "Cadeaubon vanaf 25 euro"]}
+ ],
+ "refs": {"ads": ["P22", "P08", "P02", "P16", "P17", "P01"], "mails": ["M07", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

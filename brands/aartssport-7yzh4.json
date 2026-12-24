@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "aartssport-7yzh4",
+ "merk": "Aarts Sport Lisse",
+ "domein": "aartssportlisse.nl",
+ "lead_id": "SP-aartssportlisse.nl",
+ "lane": "fitness",
+ "accent": "#EE822B",
+ "kop": "Zes advertenties voor Aarts Sport Lisse, klaar om te testen.",
+ "kop_kort": "Aarts Sport Lisse in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Lisse die in januari willen beginnen met sporten, gemaakt met beelden uit jullie eigen dronevideo, jullie teamfoto en de informatie van jullie site.",
+ "noot": "Hoi team Aarts Sport, wat opvalt op jullie site is het verhaal: in 1968 begonnen met judo in een gymzaal, nu 2000 m² aan de Vennestraat, 24/7 open en nog altijd een familiebedrijf. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool",
+ "product": {
+  "naam": "Aarts Sport Lisse aan de Vennestraat",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefweek te starten. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen advertenties per dienst met een gratis proefles, zoals aqua boksen, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een familiebedrijf sinds 1968, met Ruud als gezicht sinds 2007: 2000 m² krachttraining, 24/7 open voor leden, HYROX, reformer pilates en aqua bag boxing, en een 4,5 uit 227 Google reviews.",
+ "kans": "Januari is de maand waarin mensen willen beginnen, en jullie hebben er al het juiste aanbod voor: een gratis proefweek met intake en een overstapregeling. Advertenties die het familieverhaal, de 2000 m² en de 24/7 toegang laten zien, plus een mail tijdens en na de proefweek, kunnen van die proefweek een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "Sinds 1968", "invalshoek": "het verhaal", "vraag": "Wie zijn jullie?", "waarom": "Het jaartal groot in jullie oranje, de geschiedenis van judo in een gymzaal naar 2000 m² in één zin, en jullie teamfoto eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Wat train jij deze week?", "invalshoek": "keuze", "vraag": "Is dit iets voor mij?", "waarom": "Vier briefjes rond een beeld uit jullie dronevideo: HYROX, Reformer Pilates, Aqua Bag Boxing en kracht."},
+  {"fase": "MOF", "ref": "P09", "titel": "Zo werkt je proefweek", "invalshoek": "uitleg", "vraag": "Hoe begin ik?", "waarom": "Een notitie op een telefoon met wat de gratis proefweek precies inhoudt, met jullie coach op de vloer erbij."},
+  {"fase": "MOF", "ref": "P05", "titel": "Train wanneer het jou past", "invalshoek": "gemak", "vraag": "Past het in mijn week?", "waarom": "Een vergrendelscherm met twee meldingen: 24/7 binnen met je ledenpas, of in de bemande uren met begeleiding."},
+  {"fase": "BOF", "ref": "P01", "titel": "Wat zit er in 2000 m²?", "invalshoek": "laten zien hoe het is", "vraag": "Hoe ziet het eruit?", "waarom": "Een beeld uit jullie dronevideo met handgeschreven lijntjes naar de vrije gewichten en de racks, en de vanafprijs met de gratis proefweek."},
+  {"fase": "BOF", "ref": "P17", "titel": "Welk abonnement past bij jou?", "invalshoek": "keuzehulp", "vraag": "Wat kost het?", "waarom": "Drie situaties met het abonnement dat erbij past, met de echte prijzen van jullie abonnementenpagina."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom in de proefweek", "onderwerp": "Welkom bij de familie", "kop": "Welkom bij de familie.", "tekst": "Een welkomstmail voor wie een proefweek start: het familieverhaal, de eerste week in drie stappen, HYROX en personal training en een review.", "punten": ["Intake, alles proberen, je eigen moment", "HYROX en personal training", "Quote van Lisa"]},
+  {"ref": "M05", "type": "Na de proefweek", "onderwerp": "Jouw week bij Aarts", "kop": "Jouw week bij Aarts.", "tekst": "Een mail aan het eind van de proefweek: zo kan een week eruitzien, de overstapregeling en een review.", "punten": ["Kracht, cardio, HYROX, 24/7", "Overstapregeling tot drie maanden", "Quote van Nolan"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

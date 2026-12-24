@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "stodt-yffq9",
+"merk": "STODT",
+"domein": "stodt.nl",
+"lead_id": "SP-stodt.nl",
+"lane": "opleidingen",
+"accent": "#a41984",
+"kop": "Zes advertenties voor STODT, klaar om te testen.",
+"kop_kort": "Van omscholen tot de eerste eigen frees, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van docenten, cursisten en de werkplaats, en de informatie van jullie site.",
+"noot": "Hoi team STODT, jullie leiden al meer dan 40 jaar vakmensen op in verspanen en meten, in Hengelo en Best. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de cursus voor zij-instromers, BBL 3 Precisieverspaner, CNC frezen Heidenhain en de open dag van 22 januari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Opleidingen van STODT",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu twee advertenties van jullie, allebei over vergoeding via OOM of A+O. Op de site staat geen aanmelding voor een nieuwsbrief, wel een brochure en een formulier om op de hoogte te blijven.",
+"waarom_jullie": "Al meer dan 40 jaar opleiden in verspanen en meten, twee eigen locaties in Hengelo en Best, een gecertificeerde Heidenhain partner, en bij elke cursus de startdata en de prijs op de site.",
+"kans": "Jullie advertenties gaan nu over de vergoeding. Jullie site heeft genoeg om ook de opleidingen zelf te laten zien: de startdata in januari en april, wat je aan de machine leert, de docenten en de open dag van 22 januari.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Door en voor vakmensen", "invalshoek": "de maker", "vraag": "Van wie leer ik het?", "waarom": "Docent Jesper Wittkampf kijkt het beeld in vanaf de rand, met jullie eigen woorden: opgericht door en voor vakmensen, en wat je leert pas je direct toe op de werkvloer."},
+{"fase": "TOF", "ref": "N03", "titel": "Herken je dit?", "invalshoek": "probleem en oplossing", "vraag": "Kan ik nog de techniek in?", "waarom": "De doelgroep van jullie cursus voor zij-instromers als drie herkenbare punten, tegenover de start op 1 april, met een foto van een cursist aan de CNC-machine."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo begin je aan BBL 3", "invalshoek": "hoe het werkt", "vraag": "Hoe stap ik in?", "waarom": "De route als drie agendameldingen op een telefoon: de voorlichting op de eerste donderdag, de intake en de start in januari in Hengelo of Best."},
+{"fase": "MOF", "ref": "N14", "titel": "Dit leer je in de praktijk", "invalshoek": "kenmerken", "vraag": "Wat doe ik er echt?", "waarom": "Een foto van jullie werkplaats met drie onderdelen uit de praktijk van BBL 3 eronder: CNC-draaien of frezen, meettechniek en tekening lezen."},
+{"fase": "BOF", "ref": "N10", "titel": "Frees je eigen product", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "CNC frezen Heidenhain op een prijskaartje: € 3.850 excl. btw, zeven dagen en de start op 22 januari, op een foto aan de bediening van de machine."},
+{"fase": "BOF", "ref": "N17", "titel": "Schrijf je niet in, tenzij...", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het past?", "waarom": "Een omgekeerde kop die naar de open dag stuurt: vrijdag 22 januari 2027 van 16.00 tot 20.00 uur in de Gieterij in Hengelo, met directeur Jeroen Rouwhof."}
+],
+"nieuwsbrieven": [
+{"ref": "M07", "type": "Startdata", "onderwerp": "Nieuw jaar, nieuw vakmanschap", "kop": "Nieuw jaar, nieuw vakmanschap", "tekst": "Een mail als menukaart met drie opleidingen die begin 2027 starten, elk met foto, startdatum en prijs, en daaronder de vergoedingen en een docent.", "punten": ["CNC frezen, BBL 3 en zij-instromers", "OOM, A+O en SLIM-subsidie", "Docent Henk Beldman"]},
+{"ref": "M10", "type": "Welkom", "onderwerp": "Door en voor vakmensen", "kop": "Door en voor vakmensen", "tekst": "Een welkomstmail met een rij iconen, drie stappen om te beginnen, docent Steff Ordelmans en de open dag.", "punten": ["Direct toepasbaar op de werkvloer", "Voorlichting, intake, start", "Open dag op 22 januari 2027"]}
+],
+"refs": {"ads": ["P35", "P16", "P05", "P23", "P24", "P12"], "mails": ["M07", "M10"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "sparckitchen-37mh7",
+ "merk": "Sparckitchen",
+ "domein": "sparckitchen.nl",
+ "lead_id": "2026-12-23-sparckitchen.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#c2d3b5",
+ "kop": "Zes advertenties voor Sparckitchen, klaar om te testen.",
+ "kop_kort": "Meer plantaardig op de horecakaart, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor chefs, cateraars en zorgkeukens, gemaakt met jullie eigen foto's en de informatie van sparckitchen.nl.",
+ "noot": "Hoi team Sparckitchen, jullie maken in Amsterdam-Oost burgers en medaillons met groente als basis, met korte ingrediëntenlijsten, en de VONC-lijn ligt al bij meerdere groothandels. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor horecazaken die meer plantaardig op de kaart willen, met jullie eigen foto's en productgegevens. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde burgers en dezelfde keuken",
+ "product": {
+  "naam": "VONC voor de horeca",
+  "tekst": "Dezelfde burgers, crunchies en gehaktballen, zes verschillende redenen voor een chef om een proefpakket aan te vragen of bij de groothandel te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van Sparckitchen, en op de site staat geen inschrijving voor een nieuwsbrief. Jullie site vertelt wel veel: per product de ingrediënten, de doosinhoud, de PS Impactscore en de artikelnummers bij Bidfood, Sligro en Hanos, plus een gratis proefpakket en een demo in jullie productieruimte.",
+ "waarom_jullie": "Jullie maken sinds 2015 in Amsterdam-Oost burgers en medaillons met groente als basis, met korte ingrediëntenlijsten, en jullie producten staan met artikelnummer bij Bidfood, Sligro en Hanos.",
+ "kans": "Er draaien geen advertenties en er is geen nieuwsbrief. Juist omdat chefs via hun groothandel bestellen, helpen advertenties en een nieuwsbrief met artikelnummers en een gratis proefpakket om op de kaart te komen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eat good, do good.", "invalshoek": "merk", "vraag": "Wie is Sparckitchen?", "waarom": "Jullie eigen slogan groot over jullie foto van de Red Carrot Burger met friet, met in één zin wat erin zit: rode biet, wortel, mosterd en een vleugje komijn, gemaakt in Amsterdam-Oost."},
+  {"fase": "TOF", "ref": "N03", "titel": "Zonder extra koksuren.", "invalshoek": "probleem en oplossing", "vraag": "Kost plantaardig koken niet veel tijd?", "waarom": "Jullie belofte voor de horeca, met drie producten uit de VONC-lijn in bogen: Vegan Döner Kebab, Kimchi Crunchies en Celeriac Fennel Burger. Diepgevroren en eenvoudig te bereiden."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit erin?", "invalshoek": "transparantie", "vraag": "Wat zit er precies in?", "waarom": "De Red Carrot Burger met pijlen naar de ingrediënten van jullie productpagina: wortel 32%, rode biet 32%, mosterd en komijnzaad. Plus de doosinhoud: 30 stuks x 130 gram."},
+  {"fase": "MOF", "ref": "N13", "titel": "Het nieuwe half om half.", "invalshoek": "vergelijking", "vraag": "Wat is een hybride gehaktbal?", "waarom": "Twee cirkels, plantaardig en rundvlees, met de LESS Hybride Gehaktbal in het midden. Daaronder de cijfers van jullie site: 48% vlees, 19,1 gram eiwit en 0,4 gram zout."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst proeven.", "invalshoek": "drempel weg", "vraag": "Kan ik het eerst proberen?", "waarom": "Jullie gratis proefpakket als label bij jullie foto van de Vegan Döner in een wrap: zelf samenstellen, of een demo plannen in Amsterdam-Oost."},
+  {"fase": "BOF", "ref": "N07", "titel": "Bestellen bij je groothandel.", "invalshoek": "zo bestel je", "vraag": "Waar bestel ik het?", "waarom": "Een notitie zoals een chef die maakt: de artikelnummers van de Red Carrot Burger bij Bidfood, Sligro en Hanos en de doosinhoud, boven jullie foto."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Menu", "onderwerp": "Het VONC-menu voor chefs", "kop": "Het VONC-menu voor chefs.", "tekst": "Een mail als menukaart: vijf producten met doosinhoud en één zin per product, een blok over de demo in jullie productieruimte en drie tegels: per stuk te verkopen, twee jaar houdbaar en de PS Impactscore van 73 uit 80.", "punten": ["Vijf producten met doosinhoud", "Demo in Amsterdam-Oost", "Gratis proefpakket"]},
+  {"ref": "M04", "type": "Cirkels", "onderwerp": "Vier burgers, vier groenten", "kop": "Vier burgers, vier groenten.", "tekst": "Een mail over groente als basis: per burger de groente erin, een recept met Kimchi Crunchies, drie stappen om VONC in de keuken te krijgen en een blok voor zorginstellingen.", "punten": ["Groente per burger", "Recept van de site", "Ook voor de zorg"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P01", "P17", "P24", "P09"], "mails": ["M07", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

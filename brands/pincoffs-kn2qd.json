@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "pincoffs-kn2qd",
+"merk": "Suite Hotel Pincoffs",
+"domein": "hotelpincoffs.nl",
+"lead_id": "SP-hotelpincoffs.nl",
+"lane": "diensten",
+"prijzen": "zichtbaar",
+"accent": "#7d7d4f",
+"kop": "Zes advertenties voor Suite Hotel Pincoffs, klaar om te testen.",
+"kop_kort": "Jullie douanekantoor, jullie suites, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van hotelpincoffs.nl.",
+"noot": "Hoi team Pincoffs, een douanekantoor uit 1879 aan de Maas, 17 kamers waarvan er geen twee hetzelfde zijn, en gasten die jullie het hoogste cijfer van Rotterdam geven: daar valt veel over te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde boutiquehotel",
+"product": {"naam": "Kamers, suites, vergaderen en de cadeaubon", "tekst": "Dezelfde plek, zes verschillende redenen om te komen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zes advertenties van Suitehotel Pincoffs uit 2026, de laatste gestart in september. Op 23 december liep er geen enkele.",
+"waarom_jullie": "Een boutiquehotel in een rijksmonument uit 1879 aan de Maas, sinds 2008 open, met Green Key goud sinds 2010 en volgens jullie site het hoogste waarderingscijfer van gasten van alle Rotterdamse hotels.",
+"kans": "Er liepen op 23 december geen Meta-advertenties meer, en voor de nieuwsbrief (max. 6 keer per jaar) meld je je aan via een los contactformulier op /nieuwsbrief, niet op de homepage.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Wakker worden aan de Maas.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het daar?", "waarom": "Eén foto van jullie Corner Suite door vier bogen heen, op donker: hoge ramen, rivierlicht en het monument uit 1879. Geen uitleg, alleen het gevoel van wakker worden aan het water."},
+{"fase": "TOF", "ref": "N03", "titel": "Heisessie zonder bos.", "invalshoek": "probleem en oplossing", "vraag": "Waar houden we onze heisessie?", "waarom": "Jullie eigen knipoog ('geen bossen bij Pincoffs') als notitie op een telefoon: rivier en bruggen in plaats van bos, De Studio en De Stijlkamer, een boom per groep en de bronzen Meetings Award."},
+{"fase": "MOF", "ref": "N12", "titel": "Hoogste gastcijfer van Rotterdam.", "invalshoek": "bewijs", "vraag": "Is het echt zo goed?", "waarom": "De scores van jullie homepage als meters die bijna vol staan: Tripadvisor 5.0/5, Expedia 9.4/10, Booking.com 9.1/10 en Google 4.7/5, onder jullie bar met openhaard."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat je merkt, wat erachter zit.", "invalshoek": "transparantie", "vraag": "Is duurzaam ook comfortabel?", "waarom": "Links wat een gast op de kamer merkt (espresso, vers water, Grown Alchemist, een boom voor een dag zonder schoonmaak), rechts wat erachter zit: Green Key goud sinds 2010, Gaia Green Award 2021 en meer dan 550 bomen."},
+{"fase": "BOF", "ref": "N16", "titel": "Een nacht aan de Maas cadeau.", "invalshoek": "seizoen en cadeau", "vraag": "Wat geef ik iemand?", "waarom": "Jullie cadeaubon als label aan de foto van de Romantic Suite, met de prijs van jullie site: een kamer met ontbijt vanaf 125 euro, ophalen bij de receptie of per post."},
+{"fase": "BOF", "ref": "N07", "titel": "Welke suite wordt het?", "invalshoek": "varianten", "vraag": "Welke kamer past bij ons?", "waarom": "Drie suites naast elkaar met hun eigen kenmerk: Corner Suite 50 m² met whirlpool, Romantic Suite 48 m² met gashaard, Wellness Suite 68 m² met stoomcabine. Prijzen staan alleen in jullie boekingsmodule, dus die laat ik weg."}
+],
+"nieuwsbrieven": [
+{"ref": "M09", "type": "Verhaalmail", "onderwerp": "Slapen in een douanekantoor", "kop": "Slapen in een douanekantoor.", "tekst": "Een welkomstmail in kleurblokken: het monument, drie jaartallen (1879, 2008, 2024), geen kamer die hetzelfde is, Groen met een Glimlach en de bar met de oude kluis.", "punten": ["1879, 2008 en 2024", "550+ bomen door gasten", "Quote uit De Volkskrant"]},
+{"ref": "M12", "type": "Seizoensmail", "onderwerp": "Winter aan de Maas", "kop": "Winter aan de Maas.", "tekst": "Een wintermail met de openhaard als opening en vier manieren om te blijven: Romantic Suite, Corner Suite, de specials en de cadeaubon, plus de Loyalty Card voor terugkerende gasten.", "punten": ["Vier tegels met foto en knop", "Loyalty Card tot 20% korting", "Quote uit NRC Handelsblad"]}
+],
+"refs": {"ads": ["P22", "P09", "P04", "P16", "P24", "P23"], "mails": ["M09", "M12"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

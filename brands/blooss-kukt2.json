@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "blooss-kukt2",
+ "merk": "Blooss Coffee & Tea",
+ "domein": "bloosscoffeetea.nl",
+ "lead_id": "SP-bloosscoffeetea.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#962030",
+ "kop": "Zes advertenties voor Blooss Coffee & Tea, klaar om te testen.",
+ "kop_kort": "Koffie en thee voor de zaak, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor restaurants, kapsalons, kantoren en winkels, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Blooss, sinds 2015 branden jullie in Raalte je eigen koffie, met meer dan 80 soorten losse thee ernaast, voor thuis en voor restaurants, kapsalons en kantoren. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich op die zakelijke klanten richten, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde koffie en thee",
+ "product": {
+  "naam": "Koffie en thee voor de zaak",
+  "tekst": "Dezelfde koffie uit jullie eigen branderij en dezelfde losse thee, zes verschillende redenen voor een zaak om bij Blooss te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 5 advertenties van Blooss, allemaal voor kerstpakketten tussen oktober en december. Voor restaurants, kapsalons en kantoren zag ik geen advertentie, terwijl jullie site die zaken een eigen pagina, een adviesgesprek met Annelie en een zakelijk account geeft.",
+ "waarom_jullie": "Eigen branderij in Raalte sinds 2015, direct trade met farms in Ethiopië en Costa Rica die jullie zelf bezoeken, meer dan 80 soorten losse thee en een 9,8 uit 105 reviews bij WebwinkelKeur.",
+ "kans": "Jullie zakelijke aanbod (adviesgesprek, zakelijk account, eigen koffie, thee afgestemd op de zaak) staat goed op de site, maar komt in jullie advertenties nog niet voor. Na de kerstpakketten en de verhuizing is januari een mooi moment om dat spoor te starten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het moment dat je gast onthoudt.", "invalshoek": "het gevoel", "vraag": "Maakt koffie echt uit voor mijn zaak?",
+   "waarom": "Jullie eigen zin van de zakelijke pagina, in een muziekspeler met de Sidamo-espresso als hoes. Het gaat niet over de boon maar over het moment bij de gast, en dat is waar een restaurant of salon op let."},
+  {"fase": "TOF", "ref": "N06", "titel": "Ken jij de maker van je koffie?", "invalshoek": "de maker", "vraag": "Wie zit hierachter?",
+   "waarom": "Annelie bij de brander, met haar eigen zin van de homepage als melding op een telefoon. Een zaak koopt bij mensen; jullie hebben een gezicht dat de meeste leveranciers niet laten zien."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wij kennen de boer achter je koffie.", "invalshoek": "transparantie", "vraag": "Waar komt deze koffie vandaan?",
+   "waarom": "Vier plakbriefjes rond jullie foto bij de koffiezakken: Bette Buna in Ethiopië, Don Alexis in Costa Rica, direct trade en zelf gebrand in Raalte. Dat verhaal kan een zaak doorvertellen aan de eigen gasten."},
+  {"fase": "MOF", "ref": "N05", "titel": "Jouw zaak, onze thee", "invalshoek": "vraag en antwoord", "vraag": "Welke thee past bij mijn zaak?",
+   "waarom": "Links het soort zaak, rechts jullie thee, met de typering van jullie eigen site: fris en licht voor een salon, verfijnd voor een restaurant, warm en uitnodigend voor kantoor. De knop leidt naar het adviesgesprek met Annelie."},
+  {"fase": "BOF", "ref": "N10", "titel": "Drie bonen, één proefpakket.", "invalshoek": "alles-in-één", "vraag": "Hoe probeer ik het zonder meteen veel te bestellen?",
+   "waarom": "De drie zakken uit het proefpakket Best sellers tussen de kopregels, met de prijs van €29,95 van jullie site. Een lage eerste stap voor een zaak die wil proeven voordat ze overstapt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eén aanspreekpunt. Herbevoorrading zonder gedoe.", "invalshoek": "zekerheid", "vraag": "Hoeveel werk is het om over te stappen?",
+   "waarom": "Het woord ZAAK achter een zak Costa Rica, met wat jullie zakelijk account belooft. Dat neemt de zorg weg die een drukke ondernemer heeft bij een nieuwe leverancier."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Merkverhaal in stappen", "onderwerp": "Van boon tot kopje", "kop": "Koffie en thee die bij je zaak past",
+   "tekst": "Een welkomstmail voor zakelijke klanten die de weg van boon tot kopje in vier stappen laat zien, met jullie eigen foto's van de farm, de branderij en het kopje op de zaak.",
+   "punten": ["Bette Buna, oogst en drogen, branden in Raalte, op de zaak", "Quote van Annelie", "Drie proefpakketten van €29,95"]},
+  {"ref": "M06", "type": "Kaarten per zaak", "onderwerp": "Welke thee past bij jouw zaak?", "kop": "Welke thee past bij jouw zaak?",
+   "tekst": "Een mail met een kaart per soort zaak (salon, restaurant, kantoor en jullie eigen koffie), elk met een foto en een knop, daarna producten om mee te beginnen.",
+   "punten": ["Salon, restaurant, kantoor en jouw eigen koffie", "Theeblik, theepakket, Sidamo en Costa Rica met prijs", "Eén aanspreekpunt, herbevoorrading, levering op maat"]}
+ ],
+ "refs": {"ads": ["P31", "P05", "P10", "P16", "P34", "P19"], "mails": ["M01", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

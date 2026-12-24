@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "boswijk-f45yx",
+"merk": "Boswijk Instituut",
+"domein": "boswijkinstituut.nl",
+"lead_id": "SP-boswijkinstituut.nl",
+"lane": "opleidingen",
+"accent": "#aa322f",
+"kop": "Zes advertenties voor Boswijk Instituut, klaar om te testen.",
+"kop_kort": "Van de informatieavond tot de kennismakingsgroep, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van Beukenrode, jullie prijzen en de informatie van jullie site.",
+"noot": "Hoi team Boswijk, jullie leiden op tot transpersoonlijk therapeut in vijf stappen, met wortels in 1979 en groepen van maximaal 12 op Landgoed Beukenrode. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de informatieavond, de kennismakingsgroep en de opleiding, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Opleiding tot transpersoonlijk therapeut",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om binnen te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu vooral gepromote Instagram-berichten van jullie, die naar Instagram leiden en niet naar de informatieavond of de kennismakingsgroep.",
+"waarom_jullie": "Een opleiding met wortels in 1979, NRTO-keurmerk en SKB-accreditatie, in groepen van maximaal 12 op Landgoed Beukenrode in Doorn.",
+"kans": "De gratis informatieavond van 5 januari is een mooie eerste stap om op te adverteren. Met advertenties die daar direct naartoe leiden en een paar opvolgmails voor aanmelders kan die interesse vaker een plek in de kennismakingsgroep worden.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Eerst jezelf", "invalshoek": "het gevoel", "vraag": "Waarom begint deze opleiding bij mij?", "waarom": "Jullie eigen zin 'Wie anderen begeleidt, ontmoet eerst zichzelf' als doorgestreepte kop over een stille foto uit jullie groep."},
+{"fase": "TOF", "ref": "N05", "titel": "Eerst luisteren, dan beslissen", "invalshoek": "de zoekvraag", "vraag": "Kan ik eerst vrijblijvend kijken?", "waarom": "Een agendamelding op het vergrendelscherm voor de gratis informatieavond van 5 januari, over een foto van het bospad."},
+{"fase": "MOF", "ref": "N09", "titel": "Drie dagen om binnen te stappen", "invalshoek": "transparantie", "vraag": "Wat gebeurt er in de kennismakingsgroep?", "waarom": "Het verloop van de drie dagen als rij focusmodi: van 10.00 uur op dag 1 tot je volgende stap op dag 3, in jullie groepsruimte."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo word je therapeut, in vijf stappen", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet de route naar het diploma eruit?", "waarom": "De vijf stappen als route, met het keuzemoment na het Leerjaar erbij, boven een foto uit de les."},
+{"fase": "BOF", "ref": "N10", "titel": "Twee nachten in het bos", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een prijskaartje voor de kennismakingsgroep: € 649 met drie dagen, twee nachten, ontbijt en lunch, btw-vrij."},
+{"fase": "BOF", "ref": "N17", "titel": "Schrijf je nog niet in", "invalshoek": "zekerheid", "vraag": "Wat als het toch niet past?", "waarom": "Een omgekeerde kop die eerst naar de informatieavond stuurt, met 14 dagen bedenktijd, het solidariteitsfonds en het adviesgesprek."}
+],
+"nieuwsbrieven": [
+{"ref": "M06", "type": "Kennismaakmail", "onderwerp": "Kom eerst kijken, midden in het bos", "kop": "Kom eerst kijken, midden in het bos", "tekst": "Een mail met drie manieren om kennis te maken als kaarten: de gratis informatieavond, de kennismakingsgroep en het adviesgesprek, elk met een eigen knop.", "punten": ["Drie instappen als kaarten", "Ervaring van een deelnemer", "Keurmerken op een rij"]},
+{"ref": "M02", "type": "Opvolgmail na de informatieavond", "onderwerp": "Wie anderen begeleidt, ontmoet eerst zichzelf", "kop": "Wie anderen begeleidt, ontmoet eerst zichzelf", "tekst": "Een redactionele mail die de opleiding in vijf stappen uitlegt, met per stap een eigen foto en tekst.", "punten": ["De vijf stappen met foto's", "Ervaring uit het Leerjaar", "Volgende informatieavond"]}
+],
+"refs": {"ads": ["P11", "P05", "P06", "P17", "P24", "P12"], "mails": ["M06", "M02"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

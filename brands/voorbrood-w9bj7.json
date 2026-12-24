@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "voorbrood-w9bj7",
+ "merk": "Voorbrood Meubelen",
+ "domein": "voorbrood.nl",
+ "lead_id": "SP-voorbrood.nl",
+ "lane": "verbouw",
+ "accent": "#233266",
+ "kop": "Zes advertenties voor Voorbrood Meubelen, klaar om te testen.",
+ "kop_kort": "Voorbrood Meubelen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die hun woonkamer, eetkamer of slaapkamer opnieuw willen inrichten, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Voorbrood, een familiebedrijf sinds 1918, een showroom van meer dan 6000m2, een eigen stoffeerderij, meubelmakerij en bezorgservice, en twee keer de Warme Douche van Tros Radar: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Meubelen, Fitform op maat en een showroom van meer dan 6000m2 in Zevenhuizen",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties van jullie die uitnodigen om langs te komen in de showroom. Op de site vond ik geen nieuwsbrief voor mensen die nog aan het rondkijken zijn.",
+ "waarom_jullie": "Alles in eigen beheer: een familiebedrijf sinds 1918 met een eigen stoffeerderij, meubelmakerij en bezorgservice, en twee keer de Warme Douche van Tros Radar voor de klantvriendelijke aanpak.",
+ "kans": "Een nieuwe bank of hoekbank koopt bijna niemand na één advertentie, en op de site kan een bezoeker zich niet aanmelden voor een nieuwsbrief. Zes verschillende redenen houden jullie in beeld tot iemand de showroom bezoekt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Warm de winter in.", "invalshoek": "het gevoel", "vraag": "Hoe maak ik het thuis gezelliger?", "waarom": "Een sfeerhaard uit jullie showroom over het hele beeld, met de showroom van meer dan 6000m2 als reden om te komen kijken."},
+  {"fase": "TOF", "ref": "N03", "titel": "Uw vragen / Ons antwoord", "invalshoek": "probleem en oplossing", "vraag": "Waar moet ik allemaal aan denken bij een nieuwe bank?", "waarom": "Links de vragen die iedereen heeft bij een nieuwe bank, rechts jullie antwoord: advies in de showroom, eigen bezorging en gratis montage."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in Voorbrood zit.", "invalshoek": "transparantie", "vraag": "Wat voor bedrijf is dit eigenlijk?", "waarom": "Jullie feiten als etiket: familiebedrijf sinds 1918, eigen stoffeerderij, meubelmakerij en spuiterij, eigen bezorging en minimaal 2 jaar garantie."},
+  {"fase": "MOF", "ref": "N12", "titel": "Twee keer de Warme Douche van Tros Radar.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Jullie team in een Instagram-post, met de Warme Douche die jullie voor de tweede keer wonnen voor de klantvriendelijke aanpak."},
+  {"fase": "BOF", "ref": "N17", "titel": "Fitform op maat, al vanaf € 2.295,-", "invalshoek": "zekerheid", "vraag": "Durf ik zo'n stoel te kopen?", "waarom": "Proefzitten in de showroom of in alle rust thuis aangemeten, met jullie vanafprijs, 10 jaar Garantie Waarborg en gratis zitadvies aan huis."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alles onder één dak.", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf nog iets regelen?", "waarom": "Van advies met een kopje koffie tot gratis montage, als telefoonmodi onder elkaar, met de eigen bezorging door heel Nederland uitgelicht."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Welkom bij Voorbrood", "kop": "Welkom bij Voorbrood.", "tekst": "Een welkomstmail: de showroom, alles in eigen beheer in vier cirkels (stoffeerderij, meubelmakerij, bezorging, montage), de configurator en jullie belofte dat jullie zoeken wat iemand zoekt.", "punten": ["Alles in eigen beheer", "Voorbrood in het kort", "Zelf samenstellen"]},
+  {"ref": "M07", "type": "Uitverkoop", "onderwerp": "Nu in de uitverkoop", "kop": "Uit onze showroom.", "tekst": "Een uitverkoopmail als menukaart: Coos, Colorado, Sydney en Fitform op maat met echte prijzen van de site, plus zitadvies aan huis.", "punten": ["Echte prijzen van de site", "OP = OP", "Zitadvies aan huis"]}
+ ],
+ "refs": {"ads": ["P33", "P16", "P27", "P08", "P32", "P06"], "mails": ["M04", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

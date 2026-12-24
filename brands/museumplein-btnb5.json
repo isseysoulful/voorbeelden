@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "museumplein-btnb5",
+ "merk": "Orthodontie Museumplein",
+ "domein": "orthodontiemuseumplein.nl",
+ "lead_id": "SP-orthodontiemuseumplein.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#7d6a47",
+ "kop": "Zes advertenties voor Orthodontie Museumplein, klaar om te testen.",
+ "kop_kort": "Lotte, het Museumplein en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Orthodontie Museumplein, een praktijk aan de Teniersstraat waar Lotte Meereboer zelf behandelt, sinds 2008 met Invisalign, en waar je zonder verwijzing binnenkomt. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Invisalign, vaste en uitneembare beugels, retainers en het eerste consult",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een eerste consult te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie op dit moment ruim dertig advertenties, in het Nederlands en het Engels, en de meeste hebben dezelfde kop: Plan een gratis eerste check. De 281 Google-reviews, het verhaal van Eline en Lotte zelf zag ik daar nog niet terug.",
+ "waarom_jullie": "Een orthodontiepraktijk bij het Museumplein met één specialist, Drs. Lotte Meereboer (MSc Orthodontics, sinds 2008 met Invisalign, oprichter van de Dutch Aligner Society), een 3D-scanner in plaats van afdrukken en 4,6 uit 281 Google-reviews.",
+ "kans": "Jullie advertenties vragen vooral om een afspraak; wie twijfelt, krijgt nog weinig te zien van wie er behandelt, hoe een traject loopt en wat andere patiënten zeggen. Een nieuwsbrief-inschrijving voor mensen die nog twijfelen zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Eline twijfelde jarenlang aan een beugel.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen foto van Eline, met haar zin uit het interview op jullie site. Twijfelaars herkennen zich in iemand die ook lang twijfelde."},
+  {"fase": "TOF", "ref": "N06", "titel": "Je orthodontist heet Lotte.", "invalshoek": "de maker", "vraag": "Wie gaat er naar mijn tanden kijken?", "waarom": "Lotte met het gebitsmodel, met briefjes van wat er op jullie site staat: Invisalign sinds 2008, ruim 18 jaar orthodontie, MSc Orthodontics en oprichter van de Dutch Aligner Society."},
+  {"fase": "MOF", "ref": "N05", "titel": "Orthodontist in Amsterdam-Zuid?", "invalshoek": "zoekvraag", "vraag": "Waar kan ik terecht?", "waarom": "De vraag die mensen googelen, met jullie gevel aan de Teniersstraat en drie routes eronder: kinderen, volwassenen en de retainer daarna."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,6 uit 281", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie Google-score als groot getal, met de receptie ernaast. Die 281 reviews staan op jullie homepage, maar nog niet in een advertentie."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst kijken. Dan pas kiezen.", "invalshoek": "zekerheid", "vraag": "Waar begin ik?", "waarom": "Het eerste consult als label in jullie behandelkamer: zelf aanmelden zonder verwijzing, een 3D-scan zonder afdruk, en je hoort de opties en wat het kost."},
+  {"fase": "BOF", "ref": "N13", "titel": "Neem geen beugel.", "invalshoek": "omgekeerde kop", "vraag": "Word ik niet in iets gepraat?", "waarom": "Een kop die verrast, met wat jullie zelf schrijven: óók de keuze om geen beugel te nemen wordt besproken, met de opties en de kosten erbij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Zo gaat het", "onderwerp": "Zo gaat een beugel bij ons", "kop": "In vier stappen.", "tekst": "Een mail voor wie zich heeft aangemeld maar nog twijfelt: van eerste consult tot retainer, met Eline en Lotte erbij.", "punten": ["Eerste consult zonder verwijzing", "3D-scan, geen afdruk", "Controles en retainer uitgelegd"]},
+  {"ref": "M11", "type": "Voor ouders", "onderwerp": "Geen vaste leeftijd", "kop": "Geen vaste leeftijd.", "tekst": "Een mail voor ouders die twijfelen over de tanden van hun kind, met de beugels die jullie voor kinderen hebben.", "punten": ["Advies rond 10 jaar laten kijken", "Uitneembaar, Invisalign Teen of retainer", "Een vast team bij het Museumplein"]}
+ ],
+ "refs": {"ads": ["P33", "P10", "P23", "P13", "P24", "P12"], "mails": ["M05", "M11"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

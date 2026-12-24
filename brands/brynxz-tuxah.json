@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "brynxz-tuxah",
+ "merk": "BRYNXZ Collections",
+ "domein": "brynxz.nl",
+ "lead_id": "SP-brynxz.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#8C7530",
+ "kop": "Zes advertenties voor BRYNXZ, klaar om te testen.",
+ "kop_kort": "Meer woon- en cadeauwinkels met BRYNXZ in de schappen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor woon- en cadeauwinkels, gemaakt met jullie eigen foto's en de informatie van brynxz.nl.",
+ "noot": "Hoi Wouter en Anko, jullie ontwerpen de hele collectie zelf en brengen twee keer per jaar nieuwe series uit. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor winkeliers die BRYNXZ nog niet verkopen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde stoere, zelf ontworpen woonaccessoires uit Nieuw Heeten",
+ "product": {
+  "naam": "BRYNXZ voor retailers",
+  "tekst": "Dezelfde collectie, zes verschillende redenen voor een winkelier om BRYNXZ dealer te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik één actieve advertentie van BRYNXZ zelf, en acht advertenties van winkeliers die BRYNXZ noemen. Jullie dealers adverteren dus al met jullie producten. Jullie site laat sterke foto's zien, twee nieuwe series per jaar, een brochure voor de verkooppunten en een Shop voor retailers.",
+ "waarom_jullie": "Jullie ontwerpen de hele collectie zelf, presenteren twee keer per jaar nieuwe series en hebben verkooplocaties door heel Nederland, met een eigen showroom in Nieuw Heeten.",
+ "kans": "Jullie winkeliers adverteren al met BRYNXZ, maar het merk zelf draait één advertentie. Advertenties per stap in de beslissing, gericht op woon- en cadeauwinkels die nog geen dealer zijn, eindigen bij jullie Shop voor retailers of de showroom.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Sfeer die je winkel in loopt.", "invalshoek": "het gevoel", "vraag": "Wat doet het voor mijn winkel?", "waarom": "Jullie eigen foto van brandende lampen, groot en zonder afleiding. Een winkelier ziet meteen welke sfeer BRYNXZ Lighting een schap geeft."},
+  {"fase": "TOF", "ref": "N02", "titel": "Beelden waar klanten voor blijven staan.", "invalshoek": "aandacht", "vraag": "Waarom zou ik dit verkopen?", "waarom": "Drie bogen met jullie konijnen, vogels en schapen. De beelden die klanten laten stilstaan, met de belofte dat jullie alles zelf ontwerpen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Van dichtbij bekeken.", "invalshoek": "kenmerken", "vraag": "Wat maakt dit anders?", "waarom": "Jullie foto van vazen met bloemen, met pijltjes in handschrift: zelf ontworpen, stoer en authentiek, en het past bij bestaande series."},
+  {"fase": "MOF", "ref": "N02", "titel": "Elk jaar hetzelfde schap? Twee nieuwe series per jaar.", "invalshoek": "probleem en oplossing", "vraag": "Blijft het vernieuwend?", "waarom": "Een doorgestreepte zorg van elke winkelier, en daaronder jullie antwoord: twee keer per jaar nieuwe series, op jullie foto van de waxinelichthouders."},
+  {"fase": "BOF", "ref": "N16", "titel": "Ook BRYNXZ in jouw winkel?", "invalshoek": "zekerheid", "vraag": "Wat krijg ik als dealer?", "waarom": "Een label op jullie foto met wat een dealer krijgt: nieuwe series, een brochure voor klanten en bestellen in de Shop voor retailers."},
+  {"fase": "BOF", "ref": "N01", "titel": "Zo begin je met BRYNXZ.", "invalshoek": "alles-in-één", "vraag": "Hoe begin ik?", "waarom": "Drie stappen als focusmodi op jullie eigen BRYNXZ-bord: brochure bekijken, bestellen als retailer of langskomen in de showroom."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "Autumn-Winter 2026-2027 is binnen", "kop": "Autumn-Winter 2026-2027", "tekst": "Een mail voor dealers en hun klanten: de nieuwe collectie in grote letters, drie series uitgelicht en BRYNXZ Lighting.", "punten": ["De nieuwe collectie", "Lighting, Jewel en Ancient Clay", "Bekijk de brochure"]},
+  {"ref": "M03", "type": "Notities", "onderwerp": "Welkom als BRYNXZ dealer", "kop": "Welkom als BRYNXZ dealer", "tekst": "Een welkomstmail voor nieuwe retailers: drie series met een notitie in handschrift, wat jullie anders doen en hoe het in 2010 begon.", "punten": ["Drie series om mee te beginnen", "Eigen ontwerp, twee keer per jaar nieuw", "Sinds 2010"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P01", "P11", "P24", "P06"], "mails": ["M11", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

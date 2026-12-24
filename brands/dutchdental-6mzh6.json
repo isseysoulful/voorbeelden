@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "dutchdental-6mzh6",
+"merk": "Dutch Dental Academy",
+"domein": "dutchdentalacademy.nl",
+"lead_id": "SP-dutchdentalacademy.nl",
+"lane": "opleidingen",
+"accent": "#192745",
+"kop": "Zes advertenties voor Dutch Dental Academy, klaar om te testen.",
+"kop_kort": "Van het tekort aan assistenten tot de start op 15 januari, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen lesfoto's en de informatie van jullie site.",
+"noot": "Hoi team Dutch Dental Academy, jullie leiden assistenten en praktijkmanagers op in kleine groepen, met docenten die zelf in de mondzorg werken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt, vooral voor Assisteren de Basis en de cursussen voor wie al in de praktijk werkt, met jullie eigen foto's en de woorden van jullie cursisten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Assisteren de Basis", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 4, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23 december zo'n 26 actieve advertenties van jullie, bijna allemaal met een formulier om informatie aan te vragen. Op de site vond ik geen nieuwsbriefaanmelding.",
+"waarom_jullie": "Een opleider met eigen lesmateriaal, docenten uit het werkveld, groepen van maximaal vier tot zes cursisten, lessen in een echte praktijk en een plek als scholingspartner van het UWV.",
+"kans": "Wie via een advertentie informatie aanvraagt, krijgt daarna geen mail van jullie te zien die de keuze makkelijker maakt. Met een korte reeks voor die aanvragers, en advertenties die jullie eigen cursisten en startdata laten zien, gaat er minder interesse verloren.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Tekort aan assistenten? Begin aan de stoel.", "invalshoek": "probleem en oplossing", "vraag": "Kan ik dit vak snel leren?", "waarom": "Jullie eigen zin over het tekort aan tandartsassistenten, met de vijf lesdagen groot in beeld onder een foto uit jullie praktijkles."},
+{"fase": "TOF", "ref": "N01", "titel": "Vijf dagen later aan de slag.", "invalshoek": "iemand zoals ik", "vraag": "Hoe vonden anderen het?", "waarom": "Een groepsfoto met certificaten uit jullie mediabibliotheek, met de woorden van cursist Joyce en een praktijkhouder als plakbriefjes."},
+{"fase": "MOF", "ref": "N09", "titel": "Wie geeft er les?", "invalshoek": "transparantie", "vraag": "Van wie leer ik het?", "waarom": "Een notitie zoals op je telefoon: twee docenten per les, tandartsen en assistenten uit de praktijk, maximaal vier cursisten en eigen lesmateriaal."},
+{"fase": "MOF", "ref": "N05", "titel": "Tandartsassistent worden?", "invalshoek": "zoekvraag en antwoord", "vraag": "Heb ik een diploma nodig?", "waarom": "Drie vragen uit jullie veelgestelde vragen als meldingen op een vergrendelscherm, met het antwoord dat jullie zelf geven."},
+{"fase": "BOF", "ref": "N17", "titel": "Zo begin je zonder risico.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt?", "waarom": "Het kennismakingsgesprek, betalen in drie termijnen en geld terug als een opleiding niet doorgaat, als handgeschreven pijlen op een foto aan de stoel."},
+{"fase": "BOF", "ref": "N16", "titel": "Praktijkmanager? Start 15 januari.", "invalshoek": "moment", "vraag": "Wanneer kan ik beginnen?", "waarom": "Twee cirkels voor wie de praktijk kent en gaat leidinggeven, met de vier lesdata in Gorinchem eronder."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Na een informatieaanvraag", "onderwerp": "Aan de stoel in vijf dagen", "kop": "Aan de stoel in vijf dagen", "tekst": "Een mail voor wie via een advertentie informatie aanvroeg: de drie stappen van kennismaking tot certificaat, wat je leert en wat er gebeurt als een opleiding niet doorgaat.", "punten": ["Kennismaken, vijf lesdagen, toets en certificaat", "De woorden van cursist Joyce", "Geen vooropleiding nodig, betalen in termijnen"]},
+{"ref": "M05", "type": "Het aanbod", "onderwerp": "Leer er iets bij", "kop": "Leer er iets bij", "tekst": "Een mail voor assistenten die al werken: vier opleidingen naast elkaar met hun duur, van Assisteren de Basis tot Praktijkmanager.", "punten": ["Basis, implantologie, ultrasoon reinigen, praktijkmanager", "Kleine groepen, ook individueel in de praktijk", "UWV-scholingspartner"]}
+],
+"refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

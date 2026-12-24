@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "houtfabriek-36asz",
+ "merk": "De Houtfabriek",
+ "domein": "dehoutfabriek.nl",
+ "lead_id": "SP-dehoutfabriek.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#333228",
+ "kop": "Zes advertenties voor De Houtfabriek, klaar om te testen.",
+ "kop_kort": "De Houtfabriek, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Utrecht, Amersfoort en Amsterdam die aan een nieuwe houten vloer denken, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team De Houtfabriek, al sinds 2001 specialist in houten vloeren, met hout uit Europese bossen, een Nederlandse schaverij en een showroom in Westbroek waar jullie minimaal een uur de tijd nemen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die zich oriënteren op een nieuwe vloer, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vloeren",
+ "product": {
+  "naam": "Een houten vloer van De Houtfabriek uit Westbroek",
+  "tekst": "Dezelfde showroom en dezelfde vloeren, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar advertenties van jullie, verspreid over een paar maanden, maar op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een eigen showroom in Westbroek, vloeren die klanten zelf van top tot teen samenstellen, PEFC- en FSC-gecertificeerd hout uit Europa en een 100% tevredenheidsgarantie. Plus reviews waarin klanten Folkert bij naam bedanken.",
+ "kans": "Een nieuwe vloer kies je niet in één avond. Advertenties rond Westbroek richting een showroombezoek, en een nieuwsbrief voor wie nog twijfelt tussen visgraat en Hongaarse punt, houden De Houtfabriek in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Kies een vloer. Stel hem samen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Kan ik mijn vloer echt zelf bepalen?",
+   "waarom": "Jullie eigen belofte uit de over-pagina als doorgestreepte kop: in de schaverij maken jullie vloeren die je zelf van top tot teen samenstelt. Met de showroom eronder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Van de schaverij naar jouw vloer.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt mijn vloer?",
+   "waarom": "Paul met een plank in de werkplaats, met wat jullie zelf over hem schrijven: als hij niet in de showroom staat, werkt hij graag in de werkplaats."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Houten vloer op vloerverwarming?",
+   "invalshoek": "de twijfel wegnemen",
+   "vraag": "Kan dat wel met vloerverwarming?",
+   "waarom": "Het grootste bezwaar als twee schakelaars die allebei aan staan, met jullie eigen antwoord: dat kan heel goed samen, mits je kiest voor het juiste hout en afwerking."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke legwijze past bij jou?",
+   "invalshoek": "kiezen",
+   "vraag": "Welk patroon past bij mijn huis?",
+   "waarom": "Visgraat, Hongaarse punt en rechte plank als drie banen naast elkaar, elk met een eigen projectfoto, zodat iemand al kiest voor hij binnenkomt."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Plan je bezoek in Westbroek.",
+   "invalshoek": "langskomen",
+   "vraag": "Wat krijg ik als ik langskom?",
+   "waarom": "Drie meldingen met wat jullie op de contactpagina beloven: minimaal een uur de tijd, direct een offerte en een cappuccino. Over een foto van de showroom."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Kies geen houten vloer. Tenzij...",
+   "invalshoek": "zekerheid",
+   "vraag": "Waarom bij jullie kopen?",
+   "waarom": "Een omgekeerde kop: kies geen houten vloer, tenzij hij een leven lang mee moet. Met de 100% tevredenheidsgarantie, PEFC/FSC en sinds 2001 als vinkjes."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Samenstellen",
+   "onderwerp": "Een vloer die je zelf samenstelt",
+   "kop": "Een vloer die je zelf samenstelt.",
+   "tekst": "Een mail die opent met jullie maatwerk-belofte, vier keuzes (visgraat, Hongaarse punt, rechte plank, traprenovatie), een review over Folkert en de Nederlandse schaverij.",
+   "punten": [
+    "Vier keuzes met projectfoto",
+    "Review over Folkert",
+    "Hout uit Europese bossen"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Plekken in huis",
+   "onderwerp": "Van keuken tot zolder",
+   "kop": "Van keuken tot zolder.",
+   "tekst": "Een mail met vier plekken in huis en de vloer die er ligt, het antwoord op vloerverwarming en een uitnodiging voor de showroom met minimaal een uur de tijd.",
+   "punten": [
+    "Keuken, trap, slaapkamer, woonkamer",
+    "Ook op vloerverwarming",
+    "Minimaal 1 uur de tijd"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P25",
+   "P03",
+   "P28",
+   "P05",
+   "P12"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

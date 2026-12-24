@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "iokai-2vn6k",
+"merk": "Iokai Shiatsu Nederland",
+"domein": "iokai.nl",
+"lead_id": "SP-iokai.nl",
+"lane": "opleidingen",
+"accent": "#e30619",
+"prijzen": "aanvraag",
+"kop": "Zes advertenties voor Iokai Shiatsu Nederland, klaar om te testen.",
+"kop_kort": "Van eerste kennismaking tot inschrijving, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de lessen en van jullie docenten en studenten, en met de proefmodules, de open avond en de kosten van jullie site.",
+"noot": "Hoi team Iokai Shiatsu, jullie leiden in Amsterdam, Delft en Amersfoort shiatsutherapeuten op in de Japanse traditie, in kleine groepen en vooral door te doen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond de proefmodules in februari en de open avond van 19 januari. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "De shiatsu opleiding",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om de stap te zetten. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van jullie vijftien actieve advertenties, voor de open dag, de gratis masterclass en de studiegids. Over de proefmodules met subsidie in Amersfoort vond ik er geen, terwijl Amsterdam en Delft vol zitten tot na de zomer. En op de site vond ik geen aanmelding voor een nieuwsbrief.",
+"waarom_jullie": "Een beroepsopleiding in de lijn van Kazunori Sasaki Sensei, met docenten die al sinds 1999 lesgeven, 90% praktijk in het eerste jaar en een proefmodule waarmee je eerst twee maanden kunt proberen.",
+"kans": "De twee proefmodules in Amersfoort kunnen een eigen korte reeks advertenties krijgen, met een paar mails voor wie de studiegids aanvroeg of op de open avond was.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Leren met je handen", "invalshoek": "het gevoel", "vraag": "Wat doe je eigenlijk bij shiatsu?", "waarom": "Een foto uit jullie eigen les over het hele beeld, met alleen een korte kop: het werk met je handen staat voorop, niet de opleiding."},
+{"fase": "TOF", "ref": "N01", "titel": "Van de zorg naar shiatsu", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor iemand zoals ik?", "waarom": "Marcos, verpleegkundige en student, in een Instagram-kader met zijn eigen woorden van jullie site. Herkenbaar voor iedereen die in de zorg werkt."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo ziet een les eruit", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n les?", "waarom": "Handgeschreven aantekeningen bij een echte les: eerst uitleg, dan oefenen op elkaar. Met de 90% praktijk in het eerste jaar."},
+{"fase": "MOF", "ref": "N05", "titel": "Je twijfelt", "invalshoek": "vraag en antwoord", "vraag": "Kan ik dit wel, naast mijn werk?", "waarom": "Links de twijfels die je bij een opleiding hebt, rechts het antwoord: de proefmodule van ongeveer twee maanden."},
+{"fase": "BOF", "ref": "N18", "titel": "Welke past bij jou?", "invalshoek": "een goede deal", "vraag": "Wat kost het om te proberen?", "waarom": "De twee proefmodules in Amersfoort naast elkaar, met startdatum en de prijs met jullie subsidie voor de eerste acht deelnemers."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst proberen, dan beslissen", "invalshoek": "zekerheid", "vraag": "Zit ik meteen aan vier jaar vast?", "waarom": "Drie stappen als focusmodi: open avond, proefmodule, en het lesgeld dat eraf gaat als je doorgaat met het basisniveau."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkomstmail", "onderwerp": "Van hart tot hart", "kop": "Van hart tot hart.", "tekst": "Een welkomstmail die opent met grote letters en een les in Amersfoort, daarna de vier niveaus, een docent en een afgestudeerde therapeut.", "punten": ["De vier niveaus", "Docent Rini de Smit", "Christina, afgestudeerd"]},
+{"ref": "M05", "type": "Proefmodulemail", "onderwerp": "Probeer shiatsu eerst twee maanden", "kop": "Probeer shiatsu eerst twee maanden.", "tekst": "Een mail met de momenten om te beginnen naast elkaar: vrijdagmiddag, dinsdagavond, de open avond en de studiegids.", "punten": ["Ruglig of buiklig", "Open avond 19 januari", "Wat er gebeurt als je doorgaat"]}
+],
+"refs": {"ads": ["P33", "P08", "P01", "P16", "P28", "P06"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
