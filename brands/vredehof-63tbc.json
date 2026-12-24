@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "vredehof-63tbc",
+ "merk": "Vredehof Fitness",
+ "domein": "vredehoffitness.nl",
+ "lead_id": "SP-vredehoffitness.nl",
+ "lane": "fitness",
+ "accent": "#f4970f",
+ "kop": "Zes advertenties voor Vredehof Fitness, klaar om te testen.",
+ "kop_kort": "Vredehof Fitness in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Hoorn die een sportclub zoeken, gemaakt met jullie eigen foto's van de club en de informatie van jullie site.",
+ "noot": "Hoi team Vredehof Fitness, wat opvalt op jullie site is dat jullie een zelfstandige club zijn, geen keten, met fitness, groepslessen en functional gym onder één dak en een sauna die gratis is voor leden. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {"naam": "Vredehof Fitness", "tekst": "Dezelfde club, zes verschillende redenen om een gratis proefles te plannen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen vier advertenties, alle met dezelfde boodschap, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een zelfstandige sportclub in Hoorn met fitness, groepslessen, functional gym en een afslankprogramma van 10 weken, met altijd begeleiding op de vloer en een gratis sauna voor leden.",
+ "kans": "Januari is het moment waarop veel mensen weer willen gaan sporten. Nu draait er één boodschap; aparte advertenties per reden (de eigen club, alles onder één dak, het afslankprogramma, de gratis proefles) en een mail na de proefles kunnen meer van die aanmeldingen een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Waar je je snel thuis voelt", "invalshoek": "iemand zoals ik", "vraag": "Voel ik me daar op mijn gemak?", "waarom": "Jullie eigen zin over een foto van de buitenspinning bij de club. Echte leden, geen stockfoto."},
+  {"fase": "TOF", "ref": "P11", "titel": "Sporten bij je eigen club", "invalshoek": "probleem en oplossing", "vraag": "Wil ik wel bij een grote keten?", "waarom": "Doorgestreept 'een keten', met de hand 'je eigen club': in één oogopslag wat jullie anders maakt, met de lounge en de skyline van Hoorn."},
+  {"fase": "MOF", "ref": "P06", "titel": "Alles onder één dak", "invalshoek": "kenmerken", "vraag": "Wat kan ik er allemaal doen?", "waarom": "Fitness, groepslessen, functional gym en de gratis sauna als vier knoppen op een foto van jullie functional gym."},
+  {"fase": "MOF", "ref": "P08", "titel": "Een club van Hoorn", "invalshoek": "transparantie", "vraag": "Wat voor club is het?", "waarom": "Een post met jullie lounge en de feiten: zelfstandig, geen keten, de skyline van Hoorn aan de muur."},
+  {"fase": "BOF", "ref": "P24", "titel": "Afvallen met een plan", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik in het afslankprogramma?", "waarom": "Het programma van 10 weken als label op de krachtzaal: intake, schema op maat, 2x per week sporten en een eindgesprek."},
+  {"fase": "BOF", "ref": "P10", "titel": "Eerst een gratis proefles", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het past?", "waarom": "De gratis proefles, de rondleiding op afspraak en de gratis sauna en parkeerplaats als briefjes rond jullie cardiozaal."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Het afslankprogramma in stappen", "onderwerp": "10 weken, met een plan", "kop": "10 weken, met een plan.", "tekst": "Een mail die het afslankprogramma stap voor stap laat zien, van intake tot eindgesprek, met foto's van de club.", "punten": ["Intake met meting, schema op maat", "10 weken 2x per week sporten", "Altijd begeleiding op de vloer"]},
+  {"ref": "M08", "type": "Het verhaal van de club", "onderwerp": "Een eigen club, geen keten", "kop": "Een eigen club, geen keten.", "tekst": "Een mail over wat Vredehof Fitness is: zelfstandig, samen sporten, de sauna en de lounge, en de openingstijden.", "punten": ["Zelfstandige sportclub in Hoorn", "Groepslessen en Small Group Training", "Sauna en parkeren gratis voor leden"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P06", "P08", "P24", "P10"], "mails": ["M01", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
