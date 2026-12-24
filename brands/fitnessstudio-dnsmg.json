@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "fitnessstudio-dnsmg",
+ "merk": "The Fitness Studio",
+ "domein": "thefitnessstudio.nl",
+ "lead_id": "SP-thefitnessstudio.nl",
+ "lane": "fitness",
+ "accent": "#0026fe",
+ "kop": "Zes advertenties voor The Fitness Studio, klaar om te testen.",
+ "kop_kort": "The Fitness Studio in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Nieuwegein en Utrecht, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team The Fitness Studio, wat opvalt op jullie site is hoe persoonlijk jullie het houden: groepen van maximaal 12, coaches die je techniek in de gaten houden en leden die schrijven dat de trainers je bij je naam kennen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde studio, zes redenen",
+ "product": {
+  "naam": "The Fitness Studio",
+  "tekst": "Dezelfde Group Training in Nieuwegein en Utrecht, zes verschillende redenen om je 2 gratis trainingen te claimen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een coaching-gym met twee locaties in Nieuwegein en Utrecht, Group Training in groepen van maximaal 12, een team van coaches op de teampagina en 100+ 5-sterren reviews.",
+ "kans": "Jullie hebben dit jaar Meta-advertenties gedraaid voor een gratis proeftraining, maar op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P01", "titel": "Samen trainen, nooit alleen", "invalshoek": "het gevoel", "vraag": "Hoe voelt trainen daar?", "waarom": "Jullie foto van een groepstraining met coach, met korte aantekeningen over wat je ziet: een coach die kijkt, maximaal 12 per groep."},
+  {"fase": "TOF", "ref": "P11", "titel": "Je coach laat het zien", "invalshoek": "probleem en oplossing", "vraag": "Wat als ik niet weet wat ik moet doen?", "waarom": "Het probleem uit een echte review (niet weten wat je met al die apparaten moet) doorgestreept, met jullie antwoord in handschrift."},
+  {"fase": "MOF", "ref": "P13", "titel": "100+ 5-sterren reviews", "invalshoek": "bewijs", "vraag": "Wat vinden leden ervan?", "waarom": "Het aantal 5-sterren reviews van jullie homepage als groot getal, met de quote van Thomas van Eerden eronder."},
+  {"fase": "MOF", "ref": "P10", "titel": "Zo begin je bij TFS", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "Drie plakbriefjes over jullie gymfoto: gratis trainingen claimen, een abonnement kiezen, trainen met je groep."},
+  {"fase": "BOF", "ref": "P09", "titel": "Wat kost trainen bij TFS?", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "De drie Group Training-abonnementen met de prijzen van jullie tarievenpagina, als notitie op de telefoon."},
+  {"fase": "BOF", "ref": "P24", "titel": "Eerst proberen, dan beslissen", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "De 2 gratis trainingen van jullie contactpagina als kaartje over een foto van jullie coaches."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met beeld", "onderwerp": "We build better humans", "kop": "We build better humans.", "tekst": "Een mail met jullie slogan als grote kop: hoe een week eruitziet, de vier soorten Group Training en een echte review van een lid.", "punten": ["2 gratis trainingen", "Max. 12 per groep", "Echte review"]},
+  {"ref": "M05", "type": "Momenten op een rij", "onderwerp": "Je eerste weken bij TFS", "kop": "Je eerste weken bij TFS.", "tekst": "Een welkomstmail voor nieuwe leden die stap voor stap laat zien hoe je begint, met personal training als tweede keuze.", "punten": ["Stap voor stap", "Techniek eerst", "Gratis intake voor 1-op-1"]}
+ ],
+ "refs": {"ads": ["P01", "P11", "P13", "P10", "P09", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

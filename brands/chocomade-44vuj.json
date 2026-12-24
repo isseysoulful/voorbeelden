@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "chocomade-44vuj",
+ "merk": "Choco Made",
+ "domein": "chocomade.com",
+ "lead_id": "SP-chocomade.com",
+ "lane": "retail",
+ "accent": "#163a29",
+ "kop": "Zes advertenties voor Choco Made, klaar om te testen.",
+ "kop_kort": "Van boon tot bonbon, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Renate en Youp, een familiebedrijf dat sinds 1996 chocolade maakt, met cacao rechtstreeks van de boer en een proeverij in het atelier: daar zitten veel meer verhalen in dan één advertentie. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "biologische bean-to-bar chocolade, bonbons, cadeauboxen en proeverijen uit Woerden en Alphen aan den Rijn",
+ "product": {
+  "naam": "Choco Made",
+  "tekst": "Dezelfde chocolade van boon tot bonbon, zes verschillende redenen om te proeven. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vonden we op 24-12-2026 geen eigen advertenties van Choco Made. Op de site staat wel een inschrijving voor de nieuwsbrief, de Choco love letter.",
+ "waarom_jullie": "Een familiebedrijf dat sinds 1996 chocolade maakt, nu van boon tot bonbon: Youp maakt de chocolade van cacaobonen die rechtstreeks van de boer komen, Renate de bonbons en truffels. Alles biologisch, met winkels in Woerden en Alphen aan den Rijn.",
+ "kans": "Er draaien geen eigen advertenties, terwijl jullie verhaal zich goed laat zien: de familie in de winkel, award winnende chocolades, cadeauboxen met een vaste prijs en proeverijen in januari en februari. Advertenties rond die proeverijen en een nieuwsbrief voor de Choco love letter liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1996 van boon tot bonbon.", "invalshoek": "het verhaal erachter", "vraag": "Wie maakt dit?", "waarom": "De foto van de familie voor de winkel over het hele beeld, met jullie eigen zin: sinds 1996 van boon tot bonbon, nu met Youp erbij."},
+  {"fase": "TOF", "ref": "N02", "titel": "Wij maken er échte chocola van.", "invalshoek": "smaak", "vraag": "Smaakt chocolade echt anders?", "waarom": "De vier woorden van jullie homepage, fruitig, bloemig, nootachtig en kruidig, over een reep met framboos en cacaonibs."},
+  {"fase": "MOF", "ref": "N09", "titel": "Drie keer 70%. Toch drie smaken.", "invalshoek": "bewijs", "vraag": "Waarom is dit bijzonder?", "waarom": "De Tasting Collection als Instagram-post: drie award winnende chocolades van 70% waarbij alleen de cacaoboon verschilt."},
+  {"fase": "MOF", "ref": "N13", "titel": "Rechtstreeks van de boer.", "invalshoek": "herkomst", "vraag": "Waar komt de cacao vandaan?", "waarom": "Een doorgestreepte regel, de handel, met in handschrift wat jullie wel doen: cacao rechtstreeks van de boer, tegen een eerlijke prijs en biologisch."},
+  {"fase": "BOF", "ref": "N16", "titel": "Iets lekkers om te geven.", "invalshoek": "cadeau", "vraag": "Wat geef ik?", "waarom": "Drie cadeauboxen met de echte prijzen uit de shop: Tasting Collection € 10,95, Praline Box € 11,95 en Bean to Bar € 13,95."},
+  {"fase": "BOF", "ref": "N18", "titel": "PROEF.", "invalshoek": "beleving", "vraag": "Kan ik het zelf proeven?", "waarom": "Eén groot woord boven de pralines, voor de proeverij in het atelier op zaterdag 30 januari in Alphen a/d Rijn, € 27,50."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Verhaal", "onderwerp": "Een familie van choco-lovers", "kop": "Een familie van choco-lovers.", "tekst": "Een mail die opent met de familie voor de winkel, drie blokken over wat jullie anders maakt, drie repen met hun prijs en hoe de cacao van de boer naar Woerden komt.", "punten": ["Boer, bio en 1996", "Drie repen van € 7,50", "Van de boer naar Woerden"]},
+  {"ref": "M06", "type": "Proeven", "onderwerp": "Zo proef je chocolade", "kop": "Zo proef je chocolade.", "tekst": "Een mail met kaarten per manier van proeven: thuis met de Tasting Collection, in het atelier, bij het ontbijt en op brood, plus de cadeauboxen en de winkels.", "punten": ["Tasting Collection en proeverij", "Granola en choco pasta", "Praline Box voor € 11,95"]}
+ ],
+ "refs": {"ads": ["P33", "P20", "P08", "P11", "P23", "P19"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

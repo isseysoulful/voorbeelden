@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "verschurengroe-5dx9v",
+ "merk": "Verschuren Groen",
+ "domein": "verschurengroen.nl",
+ "lead_id": "SP-verschurengroen.nl",
+ "lane": "verbouw",
+ "accent": "#4E7A27",
+ "kop": "Zes advertenties voor Verschuren Groen, klaar om te testen.",
+ "kop_kort": "Verschuren Groen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in West-Brabant die over een nieuwe tuin nadenken, gemaakt met projectfoto's, 3D-ontwerpen en informatie van jullie eigen site.",
+ "noot": "Hoi team Verschuren Groen, een 3D-tuinontwerp vooraf, eigen machines en ETW-boomverzorgers, en één vast aanspreekpunt dat ook na de oplevering blijft: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor particulieren die over hun tuin nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Oudenbosch",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, en een nieuwsbrief-inschrijving vond ik op de site ook niet.",
+ "waarom_jullie": "Groenspecialist uit Oudenbosch sinds 2014, actief in heel West-Brabant, met een 3D-tuinontwerp vooraf, eigen machines en ETW-boomverzorgers, VCA* en ISO 9001, en één vast aanspreekpunt.",
+ "kans": "Een tuin kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld bij particulieren in West-Brabant tot ze een offerte aanvragen, en een nieuwsbrief houdt oriënteerders en onderhoudsklanten warm.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P04",
+   "titel": "Eerst in 3D. Dan in het echt.",
+   "invalshoek": "het 3D-ontwerp",
+   "vraag": "Hoe weet ik vooraf hoe mijn tuin wordt?",
+   "waarom": "Een van jullie eigen 3D-ontwerpen met een laadbalk eronder: uw nieuwe tuin laadt. Precies het traject van jullie 3D-pagina, van wensen tot definitief ontwerp."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P12",
+   "titel": "Laat geen nieuwe tuin aanleggen.",
+   "invalshoek": "tegendraads",
+   "vraag": "Waarom niet zelf of goedkoop?",
+   "waarom": "Een kop die laat stoppen met scrollen, met daaronder jullie eigen belofte: een tuin waar u jarenlang plezier aan heeft, met ontwerp, eigen machines en één aanspreekpunt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P16",
+   "titel": "Zo leggen we uw tuin aan.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat in zijn werk?",
+   "waarom": "De vijf fases van jullie tuinaanlegpagina, van grondwerk tot beplanting, naast een terras uit jullie projecten en het vaste aanspreekpunt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P06",
+   "titel": "Hoe vaak mogen we langskomen?",
+   "invalshoek": "onderhoud op maat",
+   "vraag": "Wie houdt de tuin daarna bij?",
+   "waarom": "Jullie vier onderhoudsritmes als keuzelijst op een telefoon, boven een buxustuin: wekelijks, maandelijks, per kwartaal of twee keer per jaar."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P23",
+   "titel": "Uw hele buitenruimte, één partij.",
+   "invalshoek": "alles in één",
+   "vraag": "Doen ze ook de veranda en de verlichting?",
+   "waarom": "Een overkapping met vijver uit jullie projecten, met daaronder veranda's, verlichting en bouwwerken: alles wat jullie voor particulieren doen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P02",
+   "titel": "Alles in eigen huis.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik ze vertrouwen?",
+   "waarom": "Jullie eigen wagenpark voor de loods met handgeschreven pijlen, plus wat jullie echt hebben: ETW-boomverzorgers, VCA* en ISO 9001. Geen verzonnen sterren."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Welkom",
+   "onderwerp": "Uw tuin, eerst in 3D",
+   "kop": "Uw tuin, eerst in 3D",
+   "tekst": "Een welkomstmail die opent met een van jullie 3D-ontwerpen, daarna de vier stappen naar een definitief ontwerp en alles wat jullie voor de buitenruimte doen.",
+   "punten": [
+    "Zo komt uw 3D-tuinontwerp tot stand",
+    "Alles voor uw buitenruimte",
+    "Eén vast aanspreekpunt"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Tips",
+   "onderwerp": "Klein of groot onderhoud?",
+   "kop": "Klein of groot onderhoud?",
+   "tekst": "Een tipsmail over wat de tuin wanneer vraagt, van snoeien in het voorjaar tot bemesten in het najaar, plus advies na de oplevering.",
+   "punten": [
+    "Wat uw tuin wanneer vraagt",
+    "Ook na de oplevering",
+    "Verschuren Groen in het kort"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P04",
+   "P12",
+   "P16",
+   "P06",
+   "P23",
+   "P02"
+  ],
+  "mails": [
+   "M12",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
