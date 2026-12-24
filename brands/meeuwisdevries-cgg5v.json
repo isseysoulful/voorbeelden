@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "meeuwisdevries-cgg5v",
+ "merk": "Meeuwis de Vries Tuinen",
+ "domein": "meeuwisdevries.nl",
+ "lead_id": "SP-meeuwisdevries.nl",
+ "lane": "verbouw",
+ "accent": "#a58c47",
+ "kop": "Zes advertenties voor Meeuwis de Vries Tuinen, klaar om te testen.",
+ "kop_kort": "Meeuwis de Vries Tuinen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin of tuinonderhoud denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Meeuwis de Vries Tuinen, begonnen met kerstbomen in Laag-Soeren in 1965, nu Tophovenier in de derde generatie: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Eerbeek",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een gesprek of schetssessie te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan negen advertenties van jullie uit februari tot november 2026, vooral voor het adviesgesprek en het inspiratieboek. Op de site vond ik een brochure en inspiratieboeken, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1965 een familiebedrijf in Eerbeek, sinds 2000 Tophovenier, met projecten als de renovatie van het park bij Kasteel Ruurlo.",
+ "kans": "Een tuin van dit niveau kiest iemand niet in een week. De advertenties die ik zag gingen over het inspiratieboek en het adviesgesprek; met echte projecten, de schetssessie en reviews erbij blijven jullie in beeld tot iemand een gesprek plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Waarom nog op reis?", "invalshoek": "het gevoel", "vraag": "Wat levert zo'n tuin op?", "waarom": "Woorden die over de foto verspringen, boven een villatuin met zwembad van jullie site. De gedachte komt uit jullie eigen projecttekst: waarom op reis als de ontspanning in de achtertuin ligt."},
+  {"fase": "TOF", "ref": "N06", "titel": "Begonnen met kerstbomen, in 1965.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Het verhaal van jullie over-ons-pagina in één zin, met drie bogen: een hovenier aan het werk, een ontwerp op tafel en een border in bloei."},
+  {"fase": "MOF", "ref": "N14", "titel": "Strak water, zachte groene vormen.", "invalshoek": "kenmerken", "vraag": "Wat zit er in zo'n tuin?", "waarom": "Jullie project met zwembad in Eerbeek, met lijntjes naar het rietgedekte poolhouse, de lichte keramische tegels, het vlonderterras en de jacuzzi."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw tuin tot stand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n traject?", "waarom": "Jullie werkwijze in drie stappen, ontwerp, aanleg en onderhoud, onder de landgoedtuin met zwemvijver."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eerst een schets, dan de schop erin.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor de eerste stap?", "waarom": "De schetssessie als label: €299 inclusief btw, 60 tot 90 minuten in jullie ontwerpstudio, met de knop om hem te plannen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Kennismaken?", "invalshoek": "zekerheid", "vraag": "Zit ik ergens aan vast?", "waarom": "Het kennismakingsgesprek als notitie op een telefoon: ongeveer 30 minuten, bellen of langskomen, vrijblijvend en kosteloos, zonder verkooppraatje."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "De tuin van uw leven", "kop": "De tuin van uw leven", "tekst": "Een welkomstmail met jullie eigen slogan, een rij met sinds 1965, Tophovenier en één team, de landgoedtuin met zwemvijver, Kasteel Ruurlo en een review van Familie P. uit Arnhem.", "punten": ["Drie generaties in één rij", "Projecten met verhaal", "Echte review"]},
+  {"ref": "M03", "type": "Reviews", "onderwerp": "Wat opdrachtgevers zeggen", "kop": "Wat opdrachtgevers zeggen", "tekst": "Een mail met drie echte reviews als handgeschreven notities naast jullie eigen foto's, daarna de schetssessie en het kennismakingsgesprek.", "punten": ["Reviews in hun eigen woorden", "Schetssessie van €299", "Vrijblijvend kennismaken"]}
+ ],
+ "refs": {"ads": ["P20", "P22", "P02", "P23", "P24", "P09"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
