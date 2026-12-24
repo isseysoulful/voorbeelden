@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "bartelds-23esj",
+ "merk": "Bartelds Hoveniers",
+ "domein": "bartelds.nl",
+ "lead_id": "SP-bartelds.nl",
+ "lane": "verbouw",
+ "accent": "#94c11f",
+ "kop": "Zes advertenties voor Bartelds Hoveniers, klaar om te testen.",
+ "kop_kort": "Bartelds Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Haren en omgeving die aan een nieuwe tuin of tuinonderhoud denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Bartelds Hoveniers, sinds 1939 tuinen in Haren en zuid-Groningen, vakmensen die er al meer dan 25 jaar werken en een eigen ontwerpafdeling die in 3D tekent: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Onnen",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat sinds juli één advertentie van jullie. Op de site vond ik veel tuininspiratie, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1939 een allround hoveniersbedrijf in Haren en zuid-Groningen, met vakmensen die er al meer dan 25 jaar werken en een eigen ontwerpafdeling die tuinen in 3D laat zien.",
+ "kans": "Een tuin kiest iemand niet in een week, en nu draait er één advertentie. Zes verschillende redenen houden jullie in beeld tot iemand een offerte aanvraagt, en een nieuwsbrief houdt oriënteerders en vaste klanten warm.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "1939: sinds dat jaar tuinen in Haren en zuid-Groningen.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Eén groot jaartal uit jullie eigen verhaal, met de vakmensen die er al meer dan 25 jaar werken en een foto van jullie team aan het planten."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Mooi én makkelijk? Dat begint bij het ontwerp.",
+   "invalshoek": "het dilemma",
+   "vraag": "Kan een mooie tuin ook weinig werk zijn?",
+   "waarom": "Twee wensen in twee cirkels, met jullie tuin in het midden: de plek waar ontwerp het verschil maakt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Modern en strak, met rust en ruimte.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat zit er in zo'n tuin?",
+   "waarom": "Jullie moderne tuin in Haren met aantekeningen: de dakplatanen als parasol, de grote grijze tegels en de beplanting in grote vlakken."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Zie je tuin al voor de eerste spade.",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Kan ik mijn tuin vooraf zien?",
+   "waarom": "De vraag die iedereen heeft, beantwoord met een tekening, een 3D-ontwerp en een aangelegde tuin van jullie in drie bogen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "Waarom Bartelds?",
+   "invalshoek": "bewijs",
+   "vraag": "Waarom bij hen?",
+   "waarom": "Vier feiten van jullie site als notitie op een telefoon: sinds 1939, ontwerp tot onderhoud, eigen ontwerpers in 3D en vakmensen die blijven."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Een tuin die blijft groeien, verdient goed onderhoud.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wie houdt mijn tuin daarna mooi?",
+   "waarom": "Tuinonderhoud als label aan jullie pergola: nieuwe en bestaande tuinen, snoei en boomverzorging, groene daken en bedrijfsterreinen, met de knop naar een offerte."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Groen. Onze lievelingskleur.",
+   "kop": "Groen. Onze lievelingskleur.",
+   "tekst": "Een welkomstmail met jullie eigen slogan als grote kop, het 3D-ontwerp, de moderne tuin in Haren en water in de tuin.",
+   "punten": [
+    "Je tuin in 3D",
+    "Eigen projecten",
+    "Sinds 1939"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Werkwijze",
+   "onderwerp": "Zo komt jouw nieuwe tuin tot stand",
+   "kop": "Zo komt jouw nieuwe tuin tot stand",
+   "tekst": "Een mail over jullie werkwijze in vier stappen: inmeten, schets, 3D-ontwerp en aanleg, met daarna onderhoud en ook zakelijk groen.",
+   "punten": [
+    "Van idee tot tuin in vier stappen",
+    "Onderhoud daarna",
+    "Ook zakelijk"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P17",
+   "P01",
+   "P22",
+   "P09",
+   "P24"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
