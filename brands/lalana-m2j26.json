@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "lalana-m2j26",
+ "merk": "Lalana Huidkliniek",
+ "domein": "lalana.nl",
+ "lead_id": "SP-lalana.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#8c7a4a",
+ "kop": "Zes advertenties voor Lalana, klaar om te testen.",
+ "kop_kort": "Een gratis proefbehandeling, eerlijke prijzen en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Lalana, een huidkliniek in Waalwijk met een medische laser, een gratis proefbehandeling en een 4,8 uit ruim 300 Google-reviews. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Laser ontharen, huidadvies en een gratis proefbehandeling",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie zes advertenties, en alle zes gaan over een prijsactie. Het verhaal van Yvonne, jullie reviews en de gratis proefbehandeling zag ik daar nog niet terug.",
+ "waarom_jullie": "Een huidkliniek in Waalwijk met de Soprano Titanium Ice (een medische laser, geen IPL), een gratis proefbehandeling en huidadvies, en een 4,8 uit ruim 300 Google-reviews. Eigenaresse Yvonne is al sinds 2005 in het vak.",
+ "kans": "In de footer staat een nieuwsbrief-aanmelding, maar laser gaat in reeksen van 6 tot 8 behandelingen: een welkomstmail en een mail met de tarieven per zone helpen twijfelaars over de streep.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Klaar met scheren? Probeer eens laser.", "invalshoek": "het probleem", "vraag": "Is dit iets voor mij?", "waarom": "Links de ergernissen uit jullie eigen tekst (scheren, stoppeltjes, irritatie), rechts jullie laserfoto. Met de medische laser en elk huidtype erbij."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 2005. Bekroond in 2013.", "invalshoek": "de mensen", "vraag": "Wie zit erachter?", "waarom": "Yvonne groot in beeld: jaren operatieassistente, sinds 2005 een eigen salon en in 2013 de landelijke titel. Bij een huidkliniek wil je weten bij wie je komt."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,8 uit ruim 300 reviews.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Twee echte Google-reviews als meldingen op een vergrendelscherm, op woensdagavond om kwart over acht: dan zijn jullie nog open."},
+  {"fase": "MOF", "ref": "N13", "titel": "Koop geen laserpakket op de gok.", "invalshoek": "vergelijken", "vraag": "Waar moet ik op letten?", "waarom": "Een omgekeerde kop: eerst een gratis proefbehandeling, een medische laser in plaats van IPL, en jullie eerlijke uitleg over wat laser wel en niet kan."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost laser ontharen?", "invalshoek": "prijs", "vraag": "Wat kost het?", "waarom": "Een prijskaartje bij jullie laserfoto met het echte tarief van jullie site: oksels € 34 per behandeling, met het gemiddelde aantal behandelingen erbij. Zonder korting of tijdsdruk."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst kijken, dan kiezen.", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Twee helften, allebei gratis: huidadvies met een huidanalyse en een proefbehandeling laser. Plus de vergoeding uit het aanvullend pakket."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Welkom bij Lalana", "kop": "Schoonheid op het hoogste niveau.", "tekst": "Een welkomstmail voor nieuwe aanmeldingen: wie jullie zijn, hoe een behandeling gaat en het verhaal van Yvonne.", "punten": ["Wie je bij ons tegenkomt", "Zo werken we: intake, behandeling, advies", "Het verhaal van Yvonne"]},
+  {"ref": "M07", "type": "Tarieven laser", "onderwerp": "Wat kost laser ontharen per zone?", "kop": "Langdurig glad, zonder dagelijks scheren.", "tekst": "Een mail voor wie twijfelt: de echte tarieven per zone als menu, eerlijk vooraf wat laser niet kan, en jullie reviewscore.", "punten": ["Oksels, bovenlip, benen en bikinilijn", "Eerlijk vooraf", "4,8 uit ruim 300 reviews"]}
+ ],
+ "refs": {"ads": ["P16", "P33", "P05", "P12", "P24", "P15"], "mails": ["M04", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
