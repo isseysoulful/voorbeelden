@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "tessakoops-d3xz3",
+ "merk": "Tessa Koops",
+ "domein": "tessakoops.com",
+ "lead_id": "SP-tessakoops.com",
+ "lane": "mode",
+ "prijzen": "zichtbaar",
+ "accent": "#f2aac2",
+ "kop": "Zes advertenties voor Tessa Koops, klaar om te testen.",
+ "kop_kort": "Opvallend en toch tijdloos mooi, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Tessa Koops, een eigen label sinds 2012, met prints, stoffen en productie binnen Europa en een boutique aan de Herenstraat: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie van Tessa Koops",
+ "product": {
+  "naam": "De Findira, de Valeska, de Sandra, de Sabiru-set en de Suze",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta liep Tessa Koops dit jaar in losse golven, rond juni, september en Black Friday, en op 23 december stond er niets actief. Tussen die pieken door hoort niemand het verhaal achter het label.",
+ "waarom_jullie": "Een eigen damesmodelabel van ontwerpster Tessa Koops, sinds 2012, met kleurrijke prints, productie binnen Europa, een boutique aan de Herenstraat in Amsterdam en verkooppunten daarbuiten.",
+ "kans": "Jullie hebben een ontwerpster met een eigen verhaal, van de stoffenwinkel in Spakenburg tot de Robijn Fashion Award, maar op Meta komen jullie vooral in campagnegolven langs; met zes invalshoeken en twee nieuwsbrieven blijft dat verhaal ook tussen de acties door zichtbaar.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Opvallend en toch tijdloos mooi.", "invalshoek": "het gevoel", "vraag": "Is dit mijn stijl?",
+   "waarom": "Jullie eigen slogan als kop en het woord PRINT groot achter de Findira Paisley Wikkeljurk, uitgeknipt uit jullie eigen productfoto, met de echte prijs van €219."},
+  {"fase": "TOF", "ref": "N08", "titel": "Nieuw: de Valeska Hakusha Jurk.", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?",
+   "waarom": "Jullie eigen foto van de Valeska in een Instagram-post. De homepage noemt hem een new arrival, en het onderschrift komt van de productpagina: twee prints, hoge taille, V-hals, €189."},
+  {"fase": "MOF", "ref": "N09", "titel": "Op haar zesde zat Tessa al achter de naaimachine.", "invalshoek": "transparantie", "vraag": "Wie maakt dit?",
+   "waarom": "Een groot getal op jullie eigen straatfoto van de Marzia Lavaredo Jurk: Tessa zat op haar zesde al achter de naaimachine, en prints, stoffen en productie blijven binnen Europa."},
+  {"fase": "MOF", "ref": "N13", "titel": "Koop deze blouse niet, tenzij...", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een basic?",
+   "waarom": "Een omgekeerde kop met jullie eigen zin van de boutiquepagina: voor wie geen anonieme basisgarderobe zoekt, maar kleding met karakter. Met de Sandra Black Gem Blouse van €139."},
+  {"fase": "BOF", "ref": "N10", "titel": "Van kraag tot enkel één print.", "invalshoek": "alles-in-één", "vraag": "Wat draag ik erbij?",
+   "waarom": "Lijntjes naar de Shanna Sabiru Blazer (€169) en de bijpassende Evana Sabiru Broek (€129) op jullie eigen foto: samen een matching set, zoals de productpagina zelf voorstelt."},
+  {"fase": "BOF", "ref": "N07", "titel": "Eén top, drie kleuren.", "invalshoek": "varianten", "vraag": "Welke kleur kies ik?",
+   "waarom": "De Suze Satin Top in Green, Lila en Blush naast elkaar, elk €139, met jullie eigen foto's. Kiezen is makkelijker als je de kleuren naast elkaar ziet."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Seizoenscollectie", "onderwerp": "Fall 2026: nieuw binnen", "kop": "Fall 2026: nieuw binnen",
+   "tekst": "Een seizoensmail die opent met de Valeska, daarna een raster per categorie (jurken, blazers, tops, broeken) met echte prijzen en een uitnodiging voor de boutique.",
+   "punten": ["Valeska Hakusha Jurk als opening", "Vier categorieën met prijzen", "Boutique Herenstraat 15C, ma t/m za 12-18 uur"]},
+  {"ref": "M02", "type": "Het verhaal achter de print", "onderwerp": "Het verhaal achter de print", "kop": "Het verhaal achter de print",
+   "tekst": "Een redactionele mail in hoofdstukken: de stoffenwinkel in Spakenburg, prints en productie binnen Europa, een quote van Tessa en de Sabiru matching set.",
+   "punten": ["Tessa's eigen verhaal en quote", "Productie binnen Europa", "Findira en de Sabiru-set met prijzen"]}
+ ],
+ "refs": {"ads": ["P19", "P08", "P13", "P12", "P02", "P23"], "mails": ["M12", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

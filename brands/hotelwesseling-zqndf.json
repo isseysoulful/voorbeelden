@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "hotelwesseling-zqndf",
+ "merk": "Hotel & Restaurant Wesseling",
+ "domein": "hotelwesseling.nl",
+ "lead_id": "SP-hotelwesseling.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#122d1d",
+ "kop": "Zes advertenties voor Hotel & Restaurant Wesseling, klaar om te testen.",
+ "kop_kort": "Sinds 1662 op de Brink, en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Hotel & Restaurant Wesseling, het oudste familiehotel van Nederland, sinds 1662 aan de Brink in Dwingeloo, met een eigen bier en een Sunday Brunch. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde hotel",
+ "product": {
+  "naam": "Overnachten, dineren, Grand Café de Brink en trouwen",
+  "tekst": "Hetzelfde hotel, zes verschillende redenen om te boeken of een tafel te reserveren. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu twee advertenties. Eén merkadvertentie sinds 23 december, en een advertentie voor de trouwbeurs die sinds 19 augustus ongewijzigd loopt. Over de Sunday Brunch, jullie eigen 1662 Volmaakt Blond of de voordelen van direct boeken zag ik er geen.",
+ "waarom_jullie": "Het oudste familiehotel van Nederland, sinds 1662 een familiebedrijf aan de Brink in Dwingeloo, tussen twee Drentse nationale parken, met een eigen bier, 40 soorten bier in Grand Café de Brink en een Sunday Brunch op iedere 1ste zondag.",
+ "kans": "Jullie hebben verhalen die geen ander hotel heeft, zoals 1662 en een eigen bier, maar in jullie advertenties komen ze nu niet terug. En jullie voordelen van direct boeken kunnen boekingen via boekingssites naar jullie eigen site halen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N12", "titel": "1662. Het oudste familiehotel van Nederland.", "invalshoek": "bewijs", "vraag": "Wat is dit voor hotel?", "waarom": "Het jaartal groot in beeld met de oude ansicht van de Brink van jullie eigen site. Een feit dat geen ander hotel kan claimen."},
+  {"fase": "TOF", "ref": "N02", "titel": "Slapen, eten en proosten op de Brink.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Drie bogen met jullie eigen foto's: de suite, een diner en Grand Café de Brink, met het hotel eronder. Zo zie je in één beeld wat een verblijf bij jullie is."},
+  {"fase": "MOF", "ref": "N09", "titel": "Proost op 1662.", "invalshoek": "het product", "vraag": "Wat maakt het hier anders?", "waarom": "Een post zoals op Instagram met jullie eigen Wesseling's 1662 Volmaakt Blond, aan de tap en op fles voor thuis voor € 2,50."},
+  {"fase": "MOF", "ref": "N15", "titel": "Onze suite in de dependance.", "invalshoek": "hoe het eruitziet", "vraag": "Hoe ziet mijn kamer eruit?", "waarom": "Handgeschreven aantekeningen bij een foto van de suite: de zithoek en de oude ansicht van Dwingeloo boven het bed, met de platenspeler, koffiemachine en koelkast erbij."},
+  {"fase": "BOF", "ref": "N17", "titel": "Elke 1ste zondag: Sunday Brunch.", "invalshoek": "aanbod", "vraag": "Waarom nu reserveren?", "waarom": "Plakbriefjes rond jullie eigen foto met wat de brunch is: onbeperkt mimosa's, kleine gerechtjes om te delen en € 39,50 per persoon."},
+  {"fase": "BOF", "ref": "N03", "titel": "Via een boekingssite. Direct bij ons.", "invalshoek": "zekerheid", "vraag": "Waar boek ik het best?", "waarom": "Twee doorgestreepte regels en dan jullie eigen voordelen van direct reserveren: laagste prijsgarantie, tot 48 uur van tevoren kosteloos annuleren en een gratis upgrade, indien beschikbaar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom op de Brink", "kop": "Welkom op de Brink.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: 1662, de kamers, het eigen bier en trouwen bij Wesseling, met de voordelen van direct boeken.", "punten": ["Sinds 1662 een familiebedrijf", "Slapen op de Brink en ons eigen bier", "Voordelen van direct boeken"]},
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Proeven op de Brink", "kop": "Proeven op de Brink.", "tekst": "Een mail als menukaart: de Sunday Brunch, het chefs menu met de 2 = 1 actie in februari en het eigen bier, met Grand Café de Brink en het culinair arrangement.", "punten": ["Sunday Brunch op iedere 1ste zondag", "2 = 1 op het chefs menu in februari", "Culinair arrangement"]}
+ ],
+ "refs": {"ads": ["P13", "P22", "P08", "P01", "P10", "P11"], "mails": ["M11", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
