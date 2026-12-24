@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "miccys-jssq8",
+ "merk": "Miccy's Jewelz",
+ "domein": "miccys.com",
+ "lead_id": "SP-miccys.com",
+ "lane": "mode",
+ "prijzen": "aanvraag",
+ "accent": "#00627f",
+ "kop": "Zes advertenties voor Miccy's, klaar om te testen.",
+ "kop_kort": "Met de hand gemaakt, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Miccy's, oorbellen die Michelle in 2012 begon te maken omdat ze zelf geen paar vond dat ze kon dragen, met de hand gemaakt in Den Haag en te passen aan de Denneweg: daar zit veel in om te vertellen. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie van Miccy's",
+ "product": {
+  "naam": "Cloud Nine, Het meisje met de parel, Velvet Bow en de Golden Love Bracelets",
+  "tekst": "Dezelfde sieraden, zes verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 24 december vier actieve advertenties van Miccy's in Nederland en België, en drie daarvan hadden alleen de titel 'Shop now'. Jullie verhaal heeft veel meer invalshoeken.",
+ "waarom_jullie": "Een eigen sieradenmerk van Michelle de Hoogh, sinds 2012, met de hand gemaakt in een eigen atelier in Den Haag van 18k verguld 925 sterling zilver, met een boutique aan de Denneweg 10 en verkooppunten in Europa en het Midden-Oosten.",
+ "kans": "Jullie hebben een sterk makersverhaal en een nieuwsbrief die nieuwe oorbellen als eerste belooft, maar zonder welkomstvoordeel, en op Meta zag ik vooral 'Shop now' als titel; met zes invalshoeken en twee nieuwsbrieven komt dat verhaal ook bij mensen die jullie nog niet kennen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een beetje goud, heel veel liefde.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?",
+   "waarom": "Jullie eigen foto van gestapelde Golden Love Bracelets om een pols, over het hele beeld, met jullie eigen regel 'A little gold, a lot of love' in het Nederlands als kop."},
+  {"fase": "TOF", "ref": "N06", "titel": "Ontworpen in Den Haag, sinds 2012.", "invalshoek": "de maker", "vraag": "Wie maakt dit eigenlijk?",
+   "waarom": "Drie bogen met jullie foto van de boutique en het verhaal van Michelle in twee zinnen: ze vond geen oorbellen die ze kon dragen, dus maakte ze ze zelf. Met een uitnodiging voor de Denneweg 10."},
+  {"fase": "MOF", "ref": "N14", "titel": "Cloud Nine, van dichtbij.", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies?",
+   "waarom": "Vier plakbriefjes rond Cloud Nine, met de woorden van jullie productpagina: een wolkje uit twee los bewegende delen, gouden sterretjes, 18k verguld 925 sterling zilver en maar 4,9 gram per stuk. Prijs erbij: €199."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waar onze oorbellen van gemaakt zijn.", "invalshoek": "transparantie", "vraag": "Waarom kost dit meer dan bij een keten?",
+   "waarom": "Een notitie in de stijl van de Notities-app met vier feiten van jullie site: verguld zilver, met de hand gemaakt in Den Haag, nikkelvrij, zoetwaterparels en kristallen. Eronder Het meisje met de parel."},
+  {"fase": "BOF", "ref": "N17", "titel": "Verzendkosten gratis vanaf €99.", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?",
+   "waarom": "'Verzendkosten' doorgestreept en vervangen door een handgeschreven 'gratis', in jullie petrol, met 14 dagen retour en 2 jaar garantie op materiaalfouten. Eronder de Velvet Bow met parels."},
+  {"fase": "BOF", "ref": "N07", "titel": "Stel je eigen gouden stapel samen.", "invalshoek": "varianten", "vraag": "Welke past bij mij?",
+   "waarom": "Jullie polsfoto met de armbanden en daaronder Bella, Gioia en Amore met hun echte prijzen, zoals jullie productpagina zelf voorstelt: creëer jouw eigen golden stack."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M05", "type": "Vier stemmingen", "onderwerp": "Speels, zacht, statement of klassiek?", "kop": "Vier oorbellen, vier stemmingen.",
+   "tekst": "Een raster met vier oorbellen per stemming, elk met naam en echte prijs, een review van Alice, nog drie favorieten en de boutique aan de Denneweg als tweede beeld.",
+   "punten": ["Cloud Nine, Velvet Bow, Aquamarino en Het meisje met de parel", "Review van Alice", "Gratis verzending vanaf €99, 14 dagen retour"]},
+  {"ref": "M11", "type": "Verhaal van de maker", "onderwerp": "Het begon met een allergie", "kop": "Het begon met een allergie.",
+   "tekst": "Een mail die opent met grote letters over hoe Michelle in 2012 begon, daarna Het meisje met de parel, de Golden Love Bracelets met prijzen en Miccy's in het kort.",
+   "punten": ["Foto van de boutique in Den Haag", "Golden Love Bracelets met prijzen", "2012, 18k verguld zilver, 2 jaar garantie"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P10", "P09", "P11", "P23"], "mails": ["M05", "M11"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
