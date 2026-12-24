@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "decolm-yf7zk",
+ "merk": "De Colm",
+ "domein": "decolm.nl",
+ "lead_id": "SP-decolm.nl",
+ "lane": "verbouw",
+ "accent": "#1B614E",
+ "kop": "Zes advertenties voor De Colm, klaar om te testen.",
+ "kop_kort": "De Colm, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Deventer die aan een nieuwe tuin, een natuurzwembad of tuinonderhoud denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team De Colm, begonnen in 1994 als kleine kwekerij, nu tuinontwerp, aanleg, onderhoud en sinds kort officieel Natuurpool dealer: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Colmschate",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar 34 advertenties van jullie, allemaal vacatures voor stratenmakers en hoveniers. Geen enkele gaat over een tuin of een natuurzwembad. Op de site zag ik ook geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1994 in Colmschate, van kwekerij tot tuincentrum, tuinontwerp, aanleg en onderhoud, sinds 2025 officieel Natuurpool dealer en een 4,4 uit 29+ Google-reviews.",
+ "kans": "Meta gebruiken jullie nu alleen om mensen te werven. Dezelfde regio kan ook klanten opleveren: zes verschillende redenen houden De Colm in beeld tot iemand een afspraak maakt, en een nieuwsbrief houdt tuincentrum- en onderhoudsklanten warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Zwemmen zonder chloor. In uw eigen tuin.", "invalshoek": "het gevoel", "vraag": "Hoe voelt een natuurzwembad?", "waarom": "Een grote kop over jullie eigen foto van een natuurzwembad tussen de bamboe: het moment, niet de techniek."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1994 zorg voor buiten.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Een hovenier van jullie aan het werk, met eronder de drie stappen van jullie site: ontwerpen, aanleggen, onderhouden."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in een natuurzwembad zit.", "invalshoek": "transparantie", "vraag": "Hoe werkt zo'n bad zonder chloor?", "waarom": "Jullie eigen natuurzwembad met kaartjes: de zwemzone, de filterzone met zuurstofplanten en het houten dek, met de uitleg van jullie pagina."},
+  {"fase": "MOF", "ref": "N05", "titel": "Geen: een stenige tuin. Wel: een plan.", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat levert een tuinontwerp op?", "waarom": "Drie dingen die jullie in een ontwerp voorkomen, naast een overkapping uit jullie werk, en dat het plan meestal binnen twee tot drie weken op tafel ligt."},
+  {"fase": "BOF", "ref": "N12", "titel": "4,4 uit 29+ Google-reviews.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie Google-score met een echte review van een klant uit Apeldoorn, in een post-kader rond een tuin die jullie aanlegden."},
+  {"fase": "BOF", "ref": "N17", "titel": "Uw tuin, zonder agenda.", "invalshoek": "zekerheid", "vraag": "Kan ik het onderhoud uit handen geven?", "waarom": "Het onderhoudscontract als etiket: gazon, snoeiwerk, onkruidvrije paden, niet thuis hoeven zijn en jaarlijks opzegbaar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij De Colm", "kop": "Welkom bij De Colm", "tekst": "Een welkomstmail met de vier beloftes van jullie onderhoud als iconen, de showroom op afspraak, De Colm in drie jaartallen en de zwembaden als onderdeel van de hele tuin.", "punten": ["Vier iconen", "Showroom op afspraak", "1994, 1997, 2025"]},
+  {"ref": "M03", "type": "Reviews", "onderwerp": "Wat onze klanten over ons zeggen", "kop": "Wat onze klanten over ons zeggen.", "tekst": "Drie echte reviews van jullie site als handgeschreven notities bij een foto, daarna chloorvrij zwemmen en het onderhoudscontract.", "punten": ["Drie echte reviews", "Natuurzwembad", "Onderhoudscontract"]}
+ ],
+ "refs": {"ads": ["P33", "P23", "P02", "P16", "P08", "P27"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
