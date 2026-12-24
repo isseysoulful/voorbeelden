@@ -1,0 +1,37 @@
+{
+"v": 9,
+"slug": "freestyle-pxham",
+"merk": "Freestyle Academy",
+"domein": "freestyleacademy.nl",
+"lead_id": "SP-freestyleacademy.nl",
+"lane": "opleidingen",
+"accent": "#0570A4",
+"kop": "Zes advertenties voor de Freestyle Academy, klaar om te testen.",
+"kop_kort": "Van de eerste basiscursus tot Niveau 1, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de lessen, de docenten en de paarden, en de informatie van jullie site.",
+"noot": "Hoi team Freestyle Academy, jullie hebben al ruim 500 instructeurs opgeleid met het Freestyle systeem. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond Niveau 1, de basiscursus en de vervolgcursus van 2027, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Opleidingen van de Freestyle Academy",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 2, 4],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu twee advertenties van jullie, allebei gestart in november 2023. Op de homepage staat geen aanmelding voor een nieuwsbrief, wel de aanmeldformulieren.",
+"waarom_jullie": "Meer dan 30 jaar ervaring, ruim 500 opgeleide instructeurs, een team van ruim 20 docenten, en bij elke opleiding de data en de prijs op de site.",
+"kans": "Jullie twee advertenties lopen sinds november 2023. Jullie site heeft genoeg voor nieuwe: de start van Niveau 1 op 5 februari, de basiscursus in kleine groepen, de drie pijlers en de reviews van deelnemers.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Dwang uit, begrip aan", "invalshoek": "het gevoel", "vraag": "Waar staan jullie voor?", "waarom": "Twee schakelaars over een foto van Chaja met haar paard: dwang uit, begrip aan. Het zegt in één beeld wat jullie site zegt, zonder dwang of geweld."},
+{"fase": "TOF", "ref": "N03", "titel": "Altijd al iets met paarden willen doen?", "invalshoek": "probleem en oplossing", "vraag": "Kan ik er mijn werk van maken?", "waarom": "De vraag die jullie zelf op de opleidingenpagina stellen, groot over een lesfoto, met de start van Niveau 1 op 5 februari als antwoord."},
+{"fase": "MOF", "ref": "N14", "titel": "Drie pijlers onder elke les", "invalshoek": "kenmerken", "vraag": "Wat leer ik er echt?", "waarom": "Een foto uit de rijhal met de drie pijlers van het Freestyle systeem eronder: natuurlijk gedrag, leervermogen en biomechanica."},
+{"fase": "MOF", "ref": "N10", "titel": "Alles voor Niveau 1 in één prijs", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Niveau 1 op een prijskaartje: € 2.695 of 4 termijnen van € 690, met de online leeromgeving, het digitale lesmateriaal en het lesboek erbij."},
+{"fase": "BOF", "ref": "N07", "titel": "Kies jouw start in 2027", "invalshoek": "varianten", "vraag": "Welke past bij mij?", "waarom": "De basiscursus, de vervolgcursus en Niveau 1 als drie keuzes in een lijst, elk met de echte prijs en datum van jullie site."},
+{"fase": "BOF", "ref": "N17", "titel": "Meld je niet aan, tenzij...", "invalshoek": "zekerheid", "vraag": "Krijg ik genoeg aandacht?", "waarom": "Een omgekeerde kop over de kleine groepen: maximaal 10 deelnemers, minimaal 2 docenten per groep, elk ras en type welkom en antwoord binnen 48 uur."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkom", "onderwerp": "Altijd je paard begrijpen", "kop": "Altijd je paard begrijpen", "tekst": "Een welkomstmail met een rij iconen, drie stappen om aan Niveau 1 te beginnen, de docenten en de start met een schoolpaard in Kootwijkerbroek.", "punten": ["Meer dan 30 jaar, ruim 500 instructeurs", "Aanmelden, leeromgeving, lesdagen", "Niveau 1 met eigen paard of schoolpaard"]},
+{"ref": "M03", "type": "Basiscursus", "onderwerp": "Samen met je paard nieuwe dingen leren", "kop": "Samen met je paard nieuwe dingen leren", "tekst": "Een mail voor de basiscursus met drie echte reviews als handgeschreven notities, wat je leert en de data van 2027 met prijs.", "punten": ["Drie Google-reviews van deelnemers", "Loswerken, grondwerk, lange lijnen", "Data in mei, juni, juli en augustus"]}
+],
+"refs": {"ads": ["P03", "P33", "P23", "P24", "P06", "P12"], "mails": ["M10", "M03"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

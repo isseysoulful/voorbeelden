@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "oranjeklinieke-7z2n8",
+ "merk": "OranjeKlinieken",
+ "domein": "oranjeklinieken.nl",
+ "lead_id": "SP-oranjeklinieken.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#e0850a",
+ "kop": "Zes advertenties voor OranjeKlinieken, klaar om te testen.",
+ "kop_kort": "Een gratis consult, eerlijke prijzen en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team OranjeKlinieken, een kliniek in Vathorst met zes artsen, avonden open tot 22.00 uur en een 9,2 uit 812 reviews. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Ooglidcorrecties, lipolaser en een gratis intakegesprek bij de arts",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om een consult te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie acht advertenties, en bij vijf daarvan staat geen koptekst. Jullie 9,2 uit 812 reviews, de avondopenstelling en de prijzen die gewoon op jullie site staan, zag ik daar nog niet terug.",
+ "waarom_jullie": "Een kliniek in Amersfoort-Vathorst met zes BIG-geregistreerde artsen (cosmetisch artsen en dermatologen), open tot 22.00 uur, een gratis intakegesprek en een 9,2 uit 812 reviews op Feedback Company.",
+ "kans": "Bij injectables kom je elke paar maanden terug, maar een nieuwsbrief-inschrijving om bestaande cliënten op de hoogte te houden zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een kliniek waar je even mag landen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het daar?", "waarom": "Drie bogen met jullie eigen foto's: de leren bank in de wachtkamer, de tafel met bloemen en de arts in consult. Met jullie eigen woorden over gastvrouwen en een arts die de tijd neemt."},
+  {"fase": "TOF", "ref": "N06", "titel": "Zes artsen. Eén kliniek.", "invalshoek": "de mensen", "vraag": "Wie behandelt mij?", "waarom": "Jullie teamfoto groot in beeld. Bij een ingreep aan je gezicht wil je eerst weten wie het doet: allemaal BIG-geregistreerd, zeven jaar in Amersfoort."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,2 uit 812 reviews.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Twee echte reviews van Feedback Company als meldingen op een vergrendelscherm, om half acht 's avonds: precies wanneer jullie nog open zijn."},
+  {"fase": "MOF", "ref": "N13", "titel": "Kies geen kliniek op prijs.", "invalshoek": "vergelijken", "vraag": "Waar moet ik op letten?", "waarom": "Uit jullie eigen checklist: betaal niet te veel en niet te weinig, en kijk of de arts in het BIG-register staat. Een omgekeerde kop met drie vinkjes."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst praten. Dan pas kiezen.", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Een prijskaartje bij jullie consultfoto: het intakegesprek met de arts is gratis, met een medisch dossier en eerlijk advies, ook als iets niet bij je past."},
+  {"fase": "BOF", "ref": "N07", "titel": "Boven of onder? Zo zit het met de prijs.", "invalshoek": "varianten met prijs", "vraag": "Wat kost een ooglidcorrectie?", "waarom": "Twee helften met de echte tarieven van jullie site: boven- en onderooglidcorrectie, beide zijden, met de behandeltijd erbij. Zonder korting of tijdsdruk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Welkom bij OranjeKlinieken", "kop": "Lekker in je vel, op jouw manier.", "tekst": "Een welkomstmail voor nieuwe aanmeldingen: wie jullie zijn, hoe het eerste bezoek gaat en wie er voor je klaarstaat.", "punten": ["Gastvrouwen, een arts met tijd, een eigen team", "Zo gaat je eerste bezoek", "Zes artsen, één team"]},
+  {"ref": "M07", "type": "Tarieven chirurgie", "onderwerp": "Wat kost een ooglidcorrectie?", "kop": "Een ooglidcorrectie in Amersfoort.", "tekst": "Een mail voor wie twijfelt: de echte tarieven van jullie site als menu, plus de avondopenstelling en jullie reviewscore.", "punten": ["Boven- en onderooglid, lipolaser en oorlel", "Ook 's avonds open", "9,2 uit 812 reviews"]}
+ ],
+ "refs": {"ads": ["P22", "P33", "P05", "P12", "P24", "P15"], "mails": ["M04", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
