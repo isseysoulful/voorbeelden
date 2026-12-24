@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "aumm-9k33w",
+"merk": "Aumm Instituut",
+"domein": "aumm.nl",
+"lead_id": "SP-aumm.nl",
+"lane": "opleidingen",
+"prijzen": "zichtbaar",
+"accent": "#a11503",
+"kop": "Zes advertenties voor Aumm Instituut, klaar om te testen.",
+"kop_kort": "Van de eerste nieuwsgierigheid tot de kennismakingsdag, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Aumm, jullie begeleiden sinds 1990 mensen in hun persoonlijke en professionele ontwikkeling, en in maart 2027 start de nieuwe tweejarige opleiding PPL. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond PPL, de Innerlijk Kind Intensive in januari en de kennismakingsdag op 6 februari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Opleiding Persoonlijk en Professioneel Leiderschap",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 2, 5],
+"funnel_obs": "Wat ik zag: jullie adverteren al op Meta, en op jullie site kun je je aanmelden voor het maandelijkse nieuwsbulletin. Met een nieuwe opleiding die in maart start, is januari het moment waarop mensen gaan kiezen.",
+"waarom_jullie": "Opgericht in 1990, meer dan vijfendertig jaar ervaring met lichaamsgericht werken en innerlijk-kindwerk, erkend door CRKBO en geaccrediteerd door KTNO en CAT, met een nieuwe tweejarige opleiding PPL die op 24 maart 2027 start.",
+"kans": "Tussen nu en de start van PPL liggen drie concrete momenten: de Innerlijk Kind Intensive van 22 tot 24 januari, de kennismakingsdag op 6 februari en de start op 24 maart. Elk moment kan een eigen advertentie en mail krijgen, zodat mensen die nieuwsgierig zijn een kleine eerste stap kunnen zetten.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Vooral in je hoofd?", "invalshoek": "het gevoel", "vraag": "Herken ik mezelf hierin?", "waarom": "Twee schakelaars in jullie eigen woorden van de Innerlijk Kind Intensive: alles begrijpen uit, contact met je lichaam en gevoel aan."},
+{"fase": "TOF", "ref": "N06", "titel": "Begrijpen. En ervaren.", "invalshoek": "de makers", "vraag": "Wat maakt Aumm anders?", "waarom": "Wat jullie zelf zeggen over leren bij Aumm, met het team van de opleiding PPL eronder."},
+{"fase": "MOF", "ref": "N09", "titel": "Sinds 1990 een plek om jezelf te leren kennen", "invalshoek": "transparantie", "vraag": "Kan ik dit instituut vertrouwen?", "waarom": "Drie echte foto's in boogvensters, met jullie ervaring en erkenningen: CRKBO, KTNO en CAT."},
+{"fase": "MOF", "ref": "N15", "titel": "De opleiding PPL op een rij", "invalshoek": "hoe het werkt", "vraag": "Wat houdt de opleiding in?", "waarom": "De nieuwe opleiding als etiket: twee jaar, de start op 24 maart 2027, zes modules in jaar 2 en wat de basis vormt."},
+{"fase": "BOF", "ref": "N18", "titel": "Eerst kennismaken?", "invalshoek": "een goede deal", "vraag": "Hoe zet ik een eerste stap?", "waarom": "Een prijskaartje voor de kennismakingsdag van € 135, met de € 90 korting op het inschrijfgeld als je daarna start."},
+{"fase": "BOF", "ref": "N16", "titel": "Begin het nieuwe jaar bij jezelf", "invalshoek": "seizoen", "vraag": "Wanneer begin ik?", "waarom": "Een melding op het vergrendelscherm voor het oriëntatieweekend van 22 tot 24 januari: het nieuwe jaar als natuurlijk moment om te beginnen."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Aumm", "kop": "Welkom bij Aumm", "tekst": "Een welkomstmail met vier iconen, drie stappen om te beginnen, wie jullie zijn en waar het begon.", "punten": ["Hoofd, hart en lichaam", "Kennismakingsdag, weekend, opleiding", "Sinds 1990"]},
+{"ref": "M07", "type": "Opleidingen", "onderwerp": "Hoe vrij voel je je om jezelf te zijn?", "kop": "Wat zoek je?", "tekst": "Een mail met jullie opleidingen en workshops als menukaart, en de kennismakingsdag in drie regels.", "punten": ["PPL, Innerlijk Kind Intensive, traumatherapie, systemisch werk", "6 februari, € 135", "€ 90 korting als je start"]}
+],
+"refs": {"ads": ["P03", "P11", "P22", "P27", "P24", "P05"], "mails": ["M10", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
