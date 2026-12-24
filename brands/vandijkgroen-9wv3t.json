@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "vandijkgroen-9wv3t",
+ "merk": "Van Dijk Groen",
+ "domein": "vandijkgroen.nl",
+ "lead_id": "SP-vandijkgroen.nl",
+ "lane": "verbouw",
+ "accent": "#3F7A2C",
+ "kop": "Zes advertenties voor Van Dijk Groen, klaar om te testen.",
+ "kop_kort": "Van Dijk Groen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Veenendaal en omgeving die over een nieuwe tuin nadenken, gemaakt met projectfoto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Van Dijk Groen, al sinds 1945, altijd een 3D-tuinontwerp waar je digitaal doorheen wandelt en projecten als de achtertuin van 35 meter in Veenendaal: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Veenendaal",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat van jullie pagina één advertentie, en die gaat over een vacature. Advertenties voor mensen die een tuin willen kwam ik er niet tegen, en een nieuwsbrief-inschrijving vond ik op de site ook niet.",
+ "waarom_jullie": "Hovenier in Veenendaal sinds 1945, met een team van zo'n veertig medewerkers, altijd een 3D-tuinontwerp, lid van de VHG, en ontwerp, aanleg en onderhoud uit één hand.",
+ "kans": "Een tuin kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld bij mensen in Veenendaal en omgeving tot ze een offerte aanvragen, en een nieuwsbrief houdt oriënteerders en onderhoudsklanten warm.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P20",
+   "titel": "Wandel er al door.",
+   "invalshoek": "het 3D-ontwerp",
+   "vraag": "Hoe weet ik vooraf hoe mijn tuin wordt?",
+   "waarom": "Grote woorden rond een pad uit de lange tuin in Veenendaal. De belofte komt van jullie homepage: met een 3D-tuinontwerp wandel je digitaal door je tuin."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P11",
+   "titel": "Een hovenier. Een ontwerper. Eén team.",
+   "invalshoek": "alles in één",
+   "vraag": "Moet ik voor ontwerp en aanleg twee partijen zoeken?",
+   "waarom": "Twee doorgestreepte regels en een handgeschreven antwoord, boven een terras uit jullie projecten: ontwerp, aanleg en onderhoud uit één hand, al sinds 1945."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P08",
+   "titel": "Een achtertuin van 35 meter, vol kleur.",
+   "invalshoek": "het project",
+   "vraag": "Wat hebben ze al gemaakt?",
+   "waarom": "Jullie project Kleurrijk paradijs voor een lange tuin als Instagram-post, met de bloeiende border als blikvanger."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P27",
+   "titel": "Wat zit er in een tuinontwerp?",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat dat in zijn werk?",
+   "waarom": "Jullie zes stappen van kennismaking tot uitvoering als etiket, precies zoals ze op de tuinontwerppagina staan."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P33",
+   "titel": "Wat mooi is, moet mooi blijven.",
+   "invalshoek": "na de aanleg",
+   "vraag": "Wie houdt de tuin daarna bij?",
+   "waarom": "Jullie eigen zin uit Over ons op een tuin in volle bloei, met het onderhoud op maat: een dagdeel per maand of elke week een dag."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P19",
+   "titel": "Al sinds 1945.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik ze vertrouwen?",
+   "waarom": "Geen verzonnen sterren, maar wat jullie echt hebben: sinds 1945, zo'n veertig vakmensen en lid van de VHG, met een tuin uit Rheden ervoor."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M09",
+   "type": "Welkom",
+   "onderwerp": "Wandel al door uw nieuwe tuin",
+   "kop": "Wandel al door uw nieuwe tuin",
+   "tekst": "Een welkomstmail die opent met jullie 3D-tuinontwerp, daarna de zes stappen in drie gekleurde blokken en Van Dijk Groen in het kort.",
+   "punten": [
+    "Het 3D-tuinontwerp",
+    "Van kennismaking tot uitvoering",
+    "Van Dijk Groen in het kort"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Inspiratie",
+   "onderwerp": "Vier tuinen, vier verhalen",
+   "kop": "Vier tuinen, vier verhalen",
+   "tekst": "Een inspiratiemail met vier projecten als kaarten, van Rheden tot Veenendaal, plus onderhoud op maat.",
+   "punten": [
+    "Uit onze projecten",
+    "Wat mooi is, moet mooi blijven",
+    "Al sinds 1945"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P20",
+   "P11",
+   "P08",
+   "P27",
+   "P33",
+   "P19"
+  ],
+  "mails": [
+   "M09",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
