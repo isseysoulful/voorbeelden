@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "huishoudcoach-fuedg",
+"merk": "De HuishoudCoach",
+"domein": "dehuishoudcoach.nl",
+"lead_id": "SP-dehuishoudcoach.nl",
+"lane": "opleidingen",
+"prijzen": "aanvraag",
+"accent": "#d81b60",
+"kop": "Zes advertenties voor De HuishoudCoach, klaar om te testen.",
+"kop_kort": "Van de eerste twijfel tot het webinar in januari, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie sites.",
+"noot": "Hoi team De HuishoudCoach, jullie leiden al sinds 2010 professional organizers op, en in februari 2027 starten zowel de opleiding in Utrecht als de online opleiding. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond die starts en het gratis webinar op 14 januari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {
+"naam": "Opleiding tot Professional Organizer voor Particulieren",
+"tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt bij jullie één advertentie, de geschiktheidstest, sinds februari 2026. Met twee starts in februari is januari het moment waarop mensen gaan kiezen.",
+"waarom_jullie": "Opgericht in 2006, sinds 2010 een opleidingsinstituut met meer dan 1000 opgeleide organizers, opleidingen die gemiddeld met een 9+ worden beoordeeld, en de bestseller van Els Jacobs als basis.",
+"kans": "Tussen nu en de starts liggen drie concrete momenten: het gratis webinar op 14 januari, de start van de online opleiding op 1 februari en de eerste lesdag in Utrecht op 10 februari. Elk moment kan een eigen advertentie en mail krijgen, naast de ene advertentie die nu loopt.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Organiseren is je beroep", "invalshoek": "probleem en oplossing", "vraag": "Kan ik van mijn passie mijn werk maken?", "waarom": "Jullie eigen vraag, of je van je passie voor organiseren je beroep wilt maken, met hobby doorgestreept en een echte groep cursisten eronder."},
+{"fase": "TOF", "ref": "N05", "titel": "Is organizer worden iets voor mij?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is dit iets voor mij?", "waarom": "Een notitie met de vragen die jullie webinar beantwoordt, de vermelding van de Nationale Beroepengids en de datum van 14 januari."},
+{"fase": "MOF", "ref": "N12", "titel": "1000+ organizers opgeleid", "invalshoek": "bewijs", "vraag": "Kan ik dit instituut vertrouwen?", "waarom": "Eén groot getal van jullie over-ons-pagina, met de echte quote van cursist Claudia."},
+{"fase": "MOF", "ref": "N09", "titel": "Van bestseller tot opleiding", "invalshoek": "transparantie", "vraag": "Waar komt deze aanpak vandaan?", "waarom": "Het boek Organiseer je leven met handgeschreven pijlen naar Els Jacobs, het NBPO-lidmaatschap sinds 2006 en de CRKBO-erkenning sinds 2010."},
+{"fase": "BOF", "ref": "N07", "titel": "Op locatie of online?", "invalshoek": "varianten", "vraag": "Welke vorm past bij mij?", "waarom": "Twee briefjes met de echte prijzen en startdata: € 1895 in Utrecht vanaf 10 februari, € 1495 online vanaf 1 februari."},
+{"fase": "BOF", "ref": "N16", "titel": "Begin 2027 met een plan", "invalshoek": "seizoen", "vraag": "Wanneer begin ik?", "waarom": "Een melding op het vergrendelscherm voor het gratis webinar op donderdag 14 januari: het nieuwe jaar als natuurlijk moment om te kiezen."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkom", "onderwerp": "Van je passie je beroep maken", "kop": "Van je passie je beroep maken.", "tekst": "Een welkomstmail met een grote kop, vier iconen, drie stappen naar organizer, een quote, de trainer en waar het begon.", "punten": ["Webinar 14 januari", "9+ gemiddeld, 1000+ opgeleid", "Hilde Kroon en Els Jacobs"]},
+{"ref": "M05", "type": "Opleidingen", "onderwerp": "Kies jouw route naar organizer", "kop": "Op locatie of online", "tekst": "Een mail die de opleiding op locatie en online naast elkaar zet, met de opleiding in drie regels en de leslocatie.", "punten": ["€ 1895 of € 1495", "4 lesdagen, 115 uur", "Aristo bij Utrecht CS"]}
+],
+"refs": {"ads": ["P11", "P09", "P13", "P01", "P10", "P05"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
