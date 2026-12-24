@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "sourcept-6p83f",
+ "merk": "Source PT",
+ "domein": "sourcepersonaltraining.nl",
+ "lead_id": "SP-sourcepersonaltraining.nl",
+ "lane": "fitness",
+ "accent": "#EE761E",
+ "kop": "Zes advertenties voor Source PT, klaar om te testen.",
+ "kop_kort": "Source PT in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Tilburg, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Source PT, wat opvalt op jullie site is hoeveel manieren er zijn om te beginnen: personal training vanaf €32,50 per sessie, small group vanaf €11, Source35 op de Milon en een overstapregeling voor wie nog vastzit aan een andere sportschool. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde studio aan de Groenstraat",
+ "product": {
+  "naam": "Source PT",
+  "tekst": "Dezelfde studio in Tilburg, zes verschillende redenen om een proefsessie aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een personal training-studio in Tilburg die al 10 jaar bestaat, met een eigen team van coaches, small group training in drie varianten, een Milon Cirkel voor Source35 en prijzen die jullie gewoon op de site zetten.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl de gratis proefsessie, het startinformatie-e-boek, Source35 en de overstapregeling goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P35", "titel": "Een coach die je naam kent", "invalshoek": "het gevoel", "vraag": "Word ik daar gezien?", "waarom": "Een van jullie coaches piept vanaf de rand het beeld in en wijst naar de kaart, naar jullie eigen woorden over persoonlijke begeleiding."},
+  {"fase": "TOF", "ref": "P22", "titel": "Balans, conditie of kracht?", "invalshoek": "keuze", "vraag": "Welke training past bij mij?", "waarom": "Drie foto's uit jullie fotoshoot in bogen, één per small group-variant: Group, Fitter en Strength."},
+  {"fase": "MOF", "ref": "P02", "titel": "Een complete workout in 35 minuten", "invalshoek": "uitleg", "vraag": "Hoe werkt die Milon?", "waarom": "Jullie foto van de Milon Cirkel met dunne lijntjes naar wat het toestel en de coach doen, met tekst van de Source35-pagina."},
+  {"fase": "MOF", "ref": "P12", "titel": "Begin hier niet, tenzij...", "invalshoek": "omgekeerde kop", "vraag": "Is dit iets voor mij?", "waarom": "Een omgekeerde kop die past bij jullie eigen tekst over commitment, met jullie vier kernwaarden eronder."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kies hoe je begint", "invalshoek": "aanbod met prijs", "vraag": "Wat kost het?", "waarom": "Een sfeerfoto uit de studio met de drie manieren om te beginnen eronder, met de vanafprijzen van jullie site."},
+  {"fase": "BOF", "ref": "P16", "titel": "Nog vast aan je oude sportschool?", "invalshoek": "drempel weg", "vraag": "Ik zit nog ergens anders vast", "waarom": "Het probleem links, jullie overstapregeling rechts, met een foto van een van jullie coaches."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Seizoensmail met tegels", "onderwerp": "Nieuw jaar, jouw ritme", "kop": "Nieuw jaar, jouw ritme.", "tekst": "Een januarimail met de vier manieren om te beginnen als tegels (personal training, small group, Source35 en overstappen), met echte vanafprijzen en jullie openingsdagen.", "punten": ["Vier manieren om te beginnen", "Vanafprijzen van de site", "Gratis proefsessie"]},
+  {"ref": "M08", "type": "Verhaal van de studio", "onderwerp": "Een naam, geen nummer", "kop": "Een naam, geen nummer.", "tekst": "Een persoonlijke mail over waarom jullie kleinschalig trainen, met de quote van een sporter, Source35 en drie stappen om te beginnen.", "punten": ["Echte quote van een sporter", "Source35 uitgelegd", "Zo begin je in drie stappen"]}
+ ],
+ "refs": {"ads": ["P35", "P22", "P02", "P12", "P23", "P16"], "mails": ["M12", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
