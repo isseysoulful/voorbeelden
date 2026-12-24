@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "lafeve-jhebv",
+ "merk": "la Fève",
+ "domein": "la-feve.nl",
+ "lead_id": "SP-la-feve.nl",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#9d6914",
+ "kop": "Zes advertenties voor la Fève, klaar om te testen.",
+ "kop_kort": "Bonbons uit het atelier in Meerssen, sinds 2010, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team la Fève, een meester-chocolatier die als kok begon, tien Michelin-sterrenkoks die elk een bonbon met jullie maakten, een winnaar van De lekkerste bonbon van Nederland en een webshop die binnen 1 tot 5 werkdagen levert: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "bonbons en chocolade van Valrhona-chocolade, uit het eigen winkelatelier in Meerssen en via de webshop",
+ "product": {
+  "naam": "la Fève",
+  "tekst": "Hetzelfde atelier, zes verschillende redenen om een doos te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 24-12-2026 drie actieve advertenties van la Fève die naar Instagram linken in plaats van naar de webshop.",
+ "waarom_jullie": "Een chocolaterie die in 2010 werd opgericht door meester-chocolatier Geert-Jan Heesterbeek en Mirelle Haex, met een eigen winkelatelier in Meerssen, de Sterrenbonbons van tien Michelin-sterrenkoks en een webshop met een breed assortiment.",
+ "kans": "De advertenties die nu draaien sturen mensen naar Instagram, terwijl de webshop alles klaar heeft staan: van Sterrenbonbons tot vegan bonbons, met levering binnen 1 tot 5 werkdagen. Advertenties die rechtstreeks naar de producten gaan en een nieuwsbrief met een duidelijke reden om je in te schrijven liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Eerst kok, toen patissier, nu chocolatier.", "invalshoek": "de maker", "vraag": "Wie maakt deze bonbons?", "waarom": "Geert-Jan in het atelier met een plank bonbons, met een Instagram-poll erbij: in één hap of in twee? Zijn verhaal van kok naar chocolatier staat op jullie over-ons-pagina."},
+  {"fase": "TOF", "ref": "N02", "titel": "Stop hem in één keer in uw mond.", "invalshoek": "het gevoel", "vraag": "Wat maakt een la Fève bonbon anders?", "waarom": "Jullie eigen uitleg van de homepage, groot gebracht: SMAAK in goud achter twee ge-airbrushte bonbons op zwart, de kleuren van jullie site."},
+  {"fase": "MOF", "ref": "N09", "titel": "Tien koks. Tien bonbons. Eén doos.", "invalshoek": "transparantie", "vraag": "Wat zijn Sterrenbonbons?", "waarom": "Het verhaal achter de Sterrenbonbons in drie korte regels met jullie bonbons ertussen, en de open doos van 10 stuks voor € 19,95 eronder."},
+  {"fase": "MOF", "ref": "N14", "titel": "Deze bonbon won De lekkerste bonbon van Nederland.", "invalshoek": "kenmerken", "vraag": "Wat zit erin?", "waarom": "De winnende bonbon met lijntjes naar wat erin zit: limoncello, verse frambozen, marshmallow van wilde rode roos, ge-airbrushte pure chocolade. Met prijs en knop."},
+  {"fase": "BOF", "ref": "N16", "titel": "Op visite? Neem De Hemelse verleiding mee.", "invalshoek": "cadeau", "vraag": "Wat neem ik mee?", "waarom": "De doos met strik als cadeau-moment, met briefjes in jullie eigen sierletter: drie smaken uit de doos en 15 stuks voor € 24,95."},
+  {"fase": "BOF", "ref": "N17", "titel": "Online besteld, binnen 1 tot 5 werkdagen bij u.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het?", "waarom": "De levertijd van jullie productpagina's in de kop, met een prijskaartje aan de Maastrichtse Kus: 2 stuks in een magneetdoosje voor € 7,50."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Eerst kok, toen chocolatier", "kop": "Eerst kok, toen chocolatier", "tekst": "Een mail over Geert-Jan: van de keuken van Toine Hermsen naar het atelier, de Sterrenbonbons en drie dozen uit het atelier met prijs.", "punten": ["Het verhaal van Geert-Jan", "Tien sterrenkoks, tien bonbons", "Drie dozen met prijs"]},
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Sterrenbonbons, een Bellini en vegan", "kop": "Sterrenbonbons", "tekst": "Een mail in zwart, goud en licht: de Sterrenbonbons, de Maastrichtse Kus en de vegan Grand Cru bonbons in drie blokken met stickers.", "punten": ["Sterrenbonbons € 19,95", "Maastrichtse Kus € 7,50", "Vegan bonbons € 9,95"]}
+ ],
+ "refs": {"ads": ["P07", "P19", "P34", "P02", "P10", "P24"], "mails": ["M08", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
