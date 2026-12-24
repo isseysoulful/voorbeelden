@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "jansenhovenier-5z25b",
+ "merk": "Jansen Hoveniers",
+ "domein": "jansenhoveniers.nl",
+ "lead_id": "SP-jansenhoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#117735",
+ "prijzen": "zichtbaar",
+ "kop": "Zes advertenties voor Jansen Hoveniers, klaar om te testen.",
+ "kop_kort": "Jansen Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen tussen Alkmaar, Haarlem en Amsterdam die aan een nieuwe of vernieuwde tuin denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Jansen Hoveniers, sinds 1934 tuinen vanuit Markenbinnen, nu met de derde generatie, een eigen ontwerpstudio en een showtuin waar mensen materialen echt kunnen zien en voelen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg, renovatie en onderhoud uit Markenbinnen",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een werkaanvraag te doen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar veel advertenties van jullie, maar op dit moment draait er geen. Op de site vond ik ook geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1934 een familiebedrijf in Markenbinnen, nu in de derde generatie, met een eigen tuinontwerpstudio, een showtuin en een groencentrum van ruim 1.000 m².",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, en op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een werkaanvraag doet.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "1934 begon het.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Eén groot jaartal en jullie hele team voor de bussen: een familiebedrijf in de derde generatie zegt meer dan elke slogan."},
+  {"fase": "TOF", "ref": "N02", "titel": "Uw tuin: een wildernis. Weer genieten.", "invalshoek": "het gevoel", "vraag": "Herken ik mezelf hierin?", "waarom": "Het woord 'wildernis' komt van jullie renovatiepagina. Doorgestreept en vervangen door wat mensen eigenlijk willen, met een van jullie vernieuwde tuinen eronder."},
+  {"fase": "MOF", "ref": "N05", "titel": "Achtertuin Volendam, voor en na.", "invalshoek": "voor en na", "vraag": "Wat kunnen ze met mijn tuin?", "waarom": "De voor- en na-foto van jullie eigen projectpagina boven elkaar, met wat er veranderde: keramische tegels, een verhoogde vlonder en zweeds rabat."},
+  {"fase": "MOF", "ref": "N09", "titel": "Eerst zien en voelen, dan pas kiezen.", "invalshoek": "kenmerken", "vraag": "Hoe weet ik wat ik kies?", "waarom": "Jullie showtuin met handgeschreven labels: sierbestrating in het echt, beplanting en vrij toegankelijk zolang jullie open zijn. Dat heeft niet elke hovenier."},
+  {"fase": "BOF", "ref": "N12", "titel": "Waarom Jansen Hoveniers?", "invalshoek": "redenen", "vraag": "Waarom zij en niet een ander?", "waarom": "Een notitie met vijf redenen die allemaal op jullie site staan: sinds 1934, eigen ontwerpstudio, showtuin en groencentrum, eigen vrachtwagen en VHG-garantie."},
+  {"fase": "BOF", "ref": "N17", "titel": "Onderhoud is behoud.", "invalshoek": "zekerheid", "vraag": "Blijft mijn tuin zo mooi?", "waarom": "Jullie eigen zin als kop en een label met de keuzes voor onderhoud: wekelijks, maandelijks, halfjaarlijks of alleen in voor- en najaar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Een tuin waar u jaren plezier van heeft", "kop": "Een tuin waar u jaren plezier van heeft.", "tekst": "Een welkomstmail met een grote kop, jullie ontwerpstudio, vier projecten, de showtuin en jullie cijfers in het kort.", "punten": ["Eigen ontwerpstudio", "Vier projecten", "1934, 3e generatie, 1.000 m²"]},
+  {"ref": "M05", "type": "Onderhoud", "onderwerp": "Een verzorgde tuin, het hele jaar", "kop": "Een verzorgde tuin, het hele jaar.", "tekst": "Een mail over tuinonderhoud: vier ritmes om uit te kiezen, losse klussen en onderhoud voor bedrijven.", "punten": ["Kies uw ritme", "Ook losse klussen", "Ook voor bedrijven"]}
+ ],
+ "refs": {"ads": ["P13", "P11", "P15", "P01", "P09", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
