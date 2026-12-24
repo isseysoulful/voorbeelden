@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "maclean-5x3yh",
+ "merk": "Maclean Tuinen",
+ "domein": "macleantuinen.nl",
+ "lead_id": "SP-macleantuinen.nl",
+ "lane": "verbouw",
+ "accent": "#006649",
+ "kop": "Zes advertenties voor Maclean Tuinen, klaar om te testen.",
+ "kop_kort": "Maclean Tuinen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die over een nieuwe tuin nadenken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Maclean Tuinen, een familiebedrijf van vader en zoon, een gratis adviesgesprek bij mensen thuis en een 3D-ontwerp waar je doorheen wandelt: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit 't Harde",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een adviesgesprek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één advertentie van jullie uit december 2025, en nu draait er geen. Op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf van vader Henri en zoon Scott sinds 2018, met een gratis adviesgesprek bij mensen thuis, een 3D-tuinontwerp en 5 van 5 uit 24 reviews op de eigen site.",
+ "kans": "Een tuin kiest iemand niet in een week, en op dit moment draaien er geen advertenties. Zes verschillende redenen houden jullie in beeld tot iemand een adviesgesprek aanvraagt, en een nieuwsbrief houdt oriënteerders warm tot het voorjaar.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Elk moment van de dag in je eigen tuin.", "invalshoek": "het gevoel", "vraag": "Wat levert een nieuwe tuin me op?", "waarom": "Vier tegels uit jullie projecten, van ochtend tot samen 's avonds, met jullie eigen zin over het ochtendlicht en de avondverlichting."},
+  {"fase": "TOF", "ref": "N06", "titel": "Vader Henri en zoon Scott.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Het familiebedrijf voorop, met daaronder wat jullie doen: ontwerp in 3D, aanleg en onderhoud."},
+  {"fase": "MOF", "ref": "N15", "titel": "1. Advies 2. Ontwerp 3. Aanleg", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Jullie werkwijze in drie grote woorden met een foto ertussen: Scott, een 3D-ontwerp en een opgeleverde tuin."},
+  {"fase": "MOF", "ref": "N14", "titel": "Een tuin in Hoofddorp, van dichtbij.", "invalshoek": "kenmerken", "vraag": "Wat zit er in zo'n tuin?", "waarom": "Eén foto uit het project in Hoofddorp met aantekeningen uit jullie eigen projectverslag: olijfboom, Douglashout, In-Lite verlichting en Carrara grind."},
+  {"fase": "BOF", "ref": "N17", "titel": "Gratis advies, bij jou thuis.", "invalshoek": "zekerheid", "vraag": "Wat kost het om te beginnen?", "waarom": "Het adviesgesprek zoals het op jullie site staat: Scott komt langs, ongeveer negentig minuten, zonder kosten. Met de knop naar het formulier."},
+  {"fase": "BOF", "ref": "N12", "titel": "5/5 uit 24 reviews.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie score groot in beeld, met een echte review van Hermen Schuttert en een foto van jullie werk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom", "onderwerp": "Wat onze klanten zeggen", "kop": "Wat onze klanten zeggen", "tekst": "Een welkomstmail met vier echte reviews als handgeschreven notitie, elk naast een foto van jullie werk, en daarna het 3D-tuinontwerp.", "punten": ["Echte reviews met naam", "Eerst zien, dan aanleggen", "Familiebedrijf sinds 2018"]},
+  {"ref": "M01", "type": "Werkwijze", "onderwerp": "Je droomtuin, stap voor stap", "kop": "Je droomtuin, stap voor stap", "tekst": "Een mail die de werkwijze laat zien: advies bij je thuis, 3D-ontwerp en aanleg, een review van A. Jongekrijg, nazorg en het project in Ermelo.", "punten": ["Drie stappen", "Nazorgbezoek", "Project Ermelo"]}
+ ],
+ "refs": {"ads": ["P29", "P23", "P34", "P02", "P22", "P19"], "mails": ["M03", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
