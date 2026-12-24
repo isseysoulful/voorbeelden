@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "kanters-xw3sj",
+ "merk": "Kanters Hoveniers",
+ "domein": "kantershoveniers.nl",
+ "lead_id": "SP-kantershoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#33463B",
+ "kop": "Zes advertenties voor Kanters Hoveniers, klaar om te testen.",
+ "kop_kort": "Kanters Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin denken of hun tuin goed onderhouden willen hebben, gemaakt met projectfoto's, de teamfoto en informatie van jullie eigen site.",
+ "noot": "Hoi Guus en team, precisie als uitgangspunt, een eigen tuinontwerper met 3D-visualisaties en een Nederlands kampioenschap tuinaanleg in de achtergrond: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud door Kanters Hoveniers",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een kennismaking aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan drie advertenties van september tot december 2026, alle drie met dezelfde boodschap ('Nieuw huis? Tijd voor een nieuwe tuin'). De 3D-visualisaties en de projecten op jullie site kwam ik er niet in tegen, en een nieuwsbrief-inschrijving vond ik op de site ook niet.",
+ "waarom_jullie": "Jong, ervaren hoveniersbedrijf met een eigen tuinontwerper, 3D-visualisaties, één vast aanspreekpunt bij de aanleg, onderhoud in alle seizoenen en advies over klimaatadaptieve tuinen.",
+ "kans": "Een tuin kiest iemand niet in een week. Zes verschillende redenen houden jullie in beeld tot iemand een kennismaking aanvraagt, en een nieuwsbrief houdt oriënteerders en onderhoudsklanten warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eén vast aanspreekpunt.", "invalshoek": "de mensen", "vraag": "Met wie heb ik te maken?", "waarom": "De teamfoto over het hele beeld, met de woorden eromheen. Wat jullie op de site belooft, één aanspreekpunt het hele traject, gekoppeld aan de gezichten die het doen."},
+  {"fase": "TOF", "ref": "N02", "titel": "Een standaard tuin. Uw tuin.", "invalshoek": "anders dan anders", "vraag": "Krijg ik een tuin uit de catalogus?", "waarom": "'Weg van de standaard' staat op jullie over-ons-pagina. Hier letterlijk doorgestreept en met de hand vervangen, boven de landelijke tuin met veranda."},
+  {"fase": "MOF", "ref": "N15", "titel": "Een natuurlijke tuin, in drie keuzes.", "invalshoek": "het ontwerp uitgelegd", "vraag": "Hoe denken ze na over een tuin?", "waarom": "Het project Natuurlijke tuin met de drie keuzes uit jullie eigen projecttekst eronder: oude kasseien, een strakke betonvloer en bosbeplanting met weinig kleur en veel structuur."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in een Kanters-tuin zit.", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies?", "waarom": "Alles wat jullie bieden als etiket: ontwerp aan tafel, 3D-visualisatie, uitvoering op de millimeter, één aanspreekpunt, duurzame materialen, klimaatadvies en onderhoud, met een van jullie 3D-beelden eronder."},
+  {"fase": "BOF", "ref": "N06", "titel": "Getraind als Nederlands kampioen tuinaanleg.", "invalshoek": "vakmanschap", "vraag": "Zijn ze echt goed?", "waarom": "Het Nederlands kampioenschap tuinaanleg van de EuroSkills-pagina, met het grote woord achter een foto van het werk met de waterpas. Bewijs in plaats van een belofte."},
+  {"fase": "BOF", "ref": "N12", "titel": "Uw tuin klaar voor de zomer?", "invalshoek": "wat klanten zeggen", "vraag": "Hoe is het om met ze te werken?", "waarom": "Een echte beoordeling van jullie contactpagina als Instagram-post bij de landelijke tuin, met de uitnodiging om nu de kennismaking te plannen zodat het ontwerp er in het voorjaar staat."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom", "onderwerp": "Nieuw huis? Zo begint uw tuin", "kop": "Nieuw huis? Zo begint uw tuin", "tekst": "Een welkomstmail in kleurblokken met stickers in de groen- en geeltinten van jullie site: het gesprek aan tafel, het ontwerp in 3D, werken op de millimeter en één aanspreekpunt.", "punten": ["Eerst in 3D", "Op de millimeter", "Eén aanspreekpunt"]},
+  {"ref": "M06", "type": "Onderhoud", "onderwerp": "Zo blijft uw tuin strak", "kop": "Zo blijft uw tuin strak", "tekst": "Een mail voor onderhoudsklanten met drie kaarten: snoeien, beplanting en klimaatadaptieve maatregelen, afgesloten met een echte klantbeoordeling.", "punten": ["Snoeien", "Beplanting", "Klaar voor hoosbuien"]}
+ ],
+ "refs": {"ads": ["P20", "P11", "P23", "P27", "P19", "P08"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
