@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "aubergedehilve-ju9gx",
+ "merk": "Auberge de Hilver",
+ "domein": "aubergedehilver.nl",
+ "lead_id": "SP-aubergedehilver.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#4B7426",
+ "kop": "Zes advertenties voor Auberge de Hilver, klaar om te testen.",
+ "kop_kort": "Jullie hotel aan de bosrand, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Auberge de Hilver, een kleinschalig 4-sterren hotel aan de bosrand, met een familiekamer met stapelbed, deluxe kamers met whirlpool en de Efteling en Beekse Bergen om de hoek. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde hotel",
+ "product": {
+  "naam": "De kamers, de arrangementen en de omgeving",
+  "tekst": "Hetzelfde hotel, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu alleen vacature-advertenties van Werken bij Auberge de Hilver. Advertenties voor gasten, voor de kamers of de arrangementen, kwam ik niet tegen.",
+ "waarom_jullie": "Een kleinschalig 4-sterren hotel aan de bosrand tussen Tilburg en Eindhoven, met restaurant, café en vier kamertypes, en de Efteling en de Beekse Bergen om de hoek.",
+ "kans": "Jullie site heeft genoeg om mee te adverteren: het Romantiek-pakket, Bourgondisch Brabant, de familiekamer en de Winter Efteling en Light Safari van deze winter. Elk daarvan kan een eigen advertentie krijgen. En een nieuwsbrief laat gasten rechtstreeks terugboeken (er is nu geen aanmelding op de site).",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eerst het bos in. Dan de haard.", "invalshoek": "het gevoel", "vraag": "Waarom hier een nachtje weg?",
+   "waarom": "Jullie restaurant met de open haard over het hele beeld, met de winterse wandelingen die direct vanaf het hotel beginnen. Geen prijs, geen kaartje, alleen het gevoel van een winterweekend aan de bosrand."},
+  {"fase": "TOF", "ref": "N05", "titel": "Een nachtje weg bij de Efteling?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is er een hotel vlak bij de Efteling?",
+   "waarom": "Een vraag die mensen deze winter googelen, beantwoord met twee meldingen op een telefoon: de Winter Efteling tot 31 januari en de Beekse Bergen Light Safari tot 28 februari, allebei om de hoek volgens jullie site."},
+  {"fase": "MOF", "ref": "N09", "titel": "32 m² deluxe kamer met whirlpool-ligbad en eigen terras.", "invalshoek": "transparantie", "vraag": "Wat krijg ik in een deluxe kamer?",
+   "waarom": "Eén groot getal van jullie kamerpagina met de foto van de deluxe kamer: Hästens boxsprings, een elektrische sfeerhaard en vanaf €99 per nacht met ontbijt."},
+  {"fase": "MOF", "ref": "N14", "titel": "Aan de kids heb je hier geen kind.", "invalshoek": "kenmerken", "vraag": "Is dit een hotel voor ons gezin?",
+   "waarom": "Jullie eigen zin van de kamerpagina als kop, met een handgeschreven pijltje naar het steigerhouten stapelbed. Eronder de prijs van €124 en wat er op het park te doen is."},
+  {"fase": "BOF", "ref": "N10", "titel": "Even tijd voor elkaar.", "invalshoek": "alles-in-één", "vraag": "Wat zit er in het Romantiek-pakket?",
+   "waarom": "Een prijskaartje op jullie foto met de rozen op bed: wat er in het pakket zit en dat het €59 extra per kamer kost. Zo weet een stel meteen wat het krijgt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Boeken via een boekingssite, rechtstreeks bij ons.", "invalshoek": "zekerheid", "vraag": "Waar boek ik het voordeligst?",
+   "waarom": "Een doorgestreepte kop in jullie groen: niet via een boekingssite, maar rechtstreeks voor de laagste prijs, zoals jullie site belooft. Met het getal van jullie eigen site: 67% van de gasten boekt al rechtstreeks."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Het bos begint bij de deur", "kop": "Het bos begint bij de deur.",
+   "tekst": "Een mail die opent met een grote kop en jullie terras aan de tuin, vier kamertypes met vanafprijs, het restaurant met de open haard en het ontbijt.",
+   "punten": ["Vier kamertypes met prijs", "Restaurant na de wandeling", "Rechtstreeks boeken voor de laagste prijs"]},
+  {"ref": "M05", "type": "Arrangementen", "onderwerp": "Bourgondisch Brabant", "kop": "Bourgondisch Brabant.",
+   "tekst": "Het Bourgondisch Brabant-pakket als verblijf in vier momenten (aankomst, avond, nacht, ochtend), daarna het Romantiek-pakket, de familiekamer en het eigen terrasje van de deluxe kamers.",
+   "punten": ["Je verblijf in vier momenten", "Drie manieren om te boeken", "Eigen terrasje bij deluxe"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P13", "P01", "P24", "P11"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
