@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "balancepanning-9f5w6",
+ "merk": "Sportcenter Balance",
+ "domein": "balancepanningen.nl",
+ "lead_id": "SP-balancepanningen.nl",
+ "lane": "fitness",
+ "accent": "#f58220",
+ "kop": "Zes advertenties voor Sportcenter Balance, klaar om te testen.",
+ "kop_kort": "Sportcenter Balance in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Panningen en Peel en Maas, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sportcenter Balance, wat opvalt op jullie site is hoeveel er onder één dak zit: fitness, live groepslessen, eGym, spinning in zeven zones en fysiotherapie, met een 4,9 uit 800+ klantreviews. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcenter aan de Kennedylaan",
+ "product": {
+  "naam": "Sportcenter Balance",
+  "tekst": "Hetzelfde sportcenter in Panningen, zes verschillende redenen om een proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportcenter in Panningen sinds 2008, acht keer winnaar van een Dutch Fitness Award, met een 4,9 uit 800+ klantreviews en fitness, groepslessen, eGym en fysiotherapie onder één dak.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik nu geen actieve advertenties, en op de site geen inschrijving voor een nieuwsbrief, terwijl de actie 'Sport gratis tot maart 2027' en jullie reviews goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Elke les een feestje", "invalshoek": "het gevoel", "vraag": "Is sporten hier leuk?", "waarom": "Jullie eigen zin over de groepslessen als kop, met drie bogen vol foto's uit HIIT the Club en de groepszaal."},
+  {"fase": "TOF", "ref": "P23", "titel": "Weinig tijd? Train in 30 minuten", "invalshoek": "probleem en oplossing", "vraag": "Heb ik hier wel tijd voor?", "waarom": "Het probleem dat veel mensen noemen, met de eGym FITcircle als antwoord: een grote foto en drie kleine die laten zien hoe het werkt."},
+  {"fase": "MOF", "ref": "P13", "titel": "4,9 op basis van 800+ klantreviews", "invalshoek": "bewijs", "vraag": "Is het er echt goed?", "waarom": "Jullie reviewscore als één groot getal over een foto van een coach, met een echte review van jullie site eronder."},
+  {"fase": "MOF", "ref": "P12", "titel": "Betaal niet 13x per jaar", "invalshoek": "vergelijken", "vraag": "Wat betaal ik echt?", "waarom": "Een omgekeerde kop over betalen per 4 weken, naar jullie eigen uitleg dat jullie per maand rekenen, met drie dingen die er gratis bij zitten."},
+  {"fase": "BOF", "ref": "P09", "titel": "Sport gratis tot maart 2027", "invalshoek": "een goede deal", "vraag": "Wat kost het om te beginnen?", "waarom": "Jullie actie als een notitie op de telefoon, met de voorwaarden van de actiepagina en een foto van de nieuwe spinningzaal."},
+  {"fase": "BOF", "ref": "P27", "titel": "Alles in één abonnement", "invalshoek": "alles-in-één", "vraag": "Wat zit erin?", "waarom": "All in Premium als etiket: wat er in het abonnement zit, met de prijs en voorwaarden zoals op jullie site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Welkom bij Sportcenter Balance", "kop": "Welkom bij Sportcenter Balance.", "tekst": "Een welkomstmail voor nieuwe sporters: drie iconen (awards, schema op maat, begeleiding), de drie abonnementen met echte prijzen, een review en de spinningzaal.", "punten": ["Drie abonnementen met prijs", "Echte review", "Spinning in zeven zones"]},
+  {"ref": "M03", "type": "Notities bij foto's", "onderwerp": "Waar onze leden voor komen", "kop": "Waar onze leden voor komen.", "tekst": "Een mail met drie echte reviews als handgeschreven notities naast jullie foto's, de cijfers van Balance, de eGym FITcircle en Reformer Pilates bij HIIT the Club.", "punten": ["Drie echte reviews", "4,9, 8x en 2008 in cijfers", "eGym en Reformer Pilates"]}
+ ],
+ "refs": {"ads": ["P22", "P23", "P13", "P12", "P09", "P27"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
