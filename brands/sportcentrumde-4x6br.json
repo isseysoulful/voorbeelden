@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "sportcentrumde-4x6br",
+ "merk": "Sportcentrum Delta",
+ "domein": "sportcentrumdelta.nl",
+ "lead_id": "SP-sportcentrumdelta.nl",
+ "lane": "fitness",
+ "accent": "#AA1827",
+ "kop": "Zes advertenties voor Sportcentrum Delta, klaar om te testen.",
+ "kop_kort": "Sportcentrum Delta in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor sporters in Terneuzen en Hulst, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Delta, wat opvalt op jullie site is hoe persoonlijk het is: een intake, een schema op maat, een coach op de vloer en de Milon Cirkel in 35 minuten, met een geschiedenis die in 1969 begon als judoschool. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die meer van die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde twee vestigingen",
+ "product": {
+  "naam": "Sportcentrum Delta",
+  "tekst": "Dezelfde vestigingen in Terneuzen en Hulst, zes verschillende redenen om een gratis proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu 7 advertenties van jullie, allemaal met dezelfde oproep 'Vraag nu alle info aan!' en een leadformulier. De Milon Cirkel, de coaches op de vloer en jullie geschiedenis zag ik er niet in terug.",
+ "waarom_jullie": "Een persoonlijke sportschool in Terneuzen en Hulst, al meer dan 55 jaar in Zeeuws-Vlaanderen, met begeleiding op de vloer, de Milon Cirkel, Five, groepslessen, personal training en vechtsport.",
+ "kans": "Jullie advertenties vragen nu allemaal om info aan te vragen. Andere hoeken (weinig tijd, niet weten waar je begint, begeleiding, de geschiedenis) en een nieuwsbrief voor nieuwe aanvragen kunnen meer van jullie aanbod laten werken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P11",
+   "titel": "Uren in de sportschool? 35 minuten.",
+   "invalshoek": "weinig tijd",
+   "vraag": "Heb ik daar wel tijd voor?",
+   "waarom": "Het bezwaar doorgestreept en vervangen door jullie Milon-belofte: 35 minuten, twee keer per week, op jullie foto van een lid aan de Milon."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P07",
+   "titel": "Waarom sport je nu nog niet?",
+   "invalshoek": "herkenning",
+   "vraag": "Waar moet ik beginnen?",
+   "waarom": "Een Instagram-vraagsticker met twee bekende antwoorden, en jullie antwoord eronder: intake, schema op maat en een coach op de vloer."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P08",
+   "titel": "Nooit alleen op de vloer",
+   "invalshoek": "begeleiding",
+   "vraag": "Sta ik daar straks alleen?",
+   "waarom": "Jullie foto van een coach die meetraint, als Instagram-post, met jullie eigen zin dat je bij Delta niet zomaar zelfstandig tussen apparaten sport."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P22",
+   "titel": "Begonnen als judoschool in 1969",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zijn jullie eigenlijk?",
+   "waarom": "Drie bogen met judo, een groepsles en de Milon Cirkel: van judoschool in 1969 naar alles wat Delta nu doet."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P16",
+   "titel": "Alleen sporten of bij Delta",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Wat krijg ik bij Delta wat ik alleen niet heb?",
+   "waarom": "Links wat alleen sporten lastig maakt, rechts jullie foto van een coach met een lid, en de gratis proefles als knop."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P27",
+   "titel": "Wat zit er in Delta?",
+   "invalshoek": "alles op een rij",
+   "vraag": "Wat krijg ik precies?",
+   "waarom": "Jullie kenmerken als etiket: sinds 1969, twee vestigingen, Milon in 35 minuten, altijd een coach, schema op maat en een gratis proefles."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Start in stappen",
+   "onderwerp": "Zo begin je bij Delta",
+   "kop": "Zo begin je bij Delta.",
+   "tekst": "Een mail voor nieuwe aanvragen: de start in vier stappen met jullie foto's (kennismaking, intake, schema, coach op de vloer) en de Milon Cirkel voor wie weinig tijd heeft.",
+   "punten": [
+    "Start in vier stappen",
+    "Milon voor weinig tijd",
+    "Gratis proefles"
+   ]
+  },
+  {
+   "ref": "M02",
+   "type": "Het verhaal",
+   "onderwerp": "Het begon met een kleine judoschool",
+   "kop": "Het begon met een kleine judoschool.",
+   "tekst": "Een redactionele mail over 55 jaar Delta: van de judoschool van Staf de Moor tot fitness, groepslessen, Milon en Five in Terneuzen en Hulst.",
+   "punten": [
+    "Toen en nu",
+    "Persoonlijke aandacht",
+    "Gratis proefles"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P07",
+   "P08",
+   "P22",
+   "P16",
+   "P27"
+  ],
+  "mails": [
+   "M01",
+   "M02"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

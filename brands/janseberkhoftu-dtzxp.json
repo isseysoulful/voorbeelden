@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "janseberkhoftu-dtzxp",
+ "merk": "Janse & Berkhof Tuinen",
+ "domein": "janseberkhoftuinen.nl",
+ "lead_id": "SP-janseberkhoftuinen.nl",
+ "lane": "verbouw",
+ "accent": "#546A55",
+ "kop": "Zes advertenties voor Janse & Berkhof Tuinen, klaar om te testen.",
+ "kop_kort": "Janse & Berkhof Tuinen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Barneveld, Ede en Utrecht die aan een nieuwe tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Janse & Berkhof Tuinen, een vuurplaats aan de bomenrij, een stadstuin met oude scheepsballast en een derde plek als duurzaamste hovenier van Nederland: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Duurzame tuinen uit Barneveld",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 48 advertenties van jullie uit september en oktober, maar op 24 december liep er geen enkele meer. Op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een middelgroot hoveniersbedrijf uit Barneveld dat duurzame tuinen ontwerpt, aanlegt en onderhoudt, partner is van NL Greenlabel en als nummer drie duurzaamste hovenier van Nederland werd gekozen.",
+ "kans": "Jullie adverteerden dit najaar al, dus de basis staat. Een tuin laat iemand niet in een week aanleggen: zes verschillende redenen en een nieuwsbrief houden jullie in beeld tot het voorjaar, wanneer mensen de schop in de grond willen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Laat die lange avonden rond het vuur maar komen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "De zin van jullie eigen projectpagina bij de tuin met vuurplaats, met plakbriefjes over wat die tuin bijzonder maakt: stapstenen, een vijver voor vogels en privacy zonder planken."},
+  {"fase": "TOF", "ref": "N06", "titel": "Gemaakt om buiten te zijn.", "invalshoek": "de makers", "vraag": "Wie maakt mijn tuin?", "waarom": "Jullie eigen woorden van de over-ons-pagina als melding op een telefoon, over de foto van het team voor het pand: mensen kiezen een hovenier om wie er komt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Een stadstuin in Nijkerk, van dichtbij.", "invalshoek": "transparantie", "vraag": "Wat voor tuinen maken ze?", "waarom": "Handgeschreven pijlen op de mediterrane stadstuin naar wat jullie site erover vertelt: Scorio Bricks van oude scheepsballast, drie loungeplekken en lavendel."},
+  {"fase": "MOF", "ref": "N12", "titel": "Nummer 3 duurzaamste hovenier van Nederland.", "invalshoek": "bewijs", "vraag": "Waarom zij en niet een ander?", "waarom": "Eén groot getal over een van jullie zwemvijvers: de derde plek die jullie zelf op de homepage noemen, met NL Greenlabel en elektrisch gereedschap eronder."},
+  {"fase": "BOF", "ref": "N17", "titel": "Waar u op kunt rekenen.", "invalshoek": "zekerheid", "vraag": "Waar ben ik aan toe?", "waarom": "Een notitie met vier zekerheden van jullie site: reactie binnen twee werkdagen, eerst een schets, een offerte vooraf en één aanspreekpunt."},
+  {"fase": "BOF", "ref": "N10", "titel": "Wat zoekt u voor uw tuin?", "invalshoek": "alles in één", "vraag": "Kunnen jullie dit ook?", "waarom": "Een als-dan-schema met jullie eigen foto's: nieuwe tuin naar ontwerp en aanleg, een jungle naar eenmalig onderhoud, nooit meer omkijken naar een vast ritme."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Een beetje meer natuur", "kop": "Een beetje meer natuur", "tekst": "Een welkomstmail die opent met een grote kop en een luchtfoto, de werkwijze in vier stappen, Dirk-Jan, Jan en Tom en jullie team van specialisten.", "punten": ["Van idee tot tuin in vier stappen", "De drie gezichten erachter", "Regenwater en wadi"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Vier tuinen om bij weg te dromen", "kop": "Vier tuinen om bij weg te dromen", "tekst": "Een mail met vier van jullie projecten in een fotoraster: de vuurplaats, de stadstuin in Nijkerk, de landschapstuin en het recreatiepark in Voorthuizen.", "punten": ["Vier projecten, vier verhalen", "Vijvers en zwemvijvers", "Particulier en zakelijk"]}
+ ],
+ "refs": {"ads": ["P10", "P05", "P01", "P13", "P09", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
