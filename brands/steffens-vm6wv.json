@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "steffens-vm6wv",
+ "merk": "Steffens Hoveniers",
+ "domein": "steffenshoveniers.nl",
+ "lead_id": "SP-steffenshoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#277B17",
+ "kop": "Zes advertenties voor Steffens Hoveniers, klaar om te testen.",
+ "kop_kort": "Steffens Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Diepenveen en Deventer die aan een nieuwe tuin of tuinonderhoud denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Steffens, in 2014 begonnen als eenmanszaak en nu een team dat al 615 tuinen heeft gerealiseerd: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg, onderhoud en houtwerk vanuit Diepenveen",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een tuinafspraak te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar veel advertenties van jullie, de klantadvertenties steeds met dezelfde uitnodiging om een tuinafspraak te plannen. Projecten, onderhoud en de reviews van jullie klanten komen er weinig in terug. Op de site zag ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 2014 in Diepenveen, ontwerp, aanleg, onderhoud en eigen houtwerk, 615 tuinen gerealiseerd, lid van VHG en klanten die over jullie mannen schrijven dat ze altijd blij thuiskomen.",
+ "kans": "Jullie adverteren al, dus het bereik is er. Zes verschillende redenen in plaats van één uitnodiging houden Steffens in beeld tot iemand een afspraak plant, en een nieuwsbrief houdt onderhoudsklanten en offerte-aanvragers warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Tuinen om trots op te zijn.", "invalshoek": "het gevoel", "vraag": "Wat levert een nieuwe tuin op?", "waarom": "Een simpele som: een sip gezicht plus jullie eigen vijverterras is een blij gezicht. Jullie eigen slogan eronder, verder geen uitleg nodig."},
+  {"fase": "TOF", "ref": "N01", "titel": "Blij thuiskomen in je eigen tuin.", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het om met Steffens te werken?", "waarom": "Twee echte reviews van jullie site als meldingen op een telefoon: de woorden van klanten, niet die van het bedrijf."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eén team. Van schets tot oplevering.", "invalshoek": "hoe het werkt", "vraag": "Wie doet wat?", "waarom": "Jullie dronefoto van een aangelegde tuin met één grote kop: ontwerp, aanleg en onderhoud door hetzelfde team, al 615 tuinen."},
+  {"fase": "MOF", "ref": "N05", "titel": "Wat valt er onder tuinonderhoud?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat doet een hovenier aan onderhoud?", "waarom": "De vraag die mensen googelen, met het antwoord van jullie onderhoudspagina op een label: gazon, snoeiwerk en onkruidvrije paden, eenmalig of periodiek."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud in één hand.", "invalshoek": "alles-in-één", "vraag": "Moet ik meerdere bedrijven regelen?", "waarom": "Een hovenier van jullie aan het werk met eronder de drie diensten als foto's: alles bij één bedrijf, met korte lijnen."},
+  {"fase": "BOF", "ref": "N17", "titel": "We bellen je gemiddeld binnen 24 uur terug.", "invalshoek": "zekerheid", "vraag": "Hoe snel hoor ik iets?", "waarom": "De belofte van jullie terugbelformulier groot in beeld, met een eigen foto en het VHG-lidmaatschap eronder."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Steffens Hoveniers", "kop": "Welkom bij Steffens Hoveniers", "tekst": "Een welkomstmail met de vier diensten als iconen, het eigen houtwerk, Steffens in cijfers (615 tuinen, 1182 bomen, sinds 2014) en foto's uit jullie werk.", "punten": ["Vier diensten", "Eigen houtwerk", "615 tuinen"]},
+  {"ref": "M03", "type": "Reviews", "onderwerp": "Wat klanten over onze mannen zeggen", "kop": "Wat klanten over onze mannen zeggen.", "tekst": "Drie echte reviews van jullie site als handgeschreven notities bij een foto, daarna onderhoud dat meegroeit en het houtwerk.", "punten": ["Drie echte reviews", "Onderhoud", "Houtwerk"]}
+ ],
+ "refs": {"ads": ["P26", "P05", "P33", "P24", "P23", "P19"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
