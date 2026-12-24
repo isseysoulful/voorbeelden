@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "vlierscheveld-322gk",
+ "merk": "Vliersche Veld",
+ "domein": "vlierscheveld.nl",
+ "lead_id": "SP-vlierscheveld.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#002c62",
+ "kop": "Zes advertenties voor Vliersche Veld, klaar om te testen.",
+ "kop_kort": "8 hectare natuur, twee groepshuizen en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi Anton en Merlin, twee groepsaccommodaties die jullie zoveel mogelijk zelf hebben gebouwd, op een plek waar ooit een varkenshouderij stond, met 8 hectare natuur eromheen. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde plek",
+ "product": {
+  "naam": "De Kastanje (24 personen) en De Eik (20 personen)",
+  "tekst": "Dezelfde plek, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu 14 advertenties van jullie, allemaal met dezelfde kop: \"Laatste vrije winterweekenden!\". Jullie verhaal, de 4.9 uit 121 Google-recensies en het verschil tussen familie, vrienden en zakelijk zag ik daar nog niet terug.",
+ "waarom_jullie": "Een familiebedrijf uit Neede met twee luxe groepsaccommodaties voor 24 en 20 personen, elke slaapkamer met eigen badkamer, op 8 hectare privé natuurterrein, met een 4.9 uit 121 Google-recensies.",
+ "kans": "Op de site zag ik geen nieuwsbrief-aanmelding, terwijl groepen vaak terugkomen en families, vrienden en bedrijven elk een andere reden hebben om te boeken: een welkomstmail en een mail per doelgroep houden die groepen dichtbij.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "8 hectare natuur. Alleen voor jullie.",
+   "invalshoek": "het verlangen",
+   "vraag": "Waarom daar?",
+   "waarom": "Een laadbalk 'Familieweekend laden…' over jullie eigen foto van de vuurplek bij De Eik. Eén belofte uit jullie site: 8 hectare privé natuurterrein."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Eerst een varkenshouderij. Nu dit.",
+   "invalshoek": "de mensen",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Het uitzicht vanaf het terras van De Eik, met jullie eigen verhaal: van varkenshouderij naar twee groepsaccommodaties, zoveel mogelijk zelf gebouwd."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Wat er in De Eik zit.",
+   "invalshoek": "transparantie",
+   "vraag": "Past het bij onze groep?",
+   "waarom": "Lijntjes naar wat een organisator wil weten: 10 slaapkamers met eigen badkamer, een eigen hottub, alles gelijkvloers en een aparte vergaderruimte."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Boek ons niet. Tenzij…",
+   "invalshoek": "de juiste klant",
+   "vraag": "Is dit iets voor ons?",
+   "waarom": "Een omgekeerde kop die meteen de juiste groep aanspreekt: met iedereen onder één dak, en toch ieder een eigen badkamer."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N12",
+   "titel": "Gasten over de entree.",
+   "invalshoek": "bewijs",
+   "vraag": "Klopt het wat ze beloven?",
+   "waarom": "Een echte Google-review van jullie site in een postkader, met jullie 4.9 uit 121 Google-recensies eronder. Niets verzonnen, geen likes."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "De Eik, weekend 2 nachten: € 2.865.",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat kost het?",
+   "waarom": "Een prijskaartje met jullie januari-tarief voor De Eik, aansluitend op jullie huidige winterweekend-advertenties."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Vliersche Veld",
+   "kop": "Samen genieten, midden in de Achterhoek.",
+   "tekst": "Een welkomstmail voor nieuwe aanmeldingen: de twee huizen naast elkaar, jullie cijfers en zo boek je een weekend.",
+   "punten": [
+    "De Kastanje en De Eik",
+    "8 hectare, 4.9 uit 121 recensies",
+    "Zo boek je een weekend"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Per doelgroep",
+   "onderwerp": "Eén plek, drie soorten weekenden",
+   "kop": "Eén plek, drie soorten weekenden.",
+   "tekst": "Een mail per soort groep: familie, vrienden en zakelijk, met de extra's die daarbij passen.",
+   "punten": [
+    "Familieweekend",
+    "Lasergamen en hottub",
+    "Vergaderen in de natuur"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P04",
+   "P33",
+   "P02",
+   "P12",
+   "P08",
+   "P24"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
