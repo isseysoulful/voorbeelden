@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "aertsspeculaas-5dr2v",
+ "merk": "Aerts Speculaas",
+ "domein": "aertsspeculaas.be",
+ "lead_id": "SP-aertsspeculaas.be",
+ "lane": "retail",
+ "accent": "#002949",
+ "kop": "Zes advertenties voor Aerts Speculaas, klaar om te testen.",
+ "kop_kort": "Hetzelfde recept sinds 1927, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Aerts Speculaas, een bakkerij die al sinds 1927 hetzelfde familierecept volgt, met een eigen delicatessenwinkel in Lokeren en een bruine speculaas die erkend is als Vlaams streekproduct: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "ambachtelijke speculaas uit Lokeren, in de eigen winkel, bij delicatessenzaken en via de webshop",
+ "product": {
+  "naam": "Aerts Speculaas",
+  "tekst": "Dezelfde speculaas, zes verschillende redenen om een pak te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vonden we op 24-12-2026 geen eigen advertenties van Aerts Speculaas, en op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een ambachtelijke bakkerij die sinds 1927 volgens het familierecept van Hubert Aerts bakt, zonder kleurstoffen of toegevoegde bewaarmiddelen, met een eigen delicatessenwinkel aan de bakkerij in Lokeren en een bruine speculaas die in 2013 erkend werd als Vlaams streekproduct.",
+ "kans": "Er draaien geen eigen advertenties en er is geen nieuwsbrief, terwijl speculaas iets is wat mensen steeds opnieuw kopen en graag cadeau doen. Advertenties rond de winkel in Lokeren en de geschenkdozen, en een nieuwsbrief voor de vaste klanten, liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Een minuut te laat? Ander koekje.", "invalshoek": "de maker", "vraag": "Wie bakt deze speculaas?", "waarom": "Jullie eigen foto van de bakker aan de bakplaat, met jullie eigen zin van de site: een minuut te vroeg of te laat uit de oven en de smaak is anders."},
+  {"fase": "TOF", "ref": "N04", "titel": "Koffie zonder speculaas? Niet bij ons.", "invalshoek": "herkenning", "vraag": "Is dit iets voor mij?", "waarom": "Een koekje dat het beeld in piept, met een knipoog die iedereen herkent. Klassiek, wit of met amandel, gebakken in Lokeren."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in onze speculaas?", "invalshoek": "transparantie", "vraag": "Waarom is deze speculaas anders?", "waarom": "Plakbriefjes rond een pak klassieke speculaas met wat jullie site zegt: kandijsuiker, kaneel en vanille, een eigen kruidenmengeling en geen kleurstoffen."},
+  {"fase": "MOF", "ref": "N13", "titel": "Recept aangepast? Sinds 1927 hetzelfde.", "invalshoek": "vergelijken", "vraag": "Is dit echt nog ambachtelijk?", "waarom": "Een doorgestreept woord boven jullie oude bakkerijfoto, met het 'Ambachtelijk sinds 1927'-embleem. Het familierecept van Hubert Aerts en de erkenning als streekproduct."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een trommel vol Aerts.", "invalshoek": "cadeau", "vraag": "Wat geef ik cadeau?", "waarom": "Een prijskaartje naast de blikken geschenkdoos uit de shop: € 26,95, met 4 chocoladezoenen en 5 soorten speculaas."},
+  {"fase": "BOF", "ref": "N17", "titel": "Gratis afhalen in onze winkel.", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik het zonder verzendkosten?", "waarom": "Drie boogvensters met jullie winkel in Lokeren. Online bestellen en gratis afhalen, en geen gebroken koekjes onderweg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Wat erin gaat", "onderwerp": "Hetzelfde recept, sinds 1927.", "kop": "Hetzelfde recept, sinds 1927.", "tekst": "Een welkomstmail met het verhaal van het familierecept, de ingrediënten in grote cirkels, de drie klassiekers met prijs en de winkel in Lokeren.", "punten": ["Kandijsuiker, kaneel en amandelen", "Klassiek, amandel en met chocolade", "Langskomen in Lokeren"]},
+  {"ref": "M12", "type": "Seizoenscollectie", "onderwerp": "Iets lekkers om te geven", "kop": "Iets lekkers om te geven", "tekst": "Een geschenkenmail met de drie geschenkdozen in tegels, een raster met prijzen, de geschenkmand op maat en de extra openingsuren rond de feestdagen.", "punten": ["Trommel, rond of luxe", "Geschenkmand op maat in de winkel", "Extra open op 28, 29 en 31 december"]}
+ ],
+ "refs": {"ads": ["P33", "P35", "P10", "P11", "P24", "P22"], "mails": ["M04", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
