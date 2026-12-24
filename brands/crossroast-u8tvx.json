@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "crossroast-u8tvx",
+ "merk": "Cross Roast",
+ "domein": "crossroast.be",
+ "lead_id": "SP-crossroast.be",
+ "lane": "retail",
+ "prijzen": "zichtbaar",
+ "accent": "#9F5244",
+ "kop": "Zes advertenties voor Cross Roast, klaar om te testen.",
+ "kop_kort": "Specialty koffie, wekelijks gebrand in Antwerpen, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Cross Roast, een eigen microbranderij sinds 2013, koffie die elke week vers gebrand wordt, een Winter blend die elk jaar rond kerst terugkomt en een Trilogy Box van de familie Pola: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "specialty koffie uit de eigen microbranderij in Antwerpen, in de Experience Store en via de webshop",
+ "product": {
+  "naam": "Cross Roast",
+  "tekst": "Dezelfde branderij, zes verschillende redenen om een zak koffie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24-12-2026 geen eigen advertenties van Cross Roast, terwijl de webshop een breed assortiment koffie, abonnementen en cadeaus heeft.",
+ "waarom_jullie": "Een microbranderij voor specialty coffee die Tom Helsen en Isabelle Van Echelpoel in december 2013 in Antwerpen openden, met de espressobar Caffe Mundi, de Experience Store en een webshop met koffie die wekelijks gebrand wordt.",
+ "kans": "Er zijn geen eigen Meta-advertenties te zien, terwijl de seizoensblends, de abonnementen en de cadeaubon elk een duidelijke reden geven om te bestellen. Advertenties per reden en een nieuwsbrief waarvan het inschrijfformulier ook in het Nederlands antwoordt liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Rond kerst is hij er weer.", "invalshoek": "het gevoel", "vraag": "Waarom nu?", "waarom": "De Winter blend piept vanaf de rand het beeld in, op jullie merkkleur. Jullie schrijven zelf dat hij elk jaar rond de kerstperiode wordt samengesteld."},
+  {"fase": "TOF", "ref": "N01", "titel": "Jouw focusmodus op zaterdagochtend.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen foto van een pour-over op de weegschaal, met drie focusmodi zoals op een telefoon. Spreekt de thuisbarista aan die jullie Experience Store al bedient."},
+  {"fase": "MOF", "ref": "N05", "titel": "Welke maling voor mijn V60?", "invalshoek": "zoekvraag en antwoord", "vraag": "Welke koffie past bij mijn zetmethode?", "waarom": "Drie vragen die thuisbarista's stellen, met jullie antwoord ernaast: hele bonen of 10 malingen naar keuze, met de House blend vanaf € 8,50."},
+  {"fase": "MOF", "ref": "N10", "titel": "Eén familie, drie koffies.", "invalshoek": "alles in één", "vraag": "Wat zit er in de box?", "waarom": "De Coffee Trilogy Box als Instagram-post van jullie eigen account: F1, SL28 en San Pacho van de familie Pola, 3x 200 g, cuppingscore 88+."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wekelijks gebrand in Antwerpen.", "invalshoek": "varianten", "vraag": "Welke blend kies ik?", "waarom": "De brander in jullie winkel, met drie eigen blends en hun vanafprijs eronder: House blend, Mundi en 2290."},
+  {"fase": "BOF", "ref": "N16", "titel": "Geef geen zak koffie.", "invalshoek": "cadeau", "vraag": "Wat geef ik een koffieliefhebber?", "waarom": "Een omgekeerde kop voor de feestdagen: tenzij je de hele webshop cadeau doet. De cadeaubon gaat van € 5 tot € 250 en is 12 maanden geldig."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Ingrediënten of materialen", "onderwerp": "De Winter blend is er weer", "kop": "De Winter blend is er weer", "tekst": "Een mail over de Winter blend en hoe jullie koffie tot stand komt: selecteren, cuppen en branden in drie cirkels, en vier koffies uit de branderij met prijs.", "punten": ["Van groene boon tot kop", "Winter blend vanaf € 13,20", "Trilogy Box, Kenia en Ethiopië"]},
+  {"ref": "M03", "type": "Favorieten van het team", "onderwerp": "Voor elke koffieliefhebber een cadeau", "kop": "Voor elke koffieliefhebber een cadeau", "tekst": "Een cadeaumail: drie eigen blends met een handgeschreven notitie in jullie eigen woorden, de discovery box en de cadeaubon voor de hele webshop.", "punten": ["House blend, Mundi en 2290", "Discovery box met 6 blends", "Cadeaubon van € 5 tot € 250"]}
+ ],
+ "refs": {"ads": ["P35", "P06", "P16", "P08", "P23", "P12"], "mails": ["M04", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
