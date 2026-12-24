@@ -32,7 +32,7 @@ python3 tools/v9/build_page.py <slug> [--lane=standaard] [--json=pad] [--out=v9.
 Ontbreekt `waarom_jullie` of `kans`, dan valt die regel weg en waarschuwt het script.
 
 ## Pakketten
-`pakketten.json` is een kopie van het concept in `/mnt/project-files/sprint/ws8-pricing/PACKAGES.md` (de pakketten zelf zijn nog niet goedgekeurd). Prijzen veranderen alleen daar en dan hier. Op de pagina staan alleen de vanafprijzen van `email` en `meta`; `pakketten` en `aanbevolen` in `lanes.json` worden niet meer getoond.
+`pakketten.json` is een kopie van het concept in `/mnt/project-files/sprint/ws8-pricing/PACKAGES.md` (de pakketten zelf zijn nog niet goedgekeurd). Prijzen veranderen alleen daar en dan hier. Op de pagina staan alleen de vanafprijzen van `email` en `meta`; `pakketten` en `aanbevolen` in `lanes.json` worden niet meer getoond. Noem nergens op de pagina hoeveel advertenties we per maand maken (Issey, 24-12).
 
 ## Zes advertenties (vanaf 23-12, Issey)
 Standaard zijn er zes advertenties: twee per stap (TOF, MOF, BOF). De pagina past zich aan elk aantal aan (koppen, tijdlijn, lightbox), maar het script waarschuwt als de verdeling niet 2/2/2 is, of als `kop_kort` een ander aantal noemt dan er advertenties zijn (bv. "Vijf redenen…" bij zes advertenties).

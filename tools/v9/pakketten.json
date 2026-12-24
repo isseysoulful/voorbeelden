@@ -3,10 +3,10 @@
   "voetnoot": "Prijzen per maand, excl. btw en excl. advertentiebudget. Advertentiebudget betalen jullie zelf rechtstreeks aan Meta.",
   "pakketten": {
     "email": {"naam": "E-mailmarketing", "prijs": "vanaf €250", "fee": 250, "tekst": "Twee nieuwsbrieven per maand en we houden jullie automatische mails scherp.", "punten": ["2 nieuwsbrieven per maand", "Maandelijkse check van jullie flows", "Kort maandverslag"]},
-    "meta": {"naam": "Meta-advertenties", "prijs": "vanaf €250", "fee": 250, "tekst": "Elke maand nieuwe advertenties, wekelijks bijgestuurd.", "punten": ["4 nieuwe advertenties per maand", "Wekelijks bijsturen", "Maandverslag met wat we hierna testen"]},
-    "essential": {"naam": "Essential", "prijs": "€900", "fee": 900, "tekst": "Advertenties en nieuwsbrief in één hand, met elke maand een gesprek.", "punten": ["4 advertenties en 2 nieuwsbrieven per maand", "Elke maand één automatische mail beter", "Maandelijks gesprek van 30 minuten"]},
-    "growth": {"naam": "Growth", "prijs": "€1.900", "fee": 1900, "tekst": "Een vast testritme voor merken die al verkopen en willen doorgroeien.", "punten": ["8 nieuwe advertenties per maand", "Elke week een nieuwsbrief", "Elke twee weken samen kijken wat werkt"]},
-    "scale": {"naam": "Scale", "prijs": "€4.900", "fee": 4900, "tekst": "Eén vaste partner voor advertenties, e-mail en conversie.", "punten": ["20 advertenties per maand, ook korte video", "6 tot 8 e-mails per maand", "Wekelijks gesprek en live dashboard"]},
+    "meta": {"naam": "Meta-advertenties", "prijs": "vanaf €250", "fee": 250, "tekst": "Elke maand nieuwe advertenties, wekelijks bijgestuurd.", "punten": ["Wekelijks bijsturen", "Maandverslag met wat we hierna testen"]},
+    "essential": {"naam": "Essential", "prijs": "€900", "fee": 900, "tekst": "Advertenties en nieuwsbrief in één hand, met elke maand een gesprek.", "punten": ["Nieuwe advertenties en 2 nieuwsbrieven per maand", "Elke maand één automatische mail beter", "Maandelijks gesprek van 30 minuten"]},
+    "growth": {"naam": "Growth", "prijs": "€1.900", "fee": 1900, "tekst": "Een vast testritme voor merken die al verkopen en willen doorgroeien.", "punten": ["Doorlopend nieuwe advertenties", "Elke week een nieuwsbrief", "Elke twee weken samen kijken wat werkt"]},
+    "scale": {"naam": "Scale", "prijs": "€4.900", "fee": 4900, "tekst": "Eén vaste partner voor advertenties, e-mail en conversie.", "punten": ["Nieuwe advertenties, ook korte video", "6 tot 8 e-mails per maand", "Wekelijks gesprek en live dashboard"]},
     "maat": {"naam": "Op maat", "prijs": "op aanvraag", "fee": null, "tekst": "Voor winkels, groothandels en merken met meerdere kanalen.", "punten": ["Afgestemd op jullie kanalen", "Vaste maandprijs na een kort gesprek", "Eén aanspreekpunt"]}
   }
 }
