@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "beirens-k7m4w",
+ "merk": "Buitengewoon Beirens",
+ "domein": "buitengewoonbeirens.be",
+ "lead_id": "SP-buitengewoonbeirens.be",
+ "lane": "retail",
+ "accent": "#222221",
+ "kop": "Zes advertenties voor Buitengewoon Beirens, klaar om te testen.",
+ "kop_kort": "Confituur, advocaat en honing uit Houtave, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Buitengewoon Beirens, fruit handgeplukt uit jullie eigen boomgaard, potjes die met de hand gevuld worden, advocaat op grootmoeders wijze, kippen in een stal op wielen en een winkel met automaat in Houtave: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "confituur, advocaat, honing en bio-eieren uit Houtave, in de eigen winkel en via de webshop met levering aan huis",
+ "product": {
+  "naam": "Buitengewoon Beirens",
+  "tekst": "Dezelfde boomgaard, zes verschillende redenen om iets te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 3, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24-12-2026 geen advertenties van Buitengewoon Beirens, terwijl de site wel een Google Ads-tag heeft en de webshop aan huis levert.",
+ "waarom_jullie": "Een familiebedrijf in Houtave dat confituur maakt van fruit uit de eigen boomgaard, advocaat op grootmoeders wijze en bio-eieren van kippen in een mobiele stal, met een eigen winkel, een automaat die 7/7 open is en een webshop met levering aan huis.",
+ "kans": "Er zijn geen Meta-advertenties te zien. Jullie hebben sterke eigen foto's van de boomgaard, de kippen en het vullen van de potjes, en vaste producten met duidelijke prijzen: dat is genoeg voor een reeks advertenties die mensen naar de webshop en de winkel stuurt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P08", "titel": "Onze kippen wonen in de boomgaard.", "invalshoek": "het verhaal", "vraag": "Wie zijn jullie?", "waarom": "Jullie eigen foto van de kippen als Instagram-post, met de mobiele stal die elke week verhuist. Opent met het verhaal, niet met een product."},
+  {"fase": "TOF", "ref": "P06", "titel": "Welke confituur kies jij?", "invalshoek": "keuze", "vraag": "Wat is er?", "waarom": "Vier smaken als keuzelijst zoals op een telefoon, met bosbes rozemarijn gekozen en het potje eronder. Laat mensen meteen hun eigen smaak kiezen."},
+  {"fase": "MOF", "ref": "P12", "titel": "Advocaat zoals oma hem maakte.", "invalshoek": "het recept", "vraag": "Waarom deze?", "waarom": "De fles van 1 liter naast een grote kop, met wat jullie zelf zeggen: zonder toegevoegde kleur- of smaakstoffen, pure alcohol, tot 2 jaar goed na openen."},
+  {"fase": "MOF", "ref": "P23", "titel": "Uit onze winkel in Houtave, nu ook online.", "invalshoek": "het aanbod", "vraag": "Wat kan ik bestellen?", "waarom": "Jullie winkel met de rekken vol potjes, en drie producten met hun vanafprijs eronder: confituur, advocaat en honing."},
+  {"fase": "BOF", "ref": "P24", "titel": "Gewoon lekker. Buitengewoon gemaakt.", "invalshoek": "de prijs", "vraag": "Wat kost het?", "waarom": "Een prijskaartje aan jullie eigen potjes: confituur van 200 g voor € 3,75, met fruit uit eigen boomgaard en met de hand gevuld."},
+  {"fase": "BOF", "ref": "P22", "titel": "Van onze boomgaard tot bij jou thuis.", "invalshoek": "gemak", "vraag": "Hoe krijg ik het?", "waarom": "Drie bogen met het plukken, de kippen en een geschenkmand, en de tekst van jullie site: levering aan huis, of langs de automaat die 7/7 open is."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Ingrediënten in cirkels", "onderwerp": "Wat er in onze potjes gaat", "kop": "Wat er in onze potjes gaat", "tekst": "Een mail over hoe jullie confituur gemaakt wordt: vier cirkels (eigen fruit, met de hand gevuld, familierecept, ook suikervrij) en vier producten om mee te beginnen.", "punten": ["Fruit uit eigen boomgaard", "Met de hand gevuld en geëtiketteerd", "Ook suikervrij met Zùsto"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Een familie, een boomgaard", "kop": "Een familie, een boomgaard", "tekst": "Een mail met jullie familie als opening, de mobiele kippenstal, het plukken van het fruit en de advocaat als één product.", "punten": ["Gedreven familiaal team", "Kippenstal op wielen sinds 2020", "Advocaat op grootmoeders wijze"]}
+ ],
+ "refs": {"ads": ["P08", "P06", "P12", "P23", "P24", "P22"], "mails": ["M04", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
