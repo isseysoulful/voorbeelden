@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "moenske-fbjck",
+ "merk": "Slagerij Moenske",
+ "domein": "slagerijmoenske.be",
+ "lead_id": "SP-slagerijmoenske.be",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#303132",
+ "kop": "Zes advertenties voor Slagerij Moenske, klaar om te testen.",
+ "kop_kort": "Slager en traiteur in Bentille sinds 2009, met een feestfolder en een webshop, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Slagerij Moenske, sinds 2009 slager en traiteur in Bentille, met dagschotels, een feestfolder vol gourmet en buffetten, een traiteurdienst en een webshop met alles uit de winkel: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "vers vlees, dagelijks verse vis, charcuterie, kaas, dagschotels en traiteur, in de winkel in Bentille en in een webshop met het hele assortiment",
+ "product": {
+  "naam": "Slagerij Moenske",
+  "tekst": "Dezelfde winkel, zes verschillende redenen om langs te komen of online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stond op 24-12-2026 één actieve advertentie van Slagerij Moenske. Over de dagschotels, de gourmetschotels of de traiteurdienst voor grote feesten ging er geen.",
+ "waarom_jullie": "Een Klasse slager die sinds 2009 in Bentille staat, in 2012 de winkel verdubbelde en naast vlees ook vis, kaas, dagschotels en een traiteurdienst heeft, met alles ook online te bestellen.",
+ "kans": "Er draait nu één advertentie, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl de feestfolder en de wekelijkse promo's zich daar goed voor lenen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Vanavond niet koken.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Wat eten we vanavond?",
+   "waarom": "Een bezorgd gezicht plus jullie dagschotel is een blij gezicht. Elke dag een nieuwe, met 2 soorten groenten, vlees en een aardappelbereiding, voor € 9,50."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Vlees, vis en traiteur.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zijn dit eigenlijk?",
+   "waarom": "De kop wisselt af met jullie eigen producten, met daaronder Dimitri en het team, sinds 2009 in Bentille, en een foto van jullie toonbank."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Koud en warm buffet, alles erbij.",
+   "invalshoek": "alles in één",
+   "vraag": "Wat zit erin?",
+   "waarom": "Lijntjes naar wat er in jullie koud en warm buffet zit, van tomaat met garnaal tot warme kippenbil en beenham, met de prijs per persoon uit de feestfolder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Slager en traiteur in één winkel.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat kan ik daar allemaal halen?",
+   "waarom": "Jullie eigen foto onder de AMBACHT-letters, met twee cirkels die elkaar overlappen: slager en traiteur. Vers vlees, dagelijks verse vis en kant-en-klare maaltijden."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Meer dan 20 gasten?",
+   "invalshoek": "seizoen",
+   "vraag": "Kunnen jullie ons feest verzorgen?",
+   "waarom": "Links wat een groot feest vraagt, rechts jullie antwoord van de site: Moenske komt ter plaatse. Of je haalt alles gewoon af."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Kies je gourmet.",
+   "invalshoek": "varianten",
+   "vraag": "Welke gourmet past bij ons?",
+   "waarom": "Een groot GOURMET achter jullie gourmetschotel, met de vier varianten en hun echte prijzen per persoon, van € 13,95 tot de Pure van € 21,95."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M02",
+   "type": "Redactionele lange mail",
+   "onderwerp": "Sinds 2009 jouw slager in Bentille",
+   "kop": "Het verhaal achter de winkel",
+   "tekst": "Een mail als een klein magazine: de winkel, het atelier, wat er naast vlees in de toonbank ligt en de dagschotel, elk met een eigen foto en een korte tekst.",
+   "punten": [
+    "Sinds 2009, winkel verdubbeld in 2012",
+    "Vis, kaas, salades en brood",
+    "Elke dag een dagschotel"
+   ]
+  },
+  {
+   "ref": "M04",
+   "type": "Cirkels",
+   "onderwerp": "De feestfolder staat online",
+   "kop": "Gourmet en buffetten voor de feestdagen",
+   "tekst": "Een feestmail met de vier gourmetschotels in grote cirkels, drie buffetten met prijs en de traiteurdienst voor feesten met meer dan 20 gasten.",
+   "punten": [
+    "Vier gourmetschotels met prijs",
+    "Koud, Zuiders en visbuffet",
+    "Traiteur ter plaatse"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P26",
+   "P34",
+   "P02",
+   "P17",
+   "P16",
+   "P19"
+  ],
+  "mails": [
+   "M02",
+   "M04"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
