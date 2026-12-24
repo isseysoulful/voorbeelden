@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "hti-y6qwk",
+"merk": "HTI",
+"domein": "hti-opleidingen.nl",
+"lead_id": "SP-hti-opleidingen.nl",
+"lane": "opleidingen",
+"accent": "#e21412",
+"prijzen": "zichtbaar",
+"kop": "Zes advertenties voor het HTI, klaar om te testen.",
+"kop_kort": "Van je vak dat nooit af is tot de intake, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's van de open dag en de informatie van jullie site.",
+"noot": "Hoi team HTI, jullie leiden al sinds 1939 bouwprofessionals op in deeltijd. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond Bouwkunde en de opleidingen die in 2027 starten, met jullie eigen foto's van de open dag. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleidingen",
+"product": {
+"naam": "Opleidingen van het HTI",
+"tekst": "Dezelfde opleidingen, zes verschillende redenen om je in te schrijven. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu tien advertenties van jullie, alleen voor Houtbouw voor Constructeurs en Bouwmanagement. Op de site zag ik geen aanmelding voor een nieuwsbrief.",
+"waarom_jullie": "Sinds 1939 zonder winstoogmerk, twaalf opleidingen voor de bouw, kleine klassen met docenten uit de praktijk, het NRTO-keurmerk en lesgeld zonder btw.",
+"kans": "Jullie adverteren voor twee van de twaalf opleidingen. Drie opleidingen starten in het eerste kwartaal van 2027, en de site heeft genoeg om te laten zien: de opzet per opleiding, de prijzen, de kleine klassen en de intake.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Je vak is nooit af", "invalshoek": "het gevoel", "vraag": "Ben ik wel uitgeleerd?", "waarom": "Een foto van de open dag over het hele beeld, met een korte kop voor de vakman die verder wil, en eronder post-hbo in deeltijd, sinds 1939."},
+{"fase": "TOF", "ref": "N01", "titel": "Leer het van mensen uit de praktijk", "invalshoek": "iemand zoals ik", "vraag": "Wie geeft er les?", "waarom": "Een kop met ronde foto's van docenten en studenten tussen de woorden, en de opleidingen eronder. Voor wie wil leren van collega's uit de bouw."},
+{"fase": "MOF", "ref": "N15", "titel": "Zo werkt HTI-Bouwkunde", "invalshoek": "hoe het werkt", "vraag": "Is dit te doen naast mijn werk?", "waarom": "Een foto van een lesdag met lijntjes naar vier feiten van jullie site: om de twee weken op zaterdag, 18 lesdagen per jaar, kleine klassen en docenten uit de praktijk."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat zit erin?", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "De opzet van Integraal Projectmanagement als etiket: 16 lesdagen, het ritme, de opbouw, de praktijkdagen en de prijs."},
+{"fase": "BOF", "ref": "N16", "titel": "Start in maart 2027", "invalshoek": "seizoen", "vraag": "Wanneer kan ik beginnen?", "waarom": "Een prijskaartje voor Houtbouw voor Toezichthoudend Constructeurs met de echte prijs, zes lesdagen in drie maanden en de les in Utrecht, als het moment om nu te beslissen."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst een intake. Dan pas starten.", "invalshoek": "zekerheid", "vraag": "Past de opleiding bij mij?", "waarom": "Drie bogen met foto's van de open dag en de intake als veilige eerste stap: de € 185 gaat bij inschrijving van het lesgeld af."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Opleidingen", "onderwerp": "Verder in de bouw, naast je werk", "kop": "Verder in de bouw, naast je werk", "tekst": "Een welkomstmail met een rij van vier redenen, vier meerjarige opleidingen met prijs en het verhaal van de oprichters uit 1939.", "punten": ["Bouwkunde, Bouwkosten, Bouwmanagement, Beton en staal", "Kleine klassen, docenten uit de praktijk", "NRTO-keurmerk"]},
+{"ref": "M07", "type": "Start in 2027", "onderwerp": "Plan je volgende stap voor 2027", "kop": "Plan je volgende stap voor 2027", "tekst": "Een mail voor januari: de drie korte opleidingen die in het eerste kwartaal starten als menukaart met prijs, en in drie stappen hoe je je inschrijft.", "punten": ["Integraal Projectmanagement, Bouwkosten voor Constructeurs, Houtbouw", "Doordeweeks, naast je werk", "Intake van € 185 gaat van je lesgeld af"]}
+],
+"refs": {"ads": ["P33", "P34", "P02", "P27", "P24", "P22"], "mails": ["M10", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}

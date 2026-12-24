@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "krnwtr-2cwq2",
+ "merk": "krnwtr+",
+ "domein": "krnwtr.nl",
+ "lead_id": "SP-krnwtr.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#052858",
+ "kop": "Zes advertenties voor krnwtr+, klaar om te testen.",
+ "kop_kort": "Meer kantoren en horecazaken aan de tap, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor kantoren en horecazaken die nog flessenwater inkopen, gemaakt met jullie eigen foto's en de informatie van krnwtr.nl.",
+ "noot": "Hoi team krnwtr+, jullie plaatsen sinds 2010 watertappunten bij kantoren en horeca, inmiddels meer dan 1.500. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor bedrijven die nog flessen en kratten inkopen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Water van hier, gewoon uit de tap",
+ "product": {
+  "naam": "krnwtr+ tappunten voor kantoor en horeca",
+  "tekst": "De REFILLution, geen kratten meer, 18 smaken siroop, capaciteit voor een volle zaak, service inbegrepen en één vaste prijs: zes verschillende redenen om de info-kit aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen actieve advertenties van krnwtr+, terwijl de Meta-pixel wel op jullie site staat. Jullie site heeft alles al klaarstaan: een besparingscalculator, een info-kit die binnen een minuut in de mail zit en klantcases van onder meer ARTIS en Xebia. De link Nieuwsbrief in de footer leidt nog nergens heen.",
+ "waarom_jullie": "Jullie maken sinds 2010 watertappunten die gewoon op de waterleiding zitten, hebben er meer dan 1.500 geplaatst bij kantoren, horeca, scholen en sportlocaties, en rekenen één vaste prijs per maand met service erbij.",
+ "kans": "De Meta-pixel staat al op jullie site, maar ik zag geen advertenties die facility managers of horeca-ondernemers naar de calculator of de info-kit sturen. Advertenties per stap in de beslissing, plus een nieuwsbrief voor bestaande tapklanten over siropen en uitbreiding, vullen precies dat gat.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Join de REFILLution.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik overstappen?", "waarom": "Jullie eigen woord groot over een foto waarin met getapt water wordt geproost, met alleen kop en logo."},
+  {"fase": "TOF", "ref": "N03", "titel": "Flessenwater, maar dan zonder kratten.", "invalshoek": "probleem en oplossing", "vraag": "Kan het zonder kratten?", "waarom": "Een som in getekende iconen: krat plus jullie tafelmodel is een lach, op jullie mintgroen."},
+  {"fase": "MOF", "ref": "N07", "titel": "18 smaken uit één tap.", "invalshoek": "varianten", "vraag": "Is het alleen water?", "waarom": "De Siropenbar op kantoor met vier van jullie siropen eronder op een rij."},
+  {"fase": "MOF", "ref": "N14", "titel": "Gebouwd voor een volle zaak.", "invalshoek": "kenmerken", "vraag": "Houdt het de drukte bij?", "waarom": "Een hangtag over jullie horecafoto met 80–150 liter per uur, microfiltratie en huur of koop."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen tap.", "invalshoek": "zekerheid", "vraag": "Wat als hij stuk gaat?", "waarom": "Een omgekeerde kop: koop geen tap, tenzij reiniging, filters en service er altijd bij zitten."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alles in één.", "invalshoek": "alles-in-één", "vraag": "Wat zit er in de prijs?", "waarom": "Links wat je nu regelt, van inkoop per fles tot statiegeld, rechts de tap met één vaste prijs per maand."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Water van hier, gewoon uit de tap", "kop": "Water van hier, gewoon uit de tap.", "tekst": "Een welkomstmail voor nieuwe aanvragers van de info-kit: vier redenen in iconen, de tappunten op een rij, hoe Tom en Tetsuro begonnen en jullie impactcijfers.", "punten": ["Vier USP's in iconen", "Tappunten op een rij", "1.500+, 8,9 mln, 650 ton"]},
+  {"ref": "M03", "type": "Wat klanten zeggen", "onderwerp": "Zo vullen anderen bij", "kop": "Zo vullen anderen bij.", "tekst": "Een mail met de woorden van jullie klanten naast hun eigen tap, de besparing per jaar uit de klantcases en de Siropenbar in drie stappen.", "punten": ["Echte klantquotes", "Per jaar minder", "Siropen in drie stappen"]}
+ ],
+ "refs": {"ads": ["P33", "P26", "P23", "P24", "P12", "P16"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
