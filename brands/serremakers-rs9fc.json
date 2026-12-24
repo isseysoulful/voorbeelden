@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "serremakers-rs9fc",
+ "merk": "Serremakers",
+ "domein": "serremakers.nl",
+ "lead_id": "SP-serremakers.nl",
+ "lane": "verbouw",
+ "accent": "#bf824d",
+ "kop": "Zes advertenties voor Serremakers, klaar om te testen.",
+ "kop_kort": "Serremakers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren die aan een serre, tuinkamer of veranda denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Serremakers, serres in de stijl van de woning, een eigen 3D-ontwerp en een vast team van dertig collega's: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een aanbouw nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde serres",
+ "product": {
+  "naam": "Maatwerk serres, tuinkamers en veranda's uit Barneveld",
+  "tekst": "Dezelfde serres en hetzelfde team, zes verschillende redenen om een inspiratiesessie of offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien op dit moment zes advertenties van jullie, waarvan vier al sinds september. Op de site vond ik wel een brochure, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Al ruim 13 jaar maatwerk serres en veranda's vanuit Barneveld, elk met een eigen 3D-ontwerp en gebouwd door een vast team van eigen vakmensen.",
+ "kans": "Een serre kiest iemand niet in een week, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een inspiratiesessie of offerte aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Wat buiten was, voelt nu als binnen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n serre?", "waarom": "Jullie eigen zin van de over-ons-pagina, in twee delen door een volle foto van de serre met glazen dak in Den Haag."},
+  {"fase": "TOF", "ref": "N01", "titel": "“Van informatie tot oplevering alles keurig geregeld.”", "invalshoek": "iemand zoals ik", "vraag": "Hoe ervaren anderen het?", "waarom": "De woorden van klant Dick de Vos als kop, met de serre in Leiderdorp in een Instagram-post eronder."},
+  {"fase": "MOF", "ref": "N09", "titel": "Rosmalen: in stijl van het huis.", "invalshoek": "transparantie", "vraag": "Past dit bij mijn woning?", "waarom": "Jullie industriële serre in Rosmalen met handgeschreven pijlen naar de harmonicapui en de gevelbekleding die doorloopt in de woning."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw serre er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n traject?", "waarom": "Jullie werkwijze als telefoonmodi over een foto van een adviesgesprek aan huis: advies, offerte, 3D-ontwerp en bouw door het eigen team."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost maatwerk?", "invalshoek": "varianten met prijs", "vraag": "Wat kost het ongeveer?", "waarom": "Drie voorbeeldontwerpen van jullie prijspagina met hun vanafprijs, onder de klassieke tuinkamer in Nieuwkoop."},
+  {"fase": "BOF", "ref": "N17", "titel": "Geen: / Wel:", "invalshoek": "zekerheid", "vraag": "Waarom Serremakers?", "waarom": "Geen standaardmaten en losse onderaannemers, wel één vast team: met jullie teamfoto en de gratis inspiratiesessie aan huis als volgende stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Hoort bij uw huis, niet bij uw tuin", "kop": "Hoort bij uw huis, niet bij uw tuin.", "tekst": "Een welkomstmail met een grote kop: jullie werkwijze in vier stappen, Cees Schimmel die in 2012 begon, een echte review en het team.", "punten": ["Werkwijze in vier stappen", "Eigenaar Cees Schimmel", "Eén team van A tot Z"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Een greep uit 720+ projecten", "kop": "Recent opgeleverd.", "tekst": "Een projectenmail: Leiderdorp, Rosmalen, Nieuwkoop en Gorinchem, een review van Sabrine Looijen en jullie prijsindicaties.", "punten": ["Vier projecten", "Echte review", "Prijsindicaties"]}
+ ],
+ "refs": {"ads": ["P20", "P08", "P01", "P06", "P23", "P16"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
