@@ -1,0 +1,33 @@
+{
+"v": 9,
+"slug": "dunnewind-jusr7",
+"merk": "Bakkerij Dunnewind",
+"domein": "bakkerijdunnewind.nl",
+"lead_id": "SP-bakkerijdunnewind.nl",
+"lane": "retail",
+"accent": "#b81220",
+"kop": "Zes advertenties voor Bakkerij Dunnewind, klaar om te testen.",
+"kop_kort": "Zes advertenties voor een bakker sinds 1942.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Bakkerij Dunnewind, een bakkerij die in 1942 aan de Hoofdweg begon, nu in de derde generatie, met 80 soorten brood en een webshop waar je voor 24.00 uur bestelt en de volgende dag je brood in huis hebt: dat is een sterk verhaal. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Hetzelfde verse brood",
+"product": {"naam": "brood van Dunnewind", "tekst": "Hetzelfde brood, zes verschillende redenen om het te bestellen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 2, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik één advertentie van Bakkerij Dunnewind, gestart rond juni. Op de site zag ik geen aanmelding voor een nieuwsbrief, terwijl jullie klanten vaak terugkomen en spaarpunten verzamelen. Wie al in de winkel komt, is met een nieuwsbrief en een paar advertenties het makkelijkst naar de webshop te halen.",
+"waarom_jullie": "Sinds 1942 een familiebakkerij in Paterswolde, nu in de derde generatie, met twee winkels aan de Hoofdweg, 80 soorten brood en levering de volgende dag.",
+"kans": "In de advertentiebibliotheek van Meta vond ik één advertentie van jullie en op de site geen nieuwsbrief, terwijl de webshop met bezorging de volgende dag al klaarstaat.",
+"advertenties": [
+{"fase": "TOF", "ref": "N06", "titel": "Midden in de oorlog begon het.", "invalshoek": "het verhaal", "vraag": "Wie is deze bakker eigenlijk?", "waarom": "1942, Gerrit aan de Hoofdweg en nu de derde generatie: een verhaal dat een supermarkt niet heeft, verteld met jullie eigen foto uit de bakkerij."},
+{"fase": "TOF", "ref": "N03", "titel": "Gewoon brood? 80 soorten.", "invalshoek": "het assortiment", "vraag": "Waarom niet gewoon een brood uit de supermarkt?", "waarom": "Van volkoren en desem tot Drents roggebrood: 80 soorten laten in één beeld zien dat dit geen gewoon brood is."},
+{"fase": "MOF", "ref": "N09", "titel": "Wat je nog niet wist over je bakker", "invalshoek": "achter de schermen", "vraag": "Is het echt nog ambachtelijk?", "waarom": "Een notitie met vier feiten van jullie eigen site, zoals de oude oven van Gerrit in de winkel, voelt als een tip van een buurman en niet als reclame."},
+{"fase": "MOF", "ref": "N14", "titel": "Ons zesgranenbrood", "invalshoek": "productdetail", "vraag": "Wat maakt dit brood bijzonder?", "waarom": "Eén brood groot in beeld met handgeschreven notities en de echte vanafprijs, zodat de keuze makkelijk wordt."},
+{"fase": "BOF", "ref": "N17", "titel": "Morgenochtend croissants op tafel.", "invalshoek": "gemak", "vraag": "Hoe snel heb ik het in huis?", "waarom": "Voor 24.00 uur besteld, volgende dag in huis: de belangrijkste reden om online te bestellen, met de echte prijs van de croissant."},
+{"fase": "BOF", "ref": "N07", "titel": "Drentse specialiteiten, gewoon online.", "invalshoek": "streekproducten", "vraag": "Kan ik die Drentse broden ook online bestellen?", "waarom": "Drents Licht, roggebrood en Waddenbrood naast elkaar met hun echte prijzen, voor wie die streekbroden zoekt."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkomstmail", "onderwerp": "Al meer dan 80 jaar vers", "kop": "Al meer dan 80 jaar vers.", "tekst": "De eerste mail voor klanten die zich aanmelden, bijvoorbeeld via een kaartje bij de kassa: het verhaal sinds 1942, hoe bestellen werkt en de klassiekers om mee te beginnen.", "punten": ["Sinds 1942 aan de Hoofdweg", "Zo bestel je: voor 24.00 uur, volgende dag klaar", "Vier klassiekers met echte prijzen"]},
+{"ref": "M05", "type": "Productspotlight", "onderwerp": "Wat eten we morgen?", "kop": "Wat eten we morgen?", "tekst": "Een mail van ontbijt tot visite, met de Drentse specialiteiten en taart voor de visite.", "punten": ["Van ontbijt tot visite", "Drentse specialiteiten met echte prijzen", "Taart en gebak voor de visite"]}
+],
+"ai_sfeer": false,
+"gemaakt": "2026-12-24"
+}
