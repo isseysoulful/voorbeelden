@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "snorkeltje-d7ycp",
+ "merk": "Zwemschool Snorkeltje",
+ "domein": "zwemschoolsnorkeltje.nl",
+ "lead_id": "SP-zwemschoolsnorkeltje.nl",
+ "lane": "fitness",
+ "accent": "#C44700",
+ "kop": "Zes advertenties voor Snorkeltje, klaar om te testen.",
+ "kop_kort": "Snorkeltje in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor ouders die een zwemschool zoeken in de buurt van een van jullie 13 locaties, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Snorkeltje, wat opvalt op jullie site is hoe duidelijk de aanpak is: één-op-één of één-op-twee, juf of meester naast het kind in het water en altijd aan de beurt. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zwemschool",
+ "product": {
+  "naam": "Zwemschool Snorkeltje",
+  "tekst": "Dezelfde zwemschool, zes verschillende redenen om je kind in te schrijven. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen advertenties per locatie om in te schrijven en voor vacatures, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds 2015 een eigen aanpak van Walter, die al sinds 2007 zwemles geeft: één-op-één of één-op-twee, altijd aan de beurt, op 13 locaties van Maarssen tot Mierlo.",
+ "kans": "Op jullie site staat dat de wachtlijsten lang zijn. Advertenties per locatie die laten zien waarom jullie anders zijn, en mails voor ouders op de wachtlijst, kunnen van een inschrijving een kind maken dat graag komt en blijft.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P30", "titel": "Een bommetje ook", "invalshoek": "humor en herkenning", "vraag": "Wordt zwemles hier leuk?", "waarom": "Jullie eigen knipoog over veiligheid en bommetjes als kop, onder een foto van een duikend meisje met een handgeschreven noot."},
+  {"fase": "TOF", "ref": "P08", "titel": "Meester Walter sinds 2007", "invalshoek": "de maker", "vraag": "Wie staat er met mijn kind in het water?", "waarom": "Een Instagram-post met een foto uit de les, Walters eigen woorden en zijn portret."},
+  {"fase": "MOF", "ref": "P17", "titel": "Ons toverwoord is aandacht", "invalshoek": "kenmerken", "vraag": "Wat is er anders aan jullie les?", "waarom": "Twee cirkels die samenkomen bij juf Hester: altijd aan de beurt en naast je in het water."},
+  {"fase": "MOF", "ref": "P16", "titel": "Grote groep of Snorkeltje", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een grote groep?", "waarom": "Eerlijk naast elkaar wat een grote groep vaak betekent en hoe het bij jullie gaat, zonder iemand bij naam."},
+  {"fase": "BOF", "ref": "P01", "titel": "Je zit nergens aan vast", "invalshoek": "zekerheid", "vraag": "Waar zeg ik ja tegen?", "waarom": "Handgeschreven noten over het inschrijfgeld pas bij de start, meerdere locaties en samen met een vriendje."},
+  {"fase": "BOF", "ref": "P22", "titel": "Eerst mini survival, dan voorrang", "invalshoek": "een goede deal", "vraag": "Hoe kom ik sneller aan de beurt?", "waarom": "De voorrang op de ABC-wachtlijst na de mini survival, boven drie bogen met jullie baden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom op de wachtlijst", "onderwerp": "Welkom bij Snorkeltje", "kop": "Welkom bij Snorkeltje.", "tekst": "Een welkomstmail voor ouders die net hebben ingeschreven: aandacht, snelheid en duidelijkheid in drie kleurblokken, Walter en Hester en een review.", "punten": ["Eén-op-één of één-op-twee", "Ieder kind in zijn eigen tempo", "Quote van Melanie uit Putten"]},
+  {"ref": "M07", "type": "Welke les past bij jouw kind?", "onderwerp": "Welke les past bij jouw kind?", "kop": "Kies je lesvorm.", "tekst": "De lesvormen als menu, met het tarief per les van een paar locaties en het inschrijfgeld dat je pas bij de start betaalt.", "punten": ["1-op-1, 1-op-2, 1-op-5 en mini survival", "Elke les duurt 30 minuten", "Je zit nergens aan vast"]}
+ ],
+ "refs": {"ads": ["P30", "P08", "P17", "P16", "P01", "P22"], "mails": ["M09", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
