@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "declub-gac25",
+ "merk": "Sportcentrum de Club",
+ "domein": "sportcentrumdeclub.nl",
+ "lead_id": "SP-sportcentrumdeclub.nl",
+ "lane": "fitness",
+ "accent": "#0000ff",
+ "kop": "Zes advertenties voor Sportcentrum de Club, klaar om te testen.",
+ "kop_kort": "Sportcentrum de Club in Assendelft, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Assendelft die in januari willen beginnen met sporten en voor nieuwe leden in hun eerste week, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team de Club, wat opvalt op jullie site is hoeveel er onder één dak zit: fitness, meer dan 75 groepslessen per week, yoga, EGYM en personal training, met 15+ trainers. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Sportcentrum de Club in Assendelft",
+  "tekst": "Dezelfde club, zes verschillende redenen om een gratis proefles aan te vragen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties voor een gratis proefles, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een sportcentrum in Assendelft met 15+ trainers, meer dan 75 groepslessen per week, yoga, EGYM en personal training onder één dak, en al meer dan twintig jaar ervaring.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties die elk een ander deel van de club laten zien, plus een welkomstmail voor de eerste week, kunnen van een proefles een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P31", "titel": "Jouw januari-playlist", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "De groepslessen als playlist in een muziekspeler, met jullie eigen foto van een circuittraining als hoes en spinning en yoga als volgende nummers."},
+  {"fase": "TOF", "ref": "P11", "titel": "Sporten, niet in je eentje", "invalshoek": "probleem en oplossing", "vraag": "Hoef ik het alleen te doen?", "waarom": "In je eentje doorgestreept op jullie blauw, met 15+ trainers in handschrift en jullie juichende team eronder."},
+  {"fase": "MOF", "ref": "P16", "titel": "Weinig tijd? EGYM", "invalshoek": "vraag en antwoord", "vraag": "Past dit in mijn week?", "waarom": "Drie redenen om niet te sporten links, EGYM rechts: 8 slimme krachttoestellen en een complete workout in 30 minuten."},
+  {"fase": "MOF", "ref": "P10", "titel": "Wat leden zeggen", "invalshoek": "bewijs", "vraag": "Is het er fijn?", "waarom": "Vier echte zinnen van leden van jullie site op plakbriefjes rond een foto van leden in de zaal."},
+  {"fase": "BOF", "ref": "P27", "titel": "Wat zit er in Premium Fit?", "invalshoek": "alles in één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Jullie meest gekozen abonnement als etiket: fitness, EGYM, groepslessen, Inbody-metingen en begeleiding voor 10,99 € per week."},
+  {"fase": "BOF", "ref": "P05", "titel": "Eerst proberen, dan beslissen", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?", "waarom": "Twee meldingen boven jullie foto van een trainer met een lid: de gratis proefles en de begeleidingsuren op de vloer."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Het aanbod als menukaart", "onderwerp": "Alles onder één dak", "kop": "Alles onder één dak.", "tekst": "Een mail die het aanbod laat zien als menukaart, met een ronde foto per onderdeel en de prijzen van jullie site.", "punten": ["Fitness, groepslessen, EGYM, yoga, personal training", "Vanaf 8,99 € per week", "Quote van Linda Tuijn"]},
+  {"ref": "M11", "type": "Welkom in de eerste week", "onderwerp": "Je eerste week bij de Club", "kop": "Je eerste week bij de Club.", "tekst": "Een welkomstmail voor nieuwe leden: in drie stappen op gang en een week met fitness, EGYM, groepsles en yoga.", "punten": ["EGYM laten instellen op je polsband", "Bootcamp, spinning, circuittraining, pilates", "Begeleiding ma-do 8.00-21.30"]}
+ ],
+ "refs": {"ads": ["P31", "P11", "P16", "P10", "P27", "P05"], "mails": ["M07", "M11"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

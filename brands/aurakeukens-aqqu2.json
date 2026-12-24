@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "aurakeukens-aqqu2",
+ "merk": "Aura Keukens",
+ "domein": "aurakeukens.nl",
+ "lead_id": "SP-aurakeukens.nl",
+ "lane": "verbouw",
+ "accent": "#91553D",
+ "kop": "Zes advertenties voor Aura Keukens, klaar om te testen.",
+ "kop_kort": "Aura Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Drenthe en Groningen die aan een nieuwe keuken denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Aura Keukens, een interieurstudio uit 2012 die uitgroeide tot een keukenbedrijf met eigen ontwerpers, eigen monteurs en een open begroting. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken denken, met jullie eigen projectfoto's en showrooms. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showrooms",
+ "product": {
+  "naam": "Keukens van Aura, in Beilen en Assen",
+  "tekst": "Dezelfde showrooms en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan van de pagina Aura Keukens ongeveer 28 advertenties uit het afgelopen jaar, de nieuwste van deze week over een showroombezoek in Beilen en Cesar in Assen. Op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 2012, interior designers, 3D-visualisaties, een open begroting per onderdeel en eigen monteurs. Aura Label in Beilen, Cesar in Assen als enige plek in Noord-Nederland, en vanaf voorjaar 2027 ook Surhuisterveen.",
+ "kans": "Een keuken kies je niet in één avond. Advertenties die elk een andere reden geven om langs te komen, en een nieuwsbrief voor wie zich nog oriënteert, houden Aura in beeld tot iemand gaat kiezen. De projecten en klantreacties op jullie site zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een keuken begint bij hoe jij leeft.", "invalshoek": "het gevoel", "vraag": "Past Aura bij hoe ik woon?", "waarom": "Jullie eigen openingszin als kop, met drie keukens uit de Aura Label-galerij en Zuidlaren in boogvormen. Rustig en warm, zoals de site."},
+  {"fase": "TOF", "ref": "N01", "titel": "Een kookeiland dat eerst niet leek te passen.", "invalshoek": "iemand zoals ik", "vraag": "Kan dat ook in mijn huis?", "waarom": "Het verhaal van Patrick en Rena als Instagram-post, met hun eigen woorden en de foto van hun keuken. Wie denkt dat een eiland niet past, ziet dat het wel kan."},
+  {"fase": "MOF", "ref": "N05", "titel": "Lastige ruimte? Maatwerk.", "invalshoek": "probleem en oplossing", "vraag": "Mijn ruimte is niet standaard, wat nu?", "waarom": "Links de lastige ruimtes van jullie maatwerkpagina: een schuin plafond, een nis, een afwijkende plattegrond. Rechts een maatwerkkeuken tussen houten balken uit de galerij."},
+  {"fase": "MOF", "ref": "N13", "titel": "Beilen of Assen?", "invalshoek": "keuze maken", "vraag": "Welke showroom past bij mij?", "waarom": "De twee showrooms onder elkaar: Aura Label in Beilen en Cesar in Assen. Met de zin dat je in Beilen ook zonder afspraak welkom bent en dat er altijd koffie klaarstaat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Ruwe schatting. Open begroting.", "invalshoek": "zekerheid", "vraag": "Weet ik vooraf wat het kost?", "waarom": "Een doorgestreepte schatting en daaronder, met de hand, de open begroting: per onderdeel zien waar het geld heen gaat. Met jullie adviseurs aan tafel met stalen."},
+  {"fase": "BOF", "ref": "N10", "titel": "Van ontwerp tot montage. In eigen hand.", "invalshoek": "bewijs", "vraag": "Wie regelt het als het eenmaal besteld is?", "waarom": "De groene marmeren keuken uit jullie showroom op volle grootte, met de zin over orderverwerking, planning en montage in eigen huis, met eigen monteurs."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Merkverhaal", "onderwerp": "Een keuken begint bij hoe jij leeft", "kop": "Een keuken begint bij hoe jij leeft.", "tekst": "Een welkomstmail over hoe Aura begon bij Hallo Huis, de stalen die je mee naar huis mag nemen, de eigen monteurs en een echte klantreactie van Google.", "punten": ["Het verhaal sinds 2012", "Stalen mee naar huis", "Een echte klantreactie"]},
+  {"ref": "M01", "type": "Oriëntatie", "onderwerp": "Anderhalf uur, en je weet waar je staat", "kop": "Anderhalf uur, en je weet waar je staat.", "tekst": "Een mail voor wie een bezoek overweegt: de drie stappen van een eerste afspraak in Beilen, vier projecten uit Drenthe en Groningen, de kookworkshops en een klantreactie.", "punten": ["Het eerste bezoek in drie stappen", "Vier projecten uit de buurt", "Kookworkshops in de showroom"]}
+ ],
+ "refs": {"ads": ["P22", "P08", "P16", "P32", "P11", "P33"], "mails": ["M02", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

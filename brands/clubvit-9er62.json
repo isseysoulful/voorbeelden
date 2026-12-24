@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "clubvit-9er62",
+ "merk": "Club Vit",
+ "domein": "clubvit.nl",
+ "lead_id": "SP-clubvit.nl",
+ "lane": "fitness",
+ "prijzen": "aanvraag",
+ "accent": "#5E9418",
+ "kop": "Zes advertenties voor Club Vit, klaar om te testen.",
+ "kop_kort": "Club Vit in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor 50-plussers in en rond de Bloemenbuurt die in januari weer willen gaan bewegen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Club Vit, wat opvalt op jullie site is hoe duidelijk jullie zijn: geen spiegels, geen harde muziek, altijd een trainer die je naam kent, en 638 leden die dat merken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Club Vit in de Bloemenbuurt",
+  "tekst": "Dezelfde club, zes verschillende redenen om een gratis kennismaking te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen negen advertenties, waarvan acht met dezelfde titel 'Gratis kennismaking met proefles', en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds 2009 in de Bloemenbuurt, 638 leden, 9 trainers en een 4,8 uit 195 Google reviews, met een heel eigen belofte: kleinschalig, rustig en gericht op 50-plus.",
+ "kans": "Januari is de maand waarin mensen weer willen gaan bewegen. Nu draait bijna alles op één boodschap; advertenties met verschillende redenen (de trainer die je naam kent, geen jaarcontract, leden die zelf geen sporters zijn) en een mail na de kennismaking kunnen meer van die bezoeken een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P20", "titel": "Hier kent de trainer je naam", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Een moment uit jullie zaal over het hele beeld, met de kop in losse regels en jullie gele accent op 'je naam'."},
+  {"fase": "TOF", "ref": "P22", "titel": "Nooit gedacht dat ik een sportschool leuk zou vinden", "invalshoek": "iemand zoals ik", "vraag": "Hoort iemand als ik daar?", "waarom": "De woorden van Cecilia boven drie bogen met jullie foto's: buiten, aan de koffie en in de zaal."},
+  {"fase": "MOF", "ref": "P17", "titel": "Ben ik niet te oud om te beginnen?", "invalshoek": "de vraag die mensen stellen", "vraag": "Kan ik dit nog?", "waarom": "Een venndiagram van sterker worden en je eigen tempo, met het antwoord uit jullie eigen veelgestelde vragen."},
+  {"fase": "MOF", "ref": "P19", "titel": "4,8 op 195 Google reviews", "invalshoek": "bewijs", "vraag": "Wat vinden anderen?", "waarom": "Jullie score groot in jullie groen, een foto uit de zaal ervoor en de review van José eronder."},
+  {"fase": "BOF", "ref": "P34", "titel": "Geen jaarcontract", "invalshoek": "zekerheid", "vraag": "Zit ik ergens aan vast?", "waarom": "Geen jaarcontract en één maand opzegtermijn in grote letters, met fotootjes ertussen en pauze voor 5 euro."},
+  {"fase": "BOF", "ref": "P16", "titel": "Grote keten of Club Vit", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een grote sportschool?", "waarom": "Te druk, te jong, te anoniem tegenover rustig, 50-plus en persoonlijk, zoals jullie het zelf op de site zetten, met de gratis proefles."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom na de kennismaking", "onderwerp": "Welkom bij Club Vit", "kop": "Welkom bij Club Vit.", "tekst": "Een welkomstmail voor wie een kennismaking plande: de drie stappen, het verhaal van Jimmy, de buitentraining en een review.", "punten": ["Plan je bezoek, je eigen plan, trainen met hulp", "Een nieuw hoofdstuk, met dezelfde ziel", "Quote van Ellen"]},
+  {"ref": "M05", "type": "Je eerste weken", "onderwerp": "Jouw week bij Club Vit", "kop": "Jouw week bij Club Vit.", "tekst": "Een mail voor de eerste weken: zo kan een week eruitzien, wat als je het niets vindt en een review.", "punten": ["Circuit, groepsles, buiten, koffie", "Eén maand opzegtermijn, pauze voor 5 euro", "Quote van Mike"]}
+ ],
+ "refs": {"ads": ["P20", "P22", "P17", "P19", "P34", "P16"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

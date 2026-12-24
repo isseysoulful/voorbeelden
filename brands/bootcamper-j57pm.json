@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "bootcamper-j57pm",
+ "merk": "Bootcamper",
+ "domein": "bootcamper.nl",
+ "lead_id": "SP-bootcamper.nl",
+ "lane": "fitness",
+ "accent": "#0a5fd8",
+ "kop": "Zes advertenties voor Bootcamper, klaar om te testen.",
+ "kop_kort": "Bootcamper in Heemskerk en Beverwijk, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Heemskerk en Beverwijk die in januari willen beginnen met sporten, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Bootcamper, wat opvalt op jullie site is dat het een club is en geen sportschool: buiten in Park Assumburg en de duinen, binnen in de HYROX gym bij DEM Atletiek, en coaches die je kennen bij naam. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club",
+ "product": {
+  "naam": "Bootcamper in Heemskerk en Beverwijk",
+  "tekst": "Dezelfde club, zes verschillende redenen om een gratis proefles te boeken of mee te doen in januari. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties voor HYROX en de Sportvasten Challenge, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Een club met bootcamp buiten in Park Assumburg en de duinen, een eigen HYROX gym bij DEM Atletiek in Beverwijk, meer dan tien lesvormen en sinds 2013 Kees Aardenburg als oprichter en trainer.",
+ "kans": "Januari is de maand waarin mensen willen beginnen, en jullie hebben er al een aanbod voor: de januari-groep vanaf 11 januari en de Sportvasten Challenge. Advertenties die elk een ander deel van de club laten zien, plus een mail na de proefles, kunnen van die eerste les een lidmaatschap maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P18", "titel": "Het stuk dat nog mist", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Jullie buitenbootcamp met een puzzelgat, en jullie trainersteam als het ontbrekende stuk: een club waar je wordt gemist als je er niet bent."},
+  {"fase": "TOF", "ref": "P16", "titel": "Ergens anders of hier", "invalshoek": "probleem en oplossing", "vraag": "Waarom niet gewoon een sportschool?", "waarom": "Drie bekende redenen om af te haken links, rechts jullie groep op de SkiErgs en coaches die je kennen bij naam."},
+  {"fase": "MOF", "ref": "P06", "titel": "Vier routes, één club", "invalshoek": "de varianten", "vraag": "Wat past bij mij?", "waarom": "Bootcamp, HYROX, small group en Youngstars als focusmodi op een telefoon, elk met de echte vanafprijs van jullie tarievenpagina."},
+  {"fase": "MOF", "ref": "P02", "titel": "Een kijkje in de HYROX gym", "invalshoek": "laten zien hoe het is", "vraag": "Hoe ziet het eruit?", "waarom": "Jullie foto van de gym bij DEM Atletiek met lijntjes naar de roeiers, de SkiErgs en de overkapping."},
+  {"fase": "BOF", "ref": "P12", "titel": "Neem nog geen abonnement", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?", "waarom": "Een omgekeerde kop: eerst gratis proberen, beginners welkom en na de eerste periode maandelijks opzegbaar."},
+  {"fase": "BOF", "ref": "P33", "titel": "Niemand is de nieuwe", "invalshoek": "het aanbod van nu", "vraag": "Waarom nu?", "waarom": "De januari-groep: 11 januari samen starten, 4 weken, max. 8 mensen, voor € 55, groot over jullie foto van de sled."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Na de proefles", "onderwerp": "Kies jouw manier van trainen", "kop": "Kies jouw manier van trainen.", "tekst": "Een mail voor wie een proefles deed: de vier routes als menukaart met de echte vanafprijzen, een review en het team.", "punten": ["Bootcamp vanaf €27,50, HYROX & Bootcamp vanaf €39,99", "Small group en bedrijfsbootcamp", "Quote van Maarten Herber"]},
+  {"ref": "M12", "type": "Januari bij Bootcamper", "onderwerp": "Zo begin je januari bij Bootcamper", "kop": "Zo begin je januari bij Bootcamper.", "tekst": "Een seizoensmail met het januari-aanbod in tegels: januari-groep, Sportvasten, duo personal training en de gratis proefles.", "punten": ["Januari-groep € 55, start 11 januari", "Sportvasten op 4 en 18 januari", "Quote van Betty Harsveld"]}
+ ],
+ "refs": {"ads": ["P18", "P16", "P06", "P02", "P12", "P33"], "mails": ["M07", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

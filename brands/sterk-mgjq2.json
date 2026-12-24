@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "sterk-mgjq2",
+ "merk": "Boulderhal Sterk",
+ "domein": "boulderhalsterk.nl",
+ "lead_id": "SP-boulderhalsterk.nl",
+ "lane": "fitness",
+ "accent": "#1d1d1b",
+ "kop": "Zes advertenties voor Boulderhal Sterk, klaar om te testen.",
+ "kop_kort": "Boulderhal Sterk in Utrecht, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Utrecht die in januari willen beginnen met sporten en voor wie net voor het eerst kwam boulderen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sterk, wat opvalt op jullie site is hoe gewoon jullie het maken: binnenlopen zonder reservering, elke doordeweekse avond een gratis instuifles en daarna bijpraten met een mok filterkoffie. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hallen",
+ "product": {
+  "naam": "Sterk en Sterk Spoor in Utrecht",
+  "tekst": "Dezelfde twee hallen, zes verschillende redenen om een keer te komen boulderen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Twee boulderhallen in Utrecht met elk 600 m² boulders en tien circuits, sinds 2013, met één abonnement voor beide hallen en elke week nieuwe boulders.",
+ "kans": "Januari is de maand waarin mensen willen beginnen. Advertenties rond de gratis instuifles en het lidmaatschap voor beide hallen, plus een welkomstmail na de eerste keer, kunnen nieuwe boulderaars naar Sterk en Spoor brengen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Vanavond boulderen in plaats van de sportschool", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "De sportschool doorgestreept op jullie geel, met boulderen bij Sterk in handschrift en jullie eigen foto van de wand eronder."},
+  {"fase": "TOF", "ref": "P18", "titel": "Sporten en bijpraten in één avond", "invalshoek": "voor wie", "vraag": "Past dit in mijn week?", "waarom": "Jullie bar als foto met een puzzelgat, en een klimfoto als het ontbrekende stuk: boulderen en daarna aan tafel met een mok filterkoffie."},
+  {"fase": "MOF", "ref": "P27", "titel": "Wat zit er in Sterk?", "invalshoek": "transparantie", "vraag": "Wat krijg ik daar?", "waarom": "Jullie feiten als etiket: 600 m² boulders, tien circuits, elke week nieuwe boulders, twee MoonBoards en de aanloopkat."},
+  {"fase": "MOF", "ref": "P10", "titel": "Nog nooit geboulderd?", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "Plakbriefjes rond jullie gele wand: gratis instuifles om 19:00, inschrijven hoeft niet, schoenen huren voor €4,50 en een entree die de hele dag geldt."},
+  {"fase": "BOF", "ref": "P05", "titel": "De uitleg is gratis", "invalshoek": "zekerheid", "vraag": "Wat als ik het niet kan?", "waarom": "Twee meldingen boven jullie hal met bar: de gratis instuifles van vanavond en de huurschoenen aan de balie."},
+  {"fase": "BOF", "ref": "P01", "titel": "Elke week klimmen? Kies een lidmaatschap", "invalshoek": "aanbod", "vraag": "Wat kost het?", "waarom": "Handgeschreven pijlen op jullie foto van de wand: €59,50 per maand, geldig in Sterk en Spoor, elke week nieuwe boulders en het studentabonnement."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom na de eerste keer", "onderwerp": "Je eerste keer bij Sterk", "kop": "Je eerste keer bij Sterk.", "tekst": "Een welkomstmail met de eerste avond in drie stappen en de twee hallen met één abonnement.", "punten": ["Binnenkomen, instuifles om 19:00, boulderen", "Sterk en Sterk Spoor, bar en bouwteam", "600 m² per hal, tien circuits"]},
+  {"ref": "M12", "type": "Winter bij Sterk", "onderwerp": "Winter bij Sterk", "kop": "Winter bij Sterk.", "tekst": "Een seizoensmail met de manieren om binnen te komen en de avonden om in je agenda te zetten.", "punten": ["Entree, strippenkaart, lidmaatschap, student", "8 januari, 20 februari en 13 maart", "Inschrijfgeld eenmalig € 15,00"]}
+ ],
+ "refs": {"ads": ["P11", "P18", "P27", "P10", "P05", "P01"], "mails": ["M01", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

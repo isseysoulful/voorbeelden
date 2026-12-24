@@ -1,0 +1,34 @@
+{
+"v": 9,
+"slug": "totalhealth-hbpwc",
+"merk": "Total Health Academy",
+"domein": "totalhealth.eu",
+"lead_id": "SP-totalhealth.eu",
+"lane": "opleidingen",
+"accent": "#63320e",
+"kop": "Zes advertenties voor Total Health Academy, klaar om te testen.",
+"kop_kort": "Van de eerste nieuwsgierigheid naar een kennismakingsworkshop, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team Total Health Academy, jullie leiden op zes locaties op tot voetreflexmasseur, met westerse en Chinese grepen vanaf de eerste les. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor de opleiding Holistisch VoetreflexPlus™ Masseur, met jullie eigen foto's, het lesprogramma en de woorden van jullie studenten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Holistisch VoetreflexPlus™ Masseur", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 4, 6],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23 december zes advertenties van jullie, over kruidengeneeskunde, het CPION-diploma en westerse en Chinese geneeskunde. Over de voetreflexopleiding vond ik er geen.",
+"waarom_jullie": "Een opleidingsinstituut met lessen op zes locaties en online, een eigen docententeam, opleidingen in voetreflexologie, kruidengeneeskunde, acupunctuur en voeding, en accreditaties bij een lange rij beroepsverenigingen.",
+"kans": "De voetreflexopleiding heeft sterke, concrete redenen om in te stappen: je masseert vanaf les 1, je haalt een gemiste les in op een andere locatie en je kunt doorgroeien tot therapeut. Daar draaien nu geen advertenties op. De kennismakingsworkshops krijgen in het voorjaar van 2027 nieuwe data, dus wie zich nu aanmeldt voor de lijst, kan met een nieuwsbrief warm blijven tot die data er zijn.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Les 1: je masseert al.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Een herkenbare zin als opening, over een foto van een docent die een student begeleidt. Want bij jullie geef je vanaf de eerste lesdag zelf voetreflexmassages."},
+{"fase": "TOF", "ref": "N01", "titel": "Een heel nieuw vak geleerd.", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het om daar te leren?", "waarom": "Een Instagram-post met de Google-review van Marja de Leur, nu therapeut VoetreflexPlus, over een foto uit jullie leslokaal."},
+{"fase": "MOF", "ref": "N15", "titel": "Jij kiest hoe ver je gaat.", "invalshoek": "hoe het werkt", "vraag": "Waar kan ik mee verder?", "waarom": "Een stroomschema in drie stappen: eerst het masseurjaar van 15 lesdagen, dan het verdiepingsjaar, dan het specialisatiejaar met diploma."},
+{"fase": "MOF", "ref": "N14", "titel": "Wat je in de les leert", "invalshoek": "kenmerken", "vraag": "Wat leer ik precies?", "waarom": "Handgeschreven aantekeningen met pijlen op een foto van een les: westerse én Chinese grepen, glijdende technieken die je duimen sparen, en elke les masseren en gemasseerd worden."},
+{"fase": "BOF", "ref": "N17", "titel": "Begin hier niet aan, tenzij...", "invalshoek": "zekerheid", "vraag": "Past dit naast mijn werk?", "waarom": "Een omgekeerde kop met de voorwaarde: 15 lesdagen vrijmaken, en een gemiste les inhalen op een andere locatie. Met drie zekerheden van jullie site en een knop naar studieadvies."},
+{"fase": "BOF", "ref": "N10", "titel": "Wat erin zit", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een etiket als van een verpakking met wat er in de opleiding zit: 15 lesdagen, 10 massages, de lesmap, twee apps en de opleidingskosten van € 2.115."}
+],
+"nieuwsbrieven": [
+{"ref": "M02", "type": "De inspiratiebrief", "onderwerp": "Westers en Chinees in één les", "kop": "De inspiratiebrief", "tekst": "Een redactionele mail voor jullie inspiratiebrief: per onderwerp een eigen kop en foto, met de opleiding, het webinar van Nancy van Dijk en de terugkijkwebinars.", "punten": ["Westerse en Chinese voetreflex vanaf de eerste les", "Gratis webinar elke 3de dinsdagavond", "De woorden van student Jacqueline Pauw"]},
+{"ref": "M01", "type": "De kennismakingsworkshop", "onderwerp": "Eerst voelen, dan kiezen", "kop": "Eerst voelen, dan kiezen.", "tekst": "Een mail voor de interesselijst: hoe een kennismakingsworkshop gaat in drie stappen, en wat er daarna in de opleiding komt.", "punten": ["Zo gaat een workshop, in drie stappen", "Van les 1 tot het certificaat", "Persoonlijk studieadvies als je eerst wilt praten"]}
+],
+"refs": {"ads": ["P30", "P08", "P17", "P01", "P12", "P27"], "mails": ["M02", "M01"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

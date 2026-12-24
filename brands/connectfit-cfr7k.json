@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "connectfit-cfr7k",
+ "merk": "ConnectFit",
+ "domein": "connectfit.nl",
+ "lead_id": "SP-connectfit.nl",
+ "lane": "fitness",
+ "accent": "#e30613",
+ "kop": "Zes advertenties voor ConnectFit, klaar om te testen.",
+ "kop_kort": "Sporten met een Fit-Coach, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die twijfelen over een proeftraining en voor wie net lid is, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team ConnectFit, wat opvalt op jullie site is dat niemand er alles zelf hoeft uit te zoeken: een Fit-Coach op de vloer, EGYM dat zich vanzelf instelt en één lidmaatschap voor drie locaties. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool",
+ "product": {
+  "naam": "ConnectFit in Hoogeveen, Ruinen en Nieuwlande",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proeftraining te plannen of lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta liepen sinds augustus veel advertenties, op 23 december stond er niets actief. Een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds 2016 in Hoogeveen, nu drie locaties met EGYM, Reformer Pilates en een officiële HYROX Training Club, 40+ coachuren per week en een 4,9 uit 135+ reviews op Google.",
+ "kans": "Januari is de maand waarin mensen willen beginnen, en precies dan opent jullie nieuwe locatie van 1.000 m². Advertenties die laten zien dat je er niet alleen staat, en een nieuwsbrief voor nieuwe leden, kunnen die drukte naar vaste leden brengen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Nieuw in januari: 1.000 m² in Hoogeveen", "invalshoek": "nieuws", "vraag": "Wat is er nieuw?", "waarom": "De nieuwe locatie aan de Industrieweg als nieuws, met drie boogfoto's van EGYM, Reformer en HYROX uit jullie eigen shoots."},
+  {"fase": "TOF", "ref": "P16", "titel": "Alles zelf uitzoeken?", "invalshoek": "het probleem", "vraag": "Sta ik daar dan alleen?", "waarom": "De vragen die iedereen in een gewone sportschool heeft doorgestreept, tegenover jullie foto van een Fit-Coach die meekijkt."},
+  {"fase": "MOF", "ref": "P02", "titel": "EGYM stelt zich in op jou", "invalshoek": "hoe werkt het", "vraag": "Hoe werkt EGYM?", "waarom": "Jullie foto van het EGYM-scherm met drie labels: inloggen met je polsband, zithoogte en weerstand automatisch, hele lichaam in 30 minuten."},
+  {"fase": "MOF", "ref": "P08", "titel": "4,9 uit 135+ reviews op Google", "invalshoek": "bewijs", "vraag": "Is het er echt goed?", "waarom": "Jullie teamfoto als Instagram-post, met een echte Google-review van Yvonne Koster als bijschrift."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kies hoe je traint", "invalshoek": "aanbod", "vraag": "Wat kost het?", "waarom": "ConnectFit, Premium met EGYM en Reformer naast elkaar met jullie eigen foto's en vanafprijzen per week, en één lidmaatschap voor alle drie de locaties."},
+  {"fase": "BOF", "ref": "P06", "titel": "Je eerste training is gratis", "invalshoek": "drempel", "vraag": "Hoe begin ik?", "waarom": "Kies je moment, voor je werk, overdag of na het eten, met de gratis proeftraining waarin een Fit-Coach je doelen bespreekt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom en je eerste weken", "onderwerp": "Welkom bij ConnectFit", "kop": "Welkom bij ConnectFit.", "tekst": "Een welkomstmail met je eerste weken in 3 stappen, Reformer Pilates, HYROX in Ruinen en een echte review.", "punten": ["Je eerste weken in 3 stappen", "Reformer en HYROX", "Elke dag open van 06:00 tot 22:00"]},
+  {"ref": "M05", "type": "Nieuwe locatie", "onderwerp": "Nieuw in januari: 1.000 m²", "kop": "1.000 m² onder één dak.", "tekst": "Een mail over de nieuwe locatie in Hoogeveen met wat er komt en ConnectFit in het kort.", "punten": ["16 EGYM-toestellen", "Reformer, HYROX en fysio", "Sinds 2016, 3 locaties"]}
+ ],
+ "refs": {"ads": ["P22","P16","P02","P08","P23","P06"], "mails": ["M10","M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

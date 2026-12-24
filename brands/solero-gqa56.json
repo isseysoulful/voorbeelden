@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "solero-gqa56",
+ "merk": "Solero Parasols",
+ "domein": "parasols.nl",
+ "lead_id": "2026-12-23-parasols.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#c18a68",
+ "kop": "Zes advertenties voor Solero Parasols, klaar om te testen.",
+ "kop_kort": "Meer horecaterrassen onder een Solero, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor horecaondernemers en tuinbezitters die een nieuwe parasol zoeken, gemaakt met jullie eigen foto's en de informatie van parasols.nl.",
+ "noot": "Hoi team Solero, sinds 2004 maken jullie schaduw met een eigen merk, een showroom in Best en een team dat zelf adviseert, levert en installeert. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor horecazaken en particulieren die hun terras voor het voorjaar willen regelen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde parasols",
+ "product": {
+  "naam": "Solero voor horeca en tuin",
+  "tekst": "Dezelfde parasols uit het Solero-programma, zes verschillende redenen voor een horecazaak of tuinbezitter om advies of een offerte te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta staan 23 advertenties van Solero parasols Nederland, de nieuwste van juli 2026. Ze laten vooral de parasols uit de webshop zien. Jullie site vertelt veel meer: advies op locatie, bedrukking met een logo, 4 jaar kleurgarantie en onderdelen die jaren later nog op voorraad zijn.",
+ "waarom_jullie": "Sinds 2004 een familiebedrijf met een eigen merk, een showroom in Best, levering de volgende werkdag en doeken die jullie na 12 jaar nog op voorraad hebben.",
+ "kans": "Horecaterrassen worden in de winter gepland, maar jullie advertenties draaien vooral in het seizoen en ik zag geen nieuwsbrief. Advertenties die nu advies op locatie en bedrukking laten zien, en een nieuwsbrief voor horeca en particulieren, houden Solero in beeld voordat het terrasseizoen begint.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Vier vragen over uw terrasparasol.", "invalshoek": "probleem en oplossing", "vraag": "Kan dit op mijn terras?",
+   "waarom": "Vier vragen die een horecaondernemer heeft, als plakbriefjes rond een foto van een vol terras, met jullie eigen antwoorden: bedrukking, kleurgarantie, onderdelen op voorraad en LED-modellen."},
+  {"fase": "TOF", "ref": "N06", "titel": "Schaduw maken is ons vak.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Sinds 2004 groot in jullie koper, met het familiebedrijf uit Best in één zin en een Basto Pro eronder. Jullie zeggen het zelf: parasols zijn geen bijproduct, schaduw maken is jullie beroep."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke past bij uw terras?", "invalshoek": "de keuze", "vraag": "Welke parasol past bij mij?",
+   "waarom": "Een terrasfoto met vier parasols uit de webshop eronder, elk met de prijs die nu op de site staat, en de belofte die jullie al maken: op voorraad en vaak de volgende werkdag geleverd."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt er schaduw op uw terras.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?",
+   "waarom": "Jullie werkwijze als drie meldingen op een telefoon: opmeten op locatie, de offerte, levering en montage door jullie eigen team. Over een foto van een Basto Pro."},
+  {"fase": "BOF", "ref": "N17", "titel": "Wat u krijgt bij een Basto Pro.", "invalshoek": "zekerheid", "vraag": "Is het de investering waard?",
+   "waarom": "De Basto Pro met handgeschreven pijltjes naar wat jullie productpagina belooft: O'Bravia doek met 4 jaar kleurgarantie, acht baleinen, 4 x 4 of 5 x 5 meter en voor 15.00 besteld de volgende werkdag in huis."},
+  {"fase": "BOF", "ref": "N10", "titel": "Uw naam op het doek.", "invalshoek": "alles uit één hand", "vraag": "Kan mijn logo erop?",
+   "waarom": "Het woord LOGO groot op jullie koper, met een vrijstaande Laterna ervoor. Parasol, bedrukking en montage bij één partij, met een vrijblijvende offerte als volgende stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "Het terras begint bij de parasol", "kop": "Het terras begint bij de parasol.",
+   "tekst": "Een welkomstmail met een grote kop en een terrasfoto, vier zekerheden als iconen, vier parasols uit de webshop, bedrukking met een logo en de drie stappen van opmeten tot montage.",
+   "punten": ["Vier zekerheden", "Vier parasols met prijs", "Van opmeten tot montage"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Voor elk terras een Solero", "kop": "Voor elk terras een Solero.",
+   "tekst": "Een mail per soort terras: groot terras, zweefparasol, rond en avond. Daaronder sinds 2004, 4 jaar kleurgarantie en 12 jaar oude doeken op voorraad, en een uitnodiging voor de showroom in Best.",
+   "punten": ["Vier terrassen, vier keuzes", "Waarom Solero", "Kom kijken in Best"]}
+ ],
+ "refs": {"ads": ["P10", "P13", "P23", "P05", "P01", "P19"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

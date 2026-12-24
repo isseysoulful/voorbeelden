@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "kletspot-z95kf",
+"merk": "Kletspot",
+"domein": "kletspot.nl",
+"lead_id": "SP-kletspot.nl",
+"lane": "niche",
+"prijzen": "zichtbaar",
+"accent": "#137a9c",
+"kop": "Zes advertenties voor Kletspot, klaar om te testen.",
+"kop_kort": "Effe offline, in zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Kletspot, al meer dan 10 jaar een kaartspel dat mensen hun telefoon laat wegleggen, met meer dan 35 thema's: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde pot vol vragen",
+"product": {"naam": "De Kletspot en zijn familie", "tekst": "Dezelfde Kletspot, zes verschillende redenen om er een te bestellen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan drie advertenties van Kletspot die begin december startten, en op 23 december liep er geen enkele meer, midden in de cadeauweken.",
+"waarom_jullie": "Een eigen conversatiekaartspel dat al meer dan 10 jaar bestaat, met meer dan 35 thema's, een eigen groothandel voor winkels en lijnen in Duitsland en op Curaçao.",
+"kans": "De drie Meta-advertenties van begin december stonden op 23 december allemaal uit, en op de homepage zag ik geen inschrijving voor een nieuwsbrief, terwijl een Kletspot vaak als cadeau wordt gekocht.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Verbinden is een prio.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik dit op tafel zetten?", "waarom": "Een vergrendelscherm met twee meldingen van Kletspot: telefoons aan de kant, geen spelregels. Het idee van effe offline, verteld in het formaat waar het om draait."},
+{"fase": "TOF", "ref": "N04", "titel": "Leuker dan een snoeppot.", "invalshoek": "humor", "vraag": "Wat is dit eigenlijk?", "waarom": "Jullie eigen grap van de productpagina, groot over jullie foto van de originele Kletspot met de kaartjes eromheen, met de prijs van € 14,95."},
+{"fase": "MOF", "ref": "N14", "titel": "Een pot vol gesprekken.", "invalshoek": "kenmerken", "vraag": "Wat zit erin?", "waarom": "De Kletspot 2.0 met handgeschreven pijltjes: 200 vragen en dilemma's, geen spelregels, een glazen pot van 17 cm, voor jong en oud."},
+{"fase": "MOF", "ref": "N07", "titel": "Aan tafel, op het werk, onderweg.", "invalshoek": "varianten", "vraag": "Welke past bij mij?", "waarom": "Drie Kletsers tussen de woorden door, elk voor een eigen moment, met de echte prijzen uit de webshop en de hele familie onderin."},
+{"fase": "BOF", "ref": "N16", "titel": "Jouw logo op de pot.", "invalshoek": "cadeau", "vraag": "Wat geef ik als relatiegeschenk?", "waarom": "De gepersonaliseerde Kletspot met een prijskaartje: eigen etiket vanaf 24 stuks, € 18,95, voor relatiegeschenken en kerstpakketten."},
+{"fase": "BOF", "ref": "N17", "titel": "Klaar voor de volgende visite.", "invalshoek": "zekerheid", "vraag": "Is het snel in huis?", "waarom": "Een etiket als grap: de Kletswaarde van de pot, met levertijd 1-2 dagen, retour tot 14 dagen en gratis betalen met iDEAL of Bancontact."}
+],
+"nieuwsbrieven": [
+{"ref": "M09", "type": "Welkomstmail", "onderwerp": "Fijn dat je er bent", "kop": "Fijn dat je er bent.", "tekst": "De eerste mail na aanmelding, in kleurblokken met stickers: wie Kletspot is, het idee van effe offline, de favorieten met prijs en de meer dan 35 thema's.", "punten": ["Welkom: al meer dan 10 jaar Kletspot", "Effe offline: telefoons aan de kant", "Onze favorieten, van 2.0 tot Business Babbel"]},
+{"ref": "M06", "type": "Gebruiksmail", "onderwerp": "Vier manieren om te kletsen", "kop": "Vier manieren om te kletsen.", "tekst": "Een mail met gebruikskaarten: elke dag één kaartje na het eten, een avondje met vrienden, op het werk en onderweg, en daarna je eigen logo op de pot.", "punten": ["Elke dag een kaartje na het eten", "Business Babbel voor op het werk", "Je eigen naam of logo, vanaf 24 stuks"]}
+],
+"refs": {"ads": ["P05", "P33", "P01", "P34", "P24", "P27"], "mails": ["M09", "M06"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

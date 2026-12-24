@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "sterrenberg-seu2c",
+ "merk": "Hotel de Sterrenberg",
+ "domein": "sterrenberg.nl",
+ "lead_id": "SP-sterrenberg.nl",
+ "lane": "diensten",
+ "prijzen": "zichtbaar",
+ "accent": "#8a6a52",
+ "kop": "Zes advertenties voor Hotel de Sterrenberg, klaar om te testen.",
+ "kop_kort": "Rust, wellness en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Hotel de Sterrenberg, een adults only wellnesshotel met 39 kamers aan de rand van De Hoge Veluwe, met Restaurant Cèpes in huis. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde hotel",
+ "product": {
+  "naam": "De wellness, Restaurant Cèpes, de arrangementen en de cadeaubon",
+  "tekst": "Hetzelfde hotel, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta adverteert jullie eigen pagina vooral vacatures, zoals voor een ontbijtkok en een junior sous chef. Advertenties voor kamers, arrangementen of de cadeaubon vond ik niet, alleen de collectieve advertenties van Quality Lodgings.",
+ "waarom_jullie": "Een 4-sterren adults only hotel in Otterlo met 39 kamers, twee zwembaden en een wellness die bij de kamer hoort, JRE Restaurant Cèpes in huis, al ruim 30 jaar op deze plek en winnaar van de Dutch Hotel Award 2023.",
+ "kans": "Jullie site heeft genoeg om advertenties mee te vullen: Proef de Veluwe, Lazy Spa day, Weekend genieten en een cadeaubon voor hotel en restaurant. De arrangementenpagina vraagt gasten de website in de gaten te houden voor nieuwe arrangementen, maar een nieuwsbriefaanmelding vond ik nergens. Een vaste nieuwsbrief kan dat werk overnemen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Geen bommetjes in het zwembad.", "invalshoek": "humor", "vraag": "Waarom adults only?", "waarom": "Een knipoog groot over jullie foto van het zwembad met uitzicht op de tuin: adults only, twee zwembaden en De Hoge Veluwe op 500 meter."},
+  {"fase": "TOF", "ref": "N03", "titel": "Boek dit niet.", "invalshoek": "probleem en oplossing", "vraag": "Voor wie is dit?", "waarom": "Een omgekeerde kop met jullie foto van twee gasten in badjas: alleen boeken als je een weekend niets hoeft, behalve wandelen, sauna en Restaurant Cèpes."},
+  {"fase": "MOF", "ref": "N05", "titel": "Zit de wellness bij de kamer inbegrepen? Ja.", "invalshoek": "zoekvraag", "vraag": "Wat krijg ik erbij?", "waarom": "De vraag die gasten echt stellen, met het antwoord in beeld: zwembad, Finse sauna, tepidarium en fitness, gratis voor hotelgasten."},
+  {"fase": "MOF", "ref": "N14", "titel": "Wat er in een weekend Sterrenberg zit.", "invalshoek": "kenmerken", "vraag": "Wat voor hotel is het?", "waarom": "Een ingrediëntenlijst met jullie eigen cijfers: 39 kamers, 2 zwembaden, 4 sterren, JRE Cèpes, 500 meter tot De Hoge Veluwe en 0 kinderen."},
+  {"fase": "BOF", "ref": "N10", "titel": "Proef de Veluwe. Twee nachten, alles geregeld.", "invalshoek": "alles-in-een", "vraag": "Wat zit er in het arrangement?", "waarom": "Drie bogen met jullie foto's van Cèpes, de heide en het zwembad, met wat er in Proef de Veluwe zit: twee diners, twee ontbijten en toegang tot het Nationaal Park."},
+  {"fase": "BOF", "ref": "N16", "titel": "Ken je iemand die wel even rust kan gebruiken?", "invalshoek": "cadeau", "vraag": "Wat geef ik iemand cadeau?", "waarom": "Een prijskaartje aan jullie foto van de echte cadeaubon: voor het hotel en Restaurant Cèpes, online te koop en met saldo online te bekijken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Wellness", "onderwerp": "Even helemaal van jou", "kop": "Even helemaal van jou.", "tekst": "Een mail die laat zien wat er in de wellness zit, in vier ronde foto's, met daarna Restaurant Cèpes en De Hoge Veluwe op 500 meter.", "punten": ["Sauna, tepidarium, zwembad en fitness", "Restaurant Cèpes als vervolg", "Adults only en Dutch Hotel Award 2023"]},
+  {"ref": "M05", "type": "Arrangement", "onderwerp": "Eén dag, niets te doen", "kop": "Eén dag, niets te doen.", "tekst": "Een mail die Lazy Spa day uitlegt in vier momenten, van de verrassingslunch tot de borrelplank in de lounge, met de cadeaubon als tweede optie.", "punten": ["Lunch tussen 12.00 en 14.00", "Wellness en borrelplank", "Cadeaubon voor wie het wil geven"]}
+ ],
+ "refs": {"ads": ["P33", "P12", "P23", "P27", "P22", "P24"], "mails": ["M04", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

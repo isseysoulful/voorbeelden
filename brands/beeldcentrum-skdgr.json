@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "beeldcentrum-skdgr",
+"merk": "BeeldCentrum",
+"domein": "beeldcentrum.nl",
+"lead_id": "SP-beeldcentrum.nl",
+"lane": "opleidingen",
+"prijzen": "aanvraag",
+"accent": "#141414",
+"kop": "Zes advertenties voor BeeldCentrum, klaar om te testen.",
+"kop_kort": "Van liefhebber naar vakfotograaf, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+"noot": "Hoi team BeeldCentrum, in Breda en Zoetermeer leiden jullie in groepen van maximaal 12 mensen op tot vakfotograaf, en in januari starten de nieuwe groepen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die naar de open avond van 5 januari en de studiegids toe werken, met jullie eigen foto's, prijzen en de woorden van oud-cursisten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde opleiding",
+"product": {"naam": "Fotovakopleiding", "tekst": "Dezelfde opleiding, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 4, 5],
+"funnel_obs": "Wat ik zag: op 5 januari is er een open middag en avond, waarvoor je je aanmeldt met een mail, en iedereen kan een gratis studiegids downloaden. In de advertentiebibliotheek van Meta lopen jullie advertenties al jaren door, en op de site zag ik geen aanmelding voor een nieuwsbrief.",
+"waarom_jullie": "Een particuliere fotoschool met CRKBO-registratie en NRTO-keurmerk, twee leslocaties, negen docenten uit het vak, groepen van maximaal 12 en een opleiding waarin je naast fotograferen ook leert ondernemen.",
+"kans": "Wie de studiegids downloadt of op de open avond was, krijgt daarna geen nieuwsbrief: er is geen aanmelding op de site. Bij een keuze van € 2.550 en anderhalf jaar is dat juist het moment om twijfelaars vast te houden, zeker met de startdata in januari.",
+"advertenties": [
+{"fase": "TOF", "ref": "N03", "titel": "Je camera staat op automatisch.", "invalshoek": "probleem en oplossing", "vraag": "Haal ik wel alles uit mijn camera?", "waarom": "Het herkenbare probleem van veel liefhebbers, met het woord doorgestreept en vervangen door jouw keuze. Eronder wat je in de basisopleiding leert: diafragma, ISO en sluitertijd zelf kiezen. In jullie oranje, met jullie eigen camerafoto."},
+{"fase": "TOF", "ref": "N01", "titel": "Van hobby naar eigen fotobedrijf.", "invalshoek": "iemand zoals ik", "vraag": "Kan iemand zoals ik hier echt fotograaf van worden?", "waarom": "Een Instagram-post met het bosportret van de pagina van Tim de Hart en zijn eigen woorden: na de opleiding was hij klaar om zijn droom waar te maken, een eigen bedrijf in de fotografie."},
+{"fase": "MOF", "ref": "N13", "titel": "Leer fotograferen én ondernemen.", "invalshoek": "vergelijken", "vraag": "Waarom deze opleiding en niet een andere?", "waarom": "Jullie eigen onderscheid in één beeld: op veel opleidingen leer je fotograferen, bij jullie ook sociale media, marketing, sales en boekhouding. De overlap van de twee cirkels is de Fotovakopleiding."},
+{"fase": "MOF", "ref": "N09", "titel": "Dit kost het. Dit krijg je.", "invalshoek": "transparantie", "vraag": "Wat kost het en wat krijg ik daarvoor?", "waarom": "Een prijskaartje aan een van jullie portretten: € 2.550, de basis plus 25 lesdagen, groepen van maximaal 12, gratis studio-apparatuur en het diploma Vakfotograaf."},
+{"fase": "BOF", "ref": "N17", "titel": "Kom 5 januari kijken.", "invalshoek": "drempel weg", "vraag": "Kan ik eerst kijken en vragen stellen?", "waarom": "Alleen een grote kop over jullie bosfoto: de open middag en avond van 5 januari, van 14.00 tot 19.00 en ook online. De kleinste stap voor wie nog twijfelt."},
+{"fase": "BOF", "ref": "N07", "titel": "Hobby? Beroep?", "invalshoek": "varianten met prijs", "vraag": "Welke opleiding past bij mij?", "waarom": "Jullie eigen vraag 'hobby of beroep?' als keuze: de basisopleiding van € 445 met start op 15 januari, of de Fotovakopleiding van € 2.550 met start op 25 januari, met de knop om je in te schrijven."}
+],
+"nieuwsbrieven": [
+{"ref": "M01", "type": "De route in stappen", "onderwerp": "Zo word je vakfotograaf", "kop": "Zo word je vakfotograaf", "tekst": "Een mail voor wie de studiegids downloadde: de route van basisopleiding via Fotovakopleiding naar het diploma, de eerstvolgende startdata met prijs en een citaat van oud-cursist René.", "punten": ["Drie stappen naar het diploma Vakfotograaf", "Startdata in januari en februari met prijs", "René Nelissen over zijn docenten"]},
+{"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Van beginneling tot vakfotograaf", "kop": "Van beginneling tot vakfotograaf", "tekst": "Een persoonlijke mail rond Werner Pellis, een van de oprichters, met zijn eigen woorden over het lesgeven, de drie opleidingen en een uitnodiging voor 5 januari.", "punten": ["Werner Pellis en wat hij zelf zegt", "Basis, Fotovak en Photographic Design", "Gratis studio-apparatuur, UWV-opleidingspartner"]}
+],
+"refs": {"ads": ["P11", "P08", "P17", "P24", "P33", "P16"], "mails": ["M01", "M08"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

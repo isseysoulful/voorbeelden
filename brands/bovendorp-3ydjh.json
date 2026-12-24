@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "bovendorp-3ydjh",
+ "merk": "Bovendorp & Sellis",
+ "domein": "bovendorp-sellis.nl",
+ "lead_id": "SP-bovendorp-sellis.nl",
+ "lane": "verbouw",
+ "accent": "#1C331D",
+ "kop": "Zes advertenties voor Bovendorp & Sellis, klaar om te testen.",
+ "kop_kort": "Bovendorp & Sellis, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Elburg, Nunspeet, Oldebroek en omgeving die aan een nieuwe tuin denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Bovendorp & Sellis, jullie projecten in Elst, 't Harde en Doornspijk laten zien wat jullie met ruim 20 jaar ervaring en eigen specialisten neerzetten, en in de showtuin kun je bestrating in het echt bekijken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe tuin denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde hovenier",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud, met showtuinen in Elburg en Doornspijk",
+  "tekst": "Dezelfde hovenier en dezelfde projecten, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu twee advertenties van Bovendorp & Sellis, \"Deze zomer een nieuwe tuin!\" en \"Vraag vrijblijvend een tuinontwerp aan\". Op de site zag ik geen aanmelding voor een nieuwsbrief.",
+ "waarom_jullie": "Een hoveniersbedrijf met ruim 20 jaar ervaring, eigen specialisten en machines, showtuinen in Elburg en Doornspijk, een eigen kwekerij voor unieke bomen en projecten van Elst tot 't Harde op de eigen site.",
+ "kans": "Een nieuwe tuin is een grote beslissing waar mensen lang over nadenken, vaak al in de winter. Advertenties die elk een andere reden geven, en een nieuwsbrief voor wie nog oriënteert, houden jullie in beeld tot iemand een offerte aanvraagt. Jullie projectfoto's en de showtuin zijn daar sterk materiaal voor.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Jij geniet. Wij maaien.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om de tuin uit handen te geven?",
+   "waarom": "Een woordgrap groot over jullie eigen foto van een hovenier aan het maaien tussen de bloeiende borders, met in één zin wat jullie onderhoud inhoudt."},
+  {"fase": "TOF", "ref": "N03", "titel": "De uitdaging, de oplossing.", "invalshoek": "probleem en oplossing", "vraag": "Kan dat wel bij mijn tuin?",
+   "waarom": "Jullie moderne tuin in Doornspijk als echte case: links het onderkelderde terras van 150 m² met de beperkingen, rechts de verhoogde plantvakken die het oplosten."},
+  {"fase": "MOF", "ref": "N14", "titel": "Strak én natuurlijk.", "invalshoek": "kenmerken", "vraag": "Wat maakt zo'n tuin bijzonder?",
+   "waarom": "Lijntjes naar de onderdelen van jullie tuin in Elst: keramische tegels, het zwembad, gegalvaniseerde borderranden en exclusieve bomen. Alles uit jullie projectbeschrijving."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt jouw tuin er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?",
+   "waarom": "Jullie werkwijze als rij focusmodi op een telefoon, over jullie eigen tuinontwerp op papier: kennismaking, ontwerp en offerte, aanleg en onderhoud."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén hovenier, van plan tot onderhoud.", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf verschillende partijen zoeken?",
+   "waarom": "Een volle meter met ontwerp, aanleg, beregening en onderhoud over een van jullie tuinen, met de knop die ook op jullie site staat: offerte aanvragen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Kies geen tegel van een foto.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik zeker dat het mooi wordt?",
+   "waarom": "Een omgekeerde kop met een uitnodiging: zie de tegels eerst in het echt in jullie showtuin in Doornspijk, met rondleiding en persoonlijk advies."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Diensten", "onderwerp": "Alles voor buiten, van één hovenier", "kop": "Alles voor buiten, van één hovenier.",
+   "tekst": "Een mail voor wie aan een nieuwe tuin denkt: jullie diensten als menukaart met eigen foto's, de showtuin in Doornspijk en waarom jullie het allemaal zelf doen.",
+   "punten": ["Vijf diensten op een rij", "De showtuin", "Eigen specialisten en machines"]},
+  {"ref": "M08", "type": "Even voorstellen", "onderwerp": "Een tuin met karakter", "kop": "Een tuin met karakter.",
+   "tekst": "Een persoonlijke mail van het team: wie jullie zijn, twee eigen projecten in 't Harde en Doornspijk en jullie kwekerij voor unieke bomen.",
+   "punten": ["Het team", "Twee eigen projecten", "De eigen kwekerij"]}
+ ],
+ "refs": {"ads": ["P33", "P16", "P02", "P06", "P04", "P12"], "mails": ["M07", "M08"]},
+ "ai_sfeer": false,
+ "prijzen": "aanvraag",
+ "gemaakt": "2026-12-24"
+}

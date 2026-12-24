@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "hoffz-522rq",
+"merk": "Hoffz",
+"domein": "hoffz.nl",
+"lead_id": "SP-hoffz.nl",
+"lane": "wonen",
+"prijzen": "zichtbaar",
+"accent": "#2b2720",
+"kop": "Zes advertenties voor Hoffz, klaar om te testen.",
+"kop_kort": "Verweerd ijzer en oud teak, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+"noot": "Hoi team Hoffz, jullie stukken staan bij dealers in Nederland, België en Duitsland, en in de advertentiebibliotheek van Meta zie ik vooral die dealers met jullie lampen en meubels adverteren. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die het verhaal van Hoffz zelf vertellen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde collectie",
+"product": {"naam": "Verlichting, meubels en linnen", "tekst": "Dezelfde collectie, zes verschillende redenen om er iets van in huis te halen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta leverde de zoekterm Hoffz 142 advertenties op, en de eerste vijftig kwamen allemaal van dealers zoals Mahieu&Merckx en Wonen in Sfeer. Een advertentie van Hoffz zelf zag ik er niet tussen, terwijl jullie een webshop met prijzen en een nieuwsbrief hebben.",
+"waarom_jullie": "Jullie maken meubels van materialen met een vorig leven, zoals de Franse tafel van oude teakplanken uit Indonesië, en verkopen via een eigen webshop en dealers in drie landen.",
+"kans": "Dealers adverteren al met de Hoffz-stijl, maar Hoffz zelf zag ik niet in de advertentiebibliotheek van Meta, terwijl de webshop consumentenprijzen heeft en mensen ook naar een dealer kan sturen.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Giving soul to your home.", "invalshoek": "het gevoel", "vraag": "Wat voor sfeer krijg ik in huis?", "waarom": "Jullie eigen tagline groot over een foto van de Sati en andere hanglampen, verder niets. Voor wie Hoffz nog niet kent is de sfeer de eerste reden om te stoppen met scrollen."},
+{"fase": "TOF", "ref": "N03", "titel": "Waar laat je alles?", "invalshoek": "probleem en oplossing", "vraag": "Waar laat ik jassen, sjaals en hoeden?", "waarom": "Links het herkenbare probleem bij de voordeur, rechts de Daro garderobekast met roede, schap en twee lades, precies zoals jullie hem op de site beschrijven."},
+{"fase": "MOF", "ref": "N09", "titel": "Oude teakplanken, geen tafel gelijk.", "invalshoek": "transparantie", "vraag": "Waar is die tafel van gemaakt?", "waarom": "Drie boogvensters met de planken van dichtbij: de Franse tafel, de ronde Franse tafel en de Franse bank. Het verhaal van het hout uit Indonesië maakt een tafel vanaf €1.350 begrijpelijk."},
+{"fase": "MOF", "ref": "N07", "titel": "Welk licht past bij jouw kamer?", "invalshoek": "varianten", "vraag": "Welke lamp past bij mijn interieur?", "waarom": "De Rea in jullie eigen sfeerfoto, met daaronder drie lampen uit de lijn naast elkaar: Saphier L, Rohan L en Rea, met echte prijzen."},
+{"fase": "BOF", "ref": "N17", "titel": "Eerst zien? Kan ook bij onze dealers.", "invalshoek": "zekerheid", "vraag": "Kan ik hem eerst in het echt zien?", "waarom": "Bij een kroonluchter van €699 willen mensen zekerheid. Een hangtag met de maten, 14 dagen retour en de verzendtijd uit jullie FAQ, en de dealers als plek om hem eerst te zien."},
+{"fase": "BOF", "ref": "N18", "titel": "Van €195. Nu €155.", "invalshoek": "een goede deal", "vraag": "Is er nu iets in de aanbieding?", "waarom": "Een echte sale-prijs van jullie site, het Daya vloerkussen van jute, als doorgestreept bedrag. Voor wie al twijfelt een concrete reden om nu te kopen."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Hoffz Interior", "kop": "Welkom bij Hoffz Interior.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: waar Hoffz voor staat, drie zekerheden (verzending, retour, dealers), vier stukken met prijs, de Elize bank en de Daro kast.", "punten": ["Etnisch design en materialen met een vorig leven", "Verzending, 14 dagen retour, dealers", "Vier stukken uit de collectie"]},
+{"ref": "M07", "type": "Lampenlijn", "onderwerp": "Licht van verweerd ijzer", "kop": "Licht van verweerd ijzer.", "tekst": "Een wintermail als menukaart: vijf lampen met ronde foto, één regel en prijs, met Saphier en Rohan die weer op voorraad zijn.", "punten": ["Saphier en Rohan terug op voorraad", "Vijf lampen als menukaart", "Gauri hanglampen in een sfeerfoto"]}
+],
+"refs": {"ads": ["P33", "P16", "P22", "P23", "P24", "P11"], "mails": ["M10", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

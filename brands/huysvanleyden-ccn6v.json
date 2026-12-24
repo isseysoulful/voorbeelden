@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "huysvanleyden-ccn6v",
+ "merk": "Huys van Leyden",
+ "domein": "huysvanleyden.nl",
+ "lead_id": "SP-huysvanleyden.nl",
+ "lane": "diensten",
+ "prijzen": "aanvraag",
+ "accent": "#2E2520",
+ "kop": "Zes advertenties voor Huys van Leyden, klaar om te testen.",
+ "kop_kort": "Dertien kamers, één galazaal, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Huys van Leyden, een viersterren boutique hotel in rijksmonumenten uit 1611 aan de Oude Singel, en al meer dan 20 jaar een officiële trouwlocatie. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde Huys",
+ "product": {
+  "naam": "De kamers, de trouwdag, Ontdek Leiden en de galazaal",
+  "tekst": "Hetzelfde Huys, zes verschillende redenen om te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 23 december geen advertenties van Huys van Leyden, terwijl jullie naast kamers ook trouwen, privédiners, Hooghe Thee en arrangementen verkopen.",
+ "waarom_jullie": "Eén van de kleinste hotels van Nederland, met dertien kamers en vier appartementen in grachtenpanden uit 1611, een eigen parkeergarage binnen de singels en een galazaal voor tot 56 gasten.",
+ "kans": "Jullie site laat veel meer zien dan kamers: trouwen vanaf € 205,50 p.p., privédiners, een moorddiner en Ontdek Leiden. Elk daarvan kan een eigen advertentie krijgen, en een nieuwsbrief houdt gasten en trouwstellen vast (er is nu geen aanmelding op de site).",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Slapen aan een van de mooiste grachten van Leiden.", "invalshoek": "het gevoel", "vraag": "Waarom hier slapen?",
+   "waarom": "Jullie grachtenpanden over het hele beeld, met een muziekspeler die van inchecken (15:00) naar uitchecken (11:00) loopt. Geen kaartje, alleen het gevoel van een nacht aan de Oude Singel."},
+  {"fase": "TOF", "ref": "N05", "titel": "Goed om te weten.", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik er parkeren en wanneer kan ik erin?",
+   "waarom": "Drie vragen die letterlijk in jullie veelgestelde vragen staan, met jullie antwoord ernaast: eigen garage voor € 24,50 per nacht, de kamer klaar vanaf 15:00, en eerlijk: geen lift."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van ja-woord tot ontbijt.", "invalshoek": "hoe het werkt", "vraag": "Hoe verloopt een trouwdag bij jullie?",
+   "waarom": "Het dagschema van jullie trouwpagina als vier rijen onder een foto van een ceremonie in de galazaal: ceremonie om 15:00, taart en receptie, diner om 18:15, de nacht in de bruidssuite."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in Huys van Leyden?", "invalshoek": "transparantie", "vraag": "Wat voor hotel is het?",
+   "waarom": "Een etiket met de feiten van jullie site: rijksmonumenten uit 1611, 13 kamers, 4 appartementen, tot 56 gasten in de galazaal en al meer dan 20 jaar trouwlocatie. Met de lounge in beeld."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontdek Leiden voor € 32,50 p.p.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor dat geld?",
+   "waarom": "Jullie arrangement Ontdek Leiden in vier briefjes rond de rondvaartboot: welkomstdrankje, rondvaart van een uur, museum naar keuze en de hofjeswandeling langs 35 hofjes."},
+  {"fase": "BOF", "ref": "N07", "titel": "Eén galazaal, vier manieren om te vieren.", "invalshoek": "varianten met prijs", "vraag": "Wat kan ik er vieren en wat kost het?",
+   "waarom": "De galazaal met vier echte prijzen van jullie site eraan gekoppeld: Hooghe Thee € 38,50, moorddiner € 69,50, privédiner vanaf € 72,95 en trouwen vanaf € 205,50 p.p."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "U bent van harte welkom", "kop": "U bent van harte welkom.",
+   "tekst": "Een welkomstmail met jullie grachtenpanden, een rij met vier redenen (viersterren, uit 1611, persoonlijk, eigen garage), vier kamertypes, het ontbijt en de appartementen.",
+   "punten": ["Vier redenen in één rij", "Vier kamertypes met foto", "Ontbijt en appartementen"]},
+  {"ref": "M12", "type": "Bijzondere momenten", "onderwerp": "Een Huys voor bijzondere momenten", "kop": "Een Huys voor bijzondere momenten.",
+   "tekst": "Een mail met vier gelegenheden als tegels (trouwen, privédiner, Hooghe Thee, rondvaart) met echte vanafprijzen, het verloop van een trouwdag en vergaderen in de Regentenkamer.",
+   "punten": ["Vier gelegenheden met prijs", "Trouwdag in vier stappen", "Vergaderen in de Regentenkamer"]}
+ ],
+ "refs": {"ads": ["P31", "P16", "P06", "P27", "P10", "P02"], "mails": ["M10", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

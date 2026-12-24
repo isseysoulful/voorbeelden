@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "verhage-nd36b",
+ "merk": "Verhage Fruit",
+ "domein": "verhagefruit.nl",
+ "lead_id": "SP-verhagefruit.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#7a8f00",
+ "kop": "Zes advertenties voor Verhage Fruit, klaar om te testen.",
+ "kop_kort": "Van boomgaard tot borrel, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Verhage Fruit, een boerderijwinkel die sinds 1967 groeit, een boerderijautomaat die dag en nacht open is, werkfruit op 40 adressen en sinds 2011 een eigen destilleerderij: daar zitten veel meer advertenties in dan er nu draaien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "fruit van eigen teelt, natuurzuiver appelsap en eigen destillaten uit Luttelgeest, met een boerderijwinkel, een boerderijautomaat en een webshop",
+ "product": {
+  "naam": "Verhage Fruit",
+  "tekst": "Dezelfde appels, hetzelfde appelsap en dezelfde borrels als in jullie boerderijwinkel, zes verschillende redenen om langs te komen of online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stond op 24-12-2026 één actieve advertentie van Verhage Fruit. Op de site zag ik geen aanmelding voor een nieuwsbrief, terwijl jullie met Piggy al trouwe klanten belonen.",
+ "waarom_jullie": "Een familiebedrijf in de derde generatie, sinds 1950 in de Noordoostpolder, met eigen boomgaarden, de grootste boerderijwinkel van Flevoland en sinds 2011 een eigen destilleerderij.",
+ "kans": "Ik zag één actieve advertentie en geen aanmelding voor een nieuwsbrief, terwijl de boerderijautomaat, het werkfruit en de webshop met gratis bezorging vanaf €60 elk een eigen publiek hebben.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Gewoon van de boom.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waar haal ik echt vers fruit?",
+   "waarom": "Jullie peren aan de boom over het hele beeld, met alleen een korte kop. Geen paneel of kaartje: de foto vertelt dat het fruit van eigen teelt komt."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Winkel dicht, toch zin in vers fruit?",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Kan ik ook na sluitingstijd terecht?",
+   "waarom": "Jullie boerderijautomaat als het ontbrekende puzzelstuk, in jullie eigen groen. Voor fietsers en passanten die buiten openingstijd langskomen: 24 uur per dag open."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Lijstje voor de boerderijwinkel",
+   "invalshoek": "alles in één",
+   "vraag": "Wat kan ik er allemaal halen?",
+   "waarom": "Een boodschappenlijstje in de vorm van een notitie op je telefoon: fruit van eigen teelt, appelsap, boerenkaas, eieren en vlees. Zo zie je dat één stop genoeg is."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Van eigen boomgaard tot Eau de Vie.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar komen jullie borrels vandaan?",
+   "waarom": "Een foto bij de koperen ketel met de flessen appel, peer en kers eronder. Waar het van gemaakt is en door wie, met de regel voor 18+ erbij."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Geen fruit op kantoor?",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet bevalt?",
+   "waarom": "Werkfruit voor bedrijven in de Noordoostpolder, met de echte voorwaarden van jullie site: vanaf € 10 per week, geen contract en een vrijblijvende proeflevering."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Natuurzuiver appelsap, gewoon thuisbezorgd.",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat kost het en wanneer heb ik het?",
+   "waarom": "Een prijskaartje aan jullie fles appelsap: € 3,10 per liter, gratis bezorgd vanaf €60 en binnen 3 werkdagen thuis."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M06",
+   "type": "Gebruikskaarten",
+   "onderwerp": "Vier manieren om Verhage te proeven",
+   "kop": "Winkel, automaat, webshop en proeverij",
+   "tekst": "Een mail met vier kaarten, elk met eigen foto en knop: de boerderijwinkel, de boerderijautomaat, de webshop en de rondleiding met proeverij, plus het Piggy spaarprogramma.",
+   "punten": [
+    "Vier kaarten met eigen foto",
+    "Openingstijden en echte prijs",
+    "Piggy sparen"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Verhaal van de maker",
+   "onderwerp": "Van eigen boomgaard tot Eau de Vie",
+   "kop": "Het verhaal achter de destilleerderij",
+   "tekst": "Een briefachtige mail vanuit de destilleerderij: van Walcheren naar de Noordoostpolder in 1950, de eerste appelbomen in 1967 en sinds 2011 een eigen koperen ketel, met het assortiment destillaten en likeuren.",
+   "punten": [
+    "Familieverhaal in drie jaartallen",
+    "Eén product: de destillaten",
+    "Uitnodiging voor de proeverij"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P18",
+   "P09",
+   "P23",
+   "P12",
+   "P24"
+  ],
+  "mails": [
+   "M06",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "viaorganica-4f8pa",
+ "merk": "Via Organica",
+ "domein": "viaorganica.nl",
+ "lead_id": "SP-viaorganica.nl",
+ "lane": "niche",
+ "accent": "#5B7432",
+ "kop": "Zes advertenties voor Via Organica, klaar om te testen.",
+ "kop_kort": "Biologisch diervoer, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen productfoto's en productinformatie.",
+ "noot": "Hoi team Via Organica, sinds 2011 biologisch diervoer, van kippenvoer tot vogelpindakaas, en een smaakgarantie op het hele assortiment: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen productfoto's, van scharrelende kippen tot het Buitenvogelpakket. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde voer van Via Organica",
+ "product": {
+  "naam": "Het voer van Via Organica",
+  "tekst": "Hetzelfde merk en dezelfde webshop, zes verschillende redenen om bij jullie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: jullie advertenties in de advertentiebibliotheek van Meta hebben op dit moment allemaal dezelfde titel: Via Organica | Biologische diervoeding.",
+ "waarom_jullie": "Een eigen biologisch merk sinds 2011, gecertificeerd producent, met voer voor kippen, konijnen, geiten, schapen, varkens en buitenvogels, en een smaakgarantie op het hele assortiment.",
+ "kans": "Jullie advertenties hebben allemaal dezelfde titel. Jullie smaakgarantie, de kleine proefverpakkingen en het Buitenvogelpakket kwam ik er niet in tegen. En op de site zag ik nog geen aanmelding voor een nieuwsbrief, terwijl voer steeds opnieuw gekocht wordt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Laat ze lekker scharrelen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe houd ik mijn kippen bezig?",
+   "waarom": "Een groot BIO boven jullie uitgeknipte zak Scharrelgraan, met als enige uitleg wat jullie zelf zeggen: strooi het in het buitenverblijf, dan zoeken je kippen zelf naar hun voer."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Kippenvoer van biologische teelt.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Wat zit er in gewoon kippenvoer?",
+   "waarom": "Gangbare teelt doorgestreept, biologische teelt erboven geschreven. Eronder wat jullie over biologische landbouw zeggen: geen kunstmest, geen genetisch gemodificeerde grondstoffen, geen chemisch-synthetische bestrijdingsmiddelen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Vier dingen, allemaal biologisch.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat zit er precies in?",
+   "waarom": "Handgeschreven pijltjes naar de vier ingrediënten van jullie Strooivoer Kiemvrij: zonnepitten, gebroken maïs, gepelde haver en havervlokken, en zonnebloemolie. Met de vanafprijs van € 6,65."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Voor je kip, je konijn, je schaap en de mees.",
+   "invalshoek": "varianten",
+   "vraag": "Hebben ze ook iets voor mijn dieren?",
+   "waarom": "Jullie eigen zin 'één biologisch merk voor dieren in huis én rondom huis' als beeld: vier uitgeknipte zakken tussen de woorden, van Scharrelgraan tot Strooivoer."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Lust je dier het niet?",
+   "invalshoek": "zekerheid",
+   "vraag": "En als mijn dier het niet eet?",
+   "waarom": "Jullie smaakgarantie op plakbriefjes rond de Konijnenkorrel: binnen 4 weken mailen, de zak minimaal halfvol terugsturen, en de zak en verzendkosten worden vergoed."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Cadeau voor een tuin vol vogels.",
+   "invalshoek": "cadeau",
+   "vraag": "Wat geef ik iemand met een tuin?",
+   "waarom": "Een hangtag met het Bio Buitenvogelpakket van € 34,99: zeven biologische vogelvoerproducten, van mezenbollen tot vogelpindakaas. Jullie zeggen zelf dat het leuk is om cadeau te geven."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Merkverhaal",
+   "onderwerp": "Voer zoals de natuur het bedoeld heeft",
+   "kop": "Voer zoals de natuur het bedoeld heeft.",
+   "tekst": "Een welkomstmail met jullie eigen tagline als grote kop, jullie tekening van de boerderijdieren, voer per dier en Via Organica in drie getallen.",
+   "punten": [
+    "Sinds 2011 biologisch diervoer",
+    "Voer per dier met vanafprijzen",
+    "2011, 4 weken smaakgarantie, gratis verzending vanaf € 35"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Productmail",
+   "onderwerp": "Biologisch voer voor je tuinvogels",
+   "kop": "Biologisch voer voor je tuinvogels.",
+   "tekst": "Een wintermail per moment in de tuin: mezenbollen voor de mezen, strooivoer op de voederplank, pinda's en pindakaas. Met de kleine proefverpakkingen en het Buitenvogelpakket.",
+   "punten": [
+    "Vier producten per moment",
+    "Proefverpakkingen van 600 tot 900 gram",
+    "Het Buitenvogelpakket van € 34,99"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P19",
+   "P11",
+   "P01",
+   "P34",
+   "P10",
+   "P24"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "prijzen": "aanvraag",
+ "gemaakt": "2026-12-23"
+}

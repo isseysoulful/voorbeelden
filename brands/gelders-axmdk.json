@@ -1,0 +1,38 @@
+{
+"v": 9,
+"slug": "gelders-axmdk",
+"merk": "Gelders Opleidingsinstituut",
+"domein": "geldersopleidingsinstituut.nl",
+"lead_id": "SP-geldersopleidingsinstituut.nl",
+"lane": "opleidingen",
+"accent": "#1b3f95",
+"prijzen": "aanvraag",
+"kop": "Zes advertenties voor het Gelders Opleidingsinstituut, klaar om te testen.",
+"kop_kort": "Van je eerste lesdag tot een vrijblijvend belletje, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's, jullie slagingspercentages en de informatie van jullie site.",
+"noot": "Hoi team Gelders Opleidingsinstituut, jullie leiden al meer dan 40 jaar op in de uiterlijke verzorging, erkend door OCW en NLQF, in jullie school aan de rand van Arnhem. Ik heb zes advertenties en twee nieuwsbrieven gemaakt rond jullie opleidingen en de start van Allround nagelstylist op 12 januari, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde school",
+"product": {
+"naam": "Opleidingen uiterlijke verzorging",
+"tekst": "Dezelfde school, zes verschillende redenen om in te stappen. Elke reden wordt een eigen advertentie."
+},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 9 advertenties van jullie, zonder linktitel eronder. De open-dagpagina noemt nog de informatieavond van 31 augustus, en op de site zag ik geen inschrijving voor een nieuwsbrief.",
+"waarom_jullie": "Sinds 1979 een eigen school in Arnhem, erkend door OCW en NLQF, lid van de NRTO, met lessen in kleine groepen en slagingspercentages die jullie zelf publiceren.",
+"kans": "Jullie hebben vaste startdata, een gratis brochure per opleiding en mensen die bellen voor een informatiegesprek. Met advertenties naar de volgende start en een paar opvolgmails kan die twijfel sneller een inschrijving worden.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Zo kan jouw 12 januari eruitzien", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om te beginnen?", "waarom": "Een vergrendelscherm op de eerste lesdag van Allround nagelstylist, met een melding van Monique Bosch in haar eigen woorden."},
+{"fase": "TOF", "ref": "N05", "titel": "Kan dit naast je werk?", "invalshoek": "de zoekvraag", "vraag": "Kan ik dit naast mijn baan doen?", "waarom": "De vraag die bijna elke volwassen cursist heeft, met het antwoord als lijstje lesdagen: 1 dag per week les, per opleiding een eigen dag."},
+{"fase": "MOF", "ref": "N12", "titel": "80% van de pedicures slaagde", "invalshoek": "bewijs", "vraag": "Slagen mensen hier wel?", "waarom": "Jullie eigen slagingspercentages van 2025 groot in beeld, met de andere opleidingen eronder."},
+{"fase": "MOF", "ref": "N09", "titel": "Zo ziet een lesdag eruit", "invalshoek": "transparantie", "vraag": "Hoe gaat het er in de les aan toe?", "waarom": "Jullie lesfoto over het hele beeld, met handgeschreven pijltjes naar wat er gebeurt: kleine groepen, docenten met praktijkervaring, oefenen op modellen."},
+{"fase": "BOF", "ref": "N16", "titel": "Start 12 januari", "invalshoek": "moment", "vraag": "Wanneer kan ik beginnen?", "waarom": "De startdatum van Allround nagelstylist in een venndiagram: nagels leren verzorgen en er een vak van maken, met 4 modules en geen toelatingseisen."},
+{"fase": "BOF", "ref": "N17", "titel": "Schrijf je nog niet in", "invalshoek": "zekerheid", "vraag": "Wat als ik nog twijfel?", "waarom": "Een omgekeerde kop: bel eerst voor een vrijblijvend informatiegesprek met Monique Bosch, met termijnen en de gratis brochure als zekerheid."}
+],
+"nieuwsbrieven": [
+{"ref": "M11", "type": "Welkomstmail", "onderwerp": "Wij leiden jou met aandacht op", "kop": "Wij leiden jou met aandacht op", "tekst": "Een welkomstmail voor wie een brochure aanvraagt: wie jullie zijn, vier opleidingen met hun lesgeld, de slagingspercentages en de school in Arnhem.", "punten": ["Vier opleidingen met lesgeld", "Slagingspercentages 2025 in tegels", "De woorden van de Inspectie"]},
+{"ref": "M05", "type": "Van eerste les tot eigen salon", "onderwerp": "Van eerste les tot eigen salon", "kop": "Van eerste les tot eigen salon", "tekst": "Een opvolgmail die de weg naar het diploma in vier stappen laat zien, met Monique Bosch die uitnodigt om te bellen en wat je doet als een opleiding al is gestart.", "punten": ["Vier stappen naar je diploma", "Monique Bosch: bel gerust", "Instromen als je later begint"]}
+],
+"refs": {"ads": ["P05", "P06", "P13", "P01", "P17", "P12"], "mails": ["M11", "M05"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}

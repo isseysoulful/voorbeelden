@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "delange-zavfj",
+ "merk": "De Lange Deuren",
+ "domein": "delangedeuren.nl",
+ "lead_id": "SP-delangedeuren.nl",
+ "lane": "verbouw",
+ "accent": "#cf003f",
+ "kop": "Zes advertenties voor De Lange Deuren, klaar om te testen.",
+ "kop_kort": "De Lange Deuren, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in West-Friesland die aan nieuwe deuren of kozijnen denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team De Lange Deuren, meer dan 40 jaar ervaring, een showroom in Grootebroek met ongeveer 150 binnendeuren en een eigen afhangservice. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan nieuwe deuren of kozijnen denken, met foto's uit jullie eigen projecten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Deuren en kozijnen van De Lange",
+  "tekst": "Dezelfde showroom in Grootebroek en dezelfde eigen vakmensen, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan tien advertenties van jullie, steeds dezelfde drie (Bezoek onze showroom en Ontdek de Tripledoor), opnieuw gestart in augustus 2025, juni, september en half december. Op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Meer dan 40 jaar ervaring, een showroom in Grootebroek met ongeveer 150 binnendeuren, eigen specialisten met een eigen afhangservice en technische dienst, aangesloten bij de Erkend Deurenspecialist en een reviewscore van 4,5.",
+ "kans": "Een nieuwe deur of kozijn kies je niet in één avond. Advertenties in de regio met jullie echte projecten richting een showroomafspraak, en een nieuwsbrief voor wie zich oriënteert, houden De Lange in beeld tot iemand gaat kiezen. Nu herhalen jullie advertenties steeds dezelfde drie beelden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Deur dicht. Licht blijft.", "invalshoek": "het gevoel", "vraag": "Kan ik ruimtes scheiden zonder dat het donker wordt?", "waarom": "Een foto van een Tripledoor uit jullie eigen werk, over het hele beeld. De doorgestreepte regel laat in vier woorden zien wat stalen deuren doen: dicht, en toch licht."},
+  {"fase": "TOF", "ref": "N03", "titel": "Tuindeuren met veel onderhoud?", "invalshoek": "probleem en oplossing", "vraag": "Is mijn oude pui het vervangen waard?", "waarom": "Voor en na van jullie eigen schuifpuiproject: houten tuindeuren met veel onderhoud werden een schuifpui met meer licht en een ruimere doorgang. Het probleem staat in de kop, jullie werk is het antwoord."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw deur erin.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, van keuze tot plaatsing?", "waarom": "Drie stappen met foto's van jullie site: advies in de showroom, opmeten en plaatsen door jullie eigen afhangservice. Wie twijfelt, ziet dat alles in één hand blijft."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,5 reviewscore.", "invalshoek": "bewijs", "vraag": "Zijn andere klanten tevreden?", "waarom": "Jullie reviewscore groot in beeld, met letterlijk de review van FDNY over het advies in de showroom en het plaatsen. Naast een eiken schuifdeur uit jullie projecten."},
+  {"fase": "BOF", "ref": "N17", "titel": "Inbegrepen.", "invalshoek": "zekerheid", "vraag": "Moet ik zelf een klusjesman regelen?", "waarom": "Een etiket met wat er bij jullie bij zit: advies, opmeten, eigen afhangservice, technische dienst en alles netjes achtergelaten. Met jullie teamfoto uit de showroom."},
+  {"fase": "BOF", "ref": "N10", "titel": "Zo'n 150 binnendeuren onder één dak.", "invalshoek": "de volgende stap", "vraag": "Waar kan ik alles in het echt zien?", "waarom": "De showroom met een rij soorten eronder: stalen deuren, eiken deuren, de Tripledoor en voordeuren, allemaal uit jullie eigen beelden. Eindigt bij een afspraak, zoals jullie site vraagt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Van advies tot plaatsing", "kop": "Van advies tot plaatsing.", "tekst": "Een welkomstmail die in vier stappen laat zien hoe jullie werken, met een review van Yvonne P en een uitnodiging voor de showroom die nu een nieuw jasje krijgt.", "punten": ["Advies, opmeten, plaatsen, genieten", "Review van Yvonne P", "De showroom in verbouwing"]},
+  {"ref": "M12", "type": "Collectie", "onderwerp": "Een nieuwe deur voor elke ruimte", "kop": "Een nieuwe deur voor elke ruimte.", "tekst": "Een mail voor wie zich oriënteert: stalen deuren, eiken deuren, de Tripledoor en kozijnen als tegels, het halfronde kozijn in Westwoud en de voordeur van 54 mm.", "punten": ["Vier soorten als tegels", "Uit ons werk: Westwoud", "Voordeur van 54 mm"]}
+ ],
+ "refs": {"ads": ["P11", "P15", "P17", "P13", "P27", "P23"], "mails": ["M01", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "100procentleuk-5uwqm",
+ "merk": "100%LEUK",
+ "domein": "100procentleuk.nl",
+ "lead_id": "SP-100procentleuk.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#a36952",
+ "kop": "Zes advertenties voor 100%LEUK, klaar om te testen.",
+ "kop_kort": "Zakelijke cadeaus met een boodschap, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor bedrijven die hun team of relaties willen bedanken, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team 100%LEUK, jullie zijn begonnen in een garage en zitten nu bij ongeveer 1000 verkooppunten, met een 9,6 uit 3.538 reviews op WebwinkelKeur. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die zich richten op bedrijven die een cadeau voor hun team zoeken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde cadeaus",
+ "product": {
+  "naam": "Zakelijke cadeaus van 100%LEUK",
+  "tekst": "Dezelfde cadeaus met een boodschap, zes verschillende redenen voor een bedrijf om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie advertenties in de bibliotheek van Meta komen in pieken rond feestdagen en richten zich op consumenten, terwijl jullie zakelijk korting geven vanaf 25 stuks, op factuur leveren en co-branding aanbieden.",
+ "waarom_jullie": "Begonnen in een garage, nu bij ongeveer 1000 verkooppunten, met eigen ontworpen cadeaus met een boodschap en een 9,6 uit 3.538 reviews op WebwinkelKeur.",
+ "kans": "Jullie zakelijke aanbod (korting bij meer dan 25 stuks, bestelling op factuur, bezorging op meerdere locaties, co-branding) zag ik niet terug in jullie advertenties. Advertenties naar HR en office managers en een nieuwsbrief voor zakelijke klanten brengen dat bij de bedrijven die nu hun momenten voor het jaar plannen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Jouw inzet is mega.", "invalshoek": "iemand zoals ik", "vraag": "Hoe bedank ik mijn collega?",
+   "waarom": "Jullie eigen foto van een hand met de collega-handcrème, met de boodschap van het product als kop. Een teamleider ziet direct zichzelf zo'n attentie geven."},
+  {"fase": "TOF", "ref": "N06", "titel": "Begonnen in een garage.", "invalshoek": "de maker", "vraag": "Wie zit erachter?",
+   "waarom": "Jullie collectiefoto over het hele beeld, zonder kaartje. Het verhaal van Emmy in één zin: van de garage naar ongeveer 1000 verkooppunten, met cadeaus die jullie team zelf bedenkt."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,6 uit 3.538 reviews", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen met een grote bestelling?",
+   "waarom": "Jullie WebwinkelKeur-score als groot getal, met de zakelijke review van het Jeroen Bosch ziekenhuis die op jullie site staat: goed meegedacht en snel geleverd."},
+  {"fase": "MOF", "ref": "N10", "titel": "Past gewoon door de brievenbus.", "invalshoek": "alles-in-één", "vraag": "Werkt dit ook voor collega's die thuis werken?",
+   "waarom": "Het brievenbuspakket Hart onder de riem in het midden van vier tegels: drie zeepharten, Sterkte, Kracht en Knuffel, de ontvanger hoeft niet thuis te zijn en een kaart op maat."},
+  {"fase": "BOF", "ref": "N07", "titel": "Een bedankje voor elk budget.", "invalshoek": "varianten", "vraag": "Wat kost het?",
+   "waarom": "Drie banen in jullie huiskleuren met drie echte producten en prijzen: handcrème € 4,95, Helpende handen € 8,95 en het cadeaupakket Bedankt € 19,95."},
+  {"fase": "BOF", "ref": "N18", "titel": "Vanaf 25 stuks met korting.", "invalshoek": "een goede deal", "vraag": "Hoe bestel ik voor het hele team?",
+   "waarom": "Het cadeaupakket Bedankt piept vanaf de rand het beeld in, met jullie zakelijke voorwaarden: korting vanaf 25 stuks, ingepakt met jouw kaart en betalen op factuur."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken", "onderwerp": "Voor elk moment met je team", "kop": "Voor elk moment met je team.",
+   "tekst": "Een mail voor zakelijke klanten met per moment een gekleurd blok en sticker: Bedankt, Hart onder de riem, Compliment en Verjaardag, elk met een echt pakket en prijs, plus de review van het Jeroen Bosch ziekenhuis.",
+   "punten": ["Vier momenten, vier pakketten", "Echte prijzen", "Zakelijke review"]},
+  {"ref": "M01", "type": "In stappen", "onderwerp": "Zo regel je een zakelijk cadeau", "kop": "Zo regel je een zakelijk cadeau.",
+   "tekst": "Kiezen of samenstellen, inpakken met jouw kaart en op de post, met daarna drie feiten in tegels, co-branding en vier kleine attenties met prijs.",
+   "punten": ["Bestellen in 3 stappen", "Co-branding", "Attenties vanaf € 4,95"]}
+ ],
+ "refs": {"ads": ["P25", "P30", "P13", "P29", "P28", "P35"], "mails": ["M09", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

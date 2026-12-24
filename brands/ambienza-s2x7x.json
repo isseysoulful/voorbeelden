@@ -1,0 +1,48 @@
+{
+ "v": 9,
+ "slug": "ambienza-s2x7x",
+ "merk": "Ambienza",
+ "domein": "ambienza.nl",
+ "lead_id": "2026-12-23-ambienza.nl",
+ "lane": "b2b",
+ "prijzen": "aanvraag",
+ "accent": "#212e42",
+ "kop": "Zes advertenties voor Ambienza, klaar om te testen.",
+ "kop_kort": "Meer groene horecaterrassen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor horecaondernemers, vakantieparken en bedrijven die hun buitenruimte willen aankleden, gemaakt met jullie eigen projectfoto's en de informatie van ambienza.nl.",
+ "noot": "Hoi team Ambienza, jullie verhuren bomen en bouwen terrassen op maat voor horeca, parken en evenementen in Nederland en België, met projecten van Landal Kamperland tot Grand Hotel Huis ter Duin. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor horecazaken die hun terras voor het voorjaar willen regelen, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bomen en terrassen",
+ "product": {
+  "naam": "Ambienza voor horeca en bedrijven",
+  "tekst": "Dezelfde bomen, bakken en terrassen, zes verschillende redenen voor een horecazaak of bedrijf om een voorstel te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van Ambienza, en op de site zag ik geen nieuwsbrief of links naar social media. Jullie site vertelt wel veel: het wisselabonnement met drie wissels per jaar en een vast maandbedrag, terrassen in eigen beheer en projecten voor horeca, parken en hotels.",
+ "waarom_jullie": "Jullie doen ontwerp, realisatie en onderhoud zelf, met een wisselabonnement dat het terras het hele jaar groen houdt, en projecten voor Landal, Van der Valk en Grand Hotel Huis ter Duin.",
+ "kans": "Horecaterrassen worden in de winter gepland, en sinds oktober 2025 heet het bedrijf Ambienza. Advertenties die het wisselabonnement en de terrassen op maat laten zien, en een nieuwsbrief voor bestaande klanten, maken de nieuwe naam bekend voordat het terrasseizoen begint.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eén terras. Drie seizoenen.", "invalshoek": "het gevoel", "vraag": "Hoe ziet mijn terras er het hele jaar uit?",
+   "waarom": "Drie boogvensters met hetzelfde terras bij De Lichttoren in het voorjaar, de zomer en de winter. Het laat in één blik zien wat het wisselabonnement doet, met jullie eigen seizoensfoto's."},
+  {"fase": "TOF", "ref": "N03", "titel": "Jouw terras of Ambienza.", "invalshoek": "probleem en oplossing", "vraag": "Waarom niet zelf bomen kopen?",
+   "waarom": "Links wat een horecaondernemer kent: een kaal terras in de winter, bomen die verzorgd moeten worden, elk seizoen opnieuw kopen. Rechts jullie citrusboom in een witte bak en het antwoord: drie wissels per jaar voor een vast maandbedrag."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo werkt het abonnement.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?",
+   "waarom": "Jullie eigen stappen als drie meldingen op een telefoon: kies je startboom, wij plaatsen en onderhouden, we wisselen 3 keer per jaar. Over een foto van de palmen bij Landal Kamperland."},
+  {"fase": "MOF", "ref": "N05", "titel": "Wat horeca ons vaak vraagt.", "invalshoek": "vraag en antwoord", "vraag": "Kan ik zelf kiezen?",
+   "waarom": "Vier vragen uit jullie eigen veelgestelde vragen als plakbriefjes rond het terras van Goesting in Venray: zelf de bomen kiezen, de kleur van de bak, zelf de wisselmomenten kiezen en kort of lang huren."},
+  {"fase": "BOF", "ref": "N17", "titel": "Bomen huren in plaats van kopen.", "invalshoek": "zekerheid", "vraag": "Wat kost het mij aan gedoe?",
+   "waarom": "Het woord kopen doorgestreept en vervangen door huren, op jullie navy. Daaronder wat jullie zelf beloven: een vast maandbedrag, geen verrassingen achteraf en het onderhoud dat Ambienza regelt."},
+  {"fase": "BOF", "ref": "N10", "titel": "Van ontwerp tot plaatsing.", "invalshoek": "alles uit één hand", "vraag": "Wie regelt het allemaal?",
+   "waarom": "Het terras van Matsu in Eindhoven over het hele beeld, met alleen de kop en één regel: een maatwerk horecaterras helemaal in eigen beheer, met één aanspreekpunt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Seizoenscollectie", "onderwerp": "Elk seizoen een ander terras", "kop": "Elk seizoen een ander terras.",
+   "tekst": "Een mail over het wisselabonnement: per seizoen een tegel met olijfbomen, palmen, citrusbomen en kerstbomen, drie redenen voor een abonnement, vier bomen die ook te huur zijn en het voorbeeld van Grand Hotel Huis ter Duin.",
+   "punten": ["Vier seizoenen, vier bomen", "Waarom een abonnement", "Ook te huur"]},
+  {"ref": "M01", "type": "In stappen", "onderwerp": "Je terras, van idee tot plaatsing", "kop": "Je terras, van idee tot plaatsing.",
+   "tekst": "Een mail voor horecazaken die een nieuw terras willen: de drie stappen van kennismaking tot plaatsing met foto's van jullie projecten, het terras van Grand Cafe De Noordkade en het wisselabonnement als optie.",
+   "punten": ["Drie stappen", "Project De Noordkade", "Jaarrond groen erbij"]}
+ ],
+ "refs": {"ads": ["P22", "P16", "P05", "P10", "P11", "P33"], "mails": ["M12", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "voorberg-juvh5",
+ "merk": "Voorberg Zonwering & Buitenleven",
+ "domein": "voorbergzonwering.nl",
+ "lead_id": "SP-voorbergzonwering.nl",
+ "lane": "verbouw",
+ "prijzen": "aanvraag",
+ "accent": "#ed7409",
+ "kop": "Zes advertenties voor Voorberg Zonwering, klaar om te testen.",
+ "kop_kort": "Voorberg Zonwering, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Maassluis die aan zonwering, een overkapping of nieuwe raamdecoratie denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Voorberg Zonwering, al meer dan 30 jaar zonwering, overkappingen en raamdecoratie vanuit een showroom aan de rand van het oude centrum van Maassluis. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die hun huis of terras aanpakken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Zonwering, overkappingen en raamdecoratie van Voorberg uit Maassluis",
+  "tekst": "Dezelfde showroom en dezelfde installateurs, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu zes advertenties van jullie, allemaal over gordijnen. Zonwering, overkappingen en de winteractie op isolerende screens en rolluiken zag ik er niet in terug, en op de site vond ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Al meer dan 30 jaar in Maassluis, een showroom waar je de werking zelf test, gediplomeerde installateurs, 5 jaar garantie en lid van branchevereniging Romazo.",
+ "kans": "Een overkapping of zonwering koop je niet in één avond, en het seizoen begint voor veel mensen al in de winter met oriënteren. Advertenties in de regio richting een showroombezoek, en een nieuwsbrief voor wie nog twijfelt, houden Voorberg in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Volgende zomer heerlijk in de schaduw.", "invalshoek": "het gevoel", "vraag": "Hoe zit ik volgende zomer wél lekker buiten?", "waarom": "Een volle foto van een knikarmscherm met een doorgestreepte kop: niet weer zweten, maar in de schaduw. Eronder dat het maatwerk is en dat gediplomeerde installateurs monteren."},
+  {"fase": "TOF", "ref": "N03", "titel": "In de winter: isolerende screens.", "invalshoek": "probleem en oplossing", "vraag": "Wat doe ik tegen kou langs het glas?", "waarom": "Links de winterklachten die iedereen kent, rechts jullie antwoord: isolerende screens met een extra luchtlaag, en overdag houdt u zicht naar buiten. Uit jullie eigen pagina over isolerende zonwering."},
+  {"fase": "MOF", "ref": "N14", "titel": "Een dak dat open kan.", "invalshoek": "kenmerken", "vraag": "Wat maakt een lamellendak anders?", "waarom": "Een lamellendak met handgeschreven pijltjes naar wat erin zit: LED en motor in de lamel, en zijkanten met glas of screens. Alles zoals jullie het op de site beschrijven."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van eerste idee tot montage.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, als ik bij jullie koop?", "waarom": "Twee cirkels, advies in de showroom en inmeten bij u thuis, met een eigen overkapping in het midden. Eronder de definitieve offerte en de montage, zoals jullie servicepagina het uitlegt."},
+  {"fase": "BOF", "ref": "N18", "titel": "Winteractie in de showroom.", "invalshoek": "een goede deal", "vraag": "Is er nu een reden om te beslissen?", "waarom": "Een hangtag op een foto van rolluiken met de winteractie die nu op jullie site staat: korting op isolerende screens en rolluiken vanaf 2 stuks, en de uitnodiging om ze in de showroom te testen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen overkapping, tenzij er goed geheid wordt.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen met zo'n grote aankoop?", "waarom": "Een eerlijke omgekeerde kop met wat jullie zelf zeggen: zonder heien geen garantie. Daaronder 5 jaar garantie, gediplomeerde installateurs en een eindcheck. Eerlijkheid als reden om te kiezen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Voorberg", "kop": "Welkom bij Voorberg.", "tekst": "Een welkomstmail met vier zekerheden als iconen, de vier stappen van maten mailen tot montage, vier producten en een eigen overkapping uit Wilgenrijk.", "punten": ["5 jaar garantie en Romazo", "Zo werkt het in 4 stappen", "Quote over jullie service"]},
+  {"ref": "M07", "type": "Winter", "onderwerp": "Warm de winter door", "kop": "Warm de winter door.", "tekst": "Een wintermail als menukaart: gordijnen, honingraat plissé, isolerende screens en rolluiken, met de winteractie en de showroom.", "punten": ["Elke laag helpt", "Winteractie vanaf 2 stuks", "Alles te zien in de showroom"]}
+ ],
+ "refs": {"ads": ["P11", "P16", "P01", "P17", "P24", "P12"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

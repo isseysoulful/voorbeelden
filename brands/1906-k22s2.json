@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "1906-k22s2",
+ "merk": "1906 - makers van charcuterie",
+ "domein": "1906makersvancharcuterie.nl",
+ "lead_id": "2026-12-23-1906makersvancharcuterie.nl",
+ "lane": "b2b",
+ "prijzen": "zichtbaar",
+ "accent": "#b22a2a",
+ "kop": "Zes advertenties voor 1906, klaar om te testen.",
+ "kop_kort": "Meer speciaalzaken en horeca voor 1906, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor speciaalzaken, delicatessenwinkels en horeca, gemaakt met jullie eigen foto's en de informatie van 1906makersvancharcuterie.nl.",
+ "noot": "Hoi team 1906, jullie vleeswarenlijn won Beste noviteit 2026 op de Vakbeurs Foodspecialiteiten, en paté is jullie specialiteit. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor speciaalzaken en horeca, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde charcuterie uit Maartensdijk",
+ "product": {
+  "naam": "1906 voor speciaalzaken en horeca",
+  "tekst": "Dezelfde paté, vleeswaren en private label, zes verschillende redenen voor een speciaalzaak of restaurant om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik één advertentie van 1906, gestart begin december. Jullie site vertelt veel meer: de prijs voor Beste noviteit 2026, biologisch vlees met natuurlijke toevoegingen, acht smaken roompaté en private label op recept van onder andere Lindenhoff en Bar Bellini. Klanten vinden een winkel via de winkelzoeker, en elke maand gaat er een nieuwsbrief uit.",
+ "waarom_jullie": "Jullie maken biologische paté en vleeswaren in een eigen worstmakerij in Maartensdijk, met een prijswinnende vleeswarenlijn en private label voor horeca en speciaalzaken.",
+ "kans": "De prijs, het private label en de winkelzoeker komen nog niet terug in advertenties. Advertenties voor inkopers van speciaalzaken en horeca, plus een nieuwsbrief per productlijn, laten dat verhaal vaker zien.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een paté om langzaam van te genieten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom deze paté?",
+   "waarom": "Jullie eigen foto van een plak paté en croute over het hele beeld, met alleen een kop in jullie woorden en het logo."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Biologisch én zonder gerommel? Dat kan.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Bestaat biologisch zonder gerommel?",
+   "waarom": "Twee cirkels zoals een inkoper ze tekent: biologisch vlees en natuurlijke toevoegingen. In het midden jullie roompaté."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Lees gerust het etiket.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat zit erin?",
+   "waarom": "Jullie filosofie als ingrediëntenlijst: dieren die wroeten en scharrelen, boeren die jullie kennen, natuurlijk zout, hulpstoffen uit citrusschillen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "De noviteit van 2026.",
+   "invalshoek": "bewijs",
+   "vraag": "Waarom 1906?",
+   "waarom": "De foto van de prijsuitreiking op de Vakbeurs Foodspecialiteiten, met drie vleeswaren uit de winnende lijn eronder."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Biologische roompaté, acht smaken.",
+   "invalshoek": "varianten",
+   "vraag": "Wat kan ik bestellen?",
+   "waarom": "Een hangkaartje over jullie foto van roompaté wild zwijn: acht smaken, plakjes van 125 gram of heel, en een knop voor de prijslijst."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Jouw recept, onze grondstoffen.",
+   "invalshoek": "drempel weg",
+   "vraag": "Kunnen jullie mijn product maken?",
+   "waarom": "Drie bogen met jullie foto's voor horeca die een eigen paté of worst wil, met de uitnodiging van jullie site om langs te komen in de worstmakerij."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M07",
+   "type": "Menulijst",
+   "onderwerp": "Vier klassiekers van grove Franse paté",
+   "kop": "Paté is onze specialiteit.",
+   "tekst": "Een mail als menukaart: de vier grove Franse patés elk met een ronde foto en één regel, daarna de biologische roompaté.",
+   "punten": [
+    "Vier patés als menukaart",
+    "125 gram of heel",
+    "Acht smaken roompaté"
+   ]
+  },
+  {
+   "ref": "M10",
+   "type": "Welkom met iconen",
+   "onderwerp": "Onze vleeswaren wonnen de prijs",
+   "kop": "Onze vleeswaren wonnen de prijs.",
+   "tekst": "Een mail die opent met de prijsuitreiking, een rij met drie iconen (biologisch, ambachtelijk, natuurlijk), vier vleeswaren en de woorden van de jury.",
+   "punten": [
+    "Prijsuitreiking",
+    "Vier vleeswaren",
+    "Woorden van de jury"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P17",
+   "P27",
+   "P23",
+   "P24",
+   "P22"
+  ],
+  "mails": [
+   "M07",
+   "M10"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

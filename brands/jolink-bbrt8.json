@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "jolink-bbrt8",
+ "merk": "Banketbakkerij Jolink",
+ "domein": "jolinkbanket.nl",
+ "lead_id": "SP-jolinkbanket.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#4f7a58",
+ "kop": "Zes advertenties voor Banketbakkerij Jolink, klaar om te testen.",
+ "kop_kort": "Taart, gebak en chocolade uit Brummen, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Jolink, drie generaties banketbakkers, een nieuwe bakkerij in Brummen waar jullie alles zelf maken, vier winkels en een taart die vandaag besteld morgen bij iemand thuis staat: dat is een verhaal dat in een advertentie meteen klopt. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Taart, gebak, chocolade en banketbakkersijs uit eigen bakkerij, met vier winkels en een webshop",
+ "product": {
+  "naam": "Banketbakkerij Jolink",
+  "tekst": "Dezelfde taarten en lekkernijen als in jullie vier winkels, zes verschillende redenen om online te bestellen of langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 23-12-2026 zes advertenties van Banketbakkerij Jolink, vijf ervan met dezelfde titel \"Banketbakkerij Jolink\". Over taarten, bezorgen of de fototaart ging die titel niet.",
+ "waarom_jullie": "Sinds 1968 een familiebedrijf uit Brummen, nu met de derde generatie aan het roer, een eigen bakkerij sinds 2023 en vier winkels in Brummen, Zutphen, Doetinchem en Apeldoorn.",
+ "kans": "Vijf van de zes advertenties die nu lopen hebben dezelfde titel, en ik zag op de site geen aanmelding voor een nieuwsbrief, terwijl vier winkels juist vaste klanten hebben.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N04", "titel": "Feestje laden.", "invalshoek": "herkenning", "vraag": "Wat ontbreekt er nog aan mijn feest?", "waarom": "Een laadbalk die bijna vol is, met jullie slagroomtaart eronder: slingers, cadeaus en gasten zijn er al, alleen de taart nog. Een knipoog die iedereen herkent die een verjaardag regelt."},
+  {"fase": "TOF", "ref": "N02", "titel": "Taart, gebak, chocolade uit Brummen.", "invalshoek": "het gevoel", "vraag": "Waar haal ik iets lekkers?", "waarom": "Een grote kop met jullie taart, petit fleurs en slagroomtruffels tussen de woorden, en de bakkerij eronder. In één blik zie je wat jullie maken en waar het vandaan komt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Alles maken we zelf, in Brummen.", "invalshoek": "transparantie", "vraag": "Is dit echt ambachtelijk?", "waarom": "Drie boogvensters met jullie banketbakkers aan het werk: spuiten, deeg en ijs maken. Met jullie eigen zin dat alles sinds 2023 in de nieuwe bakkerij gemaakt wordt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Vandaag besteld, morgen bij je thuis.", "invalshoek": "hoe het werkt", "vraag": "Hoe snel heb ik mijn taart?", "waarom": "Drie meldingen op een vergrendelscherm als drie stappen: bestellen tot middernacht, jullie bakken, morgen bezorgd of afhalen in de winkel. Zo wordt jullie levertijd het verhaal."},
+  {"fase": "BOF", "ref": "N07", "titel": "Welke taart wordt het?", "invalshoek": "varianten", "vraag": "Welke taart kies ik?", "waarom": "Jullie winkel bovenaan, daaronder drie taarten uit de webshop met de echte prijs voor 8 personen. Voor wie al bijna besteld heeft en alleen nog moet kiezen."},
+  {"fase": "BOF", "ref": "N16", "titel": "Het mooiste ingrediënt lever jij aan.", "invalshoek": "cadeau", "vraag": "Kan ik iets persoonlijks laten maken?", "waarom": "De fototaart als etiket, met wat erin zit en jouw foto bovenop, plus de echte prijs. Een persoonlijk cadeau voor een verjaardag dat je in de webshop zelf regelt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Kaarten per gelegenheid", "onderwerp": "Al drie generaties zoetigheden", "kop": "Zo maak je er een feest van", "tekst": "Een verhalende mail met drie kaarten: de fototaart, de ijskar huren en een workshop in jullie bakkerij, elk met echte prijs of 'op aanvraag'. Daarna een echte klantquote van jullie site, de winkel van vroeger en de bakkerij.", "punten": ["Drie kaarten per gelegenheid", "Een echte quote van jullie site", "Sinds 1968 in Brummen"]},
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Taarten uit Brummen", "kop": "Taart, chocolade en ijs", "tekst": "Een productmail in kleurblokken: drie taarten met prijs, jullie eigen chocolade, het banketbakkersijs met melk van boerderij Schoonman, vier producten uit de webshop en Jolink in drie cijfers.", "punten": ["Drie kleurblokken met stickers", "Taarten, chocolade en ijs", "Jolink in drie cijfers"]}
+ ],
+ "refs": {"ads": ["P04", "P34", "P22", "P05", "P23", "P27"], "mails": ["M06", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

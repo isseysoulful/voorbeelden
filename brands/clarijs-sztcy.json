@@ -1,0 +1,119 @@
+{
+ "v": 9,
+ "slug": "clarijs-sztcy",
+ "merk": "Clarijs",
+ "domein": "clarijs-fietstassen.nl",
+ "lead_id": "SP-clarijs-fietstassen.nl",
+ "lane": "niche",
+ "prijzen": "zichtbaar",
+ "accent": "#39475D",
+ "kop": "Zes advertenties voor Clarijs, klaar om te testen.",
+ "kop_kort": "Ambacht sinds 1948, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Clarijs, een familiebedrijf uit Zeeland dat al sinds 1948 bestaat en zijn fietstassen nog steeds met de hand in Nederland maakt: daar zit veel in om te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde fietstassen van Clarijs",
+ "product": {
+  "naam": "De fietstassen van Clarijs",
+  "tekst": "Dezelfde tassen, zes verschillende redenen om er een te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zes advertenties van Clarijs Covers, de nieuwste gestart op 10 december 2026 (Kerstaanbiedingen en Opbergtassen). Op 23 december liep er geen enkele.",
+ "waarom_jullie": "Een familiebedrijf uit Zeeland, in 1948 opgericht door de gebroeders Clarijs, inmiddels in handen van de volgende generaties, met handgemaakte fietstassen die in meer dan 12 landen worden verkocht en steeds vaker van gerecycled vrachtwagendoek zijn.",
+ "kans": "De zes Meta-advertenties hadden titels als Kerstaanbiedingen, Opbergtassen en Tote Bags, en op 23 december liep er geen; op de site zag ik geen reviews van klanten, alleen een klantbeoordeling van 9/10 in de balk bovenaan.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Ambacht uit Zeeland.",
+   "invalshoek": "de maker",
+   "vraag": "Wie maakt deze tassen?",
+   "waarom": "Jullie eigen foto vol in beeld met één groot jaartal: sinds 1948 een familiebedrijf uit Zeeland, elke tas met de hand gemaakt in Nederland."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Laat het maar regenen.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Blijven mijn spullen droog?",
+   "waarom": "Het woord REGEN groot achter de uitgeknipte Trento Enkele Fietstas: waterdicht en met één hand dicht, voor € 98."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Gemaakt voor elke dag.",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat maakt deze tas anders?",
+   "waarom": "Handgeschreven pijltjes naar wat de Dubbele Fietstas Red Apples heeft: 46 liter, reflectie voor en achter, een anti-diefstalring van 10 mm en waterdicht Bisonyl PVC-doek."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waarom een Clarijs-tas",
+   "invalshoek": "transparantie",
+   "vraag": "Waar en hoe wordt hij gemaakt?",
+   "waarom": "Een notitie met wat jullie zelf vertellen: met de hand gemaakt in Nederland, materialen uit de EU, deels door een sociale werkplaats en steeds vaker van gerecycled vrachtwagendoek."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Welke past bij jouw fiets?",
+   "invalshoek": "varianten",
+   "vraag": "Welke moet ik hebben?",
+   "waarom": "Jullie sfeerfoto met drie tassen op een rij en hun echte prijzen: Trento € 98, MNML € 68,99 en de Dubbele Fietstas Mat Olive € 74."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Gewoon goed geregeld.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als er iets mis is?",
+   "waarom": "Een label met wat er echt geldt: 2 jaar garantie op elke Clarijs-tas, op voorraad binnen een week bij je, gratis verzending vanaf € 125 en 14 dagen bedenktijd."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Merkverhaal",
+   "onderwerp": "Handgemaakt sinds 1948",
+   "kop": "Handgemaakt sinds 1948",
+   "tekst": "Een mail die opent met een grote kop over jullie geschiedenis, daarna vier tassen, Clarijs in het kort en wat jullie zo anders maakt.",
+   "punten": [
+    "Van zadelmakerij tot fietstasmaker",
+    "Vier tassen met echte prijzen",
+    "1948, 12+ landen, 2 jaar garantie"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Productmail",
+   "onderwerp": "Een tas voor elke rit",
+   "kop": "Een tas voor elke rit",
+   "tekst": "Een mail per moment: naar je werk, boodschappen, de bakfiets en het weekend, met daarna je eigen ontwerp of bedrijfslogo.",
+   "punten": [
+    "Vier ritten, vier tassen",
+    "Zelf ontwerpen of met bedrijfslogo",
+    "Verkocht in meer dan 12 landen"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P19",
+   "P01",
+   "P09",
+   "P23",
+   "P24"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-23"
+}

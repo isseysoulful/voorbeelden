@@ -1,0 +1,35 @@
+{
+"v": 9,
+"slug": "koffiestation-vvekp",
+"merk": "Koffiestation",
+"domein": "koffiestation.nl",
+"lead_id": "SP-koffiestation.nl",
+"lane": "retail",
+"prijzen": "zichtbaar",
+"accent": "#f2b72a",
+"kop": "Zes advertenties voor Koffiestation, klaar om te testen.",
+"kop_kort": "Vers gebrand in Groningen, zes advertenties.",
+"intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot": "Hoi team Koffiestation, sinds 2012 een eigen branderij in Groningen, twee koffiebars, een webshop met abonnementen en een fietskoerier die in de gemeente gratis bezorgt: dat verhaal kennen vooral de mensen die al binnen zijn geweest. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en prijzen uit de webshop. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin": "Dezelfde vers gebrande koffie",
+"product": {"naam": "Koffiestation", "tekst": "Dezelfde koffie uit jullie microbranderij, zes verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan": [1, 3, 5],
+"funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van Koffiestation (gezocht op 23-12-2026). De webshop heeft al abonnementen die je op elk moment stopzet, een digitale cadeaubon en gratis bezorging per fietskoerier binnen de gemeente Groningen.",
+"waarom_jullie": "Een eigen microbranderij in Groningen sinds 2012, die alleen bonen met een inkoopscore van 85 of hoger brandt, met twee koffiebars in de stad en een webshop met abonnementen.",
+"kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van Koffiestation, terwijl de webshop met abonnementen, cadeaubon en gratis fietskoerier in de gemeente al klaarstaat.",
+"advertenties": [
+{"fase": "TOF", "ref": "N02", "titel": "Even tot rust komen.", "invalshoek": "het gevoel", "vraag": "Waar ga ik vandaag zitten met een goede kop koffie?", "waarom": "Jullie eigen foto van koffie en gebak over het hele beeld, met drie 'focusmodi' zoals op een telefoon: bijkletsen, werken op je laptop of verdwijnen in een boek. Dat zijn jullie eigen woorden over de koffiebars, en het noemt beide adressen."},
+{"fase": "TOF", "ref": "N06", "titel": "Hier branden we al onze koffie.", "invalshoek": "de maker", "vraag": "Wie brandt deze koffie eigenlijk?", "waarom": "Jullie foto uit de branderij met handgeschreven pijltjes: eigen zakjes en emmers, groene bonen via kleine importeurs, en gemiddeld 350 kilo per week uit de Oosterparkwijk. Zo zie je dat het echt lokaal gebrand is."},
+{"fase": "MOF", "ref": "N09", "titel": "Alles over deze zak koffie.", "invalshoek": "transparantie", "vraag": "Wat weet ik over wat ik koop?", "waarom": "Een etiket in de vorm van een voedingswaardetabel, met de echte gegevens van Puente Solaya: 17 producenten, licht gebrand, chocolade en tonkaboon, en jullie inkoopscore van 85 of hoger. Op jullie gele huiskleur, met de zak ernaast."},
+{"fase": "MOF", "ref": "N10", "titel": "Drie koffies en een blik.", "invalshoek": "alles-in-één", "vraag": "Waar begin ik als ik niet weet welke koffie ik wil?", "waarom": "Jullie espressopakket uitgeknipt, met lijntjes naar wat erin zit: drie koffies voor espresso en het bewaarblik, en dat het ook werkt met een Moka, AeroPress of volautomaat. Met de echte prijs van €39,00."},
+{"fase": "BOF", "ref": "N17", "titel": "Neem geen abonnement", "invalshoek": "zekerheid", "vraag": "Zit ik dan vast aan een abonnement?", "waarom": "Een omgekeerde kop, met de voorwaarde eronder: tenzij je elke 2 of 4 weken verse koffie wilt en zelf bepaalt wanneer je stopt. Drie vinkjes met wat op jullie site staat: op elk moment stopzetten, gratis bezorgd vanaf 500 gram in de gemeente, vanaf €9,95."},
+{"fase": "BOF", "ref": "N16", "titel": "Geef ze de keuze.", "invalshoek": "cadeau", "vraag": "Wat geef ik een koffieliefhebber als ik niet weet welke koffie hij drinkt?", "waarom": "Jullie digitale cadeaubon in een Instagram-post, met de echte bedragen van €5 tot €100 en dat hij op de datum aankomt die jij kiest. Werkt rond elke verjaardag, niet alleen met kerst."}
+],
+"nieuwsbrieven": [
+{"ref": "M10", "type": "Welkomstmail", "onderwerp": "Vers gebrand in Groningen", "kop": "Vers gebrand in Groningen.", "tekst": "Een welkomstmail voor nieuwe inschrijvers en klanten uit de koffiebars: de branderij, vier redenen in iconen, vier koffies die nu vers gebrand zijn en het verhaal in drie tegels.", "punten": ["Fietskoerier, inkoopscore 85 of hoger, eerlijke prijs, per oogst een brandprofiel", "Vier koffies met echte prijzen", "Kom proeven in de koffiebars"]},
+{"ref": "M07", "type": "Koffiekaart en abonnement", "onderwerp": "Wat zet jij thuis?", "kop": "Wat zet jij thuis?", "tekst": "Een mail als koffiekaart: vier koffies met prijs, het abonnement in drie stappen, het plafond van Knetterijs en de cadeaubon voor wie twijfelt.", "punten": ["Koffiekaart met vier koffies", "Abonnement in drie stappen", "Digitale cadeaubon van €5 tot €100"]}
+],
+"refs": {"ads": ["P06", "P01", "P27", "P02", "P12", "P08"], "mails": ["M10", "M07"]},
+"ai_sfeer": false,
+"gemaakt": "2026-12-23"
+}
