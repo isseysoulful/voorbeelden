@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "lipsgroen-xfmw7",
+ "merk": "LipsGroen Hoveniers",
+ "domein": "lipsgroen.nl",
+ "lead_id": "SP-lipsgroen.nl",
+ "lane": "verbouw",
+ "accent": "#4E7A00",
+ "kop": "Zes advertenties voor LipsGroen, klaar om te testen.",
+ "kop_kort": "LipsGroen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team LipsGroen, sinds 1979 tuinen uit Nistelrode, nu met 20 specialisten en een Gold Award van de Floriade: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg, onderhoud en beplanting",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar advertenties van jullie, en op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn of voor bestaande onderhoudsklanten.",
+ "waarom_jullie": "Sinds 1979 een hoveniersbedrijf in Nistelrode, sinds 2019 geleid door Bram Lips, met 20 specialisten en de Gold Award Landscape van de Floriade 2022.",
+ "kans": "Een nieuwe tuin kiest niemand in een week. Zes verschillende redenen houden jullie in beeld tot iemand een afspraak maakt, en een nieuwsbrief houdt oriënteerders en onderhoudsklanten warm tot het voorjaar.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Er is niks fijner dan thuiskomen.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "Jullie eigen zin over thuiskomen na een drukke dag, over een volle foto van een tuin met een grote boom en paarse beplanting."},
+  {"fase": "TOF", "ref": "N06", "titel": "1979.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Eén groot jaartal: Wim Lips begon in 1979, nu werken er 20 vakmensen en leidt zoon Bram het bedrijf. Met jullie eigen teamfoto."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van tekening tot tuin.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?", "waarom": "Jullie werkwijze in drie beelden: de ontwerptekening, de aanleg en de nazorg, met de vrijblijvende eerste afspraak bij de klant thuis."},
+  {"fase": "MOF", "ref": "N05", "titel": "Welke tuin past bij uw huis?", "invalshoek": "zoekvraag en antwoord", "vraag": "Past dit ook bij mijn tuin?", "waarom": "Een compacte stadstuin, een speelvriendelijke tuin en de zwemvijvertuin in drie bogen: van klein tot groot, allemaal jullie eigen projecten."},
+  {"fase": "BOF", "ref": "N17", "titel": "Geen offerte, tenzij...", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Een omgekeerde kop met jullie werkwijze als belofte: pas een offerte als het ontwerp helemaal klopt, en die bespreken jullie altijd persoonlijk."},
+  {"fase": "BOF", "ref": "N10", "titel": "Uw tuin, van ontwerp tot onderhoud.", "invalshoek": "alles in één", "vraag": "Kan ik alles bij één partij kwijt?", "waarom": "Ontwerp, aanleg, onderhoud en beplanting als vier regels op een foto van jullie borders, met het onderhoudscontract of op afroep uitgelicht."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkom", "onderwerp": "Een tuin waar u zich thuis voelt", "kop": "Een tuin waar u zich thuis voelt", "tekst": "Een welkomstmail met de eerste afspraak bij de klant thuis, de zintuigentuin en Gold Award van de Floriade, het 2D-ontwerp van Bram of Rick en de zwemvijvertuin.", "punten": ["Eerste afspraak bij u thuis", "Gold Award op de Floriade", "Eerst tekenen, dan aanleggen"]},
+  {"ref": "M10", "type": "Onderhoud", "onderwerp": "Uw tuin het hele jaar mooi", "kop": "Uw tuin het hele jaar mooi", "tekst": "Een mail voor onderhoud: contract of op afroep, accugereedschap, de digitale plantlijst voor beplanting, onderhoud voor bedrijven en de nazorg na de oplevering.", "punten": ["Contract of op afroep", "Digitale plantlijst", "Nazorg na oplevering"]}
+ ],
+ "refs": {"ads": ["P33", "P13", "P23", "P22", "P12", "P06"], "mails": ["M03", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
