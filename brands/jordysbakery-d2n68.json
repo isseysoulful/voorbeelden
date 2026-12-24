@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "jordysbakery-d2n68",
+ "merk": "Jordy's Bakery",
+ "domein": "jordysbakery.nl",
+ "lead_id": "SP-jordysbakery.nl",
+ "lane": "retail",
+ "prijzen": "aanvraag",
+ "accent": "#942838",
+ "kop": "Zes advertenties voor Jordy's Bakery, klaar om te testen.",
+ "kop_kort": "Desembrood uit Rotterdam sinds 2009, uit eigen winkels, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Jordy's Bakery, een starter uit New York die Jordy elke dag voedt, brood dat 48 uur krijgt, vijf winkels in Rotterdam en een webshop met ophalen in de winkel: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "desembrood met een eigen starter en 48 uur rijstijd, banket, snacks en seizoensproducten, in vijf winkels in Rotterdam en online te bestellen om op te halen",
+ "product": {
+  "naam": "Jordy's Bakery",
+  "tekst": "Dezelfde bakkerij, zes verschillende redenen om langs te komen of online te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stond op 24-12-2026 geen actieve advertentie van Jordy's Bakery, terwijl jullie op de site wel weekdeals, stollen en een nieuwsbrief hebben.",
+ "waarom_jullie": "Een bakkerij die in 2009 begon in de vertrekhallen van de Rotterdamse haven, nu met vijf eigen winkels, meer dan 100 zakelijke klanten, een webshop en desembrood dat 48 uur krijgt.",
+ "kans": "Er draait nu geen enkele advertentie, terwijl de webshop met ophalen in vijf winkels, de weekenddeal en de seizoensproducten zich goed lenen voor advertenties per winkel en voor een vaste nieuwsbrief.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Nu in de oven: 48 uur geduld.", "invalshoek": "het gevoel", "vraag": "Wat maakt dit brood anders?", "waarom": "Jullie meergranen desem als nummer in een muziekspeler, met 48 uur rijzen als voortgangsbalk. Kort, herkenbaar en het product staat vooraan."},
+  {"fase": "TOF", "ref": "N05", "titel": "Waar haal je echt desembrood in Rotterdam?", "invalshoek": "zoekvraag en antwoord", "vraag": "Waar koop ik desembrood?", "waarom": "De vraag die mensen in Rotterdam stellen, met jullie winkel aan de Nieuwe Binnenweg, drie broden met prijs en de vijf adressen eronder."},
+  {"fase": "MOF", "ref": "N14", "titel": "Spelt, desem en 48 uur tijd.", "invalshoek": "kenmerken", "vraag": "Wat zit erin en wat kost het?", "waarom": "Een prijskaartje aan jullie eigen schap: spelt desem grof, 550 gram, 48 uur gerezen met jullie eigen starter, voor € 4,50."},
+  {"fase": "MOF", "ref": "N09", "titel": "Eén starter uit New York. Elke dag gevoed.", "invalshoek": "transparantie", "vraag": "Wie bakt dit eigenlijk?", "waarom": "Het verhaal van de site in drie bogen: Jordy in de bakkerij, de oven en de rekken, met de pot starter die hij van zijn docent kreeg."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vanavond besteld, overmorgen vers.", "invalshoek": "zekerheid", "vraag": "Hoe werkt bestellen?", "waarom": "Twee herinneringen op het vergrendelscherm boven jullie winkel aan het Noordplein: bestellen tot 23:30, twee dagen later ophalen, de hele dag tijdens openingstijden."},
+  {"fase": "BOF", "ref": "N18", "titel": "Weekenddeal: 4 voor € 6.", "invalshoek": "een goede deal", "vraag": "Is er een reden om dit weekend te komen?", "waarom": "Jullie eigen weekenddeal met plakbriefjes rond de croissants: croissant, pain au chocolat, pain aux raisins, mixen mag, bij ophalen op zaterdag of zondag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Van Rotterdam naar New York, en terug", "kop": "Van Rotterdam naar New York, en terug", "tekst": "Een mail over Jordy: de Klootwijk-bakkerijen van zijn grootvader, de starter uit New York, 48 uur geduld en drie broden van de plank.", "punten": ["De starter die Jordy elke dag voedt", "Drie desembroden met prijs", "Vijf winkels in Rotterdam"]},
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Vier voor zes euro, dit weekend", "kop": "4 viennoiserie voor € 6", "tekst": "Een speelse mail in jullie eigen kleuren: de weekenddeal, pompoen desem en het naturel desem in drie blokken met stickers.", "punten": ["Weekenddeal bij ophalen op za en zo", "Pompoen desem € 4,50", "Naturel desem in twee maten"]}
+ ],
+ "refs": {"ads": ["P31", "P23", "P24", "P22", "P05", "P10"], "mails": ["M08", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
