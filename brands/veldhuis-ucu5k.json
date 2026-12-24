@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "veldhuis-ucu5k",
+ "merk": "Egbert Veldhuis Kwekerij & Hovenier",
+ "domein": "veldhuishovenier.nl",
+ "lead_id": "SP-veldhuishovenier.nl",
+ "lane": "verbouw",
+ "accent": "#669900",
+ "kop": "Zes advertenties voor Egbert Veldhuis, klaar om te testen.",
+ "kop_kort": "Egbert Veldhuis, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Vaassen, Apeldoorn en Deventer die aan een nieuwe of vernieuwde tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Egbert Veldhuis, een hovenier met een eigen kwekerij, sinds 1993 in Vaassen: dat hoor je niet vaak. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud uit Vaassen",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik dit jaar één advertentie van jullie, en die draait nu niet. Op de site staan veel projectfoto's, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een hoveniersbedrijf uit Vaassen, sinds 1993, met een eigen kwekerij en een team van zes vakmensen dat ontwerpt, aanlegt en onderhoudt.",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, en nu staan jullie maar af en toe in beeld. Zes verschillende redenen en een nieuwsbrief houden oriënteerders vast tot ze contact opnemen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Uw nieuwe lievelingsplek.", "invalshoek": "het gevoel", "vraag": "Waarom zou ik iets aan mijn tuin doen?", "waarom": "Een van jullie tuinen als nummer in een muziekspeler: het gevoel van een zondag in een tuin die klaar is, niet het werk ervoor."},
+  {"fase": "TOF", "ref": "N06", "titel": "Neem geen hovenier.", "invalshoek": "de maker", "vraag": "Wat maakt deze hovenier anders?", "waarom": "Een omgekeerde kop met de voorwaarde: tenzij hij zijn planten zelf kweekt. Jullie eigen kwekerij sinds 1993 is het verschil met de meeste hoveniers."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw tuin tot stand.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in zijn werk?", "waarom": "Een van jullie tuinen in een Instagram-post, met in het onderschrift jullie werkwijze: langskomen, ontwerp en offerte op maat, dan de aanleg."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat goed is, blijft.", "invalshoek": "transparantie", "vraag": "Moet alles eruit?", "waarom": "Een grote kop over een van jullie tuinen met hoe jullie renoveren: de bruikbare delen blijven, de rest wordt nieuw."},
+  {"fase": "BOF", "ref": "N17", "titel": "Tuinwaarden.", "invalshoek": "zekerheid", "vraag": "Waar kan ik op rekenen?", "waarom": "Een etiket zoals op een verpakking, met wat jullie site belooft: planten uit eigen kwekerij, ervaren vakmensen, eerlijk advies en garantie op producten."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alles uit één hand.", "invalshoek": "alles in één", "vraag": "Kunnen jullie alles doen?", "waarom": "Een plantenlabel aan een van jullie tuinen met ontwerp, aanleg, overkapping of vijver en onderhoud, en een offerte op maat."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Van idee tot tuin", "kop": "Van idee tot tuin in drie stappen", "tekst": "Een welkomstmail met jullie werkwijze in stappen met foto's, de eigen kwekerij en waarom klanten voor jullie kiezen.", "punten": ["Werkwijze in stappen", "Eigen kwekerij", "Sinds 1993, zes vakmensen"]},
+  {"ref": "M08", "type": "Verhaal", "onderwerp": "Begonnen met coniferen", "kop": "Begonnen met coniferen.", "tekst": "Het verhaal van Egbert: van coniferen kweken in 1993 tot een team van zes, met daaronder wat jullie voor een tuin doen.", "punten": ["Het verhaal sinds 1993", "Ontwerp, renovatie, overkapping, onderhoud", "Vrijblijvende offerte"]}
+ ],
+ "refs": {"ads": ["P31", "P12", "P08", "P33", "P27", "P24"], "mails": ["M01", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

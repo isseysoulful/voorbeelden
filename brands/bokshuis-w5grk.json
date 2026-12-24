@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "bokshuis-w5grk",
+ "merk": "Bokshuis",
+ "domein": "bokshuis.nl",
+ "lead_id": "SP-bokshuis.nl",
+ "lane": "fitness",
+ "accent": "#4BA5CC",
+ "kop": "Zes advertenties voor Bokshuis, klaar om te testen.",
+ "kop_kort": "Bokshuis in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor boksers in Leiden, Leiderdorp en Alphen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Bokshuis, wat opvalt op jullie site is hoeveel er onder één dak zit: 1.100 m² in Leiderdorp met groepstrainingen van 's ochtends vroeg tot 's avonds laat, small group en pads in Alphen, een wedstrijdteam en eigen gear. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die meer van die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde twee boksscholen",
+ "product": {
+  "naam": "Bokshuis",
+  "tekst": "Dezelfde zalen in Leiderdorp en Alphen, zes verschillende redenen om een proefles te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu 5 advertenties van jullie, waarvan 4 keer dezelfde 'Leiderdorpers trainen met 15% korting' sinds april. Bokshuis Alphen, de trainers en de pads-training zag ik er niet in terug.",
+ "waarom_jullie": "Een boksschool met twee locaties, 1.100 m² in Leiderdorp met maximaal 16 boksers per trainer, small group en pads in Alphen, een wedstrijdteam bij de Nederlandse Boksbond en een proefles die altijd gratis is.",
+ "kans": "Jullie advertenties zeggen nu vooral één ding: de Leiderdorp-korting. Andere hoeken (de drempel weg, de zaal, de trainers, Alphen, het proeflespakket) en een nieuwsbrief voor proefles-aanvragen kunnen meer van jullie aanbod laten werken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Goed voor je. Fysiek en mentaal.", "invalshoek": "het gevoel", "vraag": "Is boksen iets voor mij?", "waarom": "Jullie eigen zin dat boksen goed voor je is, ongeacht je leeftijd, groot op jullie foto van het inpakken van de handen."},
+  {"fase": "TOF", "ref": "P05", "titel": "Ga je nou boksen, of blijft het bij plannen?", "invalshoek": "humor en herkenning", "vraag": "Durf ik die eerste les aan?", "waarom": "Twee meldingen op een vergrendelscherm: de gratis proefles en jullie trainers zonder koekenbakkers, op jullie foto van de bokszak."},
+  {"fase": "MOF", "ref": "P21", "titel": "1.100 m² boksen in Leiderdorp", "invalshoek": "transparantie", "vraag": "Hoe ziet de zaal eruit en is het er druk?", "waarom": "Jullie groepsfoto in de ring als polaroid, met de feiten van de site: maximaal 16 per trainer, 7:00 tot 22:00 en gratis parkeren."},
+  {"fase": "MOF", "ref": "P02", "titel": "Een (half) uurtje padsen in Alphen", "invalshoek": "kenmerken", "vraag": "Wat doe je bij pads-training?", "waarom": "Jullie pads-foto met lijntjes naar wat de training is: je coach met de pads, 30 of 60 minuten, alleen of met 2, 3 of 4."},
+  {"fase": "BOF", "ref": "P09", "titel": "Zo stap je in bij Bokshuis", "invalshoek": "een goede deal", "vraag": "Wat kost het om te beginnen?", "waarom": "Een notitie met de drie instappen die nu op jullie site staan: gratis proefles, het proeflespakket van €35 en de Leiderdorp-korting."},
+  {"fase": "BOF", "ref": "P23", "titel": "Train in je eigen Bokshuis-gear", "invalshoek": "alles-in-één", "vraag": "Wat heb ik nodig?", "waarom": "Jullie bandages, handschoenen en shirt op een rij met de prijzen uit jullie shop, en dat de bandages bij het proeflespakket zitten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Trainingsmenu", "onderwerp": "Welke training past bij jou?", "kop": "Welke training past bij jou?", "tekst": "Een mail voor proefles-aanvragen met jullie trainingen als menukaart: groepstraining, small group pads, pads 30 en een losse training, met de prijzen van jullie shop en de gear eronder.", "punten": ["Trainingen als menu", "Echte prijzen", "Bokshuis gear"]},
+  {"ref": "M08", "type": "Verhaal van de trainers", "onderwerp": "Geen koekenbakkers", "kop": "Geen koekenbakkers.", "tekst": "Een kennismakingsmail over jullie trainers in jullie eigen woorden, hoe de proefles gaat in drie stappen en Bokshuis Leiden in cijfers.", "punten": ["Trainers in eigen woorden", "Proefles in drie stappen", "Leiden in cijfers"]}
+ ],
+ "refs": {"ads": ["P19", "P05", "P21", "P02", "P09", "P23"], "mails": ["M07", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

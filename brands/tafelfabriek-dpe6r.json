@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "tafelfabriek-dpe6r",
+ "merk": "De Tafelfabriek",
+ "domein": "detafelfabriek.nl",
+ "lead_id": "SP-detafelfabriek.nl",
+ "lane": "wonen",
+ "accent": "#613a29",
+ "kop": "Zes advertenties voor De Tafelfabriek, klaar om te testen.",
+ "kop_kort": "Tafels op maat uit Noordwolde: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team De Tafelfabriek, jullie maken eettafels op maat in jullie eigen werkplaats, met een eigen ontwerper en een showroom van meer dan 1.000 m² in Noordwolde. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tafels",
+ "product": {
+  "naam": "Eettafels op maat en eetkamerstoelen",
+  "tekst": "Dezelfde tafels, zes verschillende redenen om bij jullie te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben een showroomactie met 10% tot 50% korting, een eigen ontwerper en gratis montage en verzending, maar op de site zag ik geen inschrijving voor een nieuwsbrief om dat soort nieuws aan bezoekers te laten weten.",
+ "waarom_jullie": "Luit van der Helm zit al 30 jaar in de meubelbranche en richtte met zijn vrouw en zoon De Tafelfabriek op: eettafels op maat uit eigen werkplaats, met een 4,9 als Facebook beoordeling.",
+ "kans": "Jullie hebben veel verhalen voor losse advertenties: de ontwerper die gratis meetekent, de keuze in maat, hout en onderstel, de showroomactie, en dat jullie zelf bezorgen en monteren.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een tafel waar u van houdt.", "invalshoek": "het gevoel", "vraag": "Waar vind ik een tafel die echt bij ons huis past?", "waarom": "Jullie eigen showroomfoto van een ronde eiken tafel over het hele beeld, met een kop die speelt met jullie slogan Ontwerpt waar U van HOUT."},
+  {"fase": "TOF", "ref": "N06", "titel": "Uw tafel, getekend door onze ontwerper.", "invalshoek": "de maker", "vraag": "Wie ontwerpt mijn tafel?", "waarom": "Twee meldingen op een telefoonscherm boven de Sirmione: een afspraak met de ontwerper, ook in de avond, en dat ontwerpen niets extra kost."},
+  {"fase": "MOF", "ref": "N14", "titel": "U kiest. Wij maken hem.", "invalshoek": "kenmerken", "vraag": "Wat kan ik zelf kiezen?", "waarom": "De Grosseto met handgeschreven pijlen naar wat u bij jullie kiest: maat en vorm, houtsoort en kleur, en het onderstel. Met de echte vanafprijs."},
+  {"fase": "MOF", "ref": "N13", "titel": "Weer een massaproduct?", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon een tafel uit de meubelzaak?", "waarom": "Het woord massaproduct doorgestreept, uit jullie eigen verhaal op de over-ons-pagina, met in handschrift: een tafel op maat. Onder jullie foto van de Cipressa."},
+  {"fase": "BOF", "ref": "N18", "titel": "Showroomactie in Noordwolde.", "invalshoek": "een goede deal", "vraag": "Kan ik ergens voordeliger een mooie tafel krijgen?", "waarom": "Een prijskaartje aan het showroommodel Garda, met de vanafprijs en de actie van jullie site: 10% tot 50% korting, alleen op aanwezige modellen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Gratis bezorgd en gemonteerd.", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik zo'n grote tafel thuis?", "waarom": "Een showroomfoto met drie modellen eronder op een rij, en wat jullie op de homepage beloven: montage en verzending gratis, jullie bezorgen zelf."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Welkom aan tafel", "kop": "Welkom aan tafel", "tekst": "Een welkomstmail voor nieuwe inschrijvers: jullie drie stappen, vier materialen in grote cirkels, de quote van Ronald en Annet uit Steenwijk en een afspraak met de ontwerper.", "punten": ["Drie stappen naar uw tafel", "Eiken, notenhout, Fenix, onderstel", "Afspraak met de ontwerper"]},
+  {"ref": "M12", "type": "Collectie", "onderwerp": "Rond, ovaal of stoer eiken?", "kop": "Rond, ovaal of stoer eiken?", "tekst": "Een collectiemail rond de showroomactie: vier eiken tafels uit de showroom met prijs, twee eetkamerstoelen en waarom langskomen loont.", "punten": ["Vier tafels uit de showroom", "Showroomactie, op = op", "Stoelen erbij"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P01", "P11", "P24", "P23"], "mails": ["M04", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
