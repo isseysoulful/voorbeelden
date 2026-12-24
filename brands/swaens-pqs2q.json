@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "swaens-pqs2q",
+ "merk": "Swaens",
+ "domein": "swaens.nl",
+ "lead_id": "SP-swaens.nl",
+ "lane": "mode",
+ "prijzen": "zichtbaar",
+ "accent": "#669f91",
+ "kop": "Zes advertenties voor Swaens, klaar om te testen.",
+ "kop_kort": "Zacht, zeker en betrouwbaar, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor Swaens Bamboo Underwear, gemaakt met jullie eigen foto's en de informatie van swaens.nl en Kiyoh.",
+ "noot": "Hoi team Swaens, jullie maken sinds 2013 bamboe ondergoed met een kruisje dat je niet ziet, en op Kiyoh staan jullie op een 9 uit 947 beoordelingen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Bamboe ondergoed dat eruitziet als gewoon ondergoed",
+ "product": {
+  "naam": "Swaens bamboe ondergoed",
+  "tekst": "Hetzelfde ondergoed, zes verschillende redenen om het te proberen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de bibliotheek van Meta vond ik geen advertenties van Swaens, terwijl de Google Ads-tag wel op de site staat. De nieuwsbrief vraagt om aanmelding met als enige reden 'Blijf op de hoogte over onze laatste acties'.",
+ "waarom_jullie": "Jullie verkopen sinds 2013 bamboe ondergoed voor menstruatie, urineverlies en een gevoelige huid, met modellen van 10 tot 100 ml, en klanten geven jullie op Kiyoh een 9 uit 947 beoordelingen.",
+ "kans": "Op Kiyoh staan 947 beoordelingen, maar in de bibliotheek van Meta zag ik geen advertenties die nieuwe klanten laten zien dat het eruitziet als gewoon ondergoed.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Swaens in plaats van een inlegkruisje", "invalshoek": "probleem en oplossing", "vraag": "Kan het ook zonder inlegkruisje?", "waarom": "Een notitie op de telefoon met vier feiten van jullie site: ziet eruit als gewoon ondergoed, drie of vier laagjes, wasbaar en zachte bamboe."},
+  {"fase": "TOF", "ref": "N02", "titel": "Ziet eruit als gewoon ondergoed.", "invalshoek": "het gevoel", "vraag": "Ziet iemand het?", "waarom": "Een doorgestreept woord in jullie groen, met jullie eigen foto eronder: het kruisje zie je niet."},
+  {"fase": "MOF", "ref": "N12", "titel": "94% beveelt Swaens aan op Kiyoh.", "invalshoek": "bewijs", "vraag": "Werkt het echt?", "waarom": "Eén groot getal van Kiyoh over een foto over het hele beeld, met de letterlijke woorden van klant Sabine."},
+  {"fase": "MOF", "ref": "N14", "titel": "Zo zit de Midi in elkaar.", "invalshoek": "kenmerken", "vraag": "Wat maakt het anders?", "waarom": "De Midi met pijltjes in handschrift: zachte bamboe en een kruisje met drie laagjes dat 40 tot 60 ml opvangt."},
+  {"fase": "BOF", "ref": "N07", "titel": "Welk kruisje past bij jou?", "invalshoek": "varianten", "vraag": "Welk model moet ik nemen?", "waarom": "String, Midi en Comfort naast elkaar, met hoeveel ze opvangen en hun echte prijs."},
+  {"fase": "BOF", "ref": "N17", "titel": "Twijfel? Geregeld.", "invalshoek": "zekerheid", "vraag": "Wat als de maat niet past?", "waarom": "Links de twijfels, rechts jullie antwoord: gratis ruilen, gratis verzending vanaf 60 euro en 'niet bij de buren'."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "Zacht. Zeker. Betrouwbaar.", "kop": "Zacht. Zeker. Betrouwbaar.", "tekst": "Een welkomstmail met jullie eigen slogan in grote letters: wat de laagjes van het kruisje doen, een klantquote, vier modellen en het familiebedrijf uit Obbicht.", "punten": ["Wat de laagjes doen", "Vier populaire modellen", "Het familiebedrijf sinds 2013"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Een kruisje voor elk moment", "kop": "Een kruisje voor elk moment", "tekst": "Een productmail per moment: lichte dagen, menstruatie, sporten en de nacht, met de voordeelsets en de Herenboxer.", "punten": ["Welk model wanneer", "Voordeelsets uit de webshop", "Ook voor mannen"]}
+ ],
+ "refs": {"ads": ["P09", "P11", "P13", "P01", "P23", "P16"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

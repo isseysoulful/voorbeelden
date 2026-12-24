@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "zero2hero-pp6dx",
+ "merk": "Zero2Hero",
+ "domein": "zero2hero.nl",
+ "lead_id": "SP-zero2hero.nl",
+ "lane": "fitness",
+ "accent": "#ef3931",
+ "kop": "Zes advertenties voor Zero2Hero, klaar om te testen.",
+ "kop_kort": "Zero2Hero in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor ouders in Voorhout, Noordwijk en Zoetermeer die een zwemschool zoeken, gemaakt met jullie eigen mascottes, heldenkaarten en zwembadfoto's en de informatie van jullie site.",
+ "noot": "Hoi team Zero2Hero, wat opvalt op jullie site is hoe concreet jullie het maken: maximaal vijf kinderen per docent, ouders die altijd mogen meekijken en 25 heldenkaarten tot het diploma. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zwemschool",
+ "product": {"naam": "Zero2Hero", "tekst": "Dezelfde zwemschool, zes verschillende redenen om een gratis proefles aan te vragen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt één advertentie voor drie leslocaties, en een aanmelding voor een nieuwsbrief zag ik niet op de site.",
+ "waarom_jullie": "Sinds 2013 zwemles in Voorhout, Noordwijk en Zoetermeer, maximaal vijf kinderen per docent, een 4,8 uit 246 Google-recensies en een eigen beloningssysteem met 25 heldenkaarten.",
+ "kans": "Januari is het moment waarop veel ouders zwemles regelen. Nu draait er één advertentie; aparte advertenties per locatie en per reden (kleine groepen, meekijken, de heldenkaarten) en een welkomstmail na de proefles kunnen meer van die aanvragen een vaste les maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Samen maken we zwemhelden", "invalshoek": "het gevoel", "vraag": "Wordt mijn kind hier blij van?", "waarom": "Jullie eigen zin en jullie twee mascottes, met een groot woord erboven. Herkenbaar in de tijdlijn van ouders."},
+  {"fase": "TOF", "ref": "P02", "titel": "Welke zwemschool past bij mijn kind?", "invalshoek": "de vraag die ouders stellen", "vraag": "Welke zwemschool kies ik?", "waarom": "De vraag van ouders als kop, met lijntjes naar vier antwoorden rond de proefles-kaart van Zero."},
+  {"fase": "MOF", "ref": "P34", "titel": "4,8 uit 246 reviews", "invalshoek": "bewijs", "vraag": "Wat vinden andere ouders?", "waarom": "Jullie Google-score in grote letters met jullie schild en mascottes ertussen, plus een echte review over de eerste heldenkaart."},
+  {"fase": "MOF", "ref": "P23", "titel": "Elk leerdoel een heldenkaart", "invalshoek": "hoe het werkt", "vraag": "Hoe blijft mijn kind gemotiveerd?", "waarom": "De kaartenfoto groot, met Zero, Octo en Met kleding eronder als stappen op weg naar het diploma."},
+  {"fase": "BOF", "ref": "P16", "titel": "Geen extra kosten, wel alles erbij", "invalshoek": "alles in één", "vraag": "Wat kost het echt?", "waarom": "Wat er niet bij komt (inschrijfgeld, examengeld) tegenover wat er wel bij zit, met de echte prijs van € 35 per les."},
+  {"fase": "BOF", "ref": "P22", "titel": "Eerst een gratis proefles", "invalshoek": "zekerheid", "vraag": "Hoe weet ik of het past?", "waarom": "De drie zwembaden in bogen, met de gratis proefles en het meekijken als zekerheid voor ouders."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom na de proefles", "onderwerp": "Welkom bij Zero2Hero", "kop": "Welkom bij Zero2Hero.", "tekst": "Een welkomstmail voor nieuwe ouders: wat jullie anders doen, hoe de heldenkaarten werken, inhaallessen, de drie locaties en een review.", "punten": ["Max. 5 kinderen, altijd meekijken, alles inbegrepen", "Van leerdoel naar heldenkaart naar ENVOZ-diploma", "Voorhout, Noordwijk, Zoetermeer en privéles aan huis"]},
+  {"ref": "M03", "type": "Wat zit er in de map?", "onderwerp": "Wat zit er in de map?", "kop": "Wat zit er in de map?", "tekst": "Een mail over het beloningssysteem met handgeschreven notities bij de heldenkaarten, tatoeages en diploma's.", "punten": ["25 heldenkaarten om te sparen", "Motivatie-tatoeages voor na de les", "45 minuten per les, vanaf 4,5 jaar, sinds 2013"]}
+ ],
+ "refs": {"ads": ["P19", "P02", "P34", "P23", "P16", "P22"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

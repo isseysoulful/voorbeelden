@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "blubberenglas-779ds",
+ "merk": "blubber & glas",
+ "domein": "blubberenglas.nl",
+ "lead_id": "SP-blubberenglas.nl",
+ "lane": "wonen",
+ "accent": "#4c7385",
+ "kop": "Zes advertenties voor blubber & glas, klaar om te testen.",
+ "kop_kort": "Handgemaakt in Leiden: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team blubber & glas, jullie maken al het keramiek met de hand in jullie atelier in Leiden, in acht glazuren van Suikerspin tot Drop. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie",
+ "product": {
+  "naam": "Handgemaakte mokken, bekers en servies",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om iets te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24 december geen advertenties van blubber & glas. Op de site zag ik ook geen inschrijving voor een nieuwsbrief, terwijl jullie wel 25 winkels en iedere 15e van de maand nieuwe workshopdata hebben.",
+ "waarom_jullie": "Rico en Carolien begonnen als hobby en bouwden sinds 2020 een eigen keramiekmerk, met een team van zes, een atelier in Leiden en 25 verkooppunten van Museum de Lakenhal tot Simon Lévelt in Groningen.",
+ "kans": "Jullie keramiek heeft veel verhalen voor losse advertenties: de makers zelf, geen fabrieksmok maar kleine oplages, acht glazuren, servies dat in vaatwasser en oven kan, de beker in Drop en mokken als cadeau.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Handgemaakt keramiek, uit Leiden.", "invalshoek": "de maker", "vraag": "Wie maakt het eigenlijk?", "waarom": "Jullie foto van Rico en Carolien tussen de mokken in het atelier, met twee meldingen op een telefoonscherm: vers uit de oven en hoe het in 2020 begon."},
+  {"fase": "TOF", "ref": "N03", "titel": "Weer dezelfde fabrieksmok?", "invalshoek": "probleem en oplossing", "vraag": "Waar vind ik servies dat niet iedereen heeft?", "waarom": "Het woord fabrieksmok doorgestreept, met in handschrift wat jullie wel doen: elk stuk met de hand gemaakt, in kleine oplages. Onder jullie foto van de mokken met het logo."},
+  {"fase": "MOF", "ref": "N07", "titel": "Acht glazuren, één mok.", "invalshoek": "varianten", "vraag": "In welke kleuren is hij er?", "waarom": "Een kop met jullie uitgeknipte mokken tussen de woorden, zoals een collage. Daaronder alle acht glazuurnamen uit de webshop en de prijs van €23,00."},
+  {"fase": "MOF", "ref": "N14", "titel": "Mooi, en sterk genoeg voor elke dag.", "invalshoek": "kenmerken", "vraag": "Kan het in de vaatwasser?", "waarom": "De cappuccino mok in Suikerspin met briefjes eromheen: gestookt op 1210 graden, vaatwasser, magnetron en oven, zoals op jullie onderhoudspagina."},
+  {"fase": "BOF", "ref": "N17", "titel": "De beker in Drop, €20,00", "invalshoek": "zekerheid", "vraag": "Wat krijg ik precies en wat kost verzenden?", "waarom": "Het glazuur als groot woord achter de uitgeknipte beker, met de maat en inhoud van de productpagina en gratis verzending vanaf €100."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeau met karakter.", "invalshoek": "cadeau", "vraag": "Is dit een goed cadeau?", "waarom": "Een prijskaartje aan jullie Water Blauw-mokken, met de woorden van jullie cadeautip-blok en de echte prijs van €23,00."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom", "onderwerp": "Welkom bij blubber & glas", "kop": "Welkom bij blubber & glas", "tekst": "Een welkomstmail voor nieuwe inschrijvers: Rico en Carolien als opening, drie gekleurde blokken met een sticker (acht glazuren, maak je eigen mok, in 25 winkels) en vier stukken om mee te beginnen.", "punten": ["Drie blokken met stickers", "Workshops iedere 15e", "Vier stukken om mee te beginnen"]},
+  {"ref": "M06", "type": "Collectie", "onderwerp": "Zo gebruik je het, elke dag", "kop": "Zo gebruik je het, elke dag", "tekst": "Een gebruiksmail: drie kaarten voor de ochtend, het ontbijt en de middag, elk met een stuk en de prijs, en een foto van de draaischijf.", "punten": ["Drie gebruikskaarten", "Vaatwasser, magnetron en oven", "Uit het atelier"]}
+ ],
+ "refs": {"ads": ["P05", "P11", "P34", "P10", "P19", "P24"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
