@@ -1,0 +1,38 @@
+{
+ "v": 9,
+ "slug": "buytengewoon-z2d9s",
+ "merk": "Buytengewoon",
+ "domein": "buytengewoon.nl",
+ "lead_id": "SP-buytengewoon.nl",
+ "lane": "verbouw",
+ "accent": "#828e51",
+ "kop": "Zes advertenties voor Buytengewoon, klaar om te testen.",
+ "kop_kort": "Buytengewoon, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een nieuwe tuin denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Buytengewoon, ontwerp en aanleg onder één dak, een 9,6 uit 51 recensies, Tuin van het Jaar in de categorie kleine tuinen en jullie ontwerptarieven gewoon online: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud vanuit Elspeet",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om een afspraak aan de tekentafel te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan dit jaar negen advertenties van jullie, die allemaal draaien op de droomtuin vanaf € 999. Jullie 9,6, de awards, het proces aan de tekentafel en de projecten komen in die advertenties niet terug, en op de site vond ik geen nieuwsbrief.",
+ "waarom_jullie": "Ontwerp en aanleg onder één dak sinds 2011, zo'n vijftien vakmannen, een 9,6 uit 51 recensies en winnaar van Tuin van het Jaar in de categorie kleine tuinen.",
+ "kans": "Jullie advertenties zeggen nu steeds hetzelfde. Een tuin kiest iemand niet in een week: zes verschillende redenen, van de tekentafel tot de offerte aan huis, houden jullie in beeld tot iemand een afspraak plant, en een nieuwsbrief houdt oriënteerders warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een verlengstuk van uw huis.", "invalshoek": "het gevoel", "vraag": "Wat levert een nieuwe tuin me op?", "waarom": "Jullie eigen gedachte, de tuin als verlengstuk van de leefomgeving, als kop boven een ingelijste foto van de buitenkamer in Amersfoort: het gevoel eerst, de dienst eronder."},
+  {"fase": "TOF", "ref": "N06", "titel": "Welkom aan de tekentafel.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "De handen aan de tekentafel met drie briefjes uit jullie eigen ontwerptraject: eerst zwart-wit op schaal, dan samen live op kleur, tot het helemaal goed is."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt uw tuin op papier.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat in z'n werk?", "waarom": "De stappen van jullie ontwerptraject als rij schakelaars over een avondfoto van de wellnesstuin in Leeuwarden, met de knop Plan een afspraak."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,6 uit 51 recensies.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Jullie score op HovenierNederland met een echte recensie van een klant met een kleine tuin, in de vorm van een Instagrampost."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost een tuinontwerp?", "invalshoek": "varianten met echte prijzen", "vraag": "Wat gaat het kosten?", "waarom": "Jullie online tarieven als etiket: het basispakket per tuinmaat, inclusief btw en twee afspraken. Dat beantwoordt de vraag die mensen tegenhoudt."},
+  {"fase": "BOF", "ref": "N17", "titel": "De offerte lichten we bij u thuis toe.", "invalshoek": "zekerheid", "vraag": "Zit ik ergens aan vast?", "waarom": "Een volle foto van de bostuin in Epe met wat jullie al beloven: de offerte voor de aanleg is kosteloos en vrijblijvend en wordt bij mensen thuis toegelicht."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Buitenleven op een dieper niveau", "kop": "Buitenleven op een dieper niveau", "tekst": "Een welkomstmail met vier cirkels van veranda tot buitenkeuken, de vier stappen van het ontwerptraject, de Kempische landschapstuin en een recensie.", "punten": ["Alles onder één dak", "Zo gaan we te werk", "9,6 uit 51 recensies"]},
+  {"ref": "M07", "type": "Projecten en tarieven", "onderwerp": "Welkom aan de tekentafel", "kop": "Welkom aan de tekentafel", "tekst": "Een mail met vier projecten als menukaart, de tarieven van het basispakket en het onderhoud daarna.", "punten": ["Vier projecten", "Tarieven tuinontwerp", "Onderhoud"]}
+ ],
+ "refs": {"ads": ["P21", "P10", "P06", "P08", "P27", "P33"], "mails": ["M04", "M07"]},
+ "prijzen": "aanvraag",
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

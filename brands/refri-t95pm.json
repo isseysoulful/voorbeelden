@@ -1,0 +1,93 @@
+{
+ "v": 9,
+ "slug": "refri-t95pm",
+ "merk": "Refri Unique Living",
+ "domein": "refri.nl",
+ "lead_id": "SP-refri.nl",
+ "lane": "verbouw",
+ "accent": "#4d5b43",
+ "kop": "Zes advertenties voor Refri Unique Living, klaar om te testen.",
+ "kop_kort": "Refri Unique Living, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Weert die aan een nieuwe bank, tafel of een heel nieuw interieur denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Refri, begonnen in 2009 in een oude kippenschuur in Leende en nu een showroom van 1000 m² met stijlkamers in Weert, met gratis interieuradvies van jullie eigen stylisten: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen showroomfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Meubelen, woonaccessoires en interieuradvies in Weert",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan op dit moment 14 actieve advertenties van jullie, vooral over stoelen, koopzondagen, korting op verlichting en interieuradvies. Het verhaal van refri en de stylisten zag ik er minder in terug, en op de site vond ik geen nieuwsbrief.",
+ "waarom_jullie": "Sinds 2009, van een kippenschuur in Leende naar een showroom van 1000 m² met stijlkamers in Weert, met gratis interieuradvies van eigen stylisten en een eigen bezorgservice.",
+ "kans": "Jullie adverteren al actief. Een bank of eettafel kiest iemand niet in een week: zes verschillende redenen houden jullie in beeld bij mensen in de regio tot ze langskomen, en een nieuwsbrief houdt oriënteerders warm tussen twee bezoeken in.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Hier zit je elke dag aan.",
+   "invalshoek": "het gevoel",
+   "vraag": "Waarom zou ik een nieuwe tafel nemen?",
+   "waarom": "De momenten aan de eettafel als iPhone-focusmodi over een volle foto van een van jullie eetkamers: jullie eigen zin dat je er meerdere keren per dag aan zit, als beeld."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Jouw vragen, onze stylisten.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Hoe pak ik mijn interieur aan?",
+   "waarom": "Links de vragen die iedereen heeft bij een nieuw interieur, rechts jullie stylist aan het werk in de showroom, met het gratis adviesgesprek als antwoord."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat er in refri zit.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat voor winkel is het?",
+   "waarom": "Een etiket met de feiten van jullie site: opgericht in 2009 in Leende, sinds 2015 in Weert, 1000 m², gratis advies, eigen bezorging en gratis parkeren."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Drie stijlen, één showroom.",
+   "invalshoek": "vergelijken",
+   "vraag": "Hebben ze iets in mijn stijl?",
+   "waarom": "Een Instagram-poll over modern, landelijk of klassiek, op een foto van een stijlkamer: de kijker kiest zelf, en het antwoord is dat jullie ze alle drie hebben."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Koop geen bank, tenzij je erop zat.",
+   "invalshoek": "zekerheid",
+   "vraag": "Durf ik zo'n aankoop aan?",
+   "waarom": "Een omgekeerde kop die naar de showroom stuurt: proefzitten, honderden bekledingen en jullie eigen bezorgservice nemen de twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Op zondag naar de showroom.",
+   "invalshoek": "seizoen",
+   "vraag": "Wanneer kan ik langskomen?",
+   "waarom": "De extra koopzondagen in januari op een prijskaartje in een van jullie stijlkamers: een echte reden om nu te komen, zonder korting."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Welkom",
+   "onderwerp": "Van inspiratie tot creatie",
+   "kop": "Van inspiratie tot creatie",
+   "tekst": "Een welkomstmail met de extra januarizondagen in de balk, een rij iconen (gratis advies, unieke meubelen, eigen bezorging), de vier stappen van het interieuradvies en de vier collecties.",
+   "punten": ["Wie zijn wij", "Zo werkt het advies", "Ontdek de collecties"]
+  },
+  {
+   "ref": "M03",
+   "type": "Tips",
+   "onderwerp": "Zo stel je jouw interieur samen",
+   "kop": "Zo stel je jouw interieur samen",
+   "tekst": "Een tipsmail met handgeschreven notities van de stylisten bij banken, eettafels en verlichting, refri in drie cijfers en de online configurator.",
+   "punten": ["Tips van de stylisten", "refri in het kort", "Zelf samenstellen"]
+  }
+ ],
+ "refs": {"ads": ["P06", "P16", "P27", "P07", "P12", "P24"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}

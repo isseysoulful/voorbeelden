@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "household-7b9qy",
+ "merk": "Household Hardware",
+ "domein": "householdhardware.nl",
+ "lead_id": "SP-householdhardware.nl",
+ "lane": "wonen",
+ "accent": "#a4573d",
+ "kop": "Zes advertenties voor Household Hardware, klaar om te testen.",
+ "kop_kort": "Handgemaakt in Marokko: zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Household Hardware, jullie maken al meer dan 25 jaar woonproducten met de hand, in eigen ateliers rond Marrakesh. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, van de mokken tot Stool Africa. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde collectie",
+ "product": {
+  "naam": "Handgemaakte meubels, lampen en servies",
+  "tekst": "Dezelfde collectie, zes verschillende redenen om iets te kiezen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik op 24 december geen advertenties van Household Hardware. Jullie hebben wel een nieuwsbrief met 10% korting na inschrijving en een winkel in Laren waar de hele collectie staat.",
+ "waarom_jullie": "Jullie maken al meer dan 25 jaar woonproducten met de hand in eigen ateliers rond Marrakesh, met een winkel in Laren, een showroom in Aalsmeer en resellers over de hele wereld.",
+ "kans": "Jullie collectie heeft veel verhalen die zich lenen voor losse advertenties: geen twee stukken hetzelfde, de ateliers in Marokko, vijf kleuren van Stool Africa, de Mizaan tafel en de winkel in Laren waar je alles kunt voelen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Geen twee hetzelfde.", "invalshoek": "het gevoel", "vraag": "Wat maakt handgemaakt anders dan uit de winkelketen?", "waarom": "Jullie foto van de mokken met deukjes over het hele beeld, met alleen een korte kop. Het verschil tussen de mokken laat zien wat jullie zelf schrijven: elk stuk pakt net een beetje anders uit."},
+  {"fase": "TOF", "ref": "N03", "titel": "Klaar met meubels die iedereen heeft?", "invalshoek": "probleem en oplossing", "vraag": "Waar vind ik meubels die niet iedereen heeft?", "waarom": "Een groot woord boven de uitgeknipte blauwe Stool Africa, met de herkenbare vraag eronder en de echte prijs van de site."},
+  {"fase": "MOF", "ref": "N07", "titel": "Vijf kleuren, één kruk.", "invalshoek": "varianten", "vraag": "In welke kleuren is hij er?", "waarom": "Een kop met de krukken tussen de woorden, zoals een collage. Daaronder de vijf kleuren en de prijs van €495,00, en een strook van jullie foto van terra op ivory."},
+  {"fase": "MOF", "ref": "N09", "titel": "Gemaakt in onze ateliers rond Marrakesh.", "invalshoek": "transparantie", "vraag": "Wie maakt het en waar?", "waarom": "Drie boogvensters met jullie eigen foto's: de maker aan het werk, een tapijt en de kandelaars. Daaronder welk hout jullie gebruiken, zoals op jullie Over ons-pagina."},
+  {"fase": "BOF", "ref": "N18", "titel": "De Mizaan tafel, stuk voor stuk.", "invalshoek": "een goede deal", "vraag": "Wat kost de look en is er een voordeel?", "waarom": "Jullie Shop the look als advertentie: de gedekte tafel met mok, bord en kom eronder met hun prijzen, en de 10% korting na inschrijving voor de nieuwsbrief die nu op de site staat."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst voelen? Kom langs in Laren.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst zien en hoe wordt het bezorgd?", "waarom": "Jullie Lamp Raffia met lijntjes naar de zekerheden van de site: gratis verzending vanaf €100, gecheckt voor verzending, meestal binnen enkele werkdagen, en de winkel in Laren van dinsdag tot zaterdag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Household Hardware", "kop": "Welkom bij Household Hardware", "tekst": "Een welkomstmail voor nieuwe inschrijvers: jullie winkel als opening, een rij met vier zekerheden, vier producten om mee te beginnen, de ateliers, de zellige tegels en de winkel in Laren.", "punten": ["Vier zekerheden op een rij", "Vier producten om mee te beginnen", "De ateliers en de winkel in Laren"]},
+  {"ref": "M03", "type": "Collectie", "onderwerp": "De Mizaan tafel", "kop": "De Mizaan tafel", "tekst": "Een collectiemail over Mizaan: een grote kop met jullie tafelfoto, drie stukken met een handgeschreven notitie, hoe het bij je komt, het mondgeblazen glas en de bruine mok.", "punten": ["Drie stukken met een notitie", "Zo komt het bij je", "Glas en mokken erbij"]}
+ ],
+ "refs": {"ads": ["P33", "P19", "P34", "P22", "P23", "P02"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
