@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "enjoygranola-2mpsd",
+ "merk": "Enjoy Granola",
+ "domein": "enjoygranola.com",
+ "lead_id": "SP-enjoygranola.com",
+ "lane": "niche",
+ "accent": "#2C3461",
+ "kop": "Zes advertenties voor Enjoy Granola, klaar om te testen.",
+ "kop_kort": "Granola uit een echte bakkerij, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's uit de bakkerij en de webshop.",
+ "noot": "Hoi team Enjoy Granola, granola die begon met 1 bakplaatje in jullie eigen oven en nu elke ochtend uit een eigen bakkerij in Maasdijk komt: daar valt veel mee te laten zien. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's, van Crunchy Nuts tot het proefpakket. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde granola van Enjoy Granola",
+ "product": {
+  "naam": "De granola van Enjoy Granola",
+  "tekst": "Dezelfde webshop en dezelfde zakken granola, zes verschillende redenen om te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen eigen advertenties van Enjoy Granola, en op de site staat nergens een aanmelding voor een nieuwsbrief.",
+ "waarom_jullie": "Een eigen granolamerk uit Maasdijk, in 2019 begonnen als afstudeerproject, met sinds 2023 een nieuw gebouwde bakkerij, meer dan 10 smaken granola en zeven verkooppunten.",
+ "kans": "Er lopen geen eigen advertenties en de site heeft geen nieuwsbrief, terwijl jullie verhaal en de vele smaken zich goed lenen voor beide.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Ontbijt uit de bakkerij", "invalshoek": "probleem en oplossing", "vraag": "Waarom deze granola?", "waarom": "Het begin van jullie eigen verhaal: ontbijtgranen uit de supermarkt doorgestreept, de bakkerij in handschrift erboven. Met jullie foto van de Winter Special."},
+  {"fase": "TOF", "ref": "N06", "titel": "1 bakplaatje per keer.", "invalshoek": "de maker", "vraag": "Wie maakt dit?", "waarom": "Eén groot getal uit jullie over-ons-pagina: zo begon het in 2019, thuis in de oven. Eronder jullie foto van een plaat granola die uit de oven komt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in onze Crunchy Nuts zit", "invalshoek": "transparantie", "vraag": "Wat zit erin?", "waarom": "Een notitie met de ingrediënten van de Crunchy Nuts Granola, letterlijk van de productpagina: havervlokken, vier soorten noten, zaden, honing en kaneel."},
+  {"fase": "MOF", "ref": "N10", "titel": "Acht smaken in één doos.", "invalshoek": "alles in één", "vraag": "Welke smaak kies ik?", "waarom": "Handgeschreven pijltjes op jullie foto van het proefpakket Alles in één: 8 smaken van 50 gram in hersluitbare zakjes, voor € 12,75."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vers gebakken, bij jou thuis.", "invalshoek": "zekerheid", "vraag": "Hoe krijg ik het?", "waarom": "Plakbriefjes rond de Crunchy Nuts: jullie bakken op bestelling, de verzending is gratis boven € 50 en ophalen in Maasdijk kan ook."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een cadeautip voor wie graag sport.", "invalshoek": "cadeau", "vraag": "Wat geef ik?", "waarom": "Een hangtag met het Enjoy Sport pakket, dat jullie zelf als cadeautip noemen: sportbar, overnight oats, Crunchy Nuts en crackers voor € 16,00."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkomstmail", "onderwerp": "Granola zoals een bakker hem maakt", "kop": "Granola zoals een bakker hem maakt.", "tekst": "Een welkomstmail die opent met een grote kop en jullie verhaal vertelt: van het bakplaatje thuis tot de eigen bakkerij.", "punten": ["2019, zomer 2020 en 2023 als drie stappen", "Tim en het Nederlands Boulangerie team", "Crunchy Nuts om mee te beginnen"]},
+  {"ref": "M05", "type": "Productmail", "onderwerp": "Een granola voor elk moment", "kop": "Een granola voor elk moment.", "tekst": "Een productmail met een raster per moment van de dag en twee keuzes voor wie niet kan kiezen.", "punten": ["Rood Fruit, Overnight Oats, Sportbar en Winter Special met prijs", "Proefpakket en 1 kg granola", "Gratis verzending boven € 50"]}
+ ],
+ "refs": {"ads": ["P11", "P13", "P09", "P01", "P10", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
