@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "blaauboer-atuzy",
+ "merk": "Blaauboer",
+ "domein": "blaauboerkeukens.nl",
+ "lead_id": "SP-blaauboerkeukens.nl",
+ "lane": "verbouw",
+ "accent": "#342925",
+ "kop": "Zes advertenties voor Blaauboer, klaar om te testen.",
+ "kop_kort": "Blaauboer, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een keuken of interieur op maat denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Blaauboer, jullie projecten, de combinatie van interieurdesigners en meubelmakers in één team en de reviews van Coen en Montse: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een keuken op maat denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde studio",
+ "product": {
+  "naam": "Maatwerk keukens en interieur, vanuit de studio in Schagen",
+  "tekst": "Dezelfde studio en dezelfde keukens, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu 9 advertenties van Blaauboer, allemaal projectcarrousels met 'Bekijk het project'. Jullie team van ontwerpers en meubelmakers, het proces en de reviews zag ik er niet als eigen invalshoek in terug.",
+ "waarom_jullie": "Een team van interieurdesigners en meubelmakers met een studio in Schagen, dat keukens en interieurs ontwerpt en bouwt van pure materialen en klanten begeleidt tot en met de installatie.",
+ "kans": "Een maatwerk keuken is een beslissing waar mensen lang over nadenken. Advertenties die elk een andere reden geven, van het vakmanschap tot een installatie op de afgesproken datum, en een nieuwsbrief voor wie zich oriënteert, houden jullie in beeld tot iemand een afspraak in de studio maakt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het hart van je huis, op maat.", "invalshoek": "het gevoel", "vraag": "Hoe kan mijn keuken eruitzien?", "waarom": "Een van jullie eigen keukens over het hele beeld, met jullie eigen zin dat de keuken het hart van het huis is. Geen kaartjes, alleen het gevoel."},
+  {"fase": "TOF", "ref": "N06", "titel": "Standaard of Blaauboer.", "invalshoek": "de maker", "vraag": "Waarom maatwerk in plaats van standaard?", "waarom": "Links wat je bij standaard tegenkomt, rechts jullie werkplaats: interieurdesigners en meubelmakers in één team."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat erin zit.", "invalshoek": "transparantie", "vraag": "Van welke materialen wordt hij gemaakt?", "waarom": "De materialen van jullie project 'Een keuken vol verfijnde details' als etiket: eikenhout, Calacatta Nuvolato, messing. Precies wat iemand wil weten die echte kwaliteit zoekt."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo maken we jouw keuken.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n traject?", "waarom": "Jullie proces als notitie op de telefoon: gesprek in de studio, materialen kiezen, samen naar de leverancier, afstemming met de aannemer."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen keuken, tenzij…", "invalshoek": "zekerheid", "vraag": "Komt het wel op tijd af?", "waarom": "Een omgekeerde kop die blijft hangen, met de echte review van Montse uit Hilversum over een installatie die op de afgesproken datum begon."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén team, van ontwerp tot installatie.", "invalshoek": "alles-in-één", "vraag": "Moet ik alles zelf regelen?", "waarom": "Een van jullie keukens met eronder ontwerp, meubelmakers en afwerking, en een uitnodiging voor een afspraak in de studio in Schagen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Het hart van je huis", "kop": "Het hart van je huis.", "tekst": "Een welkomstmail die opent met een grote kop en een van jullie keukens, daarna wat Blaauboer anders maakt, vier uitgelichte projecten, de review van Coen en de werkplaats.", "punten": ["Vier projecten", "Review van Coen", "Eigen meubelmakers"]},
+  {"ref": "M05", "type": "Zo werkt het", "onderwerp": "Van eerste gesprek tot installatie", "kop": "Van eerste gesprek tot installatie.", "tekst": "Een mail die het traject in vier stappen laat zien, van het gesprek in de studio tot de installatie, met interieur op maat en de review van Montse.", "punten": ["Vier stappen", "Interieur op maat", "Review van Montse"]}
+ ],
+ "refs": {"ads": ["P33", "P16", "P27", "P09", "P12", "P23"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
