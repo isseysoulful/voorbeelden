@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "hoorenskoffie-547k7",
+ "merk": "Hoorens Koffie",
+ "domein": "hoorenskoffie.be",
+ "lead_id": "SP-hoorenskoffie.be",
+ "lane": "retail",
+ "accent": "#E15418",
+ "kop": "Zes advertenties voor Hoorens Koffie, klaar om te testen.",
+ "kop_kort": "Familiebranderij sinds 1928 in de Vlaamse Ardennen, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Hoorens Koffie, een familiebranderij sinds 1928, de Dessert die nog van grootvader Jozef komt, een Panamajumbo met 4,95 uit 147 beoordelingen en een Kadosalon in de branderij: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "ambachtelijk gebrande koffie uit de familiebranderij in Sint-Maria-Oudenhove, in de branderij en via de webshop",
+ "product": {
+  "naam": "Hoorens Koffie",
+  "tekst": "Dezelfde branderij, zes verschillende redenen om een zak koffie te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden op 24-12-2026 vijf advertenties, verdeeld over de pagina's Koffie Hoorens en Hoorens Koffie Bar, de laatste gestart op 18-12-2026.",
+ "waarom_jullie": "Een familiebranderij die sinds 1928 koffie brandt in Sint-Maria-Oudenhove in de Vlaamse Ardennen, nu met Eveline aan het roer en Didier aan de brander, met huiskoffies als de Dessert (4,88 uit 118 beoordelingen) en de Panamajumbo (4,95 uit 147).",
+ "kans": "De advertenties staan verspreid over twee Facebook-pagina's en één ervan toont 'fb.com' als linktitel, terwijl de site voor de nieuwsbrief alleen 'Schrijf je in voor onze nieuwsbrief.' zegt. Advertenties per reden om te bestellen en een nieuwsbrief met een duidelijke belofte liggen voor de hand.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Vier generaties aan de brander.", "invalshoek": "de maker", "vraag": "Wie brandt mijn koffie?", "waarom": "Jullie eigen foto van Eveline en Didier, met de familiebranderij sinds 1928 eronder. Mensen kopen koffie graag bij een gezicht."},
+  {"fase": "TOF", "ref": "N02", "titel": "Koffie uit de Vlaamse Ardennen.", "invalshoek": "het gevoel", "vraag": "Waar komt deze koffie vandaan?", "waarom": "Drie eigen sfeerfoto's in boogvorm: het korenveld, de ezel en de proeverij. Het voelt als een dag in de Vlaamse Ardennen, niet als een productfoto."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,95 uit 147 beoordelingen.", "invalshoek": "bewijs", "vraag": "Is deze koffie echt zo goed?", "waarom": "De echte score van de Panamajumbo op jullie webshop, met de quote van Henk en Martha en de zak uitgeknipt ernaast."},
+  {"fase": "MOF", "ref": "N09", "titel": "De koffie waar het mee begon.", "invalshoek": "transparantie", "vraag": "Wat zit er in mijn koffie?", "waarom": "De Dessert met vier handgeschreven labels uit jullie eigen productbeschrijving: de eerste koffie van grootvader Jozef, acht Arabica's, zacht en mild, een toets van melkchocolade. Vanaf € 7,30."},
+  {"fase": "BOF", "ref": "N16", "titel": "Mama Chantal zorgt voor de strik.", "invalshoek": "seizoen/cadeau", "vraag": "Wat geef ik een koffieliefhebber?", "waarom": "Jullie eigen kerstfoto met drie geschenkpakketten en hun prijs eronder: 3 koffies € 26,80, 4 koffies € 35,90 en de Grand Cru € 55,95."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zo komt jouw koffie thuis.", "invalshoek": "zekerheid", "vraag": "Hoe snel heb ik het in huis?", "waarom": "Vier notities rond jullie koffie: levering binnen 1 tot 5 werkdagen, gratis verzending vanaf € 85 in België, bonen of gemalen, of afhalen in de branderij."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Het verhaal van het merk", "onderwerp": "Vier generaties, één branderij", "kop": "Vier generaties, één branderij", "tekst": "Een mail over de familie achter de branderij: Eveline aan het roer, Didier aan de brander, vier klassiekers met hun vanafprijs en een uitnodiging voor een rondleiding.", "punten": ["Familiebranderij sinds 1928", "Dessert, Panamajumbo, Extra Body en Pearls of Kenya", "Rondleiding in de branderij"]},
+  {"ref": "M05", "type": "Cadeaus per moment", "onderwerp": "Koffiecadeaus vanaf € 23,95", "kop": "Koffiecadeaus vanaf € 23,95", "tekst": "Een cadeaumail rond het Kadosalon: geschenkpakketten van drie tot acht koffies met prijs, een quote van een klant en een uitnodiging om zelf te komen kiezen.", "punten": ["Kadosalon van 14 december t.e.m. 4 januari", "Van 3 tot 8 koffies", "Afhalen in de branderij"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P13", "P01", "P23", "P10"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
