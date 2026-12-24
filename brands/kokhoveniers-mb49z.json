@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "kokhoveniers-mb49z",
+ "merk": "Kok Hoveniers",
+ "domein": "kokhoveniers.nl",
+ "lead_id": "SP-kokhoveniers.nl",
+ "lane": "verbouw",
+ "accent": "#317148",
+ "kop": "Zes advertenties voor Kok Hoveniers, klaar om te testen.",
+ "kop_kort": "Kok Hoveniers, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Rotterdam die aan een nieuwe of vernieuwde tuin denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Kok Hoveniers, sinds 1988 tuinen vanuit Ridderkerk, ongeveer twintig mensen en een rij klanten die op jullie site met naam vertellen hoe het ging: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinontwerp, aanleg en onderhoud uit Ridderkerk",
+  "tekst": "Dezelfde tuinen en hetzelfde team, zes verschillende redenen om tuinadvies aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draait op dit moment één advertentie van jullie. Op de site vond ik veel echte projecten en reviews, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1988 een hoveniersbedrijf uit Ridderkerk, opgericht door Hans Kok, sinds 2016 met de tweede generatie erbij en nu met ongeveer twintig medewerkers.",
+ "kans": "Een tuin laat iemand niet in een week aanleggen, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand tuinadvies aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ook na zonsondergang buiten.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n tuin?", "waarom": "Een van jullie verlichte tuinen over het hele beeld: het moment dat je er 's avonds nog zit, niet de bestrating of de planten."},
+  {"fase": "TOF", "ref": "N06", "titel": "Begonnen op een flatkamer.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Hans Kok piept het beeld in, met het verhaal van jullie eigen over-ons-pagina: in 1988 begonnen vanuit een kamer in IJsselmonde, nu ongeveer twintig mensen."},
+  {"fase": "MOF", "ref": "N12", "titel": "Het is zelfs mooier geworden dan we hoopten.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Drie echte reviews van jullie site, met naam en plaats, als meldingen op een telefoon boven een van jullie voortuinen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in deze tuin zit.", "invalshoek": "transparantie", "vraag": "Wat krijg ik eigenlijk?", "waarom": "Jullie project 'Een groene tuin met sfeervolle zitplekken' met labels: pergola, zithoek op grind, siergrassen en gazon, precies zoals de projectpagina ze noemt."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, aanleg en onderhoud.", "invalshoek": "alles in één", "vraag": "Kunnen jullie alles doen?", "waarom": "Eén grote projectfoto en drie kleine voor voortuin, achtertuin en onderhoud, met jullie locatie in Ridderkerk als reden om langs te komen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Wij komen eerst vrijblijvend langs.", "invalshoek": "zekerheid", "vraag": "Zit ik dan meteen ergens aan vast?", "waarom": "Een label aan een van jullie paden: vrijblijvend langskomen, meedenken, materialen zelf bekijken en tuinen voor elk budget, allemaal van jullie eigen site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Kok Hoveniers", "kop": "Welkom bij Kok Hoveniers.", "tekst": "Een welkomstmail met vier iconen voor wat jullie belangrijk vinden, het verhaal van Hans sinds 1988, jullie cijfers in het kort en twee projectfoto's.", "punten": ["Vier iconen", "Het verhaal van Hans", "In het kort: 1988, ± 20, 2016"]},
+  {"ref": "M03", "type": "Tuinadvies", "onderwerp": "Plannen voor uw tuin?", "kop": "Plannen voor uw tuin?", "tekst": "Een mail rond jullie tuinadvies, met drie echte reviews als handgeschreven notities, materialen zelf bekijken en jullie belofte over afspraken.", "punten": ["Tuinadvies aanvragen", "Drie echte reviews", "Materialen zelf zien"]}
+ ],
+ "refs": {"ads": ["P33", "P35", "P05", "P02", "P23", "P24"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
