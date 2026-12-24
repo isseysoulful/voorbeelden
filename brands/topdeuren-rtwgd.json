@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "topdeuren-rtwgd",
+ "merk": "Top Deuren",
+ "domein": "topdeuren.nl",
+ "lead_id": "SP-topdeuren.nl",
+ "lane": "verbouw",
+ "accent": "#56738a",
+ "kop": "Zes advertenties voor Top Deuren, klaar om te testen.",
+ "kop_kort": "Top Deuren, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan nieuwe binnen- of buitendeuren denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Top Deuren, twee showrooms, een eigen CNC-machine en sinds 1993 deuren vanuit Barneveld: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over nieuwe deuren nadenken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde deuren",
+ "product": {
+  "naam": "Binnendeuren, buitendeuren en beslag uit Barneveld en Veldhoven",
+  "tekst": "Dezelfde deuren en hetzelfde team, zes verschillende redenen om een showroombezoek of offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien op dit moment zestien advertenties van jullie, voor de showroom, producten en vacatures. Op de site vond ik wel een magazine om aan te vragen, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Sinds 1993 deuren vanuit Barneveld, sinds 2024 ook in Veldhoven, samen 1.200 m² showroom, met eigen inmeet- en montageservice en een eigen CNC-machine.",
+ "kans": "Een deur kiest iemand niet in een week, maar op de site vond ik geen nieuwsbrief om oriënteerders vast te houden. Zes verschillende redenen houden jullie in beeld tot iemand een showroombezoek of offerte aanvraagt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "U ziet de deur bijna niet.", "invalshoek": "het gevoel", "vraag": "Hoe ziet zo'n deur er thuis uit?", "waarom": "Jullie Invisidoor in Kootwijkerbroek over het hele beeld: de deur valt bijna weg in de wand, en dat is precies het punt."},
+  {"fase": "TOF", "ref": "N03", "titel": "Een deur kiest u niet uit een catalogus.", "invalshoek": "probleem en oplossing", "vraag": "Hoe kies ik de juiste deur?", "waarom": "Jullie eigen uitleg waarom de showrooms er zijn, met drie stalen deuren in boogvensters en 1.200 m² als antwoord."},
+  {"fase": "MOF", "ref": "N06", "titel": "Sinds 1993 in Barneveld.", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Een adviseur in de showroom in een Instagram-post, met de woorden van mede-eigenaar Gerwin van den Brink eronder."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in deze deur?", "invalshoek": "transparantie", "vraag": "Waar moet ik op letten?", "waarom": "De HPL-deuren uit jullie project in Vleuten als etiket: toplaag, deurkruk, slot en scharnieren, precies zoals jullie projectpagina ze noemt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Geen: / Wel:", "invalshoek": "zekerheid", "vraag": "Gaat het wel passen?", "waarom": "Geen standaardmaten die nét niet passen, wel digitaal inmeten, voorbewerken met de eigen CNC-machine en tot 10 jaar garantie."},
+  {"fase": "BOF", "ref": "N13", "titel": "Koop geen deur, tenzij u hem eerst in het echt zag.", "invalshoek": "vergelijken", "vraag": "Waarom naar de showroom?", "waarom": "Een omgekeerde kop die naar een showroombezoek leidt, met de stalen taatsdeuren uit Veenendaal en gratis parkeren."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Welkom", "onderwerp": "Welke deur past bij uw huis?", "kop": "Welke deur past bij uw huis?", "tekst": "Een welkomstmail met vijf soorten binnendeuren in cirkels, de werkwijze in vier stappen, de woorden van Gerwin van den Brink en de showroom in Veldhoven.", "punten": ["Vijf soorten deuren", "Werkwijze in vier stappen", "Mede-eigenaar aan het woord"]},
+  {"ref": "M07", "type": "Projecten", "onderwerp": "Zo staan onze deuren in huis", "kop": "Een greep uit het werk.", "tekst": "Een projectenmail als menukaart: Vleuten, Veenendaal, Kootwijkerbroek en Driebergen, jullie score uit 110 Google-reviews en het magazine.", "punten": ["Vier projecten", "4,5 uit 110 reviews", "Magazine aanvragen"]}
+ ],
+ "refs": {"ads": ["P33", "P22", "P08", "P27", "P16", "P12"], "mails": ["M04", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-24"
+}
