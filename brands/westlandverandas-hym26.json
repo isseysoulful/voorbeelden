@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "westlandverandas-hym26",
+ "merk": "Westland Veranda's en Zonwering",
+ "domein": "westlandverandas.nl",
+ "lead_id": "SP-westlandverandas.nl",
+ "lane": "verbouw",
+ "accent": "#ACFFCF",
+ "kop": "Zes advertenties voor Westland Veranda's, klaar om te testen.",
+ "kop_kort": "Westland Veranda's, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren in het Westland en rond Den Haag die aan een veranda, tuinkamer of zonwering denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Westland Veranda's, een showroom in Wateringen, een eigen montageteam en een 5.0 uit 134 Google-reviews: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nog aan het oriënteren zijn, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde team",
+ "product": {
+  "naam": "Veranda's, tuinkamers en zonwering uit Wateringen",
+  "tekst": "Dezelfde showroom en hetzelfde montageteam, zes verschillende redenen om een adviesgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta stonden eind november een paar advertenties van jullie, allemaal met de titel van jullie site als kop. Een advertentie met een project, een review of jullie showroommodellen zag ik niet, en een nieuwsbrief voor wie aan het oriënteren is vond ik niet op de site.",
+ "waarom_jullie": "Een eigen showroom in Wateringen, een eigen montageteam, 10 jaar garantie op kwaliteit en montage en een 5.0 uit 134 Google-reviews.",
+ "kans": "Jullie advertenties gebruiken alleen de titel van de site, terwijl jullie projectfoto's, reviews en acties de mensen die nog twijfelen kunnen overtuigen. En wie de prijscalculator of het adviesformulier gebruikt, hoort daarna niets meer van jullie per mail.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "De helft van je tuin", "invalshoek": "probleem en oplossing", "vraag": "Lost dit mijn probleem op?", "waarom": "Jullie eigen zin van de homepage, zonder overkapping mis je de helft van je tuin, groot onder een foto van een veranda met glazen schuifwanden."},
+  {"fase": "TOF", "ref": "N05", "titel": "Veranda of tuinkamer?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat past bij mij?", "waarom": "De vraag die veel mensen zich stellen, met plakbriefjes rond jullie pergolafoto die het verschil in jullie eigen woorden uitleggen."},
+  {"fase": "MOF", "ref": "N14", "titel": "Standaard bij je tuinkamer", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies?", "waarom": "Een notitie met wat bij jullie standaard is: maatwerk zonder meerprijs, tot 7 meter op twee staanders, eigen montageteam, funderingsadvies en A-merken."},
+  {"fase": "MOF", "ref": "N15", "titel": "In vier stappen naar je tuinkamer", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "De vier stappen van jullie proces als meldingen op een telefoonscherm: kennismaking, offerte, inmeting en productie."},
+  {"fase": "BOF", "ref": "N17", "titel": "Waar je op kunt bouwen", "invalshoek": "zekerheid", "vraag": "Waarom bij Westland?", "waarom": "Een tuinkamer met glazen wanden en handgeschreven aantekeningen: 10 jaar garantie op kwaliteit en montage, eigen montageteam, lid van Romazo en GFOB."},
+  {"fase": "BOF", "ref": "N18", "titel": "Een showroommodel, nu te koop", "invalshoek": "een goede deal", "vraag": "Is dit het moment?", "waarom": "Het Pallazzo Sqope showroommodel van jullie actiepagina met de echte maten en prijs, in een venndiagram."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Zonder overkapping mis je de helft van je tuin", "kop": "Zonder overkapping mis je de helft van je tuin.", "tekst": "Een welkomstmail voor wie de prijscalculator of het adviesformulier gebruikt: grote kop, vier iconen, tuinkamers en zonwering en een echte review.", "punten": ["Grote kop met projectfoto", "Tuinkamers en zonwering", "Review van Marie-Anne"]},
+  {"ref": "M05", "type": "Zo werkt het", "onderwerp": "Zo komt je tuinkamer er", "kop": "Zo komt je tuinkamer er.", "tekst": "De vier stappen van jullie proces met projectfoto's, het showroommodel uit de acties en een review over Devin en zijn team.", "punten": ["Vier stappen met foto", "Showroommodel te koop", "Review van Milton Jong"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

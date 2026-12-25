@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "dehaarkeukens-zzhap",
+ "merk": "De Haar Keukens",
+ "domein": "dehaarkeukens.nl",
+ "lead_id": "SP-dehaarkeukens.nl",
+ "lane": "verbouw",
+ "accent": "#8AA9BA",
+ "kop": "Zes advertenties voor De Haar Keukens, klaar om te testen.",
+ "kop_kort": "De Haar Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Nijmegen die aan een nieuwe keuken denken, gemaakt met jullie eigen showroom- en projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team De Haar Keukens, een familiebedrijf sinds 1967, een showroom van meer dan 1000 m² in Niftrik en CBW Erkend: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Keukens uit de showroom in Niftrik",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen actieve advertenties van jullie. Op de site maak je een afspraak via het contactformulier, maar ik zag geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf uit Niftrik, sinds 1967, met een showroom van meer dan 1000 m², een 3D-ontwerp vooraf, eigen monteurs en de CBW-erkenning.",
+ "kans": "Een keuken koop je niet in een week. Met zes verschillende redenen in beeld, en een nieuwsbrief voor wie nog twijfelt, blijven jullie in beeld tot iemand echt een afspraak maakt in de showroom.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een keuken uitzoeken? Beleven.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?",
+   "waarom": "Een doorgestreept woord boven jullie eigen foto van de showroom: een keuken uitzoeken wordt een bezoek aan ruim 1000 m² keukens."},
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1967 een familiebedrijf in Niftrik.", "invalshoek": "de maker", "vraag": "Wie zijn ze?",
+   "waarom": "Drie boogvormen met jullie eigen projectfoto's en het verhaal van H.W. de Haar, die het bedrijf in 1967 begon."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat erin zit.", "invalshoek": "wat je krijgt", "vraag": "Wat krijg ik?",
+   "waarom": "Een etiket zoals op een verpakking, met wat er in een De Haar keuken zit: ontwerp in 3D, ruim 1000 m² showroom, eigen monteurs, inmeten bij u thuis."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo komt mijn nieuwe keuken er.", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?",
+   "waarom": "Een notitie op een telefoon met jullie vijf stappen, van showroom bekijken tot de koelkast vullen, met een van jullie eigen keukens eronder."},
+  {"fase": "BOF", "ref": "N17", "titel": "Meer zekerheid dan bij andere woonwinkels.", "invalshoek": "zekerheid", "vraag": "Kan ik erop rekenen?",
+   "waarom": "Het woord CBW groot in beeld, met wat de erkenning regelt: afspraken over garantie, betaling en geschillen. Jullie eigen zin van de site."},
+  {"fase": "BOF", "ref": "N07", "titel": "Modern, Landelijk, Design, Industrieel.", "invalshoek": "keuze", "vraag": "Hebben ze wat ik zoek?",
+   "waarom": "Vier stijlen van jullie site met een stukje foto ernaast, en de zin die mensen over de streep trekt: vrijdag open tot 20.00 uur."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Welkom", "onderwerp": "Nieuw jaar, nieuwe keuken?", "kop": "Nieuw jaar, nieuwe keuken?",
+   "tekst": "Een welkomstmail met een grote kop, jullie showroom en de stijlen om uit te kiezen, met werkbladen en de kraan als extra.",
+   "punten": ["Grote kop met de showroom", "Vier stijlen om uit te kiezen", "Werkbladen en de kraan"]},
+  {"ref": "M09", "type": "Uitleg", "onderwerp": "Van eerste schets tot volle koelkast", "kop": "Van eerste schets tot volle koelkast",
+   "tekst": "Een mail in gekleurde blokken die de vijf stappen van jullie werkwijze uitlegt, met Niftrik, de eigen bus en de cijfers op een rij.",
+   "punten": ["Vijf stappen van de werkwijze", "1967, 1000 m², CBW", "Eigen bezorging in de regio"]}
+ ],
+ "refs": {"ads": ["P11", "P22", "P27", "P09", "P19", "P34"], "mails": ["M12", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

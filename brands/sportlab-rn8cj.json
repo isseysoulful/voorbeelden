@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "sportlab-rn8cj",
+ "merk": "Sportlab Groningen",
+ "domein": "sportlabgroningen.nl",
+ "lead_id": "SP-sportlabgroningen.nl",
+ "lane": "fitness",
+ "accent": "#ff914d",
+ "kop": "Zes advertenties voor Sportlab Groningen, klaar om te testen.",
+ "kop_kort": "Sportlab Groningen in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Groningen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi Stefan, wat opvalt op jullie site is hoe persoonlijk het is: groepen van maximaal 10-12 sporters, altijd een coach die meekijkt, en dat al sinds 2017 met One More als motto. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym aan de Koningsweg in Groningen",
+ "product": {
+  "naam": "Sportlab Groningen",
+  "tekst": "Dezelfde gym, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Sinds 2017 in Groningen, personal training en small group training in groepen van maximaal 10-12 sporters, vijf lesvormen, een Performance Cyclus van tien weken en een gratis proefles.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dat jullie in 2026 in golven adverteerden, met de laatste golf in september voor de Performance Cycle. Voor januari zag ik nog niets, en op de site zag ik geen aanmelding voor een nieuwsbrief. Juist rond januari kunnen advertenties met verschillende invalshoeken en een paar vaste mails van een proefles een lid maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "One more.", "invalshoek": "het gevoel", "vraag": "Hoe voelt trainen daar?", "waarom": "Jullie eigen motto groot over een foto uit jullie shoot, met de kleine groepen en de coach die meekijkt eronder."},
+  {"fase": "TOF", "ref": "P11", "titel": "Eerst fit worden? Gewoon beginnen.", "invalshoek": "probleem en oplossing", "vraag": "Ben ik wel fit genoeg?", "waarom": "Het bekendste excuus doorgestreept, met het antwoord uit jullie eigen FAQ: je hoeft niet fit te zijn, je traint altijd onder begeleiding."},
+  {"fase": "MOF", "ref": "P14", "titel": "Alleen trainen of bij Sportlab?", "invalshoek": "vergelijken", "vraag": "Wat krijg ik wat ik alleen niet heb?", "waarom": "Een eerlijke tabel: een coach die meekijkt, groepen van maximaal 10-12, eerst techniek, een programma van tien weken en koffie na je training."},
+  {"fase": "MOF", "ref": "P10", "titel": "Vijf lesvormen, één aanpak", "invalshoek": "kenmerken", "vraag": "Welke lessen zijn er?", "waarom": "Strength, Conditioning, Crosstraining, Boxing en Core & Mobility als plakbriefjes rond een foto van een groepsles."},
+  {"fase": "BOF", "ref": "P06", "titel": "Je gratis proefles", "invalshoek": "zekerheid", "vraag": "Wat moet ik regelen?", "waarom": "De proefles in vier regels: online of in de app boeken, wat je meeneemt, geen ervaring nodig en maandelijks opzegbaar."},
+  {"fase": "BOF", "ref": "P08", "titel": "Kies hoe vaak je traint", "invalshoek": "varianten met echte prijzen", "vraag": "Wat kost het?", "waarom": "Drie abonnementen van jullie tarievenpagina met hun echte prijs, inclusief de eenmalige inschrijving, als Instagram-post."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Seizoensmail", "onderwerp": "Sterk het jaar in", "kop": "Sterk het jaar in.", "tekst": "Een januarimail met vier lesvormen als tegels, elk met één zin uit jullie lesbeschrijving, en de Performance Cyclus van tien weken.", "punten": ["Strength, Conditioning, Boxing, Crosstraining", "Performance Cyclus van 10 weken", "Gratis proefles"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Waarom Sportlab bestaat", "kop": "Waarom Sportlab bestaat.", "tekst": "Een persoonlijke mail met Stefans eigen woorden van jullie teampagina, een echte quote van een sporter en wat er naast het trainen gebeurt.", "punten": ["Coaching that involves, empowers and inspires", "Quote van Simone van jullie site", "Koffie, wintersport en zomerbarbecue"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P14", "P10", "P06", "P08"], "mails": ["M12", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

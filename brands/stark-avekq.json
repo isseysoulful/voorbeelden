@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "stark-avekq",
+ "merk": "STARK! Hardenberg",
+ "domein": "starkhardenberg.nl",
+ "lead_id": "SP-starkhardenberg.nl",
+ "lane": "fitness",
+ "accent": "#c44715",
+ "kop": "Zes advertenties voor STARK! Hardenberg, klaar om te testen.",
+ "kop_kort": "STARK! Hardenberg in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in en rond Hardenberg, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team STARK!, wat opvalt op jullie site: sinds 2013 in Hardenberg, kleine groepen van maximaal twaalf mensen met een coach naast je, en op 12 en 13 januari een gratis proefles die jullie maar twee keer per jaar doen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Krachttraining en coaching op één adres in Hardenberg",
+ "product": {
+  "naam": "STARK! Hardenberg",
+  "tekst": "Dezelfde gym, zes verschillende redenen om een keer mee te trainen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een gym in Hardenberg sinds 2013, met krachttraining en conditie in kleine groepen van maximaal twaalf mensen, een coach bij elke les, acht trainers die zelf als lid begonnen en 84 reviews op Google met een 5,0.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van STARK!, en op de site zag ik geen aanmelding voor een nieuwsbrief. Tegelijk staat er een sterk moment klaar: de gratis proefles op 12 en 13 januari, die jullie maar twee keer per jaar doen. Advertenties vanuit verschillende invalshoeken in de regio Hardenberg, Dedemsvaart, Ommen en Coevorden en vaste mails na een proefles kunnen daar meer uithalen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "Sinds 2013 in Hardenberg", "invalshoek": "het getal", "vraag": "Wat voor gym is het?", "waarom": "Jullie jaartal als één groot getal over een foto van jullie eigen zaal, met krachttraining en conditie in een kleine groep met een coach eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Sportschool niks voor jou?", "invalshoek": "bezwaar en antwoord", "vraag": "Is dit wel iets voor mij?", "waarom": "Jullie eigen zin als kop, met briefjes uit jullie veelgestelde vragen rond een foto van een les: maximaal twaalf mensen, een coach bij elke les en je hoeft niet fit te zijn."},
+  {"fase": "MOF", "ref": "P09", "titel": "Zo begin je bij STARK!", "invalshoek": "zo werkt het", "vraag": "Hoe begin ik?", "waarom": "Jullie route als notitie op de telefoon: een gratis gesprek van een uur, het startpakket van vier keer 1-op-1 met een nulmeting en daarna met een trainer naast je in de groep."},
+  {"fase": "MOF", "ref": "P05", "titel": "Op de dag zelf vragen we niets", "invalshoek": "drempel weg", "vraag": "Wat gebeurt er bij een proefles?", "waarom": "De proefles van Samen STARK! als meldingen op de telefoon: je les op 12 januari, als duo trainen en de derde helft na de les. Alles uit jullie eigen pagina."},
+  {"fase": "BOF", "ref": "P17", "titel": "Kom alleen, of neem iemand mee", "invalshoek": "keuze", "vraag": "Moet ik iemand meenemen?", "waarom": "De twee manieren om te komen als overlappende cirkels: met je eigen buddy of met een van jullie leden, met de data van de proefles eronder."},
+  {"fase": "BOF", "ref": "P01", "titel": "Gratis proefles op 12 + 13 januari", "invalshoek": "het aanbod", "vraag": "Wat krijg ik precies?", "waarom": "Wat de proefles inhoudt als aantekeningen op de teamfoto: maximaal twaalf mensen, een extra trainer, een gewone les van een uur en kosten nul euro."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met aanbod", "onderwerp": "Trainen voor je lijf, coachen voor je kop", "kop": "Trainen voor je lijf. Coachen voor je kop.", "tekst": "Een welkomstmail na een kennismaking, met volwassenen, ZilverFitness, coaching en zakelijk naast elkaar, en sinds 2013 en 84 reviews met een 5,0 als bewijs.", "punten": ["Vier routes op één adres", "Sinds 2013, 5,0 op Google", "Acht eigen trainers"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Kom een keer meetrainen", "kop": "Kom een keer meetrainen.", "tekst": "Een mail voor de proefles van Samen STARK!: dinsdag 12 of woensdag 13 januari, als duo trainen, de derde helft na de les en een belletje binnen drie dagen.", "punten": ["12 en 13 januari", "Als duo trainen", "Proefles € 0"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P17", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
