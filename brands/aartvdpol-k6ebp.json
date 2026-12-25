@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "aartvdpol-k6ebp",
+ "merk": "Aart van de Pol",
+ "domein": "aartvandepol.nl",
+ "lead_id": "SP-aartvandepol.nl",
+ "lane": "verbouw",
+ "accent": "#1d1d1b",
+ "kop": "Zes advertenties voor Aart van de Pol, klaar om te testen.",
+ "kop_kort": "Aart van de Pol, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Overijssel die aan een nieuwe keuken of badkamer denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Aart van de Pol, twee showrooms van samen 3500 m², ruim twintig jaar ervaring, een eigen installatieteam en een bezoek van RTL 4 Buitengewoon Wonen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken of badkamer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showrooms",
+ "product": {
+  "naam": "Keukens, badkamers en vloeren uit Deventer en Hengelo",
+  "tekst": "Dezelfde showrooms en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de Meta-advertentiebibliotheek staat één advertentie van jullie (Voorjaarsvoordeel, mei 2026), nu niet actief. Op de site vond ik geen Meta-pixel en geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een keuken- en badkamerspecialist met showrooms in Deventer (2000 m²) en Hengelo (1500 m²), ruim twintig jaar ervaring en een eigen installatieteam.",
+ "kans": "Een keuken of badkamer kies je niet in een week: zes verschillende redenen en een nieuwsbrief houden jullie in beeld bij mensen die nog oriënteren, tot ze een afspraak in de showroom maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ronduit luxueuze badkamer.", "invalshoek": "het beeld", "vraag": "Wat kan er?", "waarom": "Drie grote woorden over jullie eigen mozaïekbadkamer, met de omschrijving die jullie site er zelf bij zet: gedurfde elegantie."},
+  {"fase": "TOF", "ref": "N06", "titel": "Bekend van RTL 4.", "invalshoek": "bekend van", "vraag": "Wie zijn dit?", "waarom": "Een Instagram-post over het bezoek van Buitengewoon Wonen aan de showroom in Deventer, met de marmeren keuken uit dat fragment."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in elk project zit.", "invalshoek": "transparantie", "vraag": "Wat krijg ik?", "waarom": "Een etiket zoals op een verpakking: ontwerp op maat, levering, eigen installatieteam, ruim 20 jaar ervaring en twee showrooms, met jullie gevels eronder."},
+  {"fase": "MOF", "ref": "N13", "titel": "Eigen installateur? Geen probleem.", "invalshoek": "bezwaar wegnemen", "vraag": "Moet alles via jullie?", "waarom": "Jullie site zegt het zelf: wie een eigen installateur heeft, krijgt wel het ontwerp en de producten. Dat haalt een drempel weg."},
+  {"fase": "BOF", "ref": "N10", "titel": "2000 m² in Deventer.", "invalshoek": "groot getal", "vraag": "Waar kan ik het zien?", "waarom": "Eén groot getal met de showroom met de ronde bogen eronder, en Hengelo met 1500 m² erbij."},
+  {"fase": "BOF", "ref": "N17", "titel": "Vrijblijvend langskomen.", "invalshoek": "uitnodiging", "vraag": "Hoe maak ik een afspraak?", "waarom": "Drie van jullie projecten in bogen zoals in de showroom, met jullie eigen belofte: vrijblijvend, wanneer het je uitkomt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom", "onderwerp": "Van eerste idee tot oplevering", "kop": "Van eerste idee tot oplevering", "tekst": "Een welkomstmail met drie blokken: het bezoek van RTL 4, het eigen installatieteam en de 2000 m² in Deventer, afgesloten met jullie eigen motto.", "punten": ["Bekend van RTL 4", "Eigen installatieteam", "Twee showrooms"]},
+  {"ref": "M06", "type": "Projecten", "onderwerp": "Drie projecten uit de regio", "kop": "Drie projecten uit de regio", "tekst": "Een inspiratiemail met drie van jullie projecten als kaarten, van Twello tot Heeten, en de optie om zelf te installeren.", "punten": ["Een landelijke keuken in Twello", "Een houtlook keuken in Heeten", "Eigen installateur? Geen probleem"]}
+ ],
+ "refs": {"ads": ["P20", "P08", "P27", "P11", "P19", "P22"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
