@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "kamatogym-2kmk6",
+ "merk": "Kamato Gym",
+ "domein": "kamatogym.nl",
+ "lead_id": "SP-kamatogym.nl",
+ "lane": "fitness",
+ "accent": "#e41e25",
+ "kop": "Zes advertenties voor Kamato Gym, klaar om te testen.",
+ "kop_kort": "Kamato Gym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Barendrecht en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi Tom en team, wat opvalt op jullie site is hoe duidelijk jullie zijn: Krav Maga in een eigen dojo sinds 2016, IKMF-gecertificeerde instructeurs, kleine groepen, een 4,9 op Google en een proefles van € 8,50 waar je daarna nergens aan vastzit. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde dojo aan de Arnhemseweg",
+ "product": {
+  "naam": "Kamato Gym",
+  "tekst": "Dezelfde dojo in Barendrecht, zes verschillende redenen om een proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een zelfverdedigingsacademie in Barendrecht sinds mei 2016, aangesloten bij de International Krav Maga Federation, met Krav Maga, Defence4Woman, cardioboksen en hybride training voor volwassenen, en trainingen voor ambulancezorg, politie en defensie.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik geen advertenties voor jullie domein, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari een drukke instapmaand is en jullie een proefles hebben die drempels wegneemt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Een plek waar iedereen welkom is", "invalshoek": "het gezicht erachter", "vraag": "Wie staat er voor de groep?", "waarom": "Tom op zwart met 'Sinds 2016' erachter en zijn eigen woorden over waarom hij Kamato Gym oprichtte."},
+  {"fase": "TOF", "ref": "P33", "titel": "Never give up. Never back down.", "invalshoek": "jullie motto", "vraag": "Waar staat deze club voor?", "waarom": "Jullie slogan groot over een echte trainingsfoto uit de dojo, met één zin over trainen op je eigen niveau."},
+  {"fase": "MOF", "ref": "P27", "titel": "Kamato-feiten", "invalshoek": "transparantie", "vraag": "Kan ik ze vertrouwen?", "waarom": "Een feitenlabel met IKMF-certificering, kleine groepen, beginner tot zwarte band, 4,9 uit 64 Google-reviews en opgericht in 2016."},
+  {"fase": "MOF", "ref": "P17", "titel": "Techniek alleen is niet genoeg", "invalshoek": "het complete plaatje", "vraag": "Wat krijg ik naast de techniek?", "waarom": "Een Venn-diagram van techniek en kracht en conditie, met de hybride training op zondagochtend in het midden."},
+  {"fase": "BOF", "ref": "P08", "titel": "Eerst een keer kijken?", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Een Instagram-post met een Defence4Woman-foto en de spelregels van de proefles: € 8,50, nergens aan vast en binnen een dag antwoord."},
+  {"fase": "BOF", "ref": "P20", "titel": "Kies je ritme", "invalshoek": "prijs en keuze", "vraag": "Wat kost het per maand?", "waarom": "De instructeurs in de dojo met de drie maandprijzen voor volwassenen van jullie tarievenpagina en de proefles als eerste stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken met sticker", "onderwerp": "Sterker, zelfverzekerder, weerbaarder", "kop": "Sterker, zelfverzekerder, weerbaarder.", "tekst": "Een welkomstmail voor wie een proefles aanvroeg: drie kleurblokken over de IKMF-instructeurs, beginnen op je eigen niveau en Defence4Woman.", "punten": ["IKMF: centrale examens en bijscholing", "Beginnen kan altijd", "Defence4Woman, samen sterker"]},
+  {"ref": "M06", "type": "Lessen als kaarten", "onderwerp": "Welke les past bij jou?", "kop": "Welke les past bij jou?", "tekst": "Een mail die de lessen voor volwassenen naast elkaar zet, elk met een eigen foto en knop, afgesloten met de woorden van Tom.", "punten": ["Krav Maga, Defence4Woman, hybride, persoonlijk", "Citaat van Tom Gevers", "Kleine groepen, IKMF, sinds 2016"]}
+ ],
+ "refs": {"ads": ["P19", "P33", "P27", "P17", "P08", "P20"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
