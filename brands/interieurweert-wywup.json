@@ -15,23 +15,104 @@
   "naam": "Vloeren, tegels en raamdecoratie uit Weert",
   "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen of een offerte aan te vragen. Elke reden wordt een eigen advertentie."
  },
- "fan": [1, 3, 5],
- "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt nu één advertentie van jullie. Op de site kun je een offerte aanvragen, maar er is geen nieuwsbrief die mensen daarna verder helpt.",
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan sinds september zo'n twintig advertenties van jullie, veel daarvan gepromote Instagram-berichten. Op de site kun je een offerte aanvragen, maar er is geen nieuwsbrief die mensen daarna verder helpt.",
  "waarom_jullie": "Een woninginrichter uit Weert met ruim 35 jaar ervaring in de woningstoffering, één showroom voor vloeren, raamdecoratie en tegels, een eigen inmeetservice en montage door eigen vakmensen.",
  "kans": "Een nieuwe vloer of raamdecoratie kies je niet in een opwelling: met zes verschillende redenen in beeld, en een nieuwsbrief na de offerteaanvraag, blijven jullie in beeld tot iemand de showroom binnenloopt.",
  "advertenties": [
-  {"fase": "TOF", "ref": "N06", "titel": "35 jaar in de woningstoffering", "invalshoek": "de maker", "vraag": "Wie zit erachter?", "waarom": "Eén groot getal met Richard en het team eronder: ruim 35 jaar vakmanschap, begonnen in 1990 in Ospel. Mensen kopen een vloer liever van iemand die ze kennen."},
-  {"fase": "TOF", "ref": "N05", "titel": "Nieuwe vloer, maar welke?", "invalshoek": "de zoekvraag", "vraag": "Wat past bij mij?", "waarom": "De vraag die iedereen heeft, met plakbriefjes rond jullie showroom: PVC, parket, laminaat of tegels. Het antwoord is langskomen en vergelijken."},
-  {"fase": "MOF", "ref": "N15", "titel": "Vloer, raam en tegels in één keer", "invalshoek": "het proces", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Een notitie op de telefoon met jullie drie stappen: kiezen in de showroom, laten inmeten en montage door eigen vakmensen, met een woonkamer met jullie raamdecoratie."},
-  {"fase": "MOF", "ref": "N12", "titel": "Beoordeeld met 5 sterren", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Drie bogen met jullie showroom en raamdecoratie, en een echte review van jullie site eronder: 'Als het kon had ik 6 sterren gegeven.'"},
-  {"fase": "BOF", "ref": "N17", "titel": "Kom het voelen in Weert", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst zien?", "waarom": "Jullie showroomhoek met gordijnen en tegels over het hele beeld, met handgeschreven aantekeningen en de openingstijden. Een vloer of gordijn wil je eerst voelen."},
-  {"fase": "BOF", "ref": "N10", "titel": "Eén partij voor allebei", "invalshoek": "alles-in-één", "vraag": "Moet ik alles los regelen?", "waarom": "Een venndiagram: je nieuwe vloer en raamdecoratie op maat, met jullie showroom in het midden. Eén adres voor advies, inmeten en montage."}
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "35 jaar in de woningstoffering",
+   "invalshoek": "de maker",
+   "vraag": "Wie zit erachter?",
+   "waarom": "Eén groot getal met Richard en het team eronder: ruim 35 jaar vakmanschap, begonnen in 1990 in Ospel. Mensen kopen een vloer liever van iemand die ze kennen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Nieuwe vloer, maar welke?",
+   "invalshoek": "de zoekvraag",
+   "vraag": "Wat past bij mij?",
+   "waarom": "De vraag die iedereen heeft, met plakbriefjes rond jullie showroom: PVC, parket, laminaat of tegels. Het antwoord is langskomen en vergelijken."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Vloer, raam en tegels in één keer",
+   "invalshoek": "het proces",
+   "vraag": "Hoe gaat het in zijn werk?",
+   "waarom": "Een notitie op de telefoon met jullie drie stappen: kiezen in de showroom, laten inmeten en montage door eigen vakmensen, met een woonkamer met jullie raamdecoratie."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Beoordeeld met 5 sterren",
+   "invalshoek": "bewijs",
+   "vraag": "Kan ik ze vertrouwen?",
+   "waarom": "Drie bogen met jullie showroom en raamdecoratie, en een echte review van jullie site eronder: 'Als het kon had ik 6 sterren gegeven.'"
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Kom het voelen in Weert",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik het eerst zien?",
+   "waarom": "Jullie showroomhoek met gordijnen en tegels over het hele beeld, met handgeschreven aantekeningen en de openingstijden. Een vloer of gordijn wil je eerst voelen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Eén partij voor allebei",
+   "invalshoek": "alles-in-één",
+   "vraag": "Moet ik alles los regelen?",
+   "waarom": "Een venndiagram: je nieuwe vloer en raamdecoratie op maat, met jullie showroom in het midden. Eén adres voor advies, inmeten en montage."
+  }
  ],
  "nieuwsbrieven": [
-  {"ref": "M11", "type": "Welkom", "onderwerp": "Voelt als thuiskomen", "kop": "Voelt als thuiskomen.", "tekst": "Een welkomstmail die opent met jullie eigen slogan in grote letters, daarna de drie stappen, Richard en het team, een echte review en de tegels in de showroom.", "punten": ["Zo gaat het bij ons", "Ruim 35 jaar vakmanschap", "Raamdecoratie op maat"]},
-  {"ref": "M05", "type": "Inspiratie", "onderwerp": "Eén adres voor je hele huis", "kop": "Eén adres voor je hele huis", "tekst": "Een raster per onderdeel, van PVC vloeren tot jaloezieën, met de badkameropstelling uit de showroom en een echte review.", "punten": ["Per ruimte bekeken", "Tegels voor de badkamer", "Goed om te weten"]}
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Voelt als thuiskomen",
+   "kop": "Voelt als thuiskomen.",
+   "tekst": "Een welkomstmail die opent met jullie eigen slogan in grote letters, daarna de drie stappen, Richard en het team, een echte review en de tegels in de showroom.",
+   "punten": [
+    "Zo gaat het bij ons",
+    "Ruim 35 jaar vakmanschap",
+    "Raamdecoratie op maat"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Inspiratie",
+   "onderwerp": "Eén adres voor je hele huis",
+   "kop": "Eén adres voor je hele huis",
+   "tekst": "Een raster per onderdeel, van PVC vloeren tot jaloezieën, met de badkameropstelling uit de showroom en een echte review.",
+   "punten": [
+    "Per ruimte bekeken",
+    "Tegels voor de badkamer",
+    "Goed om te weten"
+   ]
+  }
  ],
- "refs": {"ads": ["P13", "P10", "P09", "P22", "P01", "P17"], "mails": ["M11", "M05"]},
+ "refs": {
+  "ads": [
+   "P13",
+   "P10",
+   "P09",
+   "P22",
+   "P01",
+   "P17"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
  "ai_sfeer": false,
  "gemaakt": "2026-12-25"
 }
