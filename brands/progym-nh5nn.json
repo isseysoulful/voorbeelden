@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "progym-nh5nn",
+ "merk": "ProGym Fitness",
+ "domein": "progymfitness.nl",
+ "lead_id": "SP-progymfitness.nl",
+ "lane": "fitness",
+ "accent": "#67C81E",
+ "kop": "Zes advertenties voor ProGym Fitness, klaar om te testen.",
+ "kop_kort": "ProGym Fitness in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Hillegom en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team ProGym, wat opvalt op jullie site: 2.000 m² fitness met TechnoGym-apparatuur, meer dan 45 uur groepslessen per week en een eerlijke prijs, want kwaliteit hoeft niet duur te zijn. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club aan de Vosselaan in Hillegom",
+ "product": {
+  "naam": "ProGym Fitness",
+  "tekst": "Dezelfde fitnessclub, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "waarom_jullie": "Een fitnessclub van 2.000 m² in Hillegom met apparatuur van TechnoGym, meer dan 45 uur groepslessen per week, zeven dagen per week open en een abonnement vanaf €32,50 per 4 weken.",
+ "kans": "In de advertentiebibliotheek van Meta staan jullie ads per actie, met de paginatitel van de site als kop. Op de site zag ik geen aanmelding voor een nieuwsbrief. Juist nu, met jullie nieuwjaarsactie tot 1 februari, haal je met advertenties vanuit verschillende invalshoeken en vaste mails na een proefles meer uit dezelfde belangstelling.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P13",
+   "titel": "2.000 m² fitness in Hillegom",
+   "invalshoek": "het getal",
+   "vraag": "Wat voor club is het?",
+   "waarom": "Jullie oppervlakte als één groot getal over een foto van jullie eigen zaal, met TechnoGym, twee verdiepingen en de lounge eronder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P10",
+   "titel": "Liever samen trainen?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Is er iets voor mij als ik niet alleen wil sporten?",
+   "waarom": "Een vraag als kop, met briefjes uit de site rond een foto van een groepsles: meer dan 45 uur lessen per week, voor elk niveau, ook Senioren Fit."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P09",
+   "titel": "Wat zit er in Pro max?",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat krijg ik bij een abonnement?",
+   "waarom": "Wat er in jullie Pro max-abonnement zit als notitie op de telefoon, met een foto uit jullie eigen fotoshoot. Alleen wat de site zelf noemt."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P05",
+   "titel": "Een plan dat met je meegroeit",
+   "invalshoek": "zo werkt het",
+   "vraag": "Krijg ik begeleiding?",
+   "waarom": "Jullie trainingsondersteuning als drie meldingen: een plan op maat, lichaamsmetingen en elke 6 weken een evaluatie, met jullie eigen PG-icoon."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P11",
+   "titel": "Gratis inschrijven + 4 weken gratis",
+   "invalshoek": "aanbod",
+   "vraag": "Waarom nu?",
+   "waarom": "Jullie eigen nieuwjaarsactie: de €25 inschrijfkosten doorgestreept, met de einddatum en de vanafprijs van Pro max erbij. Geen verzonnen korting."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P01",
+   "titel": "Eerst de sfeer proeven?",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik eerst kijken?",
+   "waarom": "De proefles of dagpas van €10 die jullie verrekenen bij inschrijven, met gratis parkeren en zeven dagen per week open als labels op een foto."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Grote kop met abonnementen",
+   "onderwerp": "Welk abonnement past bij jou?",
+   "kop": "Welk abonnement past bij jou?",
+   "tekst": "Een welkomstmail na een proefles, met de drie abonnementen en de trainingsondersteuning van jullie site, 2.000 m² en 45+ uur groepslessen als bewijs.",
+   "punten": [
+    "Drie abonnementen met prijs",
+    "2.000 m², 45+ uur lessen",
+    "Trainingsondersteuning als extra"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Momenten in de week",
+   "onderwerp": "Jouw week bij ProGym",
+   "kop": "Jouw week bij ProGym.",
+   "tekst": "Een mail die laat zien hoe ProGym in een week past: open vanaf zeven uur, spinning, Pilates en ook in het weekend open, met de proefles van €10 als afsluiter.",
+   "punten": [
+    "Open vanaf 07:00",
+    "Spinning en Pilates",
+    "Ook in het weekend"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P10",
+   "P09",
+   "P05",
+   "P11",
+   "P01"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
