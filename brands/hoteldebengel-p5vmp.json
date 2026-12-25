@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "hoteldebengel-p5vmp",
+ "merk": "Hotel De Bengel",
+ "domein": "hoteldebengel.nl",
+ "lead_id": "SP-hoteldebengel.nl",
+ "lane": "diensten",
+ "accent": "#7b4a2a",
+ "kop": "Zes advertenties voor Hotel De Bengel, klaar om te testen.",
+ "kop_kort": "Hotel De Bengel in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor meer overnachtingen en arrangementen in Eersel, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team De Bengel, wat opvalt op jullie site is hoe compleet een verblijf in Eersel al is: 21 rustige kamers aan de Markt, het restaurant met cajun van de grill beneden, fietsen die bij het hotel klaarstaan en arrangementen voor fietsen, wandelen, het weekend en de midweek. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde hotel aan de Markt van Eersel",
+ "product": {
+  "naam": "Hotel De Bengel",
+  "tekst": "Hetzelfde hotel, zes verschillende redenen om in Eersel te komen slapen, fietsen, wandelen of eten. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "waarom_jullie": "Een hotel met 21 kamers aan de historische Markt van Eersel, met een eigen restaurant en groot terras, arrangementen voor fietsen, wandelen, weekend en midweek, en drie zusterrestaurants in Nuenen, Veldhoven en Valkenswaard.",
+ "kans": "Jullie draaien al advertenties op Meta, maar die sturen vooral naar Instagram en niet naar reserveren of de arrangementen. Op de site zag ik geen Meta-pixel, dus wie klikt kun je later niet opnieuw bereiken of meten. Ook zag ik geen inschrijving voor een nieuwsbrief, terwijl arrangementen en terugkerende gasten daar goed op passen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "21 kamers aan de Markt van Eersel", "invalshoek": "de maker", "vraag": "Wie zijn jullie?", "waarom": "Het aantal kamers als groot getal over jullie eigen foto van De Bengel aan de Markt, met het terras voor de deur."},
+  {"fase": "TOF", "ref": "P10", "titel": "Even weg in de Kempen", "invalshoek": "het gevoel", "vraag": "Waarom hier logeren?", "waarom": "Jullie foto van de heide met drie handgeschreven briefjes over wat jullie site belooft: fietsen klaar bij het hotel, bos en heide, en het terras aan de Markt."},
+  {"fase": "MOF", "ref": "P09", "titel": "Vier manieren om te blijven", "invalshoek": "varianten", "vraag": "Welke arrangementen zijn er?", "waarom": "Fietsen, wandelen, weekend en midweek als notitielijstje, met jullie foto van het restaurant."},
+  {"fase": "MOF", "ref": "P05", "titel": "Fietsen, eten en slapen aan de Markt", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet een verblijf eruit?", "waarom": "Inchecken, fietsen ophalen en het diner van de grill als drie meldingen op een telefoon, met de inchecktijd van jullie site."},
+  {"fase": "BOF", "ref": "P01", "titel": "Uw kamer in Eersel", "invalshoek": "kenmerken", "vraag": "Hoe zijn de kamers?", "waarom": "Pijltjes naar wat jullie site over de kamers zegt: boxspringbed, gratis WiFi en tv, rustig aan de achterkant en ontbijt inbegrepen, met de vanafprijs erbij."},
+  {"fase": "BOF", "ref": "P17", "titel": "Uit eten en blijven slapen", "invalshoek": "zekerheid", "vraag": "Kan alles op één plek?", "waarom": "Diner en kamer als twee cirkels die elkaar raken: het restaurant en de 21 kamers zitten in hetzelfde pand."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met beeld", "onderwerp": "Slapen aan de Markt van Eersel", "kop": "Slapen aan de Markt van Eersel.", "tekst": "Een mail voor terugkerende gasten die het hele hotel laat zien: de kamers, het restaurant en de Kempen eromheen.", "punten": ["21 kamers", "Restaurant beneden", "Fietsen klaar bij het hotel"]},
+  {"ref": "M05", "type": "Momenten in een raster", "onderwerp": "Twee dagen fietsen langs de Acht Zaligheden", "kop": "Twee dagen fietsen langs de Acht Zaligheden.", "tekst": "Een mail over het fietsarrangement die een dag in vier momenten laat zien, van ontbijt tot blijven slapen.", "punten": ["2 nachten", "Ontbijt en 3-gangendiner", "Geen reserveringskosten"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

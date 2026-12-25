@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "vanhintum-yp46p",
+ "merk": "Van Hintum Zonwering",
+ "domein": "vanhintum.nl",
+ "lead_id": "SP-vanhintum.nl",
+ "lane": "verbouw",
+ "accent": "#C62931",
+ "kop": "Zes advertenties voor Van Hintum Zonwering, klaar om te testen.",
+ "kop_kort": "Van Hintum Zonwering, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Oss en omgeving die aan zonwering, rolluiken of een overkapping denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Van Hintum, sinds 1983 in Oss, een eigen overkapping in Horizonline, een showroom met meer dan 600 stalen en Ster-dealer bij Romazo: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over zonwering of een overkapping nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Zonwering, rolluiken en overkappingen uit Oss", "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt nu één advertentie van jullie. Op de site zag ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een zonweringbedrijf uit Oss dat sinds 1983 verkoopt en monteert, met een eigen showroom aan de Saksenweg, een zelf ontwikkelde overkapping (Horizonline) en een Ster-dealerschap bij Romazo.",
+ "kans": "Zonwering of een overkapping koopt niemand in een opwelling: met zes verschillende redenen in plaats van één advertentie, en een nieuwsbrief voor wie nog twijfelt, blijven jullie in beeld tot iemand in het voorjaar echt langskomt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "1983. Zonwering uit Oss.", "invalshoek": "de maker", "vraag": "Wie zijn ze?", "waarom": "Jullie oprichtingsjaar groot over een van jullie eigen projecten in Ravenstein, met meer dan 40 jaar verkoop en montage vanuit de showroom aan de Saksenweg."},
+  {"fase": "TOF", "ref": "N02", "titel": "Ook in het najaar nog buiten.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Jullie tuinkamer aan de vijver als foto op een prikbord, met plakbriefjes over glazen schuifwanden, zonwering op het dak en een overkapping die vaak in 1 dag staat."},
+  {"fase": "MOF", "ref": "N07", "titel": "Horizonline, in eigen huis ontwikkeld.", "invalshoek": "varianten", "vraag": "Welke past bij mij?", "waarom": "Een notitie zoals op je telefoon met de drie Horizonline-modellen (Glas, Kantel en Schuif), alle drie uit voorraad leverbaar."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van kop koffie tot montage.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Drie meldingen op een vergrendelscherm: koffie en advies in de showroom, een doek kiezen uit meer dan 600 stalen, inmeten en montage door jullie eigen monteurs."},
+  {"fase": "BOF", "ref": "N14", "titel": "Horizonline van dichtbij.", "invalshoek": "kenmerken", "vraag": "Wat maakt het anders?", "waarom": "Handgeschreven pijlen naar wat Horizonline bijzonder maakt: slanke goot, vlakke glaspanelen, ingebouwde verlichting en een dakgoot met bladvangers."},
+  {"fase": "BOF", "ref": "N17", "titel": "Advies en montage van hetzelfde team.", "invalshoek": "zekerheid", "vraag": "Komt het goed bij mij thuis?", "waarom": "Twee cirkels die overlappen bij een van jullie overkappingen in Uden: gecertificeerde medewerkers, Ster-dealer bij Romazo en een uitnodiging voor de showroom."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Inspiratie", "onderwerp": "Ook in het najaar lekker buiten", "kop": "Ook in het najaar lekker buiten", "tekst": "Een inspiratiemail over buitenleven: Horizonline, glazen schuifwanden en jullie tuinkamer aan de vijver, met de openingstijden van de showroom bovenaan.", "punten": ["Horizonline, de eigen overkapping", "Glazen schuifwanden en zonwering", "Sinds 1983, Ster-dealer Romazo"]},
+  {"ref": "M05", "type": "Werkwijze", "onderwerp": "Zo komt uw zonwering tot stand", "kop": "Zo komt uw zonwering tot stand", "tekst": "Een mail voor wie nog oriënteert: vier stappen van showroom tot montage met jullie eigen foto's, Van Hintum in het kort en een blok voor zakelijke klanten.", "punten": ["Showroom, stalen, inmeten, montage", "1983, 600 stalen, Romazo", "Ook projectzonwering voor bedrijven"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
