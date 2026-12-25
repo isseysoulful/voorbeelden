@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "lauwerskeukens-kyfz6",
+ "merk": "Lauwers Keukens & Interieur",
+ "domein": "lauwerskeukens.nl",
+ "lead_id": "SP-lauwerskeukens.nl",
+ "lane": "verbouw",
+ "accent": "#CC0C00",
+ "kop": "Zes advertenties voor Lauwers Keukens & Interieur, klaar om te testen.",
+ "kop_kort": "Lauwers Keukens & Interieur, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die over een nieuwe keuken of interieur nadenken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi Jack en team, een conceptstore van 1.000 m² in Kaatsheuvel, keukens voor ieder budget en projectfoto's van echte klanten die zo een advertentie kunnen zijn. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde keukens",
+ "product": {
+  "naam": "Keukens en interieur uit Kaatsheuvel",
+  "tekst": "Dezelfde conceptstore en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik één actieve advertentie, een carrousel met keukenstijlen. Op de site zag ik geen aanmelding voor een nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf dat sinds 2009 een eigen showroom in Kaatsheuvel heeft, met 1.035+ projecten, een conceptstore van 1.000 m² en een team dat keukens en interieur van A tot Z regelt.",
+ "kans": "Een keuken koop je niet in een opwelling: met zes verschillende redenen om langs te komen, en een nieuwsbrief met echte projecten voor wie nog oriënteert, blijven jullie in beeld tot iemand een afspraak maakt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N12",
+   "titel": "1.000 m² keuken- en wooninspiratie.",
+   "invalshoek": "de schaal",
+   "vraag": "Waarom daarheen?",
+   "waarom": "Eén groot getal van jullie eigen site over een foto van de showroom: keukens, meubels, verlichting en wandbekleding onder één dak."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Zaterdagplan.",
+   "invalshoek": "het moment",
+   "vraag": "Wanneer ga ik kijken?",
+   "waarom": "Een rij focusmodi op jullie koffieplein: koffie, rondkijken en een persoonlijk ontwerp, met jullie openingstijden op zaterdag."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Tijdloos licht.",
+   "invalshoek": "de details",
+   "vraag": "Wat krijg ik precies?",
+   "waarom": "Lijntjes naar de materialen van jullie showroomkeuken Tijdloos licht: granieten werkblad van 40 mm, Smeg-inductiefornuis en fineerfronten in Vision."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Van A tot Z.",
+   "invalshoek": "ontzorgen",
+   "vraag": "Moet ik alles zelf regelen?",
+   "waarom": "Jullie ontzorg-lijst als etiket: ontwerp, demontage, leidingwerk, constructiewerk, installatie en afwerking, samen met vaste partners."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Elegant groen voor €15.000",
+   "invalshoek": "de deal",
+   "vraag": "Kan het voordeliger?",
+   "waarom": "Een prijskaartje bij jullie showroomkeuken Elegant groen, met de echte prijs van jullie site: van €37.500 voor €15.000."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N01",
+   "titel": "Gratis interieurontwerp.",
+   "invalshoek": "het aanbod",
+   "vraag": "Wat is de volgende stap?",
+   "waarom": "Jullie tijdelijke aanbod in een Instagram-kader: wensen uitgewerkt in een levensecht 3D-ontwerp, met een foto uit jullie eigen interieurproject."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Seizoen",
+   "onderwerp": "Nieuw jaar, nieuwe keuken?",
+   "kop": "Nieuw jaar, nieuwe keuken?",
+   "tekst": "Een januarimail met showroomkeukens in de sale als kaarten met knop, de keukenstijlen, de nieuwe bovenverdieping en een uitnodiging voor koffie in de conceptstore.",
+   "punten": [
+    "Showroomkeukens in de sale",
+    "Ontdek per stijl",
+    "Bovenverdieping met meubels"
+   ]
+  },
+  {
+   "ref": "M02",
+   "type": "Verhaal",
+   "onderwerp": "Van monteur tot conceptstore",
+   "kop": "Van monteur tot conceptstore",
+   "tekst": "Een redactionele mail over het familiebedrijf: van Jack als keukenmonteur in 1990 tot de conceptstore, met echte klantkeukens en de werkwijze.",
+   "punten": [
+    "Het verhaal van Jack",
+    "Echte klantkeukens",
+    "Van A tot Z geregeld"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P06",
+   "P02",
+   "P27",
+   "P24",
+   "P08"
+  ],
+  "mails": [
+   "M12",
+   "M02"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

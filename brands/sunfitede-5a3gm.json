@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "sunfitede-5a3gm",
+ "merk": "Sunfit Ede",
+ "domein": "sunfitede.nl",
+ "lead_id": "SP-sunfitede.nl",
+ "lane": "fitness",
+ "accent": "#EF5F05",
+ "kop": "Zes advertenties voor Sunfit Ede, klaar om te testen.",
+ "kop_kort": "Sunfit Ede in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Ede, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sunfit, wat opvalt op jullie site is de ruimte: 1700 m² met ruim 120 toestellen, elke ochtend vanaf 6:00 open, en dat al ruim 38 jaar in Ede. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcentrum aan de Verlengde Blokkenweg in Ede",
+ "product": {
+  "naam": "Sunfit Ede",
+  "tekst": "Hetzelfde sportcentrum, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "waarom_jullie": "Al ruim 38 jaar in Ede, 1700 m² met ruim 120 fitnesstoestellen, groepslessen van BODYPUMP tot Indoor Cycling, een persoonlijk schema in de Fitout-app en altijd één week gratis sporten.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik in november vorig jaar een advertentie voor jullie gratis week, en daarna geen nieuwe. Op de site zag ik geen aanmelding voor een nieuwsbrief. Wie een gratis week probeert en nog twijfelt, hoort daarna niets vasts meer. Juist rond januari kunnen advertenties met verschillende invalshoeken en een paar vaste mails die belangstelling omzetten in leden.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P07",
+   "titel": "Wachten op een toestel?",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Is het daar niet te druk in januari?",
+   "waarom": "Een poll-sticker over een foto van jullie zaal, met jullie eigen belofte als antwoord: wachten op een toestel is bij Sunfit niet aan de orde."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P19",
+   "titel": "Vroeg trainen in Ede",
+   "invalshoek": "het gevoel",
+   "vraag": "Kan ik voor mijn werk sporten?",
+   "waarom": "6:00 groot in jullie oranje achter een foto van de fitnessruimte, voor wie 's ochtends vroeg wil trainen met de PAXX-app."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P17",
+   "titel": "Groepsles of eigen schema?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Wat past bij mij?",
+   "waarom": "Twee cirkels: in de groep of in je eigen tempo. In het midden een foto van een BODYPUMP-les, met als antwoord dat het bij Sunfit allebei kan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P05",
+   "titel": "Zo begin je bij Sunfit",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat de eerste keer?",
+   "waarom": "Intake, proefles en je schema in de Fitout-app als drie meldingen op een telefoon, over een foto van jullie fietszaal."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P34",
+   "titel": "Eén week gratis sporten",
+   "invalshoek": "zekerheid",
+   "vraag": "Zit ik meteen ergens aan vast?",
+   "waarom": "Jullie gratis week in grote woorden met foto's van jullie lessen ertussen, en eronder dat het abonnement per maand opzegbaar is."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P27",
+   "titel": "Wat er in een lidmaatschap zit",
+   "invalshoek": "transparantie",
+   "vraag": "Wat krijg ik voor mijn geld?",
+   "waarom": "Een etiket met alleen feiten van jullie site: ruim 120 toestellen, 1700 m², 7 dagen open, gratis inloop bij de fysiotherapeut, over een foto van een lid aan het werk."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M10",
+   "type": "Welkom met USP-rij",
+   "onderwerp": "Welkom bij Sunfit",
+   "kop": "Welkom bij Sunfit.",
+   "tekst": "Een welkomstmail voor wie een proefles plant: drie redenen in één rij, je schema in de Fitout-app en de groepslessen voor wie liever samen traint.",
+   "punten": [
+    "Ruim 120 toestellen, vaste instructeurs",
+    "Persoonlijk schema in de Fitout-app",
+    "BODYPUMP, BRN, Indoor Cycling en meer"
+   ]
+  },
+  {
+   "ref": "M03",
+   "type": "Notities bij de foto's",
+   "onderwerp": "Even rondkijken bij Sunfit",
+   "kop": "Even rondkijken bij Sunfit.",
+   "tekst": "Een rondleiding in een mail voor je gratis week: de fietszaal, de fitnessruimte die om 6:00 opengaat en je persoonlijke schema, met korte handgeschreven notities.",
+   "punten": [
+    "Indoor Cycling in de fietszaal",
+    "Vanaf 6:00 open, ook in het weekend",
+    "Per maand opzegbaar"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P07",
+   "P19",
+   "P17",
+   "P05",
+   "P34",
+   "P27"
+  ],
+  "mails": [
+   "M10",
+   "M03"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

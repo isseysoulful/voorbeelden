@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "sjollemasport-k4j8p",
+ "merk": "Sjollema Sport & Fitness",
+ "domein": "sjollemasport.nl",
+ "lead_id": "SP-sjollemasport.nl",
+ "lane": "fitness",
+ "accent": "#B02B2C",
+ "kop": "Zes advertenties voor Sjollema Sport & Fitness, klaar om te testen.",
+ "kop_kort": "Sjollema in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Hilversum, gemaakt met jullie eigen foto's uit de zalen en de informatie van jullie site.",
+ "noot": "Hoi team Sjollema, wat opvalt op jullie site is hoe persoonlijk het is: opgericht door Marjon, nu van Mandy-Lee, al ruim 39 jaar in Hilversum, en met eigen lessen als Pole Moves en Bungee Moves. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Van Leeuwenhoekstraat in Hilversum",
+ "product": {
+  "naam": "Sjollema Sport & Fitness",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Al ruim 39 jaar een sportschool in Hilversum, opgericht door Marjon Sjollema en nu van Mandy-Lee, met meer dan 34 groepslessen per week, eigen concepten als Pole Moves, Bungee Moves en Aerial Yoga Moves, en een fitheidsmeting met persoonlijke begeleiding voor wie begint.",
+ "kans": "Jullie draaiden in september een paar advertenties voor Bungee Moves en de sportschool, en sindsdien staat er niets aan, net voor de maand waarin de meeste mensen willen beginnen. Een proefles aanvragen gaat nu via de mail, en een nieuwsbrief zag ik niet op de site, dus wie twijfelt kun je daarna niet opvolgen. Met advertenties vanuit verschillende invalshoeken en een paar vaste mails haal je meer uit januari.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Meer dan 34 lessen per week", "invalshoek": "keuze", "vraag": "Is er wel iets voor mij?", "waarom": "Een volle groepsles in jullie zaal met het aantal lessen groot erop, en eronder van Zumba tot Aerial Yoga Moves."},
+  {"fase": "TOF", "ref": "P19", "titel": "Moeder begon, dochter gaat door", "invalshoek": "de maker", "vraag": "Wie zitten hier achter?", "waarom": "39 JAAR groot boven de foto van Marjon en Mandy-Lee in de zaal, met het verhaal van de sportschool die van moeder naar dochter ging."},
+  {"fase": "MOF", "ref": "P08", "titel": "Your Second Home", "invalshoek": "het gevoel", "vraag": "Voel ik me daar wel thuis?", "waarom": "Jullie eigen slogan als native post met een Bungee Moves-les: iedereen kan en mag er zichzelf zijn."},
+  {"fase": "MOF", "ref": "P17", "titel": "Zweten of ontspannen? Allebei", "invalshoek": "twee kanten", "vraag": "Is het alleen maar hard trainen?", "waarom": "Twee cirkels, lekker zweten en even ontspannen, met Aerial Yoga in het midden: bij jullie kan het allebei."},
+  {"fase": "BOF", "ref": "P27", "titel": "Wat erin zit", "invalshoek": "transparantie", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een etiket van het abonnement Onbeperkt met de feiten van jullie tarievenpagina: 6 dagen per week, 34 groepslessen, 1 maand opzegtermijn en € 46,00 per maand."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kies je special", "invalshoek": "aanbod", "vraag": "Wat is er bijzonder?", "waarom": "Bungee Moves, Aerial Yoga Moves en Pole Moves naast elkaar, met de losse les, de proefles en de vaste lesdagen van jullie site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken", "onderwerp": "Your Second Home", "kop": "Your Second Home.", "tekst": "Een welkomstmail met jullie slogan bovenaan, daarna Bungee Moves, Aerial Yoga Moves en Pole Moves elk in een eigen kleurblok, en de twee abonnementen.", "punten": ["Meer dan 34 groepslessen per week", "Pole Moves, bedacht door Mandy-Lee", "Basis € 33,00 en Onbeperkt € 46,00 per maand"]},
+  {"ref": "M06", "type": "Kaarten", "onderwerp": "Zo begin je bij Sjollema", "kop": "Zo begin je bij Sjollema.", "tekst": "Een mail voor wie een proefles aanvroeg: van proefles en fitheidsmeting tot twee uur begeleiding en een programma op maat, elk als eigen kaart.", "punten": ["Fitheidsmeting bij aanmelding", "2 uur begeleiding door een personal trainer", "Programma op maat"]}
+ ],
+ "refs": {"ads": ["P33", "P19", "P08", "P17", "P27", "P23"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
