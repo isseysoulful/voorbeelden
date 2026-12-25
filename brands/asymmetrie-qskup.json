@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "asymmetrie-qskup",
+ "merk": "Asymmetrie",
+ "domein": "asymmetrie.nl",
+ "lead_id": "SP-asymmetrie.nl",
+ "lane": "verbouw",
+ "accent": "#C93030",
+ "kop": "Zes advertenties voor Asymmetrie, klaar om te testen.",
+ "kop_kort": "Asymmetrie, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een veranda, overkapping of tuinkamer denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Asymmetrie, veranda's uit jullie eigen fabriek in Almelo, geplaatst door jullie eigen team, met een 4,9 op Google: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan meer buiten leven denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde veranda's",
+ "product": {
+  "naam": "Aluminium veranda's, overkappingen en tuinkamers uit Almelo",
+  "tekst": "Dezelfde fabriek en hetzelfde team, zes verschillende redenen om een gratis inmeting te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt nu één advertentie van jullie, voor een gratis inmeting en advies. Op de site staat geen nieuwsbrief voor mensen die nog aan het oriënteren zijn of een offerte samenstelden.",
+ "waarom_jullie": "Een verandafabrikant uit Almelo die de aluminium profielen in de eigen productiehal maakt, alles zelf plaatst inclusief elektra en hemelwaterafvoer, en op Google een 4,9 uit 102 beoordelingen heeft.",
+ "kans": "Een veranda of tuinkamer koopt niemand in een opwelling: met zes verschillende redenen in plaats van één advertentie, en een nieuwsbrief voor wie een offerte samenstelde, blijven jullie in beeld tot iemand echt beslist.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Regen? Dan zit u gewoon buiten.", "invalshoek": "probleem en oplossing", "vraag": "Wat heb ik eraan?", "waarom": "Een rekensom in drie tekeningen over een van jullie tuinkamers: regen plus een tuinkamer is toch buiten zitten. Herkenbaar voor iedereen met een tuin."},
+  {"fase": "TOF", "ref": "N01", "titel": "Van verkoop tot installatie, alles was uitstekend.", "invalshoek": "iemand zoals ik", "vraag": "Hebben anderen er goede ervaringen mee?", "waarom": "Een Instagram-post met een van jullie projecten en de woorden van een klant uit Borne die op jullie site staan."},
+  {"fase": "MOF", "ref": "N09", "titel": "Lees eerst het etiket.", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "Een veranda als productetiket: eigen fabriek, aluminium uit Almelo, geen tussenhandel, elektra inbegrepen, 5 jaar garantie en gemiddeld 2 weken levertijd."},
+  {"fase": "MOF", "ref": "N12", "titel": "4,9 op Google, uit 102 beoordelingen.", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Jullie Google-score groot achter een van jullie tuinkamers, met een quote van een klant uit Almelo."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen veranda, tenzij…", "invalshoek": "zekerheid", "vraag": "Waarom bij hen en niet ergens anders?", "waarom": "Een omgekeerde kop die eindigt bij wat jullie anders doen: op maat in de eigen fabriek, door het eigen team geplaatst, met 5 jaar garantie en gratis inmeten."},
+  {"fase": "BOF", "ref": "N10", "titel": "Tuinkamer op maat, vanaf € 3.394.", "invalshoek": "alles in één", "vraag": "Wat kost het en wat zit erbij?", "waarom": "Een van jullie tuinkamers met lijntjes naar wat erbij hoort: glazen schuifwanden, constructie uit eigen fabriek, elektra en plaatsing, met de vanafprijs van jullie site."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Welkom", "onderwerp": "Als je het kunt dromen, kunnen wij het bouwen", "kop": "Als je het kunt dromen, kunnen wij het bouwen", "tekst": "Een welkomstmail als een kort magazine: per onderwerp een eigen kop en foto, over de fabriek in Almelo, één vast aanspreekpunt en glas dat altijd op voorraad ligt.", "punten": ["Gemaakt in de eigen fabriek in Almelo", "Eén partij, van advies tot oplevering", "Altijd 5.000 glazen schuifpanelen op voorraad"]},
+  {"ref": "M01", "type": "Producten", "onderwerp": "In vier stappen naar uw veranda", "kop": "In vier stappen naar uw veranda", "tekst": "Een mail die de werkwijze in vier stappen laat zien en daarna de vier opties met hun vanafprijzen, van veranda tot glazen schuifwand.", "punten": ["Adviesgesprek, ontwerp, productie, plaatsing", "Veranda, overkapping, tuinkamer, schuifwanden", "Gratis inmeten bij u thuis"]}
+ ],
+ "refs": {"ads": ["P26", "P08", "P27", "P19", "P12", "P02"], "mails": ["M02", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

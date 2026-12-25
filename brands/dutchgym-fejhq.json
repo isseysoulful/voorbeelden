@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "dutchgym-fejhq",
+ "merk": "Dutch Gym",
+ "domein": "dutchgym.nl",
+ "lead_id": "SP-dutchgym.nl",
+ "lane": "fitness",
+ "accent": "#ffcc00",
+ "kop": "Zes advertenties voor Dutch Gym, klaar om te testen.",
+ "kop_kort": "Dutch Gym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe members in Utrecht, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Dutch Gym, wat opvalt op jullie site is hoeveel er in één membership zit: 24/7 open, wellness en recovery, Hyrox en een buddy die gratis meetraint. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die elk één van die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde clubs, zes redenen",
+ "product": {
+  "naam": "Dutch Gym",
+  "tekst": "Drie 24/7 clubs in Utrecht, zes verschillende redenen om member te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Drie premium 24/7 clubs in Utrecht (West sinds 2022, Oost en XL Vredenburg met een gym van 2000 m²), met Zeedijk en IJsselstein op komst.",
+ "kans": "Jullie hebben nu advertenties lopen op Meta, maar op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Train. Herstel. 24/7.", "invalshoek": "het gevoel", "vraag": "Wat is Dutch Gym?", "waarom": "Drie woorden groot over jullie groepslesfoto: wat jullie anders maakt dan een gewone gym, in één oogopslag."},
+  {"fase": "TOF", "ref": "P20", "titel": "Ook om 6 uur 's ochtends", "invalshoek": "het moment", "vraag": "Past het in mijn dag?", "waarom": "De tekst loopt door jullie Hyrox-foto heen en maakt 24/7 toegang concreet: trainen wanneer het jou uitkomt."},
+  {"fase": "MOF", "ref": "P17", "titel": "Trainen én herstellen", "invalshoek": "dit en dat", "vraag": "Wat krijg ik er naast fitness bij?", "waarom": "Twee cirkels met jullie logo in het midden: kracht, Hyrox en groepsles aan de ene kant, sauna, cold bath en cryo aan de andere."},
+  {"fase": "MOF", "ref": "P23", "titel": "Alles in één membership", "invalshoek": "het aanbod", "vraag": "Wat kan ik er allemaal doen?", "waarom": "Jullie zaal in West groot, met daaronder krachttraining, groepslessen en de functional zone, en de 2000 m² van Vredenburg."},
+  {"fase": "BOF", "ref": "P05", "titel": "Samen is leuker", "invalshoek": "aanbeveling", "vraag": "Kan ik iemand meenemen?", "waarom": "Bring a buddy for free als twee meldingen op een telefoon, over jullie foto van twee trainers: buddy traint gratis mee, en wordt je buddy lid, dan sport jij 4 weken gratis."},
+  {"fase": "BOF", "ref": "P10", "titel": "Hoe vaker je traint, hoe minder je betaalt", "invalshoek": "het aanbod", "vraag": "Wat kost het?", "waarom": "Sport nu gratis in drie briefjes, met de voorwaarden van jullie site erbij: eerste termijn €74,95, minimaal 60 minuten per bezoek, 7x per week is de volgende termijn €0."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Kleurblokken met stickers", "onderwerp": "Meer dan een gym", "kop": "Meer dan een gym.", "tekst": "Een mail in jullie zwart en geel met drie blokken, elk met een sticker als kop: Sport nu gratis, Bring a buddy for free en de 2000 m² op Vredenburg, met een echte review van een member.", "punten": ["Sport nu gratis", "Bring a buddy", "Echte review"]},
+  {"ref": "M06", "type": "Kaarten", "onderwerp": "Kies je eerste les", "kop": "Kies je eerste les.", "tekst": "Een mail voor wie nog twijfelt: één gratis proefles, drie manieren om te beginnen als kaarten, en hoe de overstap van een andere sportschool gaat.", "punten": ["Gratis proefles", "Drie manieren om te starten", "Gratis overstapservice"]}
+ ],
+ "refs": {"ads": ["P33", "P20", "P17", "P23", "P05", "P10"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
