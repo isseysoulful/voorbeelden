@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "sologietvloere-3ekrd",
+ "merk": "Solo Gietvloeren",
+ "domein": "sologietvloeren.nl",
+ "lead_id": "SP-sologietvloeren.nl",
+ "lane": "verbouw",
+ "accent": "#AA8D64",
+ "kop": "Zes advertenties voor Solo Gietvloeren, klaar om te testen.",
+ "kop_kort": "Solo Gietvloeren, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die bouwen of verbouwen en aan een gietvloer denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Solo, een familiebedrijf dat sinds 1986 gietvloeren met een eigen vast team legt, een studio waar je de vloeren echt ziet en drie jaar garantie: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun vloer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vloeren",
+ "product": {
+  "naam": "PU- en microcement gietvloeren uit Lienden",
+  "tekst": "Dezelfde vloeren en hetzelfde team, zes verschillende redenen om een studiobezoek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zo'n acht advertenties van jullie, bijna allemaal met dezelfde boodschap: 'in perfectie gegoten'. Op de site kun je een brochure aanvragen, maar er is geen nieuwsbrief die mensen daarna verder helpt.",
+ "waarom_jullie": "Een familiebedrijf uit Lienden dat sinds 1986 gietvloeren maakt, zich toelegt op PU en microcement, met een vast team van eigen vakmensen werkt en drie jaar garantie geeft op alle gietvloeren.",
+ "kans": "Een gietvloer kies je niet in een opwelling: met zes verschillende redenen in plaats van één boodschap, en een nieuwsbrief na de brochure-aanvraag, blijven jullie in beeld tot iemand een studiobezoek plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Eén vloer, zonder één voeg.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Eén groot woord over een van jullie vloeren: naadloos. Geen uitleg, alleen het gevoel van een rustige vloer, handgemaakt door jullie eigen team."},
+  {"fase": "TOF", "ref": "N06", "titel": "Elke vloer is handwerk.", "invalshoek": "de maker", "vraag": "Wie maakt dit?", "waarom": "Een van jullie vakmensen aan het werk, in een wit kader op een donker vlak, met wat jullie zelf vertellen: familiebedrijf sinds 1986, de tweede en derde generatie ter Wielen en een vast team."},
+  {"fase": "MOF", "ref": "N09", "titel": "Maar 3 tot 4 millimeter dik.", "invalshoek": "transparantie", "vraag": "Hoe zit het in elkaar?", "waarom": "Lijntjes naar wat een gietvloer van jullie kan: snel warm met vloerverwarming, naadloos, op beton, tegels of anhydriet en in elke kleur uit RAL of NCS."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo gaat een afspraak in onze studio.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "De stappen van een studiobezoek als lijstje op een foto van jullie studio, met kleuren kiezen uitgelicht: daar neem je de kleurstalen mee naar huis."},
+  {"fase": "BOF", "ref": "N17", "titel": "Drie jaar garantie, zwart op wit.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "De feiten als etiket: drie jaar garantie, 3 tot 4 mm dik, eens per 8 tot 10 jaar opnieuw lakken en een vanafprijs per m², allemaal van jullie site."},
+  {"fase": "BOF", "ref": "N10", "titel": "Van advies tot de laatste laag.", "invalshoek": "alles in één", "vraag": "Wat krijg ik precies?", "waarom": "Een Instagram-post van jullie eigen account met een keuken met gietvloer en alles wat je bij jullie krijgt: advies in de studio, kleurstalen mee naar huis en jullie eigen team dat de vloer legt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Zo komt jouw gietvloer tot stand", "kop": "Zo komt jouw gietvloer tot stand", "tekst": "Een welkomstmail voor wie de brochure aanvroeg: in vier stappen van studiobezoek tot gelegde vloer, met jullie eigen vakmensen en de belangrijkste feiten.", "punten": ["Vier stappen, van studio tot vloer", "Eigen vast team", "Ook eerst online kennismaken"]},
+  {"ref": "M02", "type": "Uitleg", "onderwerp": "PU of microcement?", "kop": "PU of microcement?", "tekst": "Een redactionele mail die de twee vloersystemen naast elkaar zet, met een paar van jullie kleuren en de uitnodiging om samples mee naar huis te nemen.", "punten": ["PU: Life, One en Pure", "Microcement: Milestone en Minimal", "Kleuren als Chicago, Florida, Rome en Como"]}
+ ],
+ "refs": {"ads": ["P19", "P21", "P02", "P06", "P27", "P08"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
