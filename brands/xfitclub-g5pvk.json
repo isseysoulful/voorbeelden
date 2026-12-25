@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "xfitclub-g5pvk",
+ "merk": "XFitClub",
+ "domein": "xfitclub.nl",
+ "lead_id": "SP-xfitclub.nl",
+ "lane": "fitness",
+ "accent": "#9cc21f",
+ "kop": "Zes advertenties voor XFitClub, klaar om te testen.",
+ "kop_kort": "XFitClub in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Huizen en 't Gooi, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team XFitClub, wat opvalt op jullie site is hoeveel er onder één dak zit: Les Mills-lessen, The Basement, een Finse sauna en vanaf 4 januari Ceremony Hyrox. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club, zes redenen",
+ "product": {
+  "naam": "XFitClub",
+  "tekst": "Dezelfde boutique fitnessclub in Huizen, zes verschillende redenen om lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "waarom_jullie": "Een boutique fitnessclub met ± 4500 m² sport en wellness, Les Mills-lessen, The Basement van 750 m², een Finse sauna, geen inschrijfgeld, 14 dagen tevredenheidsgarantie en 443 Google-recensies op jullie site.",
+ "kans": "In augustus en september 2026 draaiden jullie drie eigen Meta-advertenties, nu zag ik er geen. Op de site zag ik ook geen inschrijving voor een nieuwsbrief, terwijl jullie op 4 januari met Ceremony Hyrox beginnen, in de drukste maand voor sportscholen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P21", "titel": "Nieuw vanaf 4 januari: Ceremony Hyrox", "invalshoek": "nieuw", "vraag": "Wat is er nieuw?", "waarom": "Jullie eigen foto bij de sled als polaroid, met de lestijden en de 8 stations van Ceremony Hyrox, net op tijd voor januari."},
+  {"fase": "TOF", "ref": "P06", "titel": "Vandaag op je planning", "invalshoek": "het gevoel", "vraag": "Hoe ziet een dag bij XFitClub eruit?", "waarom": "Drie keuzes als meldingen over een foto uit de les: een Les Mills-les, The Basement of de Finse sauna."},
+  {"fase": "MOF", "ref": "P16", "titel": "Vaak: inschrijfgeld. XFitClub: niet", "invalshoek": "vergelijking", "vraag": "Waarom hier en niet ergens anders?", "waarom": "Wat je bij veel sportscholen tegenkomt naast wat jullie anders doen: geen inschrijfgeld, flexibele abonnementen en een persoonlijke intake. Met Romy in beeld."},
+  {"fase": "MOF", "ref": "P08", "titel": "Wat leden zeggen", "invalshoek": "bewijs", "vraag": "Wat vinden anderen ervan?", "waarom": "De Les Mills-zaal als Instagram-post, met een echte Google-review van Roderick over de toestellen, de sfeer en de trainers."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kies je lidmaatschap", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Gold en Platinum met de vanafprijzen van jullie site, plus de korting voor studenten en 65+, onder een foto van de lounge."},
+  {"fase": "BOF", "ref": "P24", "titel": "14 dagen tevredenheidsgarantie", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?", "waarom": "Jullie garantie als label aan de bokszak, met geen inschrijfgeld en de persoonlijke intake erbij, en de knop om lid te worden."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Aankondiging", "onderwerp": "Nieuw vanaf 4 januari: Ceremony Hyrox", "kop": "Train als voor een Hyrox.", "tekst": "Een mail die de nieuwe les aankondigt: 45 minuten, 8 stations, de vier lestijden en een review, met de gratis proefles als knop.", "punten": ["De nieuwe les", "De lestijden", "Echte review"]},
+  {"ref": "M05", "type": "Welkom", "onderwerp": "Je eerste weken bij XFitClub", "kop": "Je eerste weken bij XFitClub.", "tekst": "Een mail voor nieuwe leden: van de persoonlijke intake via de groepslessen en The Basement naar de sauna, met de tevredenheidsgarantie.", "punten": ["Stap voor stap", "Wellness", "Echte review"]}
+ ],
+ "refs": {"ads": ["P21", "P06", "P16", "P08", "P23", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
