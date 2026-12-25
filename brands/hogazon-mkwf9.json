@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "hogazon-mkwf9",
+ "merk": "Hogazon",
+ "domein": "hogazon.nl",
+ "lead_id": "SP-hogazon.nl",
+ "lane": "verbouw",
+ "accent": "#E2131D",
+ "kop": "Zes advertenties voor Hogazon, klaar om te testen.",
+ "kop_kort": "Hogazon, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Zeeuws-Vlaanderen, Walcheren en de Bevelanden die aan nieuwe kozijnen, zonwering of rolluiken denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Hogazon, een showroom waar klanten mogen proberen in te breken in een Gayko kozijn en een vestiging aan elke kant van de Westerschelde: daar zit veel sterk materiaal in, zeker nu de tunnel in januari deels dichtgaat. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kozijnen en zonwering",
+ "product": {
+  "naam": "Kunststof kozijnen van GAYKO, zonwering en rolluiken op maat",
+  "tekst": "Hetzelfde team en dezelfde twee showrooms, zes verschillende redenen om langs te komen of een offerte te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties van jullie over 10% korting tot en met 31 december. Die korting stopt straks, terwijl jullie sterkste verhaal juist in januari begint: de oostbuis van de tunnel gaat dicht en Biervliet zit al aan de goede kant. Op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Een Zeeuws bedrijf met al meer dan 40 jaar ervaring in kunststof kozijnen en deuren van GAYKO, zonwering en rolluiken, met eigen monteurs, garantie tot 10 jaar en showrooms in Vlissingen en Biervliet.",
+ "kans": "Kozijnen en zonwering koopt niemand in een opwelling: met zes verschillende redenen, gericht op Zeeuws-Vlaanderen en Walcheren, en een nieuwsbrief voor wie nog twijfelt, blijven jullie in beeld tot iemand echt beslist.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P26", "titel": "Elke paar jaar de kozijnen schilderen?", "invalshoek": "probleem en oplossing", "vraag": "Wat levert het me op?", "waarom": "Een simpele som op jullie rood: zuur gezicht plus jullie kunststof kozijnen is een blij gezicht. Met jullie eigen zin dat schilderen daarna niet meer nodig is."},
+  {"fase": "TOF", "ref": "P08", "titel": "Probeer maar in te breken.", "invalshoek": "nieuwsgierigheid", "vraag": "Is het echt veilig?", "waarom": "Een post met jullie showroomfoto en het verhaal dat bezoekers mogen proberen in te breken in een Gayko raamkozijn. Dat onthoudt iemand."},
+  {"fase": "MOF", "ref": "P16", "titel": "Zonder en met rolluiken", "invalshoek": "probleem en oplossing", "vraag": "Heb ik dit nodig?", "waarom": "Links de problemen die jullie zelf noemen, warmte, kou en energie, rechts een van jullie rolluikprojecten, met de opties op maat en op zonne-energie."},
+  {"fase": "MOF", "ref": "P01", "titel": "Wat zit er in een GAYKO kozijn?", "invalshoek": "transparantie", "vraag": "Is het goed gemaakt?", "waarom": "Jullie foto van het kozijnprofiel uit de showroom met handgeschreven pijlen naar wat jullie site belooft: warmte-isolatie, veiligheid, geen schilderwerk en maatwerk."},
+  {"fase": "BOF", "ref": "P05", "titel": "De oostbuis gaat dicht. Wij blijven open.", "invalshoek": "timing", "vraag": "Waarom nu?", "waarom": "Een lockscreen op 11 januari, de dag dat de oostbuis dichtgaat, met het bericht dat Biervliet heel Zeeuws-Vlaanderen bedient zonder de tunnel over en dat Ronny langskomt voor de opmeting."},
+  {"fase": "BOF", "ref": "P12", "titel": "Twee showrooms.", "invalshoek": "dichtbij", "vraag": "Waar kan ik terecht?", "waarom": "Een grote kop met jullie showroomfoto: Biervliet voor Zeeuws-Vlaanderen, Vlissingen voor Walcheren en de Bevelanden, met meer dan 40 jaar ervaring, eigen monteurs en garantie tot 10 jaar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Nieuws", "onderwerp": "De tunnel gaat dicht. Wij zitten aan uw kant.", "kop": "De tunnel gaat dicht. Wij zitten aan uw kant.", "tekst": "Een nieuwsmail over de tunnelsluiting vanaf 11 januari, met Ronny die in Zeeuws-Vlaanderen langskomt, de inbraaktest in de showroom en kozijnen die nooit meer geschilderd hoeven.", "punten": ["Biervliet bedient heel Zeeuws-Vlaanderen", "Inbraaktest in de showroom", "Meer dan 40 jaar ervaring"]},
+  {"ref": "M06", "type": "Producten", "onderwerp": "Welke zonwering past bij uw huis?", "kop": "Welke zonwering past bij uw huis?", "tekst": "Een keuzemail met kaarten voor knikarmschermen, rolluiken en zonwering op zonne-energie, elk met een eigen projectfoto en knop.", "punten": ["Drie soorten in één oogopslag", "Eigen projectfoto's", "Showroom Vlissingen ook op zaterdag open"]}
+ ],
+ "refs": {"ads": ["P26", "P08", "P16", "P01", "P05", "P12"], "mails": ["M02", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
