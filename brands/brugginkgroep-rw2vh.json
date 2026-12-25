@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "brugginkgroep-rw2vh",
+ "merk": "Bruggink",
+ "domein": "brugginkgroep.nl",
+ "lead_id": "SP-brugginkgroep.nl",
+ "lane": "verbouw",
+ "accent": "#0033a0",
+ "kop": "Zes advertenties voor Bruggink, klaar om te testen.",
+ "kop_kort": "Bruggink, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de Achterhoek die aan een nieuwe keuken, badkamer of verbouwing denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Bruggink, keukens, badkamers en bouw in één hand, eigen vakmensen, geen aanbetaling en ruim 1500 m² badkamers in Heelweg: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "De showroom van Bruggink in Heelweg", "tekst": "Dezelfde showroom aan de Molenweg en dezelfde vakmensen, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan acht actieve advertenties van jullie, en op de site zag ik geen inschrijving voor een nieuwsbrief, alleen een contactformulier.",
+ "waarom_jullie": "Een familiebedrijf uit 1985 met keukens, badkamers en bouw in één hand, eigen vakmensen, een persoonlijk ontwerp en een gespecificeerde offerte, geen aanbetaling en meer dan 1500 m² badkamerinspiratie in Heelweg.",
+ "kans": "Een keuken of verbouwing kies je niet in één avond. Advertenties met elk een eigen reden houden Bruggink in beeld tot iemand gaat kiezen, en wie het contactformulier invult of de showroom bezoekt kan daarna een nieuwsbrief krijgen, bijvoorbeeld over de showroomkeukens.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P32", "titel": "In de showroom & bij u thuis.", "invalshoek": "alles in één hand", "vraag": "Wie helpt me van kiezen tot plaatsen?", "waarom": "Twee panelen naast elkaar: links een showroomkeuken met de 1500 m² badkamers, rechts een opgeleverde keuken met jullie eigen vakmensen."},
+  {"fase": "TOF", "ref": "P08", "titel": "Al sinds 1985 in de Achterhoek.", "invalshoek": "familiebedrijf", "vraag": "Is dit een bedrijf dat ik kan vertrouwen?", "waarom": "Een Instagram-post in jullie eigen stijl met de groene showroomkeuken en het verhaal van het familiebedrijf uit Heelweg."},
+  {"fase": "MOF", "ref": "P27", "titel": "Wat u krijgt.", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies voor mijn geld?", "waarom": "Een etiket zoals op een verpakking, met zes regels van jullie site: persoonlijk ontwerp, gespecificeerde offerte, één aanspreekpunt, inmeten, eigen vakmensen en geen aanbetaling."},
+  {"fase": "MOF", "ref": "P19", "titel": "Ook op zondag open.", "invalshoek": "het moment", "vraag": "Wanneer kan ik rustig komen kijken?", "waarom": "Het woord ZONDAG groot achter het kookeiland uit de showroom: in januari, februari en november zijn jullie de laatste zondag van de maand open."},
+  {"fase": "BOF", "ref": "P12", "titel": "Showroomkeukens voor minder.", "invalshoek": "aanbod", "vraag": "Kan ik nu voordeliger een keuken kopen?", "waarom": "Drie echte showroomkeukens met de van- en voorprijzen van jullie site, naast de Rica R10 Olive zelf."},
+  {"fase": "BOF", "ref": "P16", "titel": "Uw vragen, ons antwoord.", "invalshoek": "zekerheid", "vraag": "Moet ik vooraf betalen en wie regelt alles?", "waarom": "Links de vragen die iedereen heeft, rechts een opgeleverde keuken en het antwoord: geen aanbetaling, u betaalt naar stand van het werk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Aanbod", "onderwerp": "Showroomkeukens in de uitverkoop", "kop": "Showroomkeukens in de uitverkoop.", "tekst": "Een mail als menukaart: drie showroomkeukens met foto, van-prijs en voor-prijs, daarna het team en waarom bij Bruggink kopen.", "punten": ["Riva Beton Zand, Rica R10 Olive en Thea Steengrijs", "Familiebedrijf sinds 1985", "Geen aanbetaling, één aanspreekpunt"]},
+  {"ref": "M01", "type": "Werkwijze", "onderwerp": "Zo gaat uw verbouwing", "kop": "Zo gaat uw verbouwing.", "tekst": "Een mail voor wie het contactformulier invulde: de werkwijze in vier stappen, van showroombezoek tot uitvoering, en de zondagsopening.", "punten": ["Showroombezoek en persoonlijk ontwerp", "Inmeten voor bestelling", "Uitvoering door eigen vakmensen"]}
+ ],
+ "refs": {"ads": ["P32", "P08", "P27", "P19", "P12", "P16"], "mails": ["M07", "M01"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
