@@ -1,0 +1,33 @@
+{
+ "v": 9,
+ "slug": "tactical-crkvc",
+ "merk": "Tactical Dynamics",
+ "domein": "tacticaldynamics.nl",
+ "lead_id": "SP-tacticaldynamics.nl",
+ "lane": "fitness",
+ "accent": "#0d4d88",
+ "kop": "Zes advertenties voor Tactical Dynamics, klaar om te testen.",
+ "kop_kort": "Tactical Dynamics in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Soest, Amersfoort en Hilversum, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Tactical Dynamics, wat opvalt op jullie site is hoe helder het verhaal al is: sinds 2017 Krav Maga op drie locaties, official IKMF member, groepen van kids tot women only, en een gratis proefles waarbij je gewoon meetraint. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde drie locaties",
+ "product": {"naam": "Tactical Dynamics", "tekst": "Dezelfde lessen op drie locaties, zes verschillende redenen om een proefles te boeken. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een Krav Maga-school die sinds 2017 lesgeeft in Soest, Amersfoort en Hilversum, official IKMF member is en groepen heeft voor kids, jeugd, volwassenen en vrouwen (Stay Away).",
+ "kans": "Jullie zijn al zichtbaar in de Meta-advertentiebibliotheek, maar op de site zag ik geen Meta-pixel, geen Google-tag en geen nieuwsbriefaanmelding. Wie een proefles bekijkt en niet meteen aanvraagt, krijgen jullie zo niet meer terug.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Train met elkaar", "invalshoek": "het gevoel", "vraag": "Is Krav Maga niet heel hard?", "waarom": "Jullie eigen zin 'nooit tegen elkaar, altijd met elkaar' als doorgestreept woord met 'met elkaar' in handschrift, boven jullie foto van een lachende groep na de training."},
+  {"fase": "TOF", "ref": "P13", "titel": "2017. Krav Maga zoals het bedoeld is", "invalshoek": "vertrouwen", "vraag": "Wie zijn dit?", "waarom": "Eén groot jaartal over jullie eigen foto uit de zaal, met jullie belofte (snel, effectief, door iedereen te leren) en IKMF eronder."},
+  {"fase": "MOF", "ref": "P05", "titel": "Je eerste les is gratis", "invalshoek": "hoe het werkt", "vraag": "Hoe ga ik dat aanpakken?", "waarom": "De drie stappen van jullie proeflespagina als meldingen op een vergrendelscherm: aanvragen in een halve minuut, binnen één dag contact, meetrainen."},
+  {"fase": "MOF", "ref": "P17", "titel": "Krav Maga én kickboksen", "invalshoek": "twee in één", "vraag": "Wat haal ik eruit?", "waarom": "Twee cirkels, weerbaarder en fitter, met in het midden jullie foto van de bokszakken. Daaronder wat Unlimited inhoudt: alle lessen, ook kickboksen, bokszak en bootcamp."},
+  {"fase": "BOF", "ref": "P01", "titel": "Gratis proefles", "invalshoek": "drempel weg", "vraag": "Kan ik dat wel?", "waarom": "Handgeschreven aantekeningen met pijlen over jullie foto van de groep: geen ervaring nodig, sportkleding aan, je zit nergens aan vast. Precies wat jullie site belooft."},
+  {"fase": "BOF", "ref": "P22", "titel": "Soest, Amersfoort of Hilversum", "invalshoek": "dichtbij", "vraag": "Is er een les bij mij in de buurt?", "waarom": "Drie bogen met foto's van jullie eigen zalen, zodat iemand direct ziet waar hij kan trainen, met de gratis proefles als volgende stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Januarimail met grote kop", "onderwerp": "Train hard. Walk in peace.", "kop": "Train hard. Walk in peace.", "tekst": "Een januarimail die opent met jullie eigen slogan in grote letters, daarna de abonnementen als kaarten met jullie prijzen, drie cijfers en de nieuwe women only-cursus in De Bilt.", "punten": ["Abonnementen als kaarten", "Cijfers van de site", "Women only in De Bilt"]},
+  {"ref": "M05", "type": "Voor wie train jij?", "onderwerp": "Voor wie train jij?", "kop": "Voor wie train jij?", "tekst": "Een mail voor twijfelaars: de vier groepen (kids, jeugd, volwassenen, Stay Away), de tactical bootcamp op zondag en de proefles in drie stappen.", "punten": ["Vier groepen", "Tactical bootcamp", "Proefles in drie stappen"]}
+ ],
+ "refs": {"ads": ["P11", "P13", "P05", "P17", "P01", "P22"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
