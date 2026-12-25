@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "kooloos-tzuz4",
+ "merk": "Kooloos Zon & Huis",
+ "domein": "koolooszonenhuis.nl",
+ "lead_id": "SP-koolooszonenhuis.nl",
+ "lane": "verbouw",
+ "accent": "#F9B232",
+ "kop": "Zes advertenties voor Kooloos Zon & Huis, klaar om te testen.",
+ "kop_kort": "Kooloos Zon & Huis, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren rond Bunschoten, Amersfoort, Baarn, Soest en Eemnes die aan shutters, een overkapping of glaswanden denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Kooloos Zon & Huis, een familiebedrijf dat al bijna 30 jaar maatwerk maakt, een showroom in Bunschoten en een 4,7 uit 111 reviews: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nog aan het oriënteren zijn, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde familiebedrijf",
+ "product": {
+  "naam": "Shutters, overkappingen en glaswanden uit Bunschoten",
+  "tekst": "Hetzelfde team en dezelfde showroom, zes verschillende redenen om een prijsindicatie aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu zes advertenties van jullie, allemaal met dezelfde boodschap: vraag uw gratis prijsindicatie aan. Een advertentie met een project, een review of het verhaal van het familiebedrijf zag ik niet, en voor wie het magazine of een prijsindicatie aanvraagt vond ik geen nieuwsbrief.",
+ "waarom_jullie": "Een familiebedrijf dat al bijna 30 jaar maatwerk in wooncomfort maakt, met een eigen showroom in Bunschoten, lid van Romazo en een 4,7 uit 111 reviews.",
+ "kans": "Jullie advertenties vragen allemaal om een prijsindicatie, terwijl jullie projectfoto's en reviews de mensen die nog twijfelen kunnen overtuigen. En wie het magazine aanvraagt, hoort daarna niets meer van jullie per mail.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Vroeg in het voorjaar, tot ver in het najaar", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen foto van shutters op een balkon, met de woorden van jullie shutterspagina boven en onder in beeld."},
+  {"fase": "TOF", "ref": "N03", "titel": "Koop geen overkapping", "invalshoek": "probleem en oplossing", "vraag": "Lost dit mijn probleem op?", "waarom": "Een omgekeerde kop met een voorwaarde: tenzij u er het hele jaar onder wilt zitten. Met jullie overkapping met glaswanden."},
+  {"fase": "MOF", "ref": "N14", "titel": "Shutters voor elk weer", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies?", "waarom": "Vier labels op jullie eigen shutterfoto: kantelbare lamellen, elektrisch met afstandsbediening, tegen zon, wind en regen, vast, schuivend of vouwend."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van eerste vraag tot montage", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Drie meldingen op een telefoonscherm: prijsindicatie, showroomafspraak en montage op maat, op een foto van jullie monteur."},
+  {"fase": "BOF", "ref": "N17", "titel": "Een familiebedrijf uit Bunschoten", "invalshoek": "zekerheid", "vraag": "Waarom bij Kooloos?", "waarom": "Christiaan in de tuinkamer, met handgeschreven aantekeningen: eigenaar, bijna 30 jaar maatwerk en lid van Romazo."},
+  {"fase": "BOF", "ref": "N12", "titel": "4,7 uit 111 reviews", "invalshoek": "bewijs", "vraag": "Zijn andere klanten tevreden?", "waarom": "Jullie score in grote letters over een shutterfoto, met de review van familie Bosch uit Bunschoten-Spakenburg."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Buiten zitten, tot ver in het najaar", "kop": "Buiten zitten, tot ver in het najaar.", "tekst": "Een welkomstmail voor wie een prijsindicatie of het magazine aanvraagt: vier iconen met waar Kooloos voor staat, shutters en glaswanden en een echte review.", "punten": ["Vier iconen", "Shutters en glaswanden", "Review van familie Bosch"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Even voorstellen: Christiaan", "kop": "Even voorstellen: Christiaan.", "tekst": "Een persoonlijke mail van de eigenaar: het familiebedrijf, van ontwerp tot montage, een project op een balkon en het gratis magazine.", "punten": ["Foto en verhaal van de eigenaar", "Van ontwerp tot montage", "Gratis magazine"]}
+ ],
+ "refs": {"ads": ["P20", "P12", "P02", "P05", "P01", "P33"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
