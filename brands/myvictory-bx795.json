@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "myvictory-bx795",
+ "merk": "Myvictory",
+ "domein": "myvictory.nl",
+ "lead_id": "SP-myvictory.nl",
+ "lane": "fitness",
+ "accent": "#af2dff",
+ "kop": "Zes advertenties voor Myvictory, klaar om te testen.",
+ "kop_kort": "Myvictory in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Enschede, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Myvictory, wat opvalt op jullie site is hoe persoonlijk het klinkt: 'Hier ben je geen nummer', een proefles met binnen één werkdag contact, en meer dan twintig groepslessen van Bodypump tot Jumping Fitness. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de J.J. van Deinselaan",
+ "product": {
+  "naam": "Myvictory",
+  "tekst": "Dezelfde sportschool in Enschede, zes verschillende redenen om een proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool voor groepslessen in Enschede sinds 2015, met Les Mills-lessen, HYROX Ceremony, Pilates en Yin Yoga, drie heldere pakketten en 25% studentenkorting.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik vijf actieve advertenties die allemaal dezelfde 'Tijd voor ACTIE'-variant zijn, en op de site geen inschrijving voor een nieuwsbrief, terwijl jullie lessen, pakketten en studentenkorting genoeg verschillende invalshoeken geven.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Sporten? Alleen. Samen.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Een doorgestreept woord naar jullie eigen 'together we do it', boven de groepsfoto van jullie leden en trainers."},
+  {"fase": "TOF", "ref": "P33", "titel": "Hier ben je geen nummer.", "invalshoek": "iemand zoals ik", "vraag": "Voel ik me daar thuis?", "waarom": "Jullie eigen zin van de homepage groot over een lachend portret op de trap, zonder kaartje of paneel."},
+  {"fase": "MOF", "ref": "P10", "titel": "Kies 1, 2 of 3 categorieën", "invalshoek": "varianten", "vraag": "Welk pakket past bij mij?", "waarom": "Basic, Premium en Premium+ als drie plakbriefjes met de vanafprijzen van jullie tarievenpagina rond een foto uit de Pilates-les."},
+  {"fase": "MOF", "ref": "P09", "titel": "Zo begin je bij Myvictory", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat, beginnen?", "waarom": "Jullie drie stappen (kennismaken, proefles, evaluatie) als notitie op de telefoon, voor wie het spannend vindt om ergens nieuw te beginnen."},
+  {"fase": "BOF", "ref": "P13", "titel": "25% studentenkorting", "invalshoek": "een goede deal", "vraag": "Is het betaalbaar voor mij?", "waarom": "De studentenkorting als één groot getal over een Bodypump-foto, voor studenten van Saxion en de Universiteit Twente."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst een gratis proefles", "invalshoek": "zekerheid", "vraag": "Wat als het niet bevalt?", "waarom": "De gratis proefles met handgeschreven aantekeningen over een Bodycombat-foto: binnen één werkdag contact en geschikt voor alle niveaus."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "together we do it.", "kop": "together we do it.", "tekst": "Een welkomstmail die opent met jullie slogan en de groepsfoto, daarna de drie pakketten met vanafprijzen, de drie stappen om te beginnen en RPM in de Cycling Studio.", "punten": ["Drie pakketten met prijs", "Zo begin je in drie stappen", "RPM in de Cycling Studio"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Myvictory", "kop": "Jouw week bij Myvictory.", "tekst": "Een mail met vier lessen op hun echte tijden (Bodypump, RPM, Business Fit Club en Jumping Fitness), Body & Mind voor wie het rustiger wil en Myvictory in cijfers.", "punten": ["Vier lessen met tijden", "Body & Mind", "2015, 25% en 3 in cijfers"]}
+ ],
+ "refs": {"ads": ["P11", "P33", "P10", "P09", "P13", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

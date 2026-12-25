@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "behaaglijk-86bwf",
+ "merk": "Behaaglijk Wonen",
+ "domein": "behaaglijkwonen.nl",
+ "lead_id": "SP-behaaglijkwonen.nl",
+ "lane": "verbouw",
+ "accent": "#62554d",
+ "kop": "Zes advertenties voor Behaaglijk Wonen, klaar om te testen.",
+ "kop_kort": "Behaaglijk Wonen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die aan een naadloze gietvloer denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Behaaglijk Wonen, een familiebedrijf dat de lavasteen gietvloer zelf uit Italië naar Nederland haalde, met een Experience Center in Ede waar je Lavasteen en Kwartsiet naast elkaar ziet. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe vloer nadenken, met foto's van jullie projecten en showroom. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vloer",
+ "product": {
+  "naam": "Pava-gietvloeren en het Experience Center van Behaaglijk Wonen in Ede",
+  "tekst": "Dezelfde vloeren en dezelfde showroom, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 53 advertenties van jullie uit mei tot september, nu loopt er niets. Op de site vond ik wel een brochure en een prijscalculator, maar geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Jan Vink haalde de lavasteen gietvloer zelf uit Italië naar Nederland, vanuit Behaaglijk Wonen ontstond Pava Nederland, en in Ede zie en voel je Lavasteen en Kwartsiet naast elkaar.",
+ "kans": "Een gietvloer kies je niet in één avond: mensen rekenen eerst, vragen een brochure aan en komen dan kijken. Advertenties richting een showroombezoek in Ede, en een welkomstmail voor wie de brochure aanvraagt, houden Behaaglijk Wonen in beeld tot iemand gaat kiezen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een rustige basis voor thuis.", "invalshoek": "het gevoel", "vraag": "Hoe voelt een huis met één doorlopende vloer?", "waarom": "Drie boogvensters met foto's uit Emmeloord en Kijkduin, en jullie eigen woorden: een vloer als basis van je interieur. Eronder de uitnodiging om de vloeren in Ede te voelen."},
+  {"fase": "TOF", "ref": "N03", "titel": "Waarom geen tegels meer?", "invalshoek": "probleem en oplossing", "vraag": "Wat is er mis met tegels en voegen?", "waarom": "Een notitie zoals iemand die zelf maakt als ze aan het verbouwen zijn: geen voegen, krasbestendig, waterdicht, één vloer van hal tot keuken. Alles uit jullie eigen site."},
+  {"fase": "MOF", "ref": "N07", "titel": "Lavasteen of Kwartsiet?", "invalshoek": "varianten", "vraag": "Welke van de twee past bij mijn huis?", "waarom": "Twee banen naast elkaar: Lavasteen in Emmeloord en Kwartsiet in Kijkduin, elk met één regel over het karakter. Dat is precies de keuze die mensen in jullie showroom maken."},
+  {"fase": "MOF", "ref": "N12", "titel": "Wat klanten over hun vloer zeggen.", "invalshoek": "bewijs", "vraag": "Blijft zo'n vloer echt mooi?", "waarom": "Drie briefjes met letterlijke zinnen van Manique, Sofie en Robbert van jullie ervaringenpagina, rond een woonkamer uit Emmeloord. Geen verzonnen sterren of cijfers."},
+  {"fase": "BOF", "ref": "N17", "titel": "Eerst zien, dan pas beslissen.", "invalshoek": "zekerheid", "vraag": "Kan ik dit rustig uitzoeken zonder vast te zitten?", "waarom": "Twee cirkels: thuis je richtprijs berekenen en 60 minuten vrijblijvend advies in Ede, met een kleurstaal in het midden. Het haalt de drempel weg bij een grote aankoop."},
+  {"fase": "BOF", "ref": "N10", "titel": "Vloer, wand, meubels en licht.", "invalshoek": "alles in één", "vraag": "Kan ik daar meer regelen dan alleen de vloer?", "waarom": "Een typografische kop met kleine beelden ertussen en de showroom eronder: de vloer, de wandafwerking, de meubels en de verlichting van de Studio onder één dak in Ede."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Behaaglijk Wonen", "kop": "Welkom bij Behaaglijk Wonen.", "tekst": "Een welkomstmail voor wie de brochure aanvraagt: drie eigenschappen als iconen, Lavasteen en Kwartsiet met een project, een klantquote en drie stappen naar een showroombezoek.", "punten": ["Krasbestendig, waterdicht, naadloos", "Lavasteen en Kwartsiet uitgelegd", "Zo ga je verder in 3 stappen"]},
+  {"ref": "M07", "type": "Studio", "onderwerp": "Meer dan een vloer", "kop": "Meer dan een vloer.", "tekst": "Een mail als menukaart over de Studio: gietvloeren, meubels, verlichting, gordijnen en kunst, met het familieverhaal en de openingstijden.", "punten": ["Van basis tot laatste detail", "Een familiebedrijf uit Ede", "Openingstijden van de showroom"]}
+ ],
+ "refs": {"ads": ["P22", "P09", "P28", "P10", "P17", "P34"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

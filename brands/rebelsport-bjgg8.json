@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "rebelsport-bjgg8",
+ "merk": "Rebel Sport",
+ "domein": "rebelsport.nl",
+ "lead_id": "SP-rebelsport.nl",
+ "lane": "fitness",
+ "accent": "#EC6735",
+ "kop": "Zes advertenties voor Rebel Sport, klaar om te testen.",
+ "kop_kort": "Rebel Sport in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Huizen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Rebel Sport, wat opvalt is hoeveel er onder één dak zit: meer dan 40 sporten, een eigen zwembad, sauna en ruim 160 groepslessen per week, op hetzelfde adres sinds 1960. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, elk vanuit een andere reden om langs te komen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool, zes redenen",
+ "product": {
+  "naam": "Rebel Sport",
+  "tekst": "Hetzelfde sportcentrum aan de Kerkstraat, zes verschillende redenen om een proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een familiebedrijf in Huizen sinds 1960 met meer dan 40 sporten, 3.500 m² met eigen zwembad en sauna, en ruim 160 groepslessen per week.",
+ "kans": "Jullie Meta-advertenties liepen afgelopen zomer en staan sinds augustus stil, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Vind je element", "invalshoek": "het gevoel", "vraag": "Wat kan ik daar allemaal doen?", "waarom": "Drie boogvensters met jullie eigen foto's van CrossBox, aqua en judo, met jullie eigen woord 'element' als kop."},
+  {"fase": "TOF", "ref": "P21", "titel": "Sinds 1960 in Huizen", "invalshoek": "de maker", "vraag": "Wie zitten erachter?", "waarom": "Jullie foto van judo in de kerk uit 1967 in een wit kader, met het verhaal van Cees Rebel en de boter, kaas en eieren van jullie over-ons-pagina."},
+  {"fase": "MOF", "ref": "P33", "titel": "40 sporten, één adres", "invalshoek": "kenmerken", "vraag": "Wat maakt Rebel anders?", "waarom": "Een groepsles in jullie zaal met het Rebel-logo op de muur, over het hele beeld, met zwembad, sauna, dojo en 160 lessen per week."},
+  {"fase": "MOF", "ref": "P12", "titel": "Neem geen abonnement, tenzij", "invalshoek": "vergelijken", "vraag": "Waarom hier en niet bij een gewone sportschool?", "waarom": "Een omgekeerde kop met wat er naast het sporten bij zit: vrij zwemmen, sauna en whirlpool, gratis kinderopvang."},
+  {"fase": "BOF", "ref": "P09", "titel": "Wat er bij mijn abonnement zit", "invalshoek": "alles in één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "De voordelen van jullie tarievenpagina als notitie op de telefoon, met een foto van een intake in de fitness."},
+  {"fase": "BOF", "ref": "P17", "titel": "1x per week of onbeperkt?", "invalshoek": "varianten", "vraag": "Welk abonnement past bij mij?", "waarom": "ONE en PLUS met de jaarprijzen voor 18+ van jullie tarievenpagina, plus de 4 weken vakantie per jaar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met voordelen", "onderwerp": "Welkom bij Rebel Sport", "kop": "Welkom bij Rebel Sport.", "tekst": "Een welkomstmail met de voordelen op een rij, de vier scholen om uit te kiezen en het verhaal van de kerk aan de Kerkstraat.", "punten": ["Sauna en kinderopvang", "Vier scholen", "Sinds 1960"]},
+  {"ref": "M05", "type": "Momenten op een rij", "onderwerp": "Sporten wanneer het jou past", "kop": "Sporten wanneer het jou past.", "tekst": "Een mail over de ruime openingstijden: vroeg, na het werk, in het weekend of het water in, met de twee abonnementen en hoe je begint.", "punten": ["Open vanaf 05:30", "ONE of PLUS", "Zo begin je"]}
+ ],
+ "refs": {"ads": ["P22", "P21", "P33", "P12", "P09", "P17"], "mails": ["M10", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
