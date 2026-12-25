@@ -1,0 +1,33 @@
+{
+ "v": 9,
+ "slug": "improvingyou-msed7",
+ "merk": "Improving You",
+ "domein": "improvingyou.nl",
+ "lead_id": "SP-improvingyou.nl",
+ "lane": "fitness",
+ "accent": "#ff2247",
+ "kop": "Zes advertenties voor Improving You, klaar om te testen.",
+ "kop_kort": "Improving You in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Utrecht, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Improving You, wat opvalt op jullie site is dat je bij jullie altijd met een trainer traint, ook in de small group. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met januari in gedachten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde personal gym aan de Vleutensevaart in Utrecht",
+ "product": {"naam": "Improving You", "tekst": "Dezelfde personal gym, zes verschillende redenen om te beginnen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Sinds 2017 een personal gym in Utrecht waar je altijd met een trainer traint, ook in groepen van maximaal 10, met voedingsplan, eigen app, yogastudio en in-house fysiotherapie, en een 5.0 op Google.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik één advertentie, uit februari, en nu niets actief. Op de site zag ik geen aanmelding voor een nieuwsbrief. Met vaste mails en advertenties met verschillende invalshoeken haal je meer uit de belangstelling rond januari.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P10", "titel": "Sporten zonder drukte en pottenkijkers?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is het daar niet druk?", "waarom": "De twijfel van iemand die een sportschool zoekt als kop, met briefjes uit jullie eigen site rond een foto van een small group."},
+  {"fase": "TOF", "ref": "P11", "titel": "Sporten met je eigen trainer", "invalshoek": "probleem en oplossing", "vraag": "Moet ik het alleen uitzoeken?", "waarom": "Alleen en in de drukte doorgestreept, met jullie belofte dat er altijd een trainer bij is, ook in de small group."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo begin je bij Improving You", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "De eerste stappen als meldingen op een telefoon: proeftraining, eigen schema in de app en een voedingsplan."},
+  {"fase": "MOF", "ref": "P01", "titel": "Wat zit er in Personal Training Flex?", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Wat in het Flex-abonnement zit als aantekeningen rond een foto uit jullie gym, met de prijs per maand."},
+  {"fase": "BOF", "ref": "P34", "titel": "Ultra relaxt", "invalshoek": "bewijs", "vraag": "Wat vinden leden ervan?", "waarom": "Twee woorden uit een echte Google-review groot in beeld, met de hele quote en jullie 5.0 uit 40 recensies."},
+  {"fase": "BOF", "ref": "P22", "titel": "Eerst gratis proberen", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Jullie gratis proeftraining met drie foto's van buiten trainen, boksen en de gym."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Blokken met abonnementen", "onderwerp": "Noem ons niet zomaar een sportschool", "kop": "Noem ons niet zomaar een sportschool", "tekst": "Een welkomstmail in jullie rood en zwart: wat een personal gym is, de vier vormen met prijs en een echte review.", "punten": ["Max. 10 personen per groep", "Vier vormen met prijs", "Review van een lid"]},
+  {"ref": "M10", "type": "Iconen en stappen", "onderwerp": "Begin bij goed, werk voor best", "kop": "Begin bij goed, werk voor best", "tekst": "Een mail met het motto van Daniël en Fedor, drie stappen om te beginnen en wat er naast fitness is.", "punten": ["Motto van de founders", "Zo werkt het in 3 stappen", "Boksen, HIIT, yoga en meer"]}
+ ],
+ "refs": {"ads": ["P10", "P11", "P05", "P01", "P34", "P22"], "mails": ["M09", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
