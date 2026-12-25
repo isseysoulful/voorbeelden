@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "verandaland-7asmq",
+ "merk": "Veranda Land",
+ "domein": "verandaland.nl",
+ "lead_id": "SP-verandaland.nl",
+ "lane": "verbouw",
+ "accent": "#B30705",
+ "kop": "Zes advertenties voor Veranda Land, klaar om te testen.",
+ "kop_kort": "Veranda Land, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Arnhem en Nijmegen die aan een overkapping, tuinkamer of zonwering denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Veranda Land, eigen monteurs, een showroom in Elst waar alles opgebouwd staat en tien zekerheden die jullie zelf op papier zetten: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde overkappingen en tuinkamers",
+ "product": {
+  "naam": "Overkappingen, tuinkamers en zonwering op maat uit Elst",
+  "tekst": "Hetzelfde team en dezelfde showroom, zes verschillende redenen om een showroombezoek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta loopt nu één advertentie van jullie. Jullie projectfoto's, de tien zekerheden en de acties voor januari komen daar niet in voor, en op de site staat geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een bedrijf uit Elst dat sinds 2002 overkappingen, tuinkamers, zonwering en glaswanden levert en monteert met een eigen montageteam, met een showroom op afspraak, 5 jaar algehele garantie en 600+ tevreden klanten.",
+ "kans": "Een overkapping of tuinkamer koopt niemand in een opwelling: met zes verschillende redenen in de regio Arnhem en Nijmegen, en een nieuwsbrief voor wie in de winter plant, blijven jullie in beeld tot iemand in het voorjaar wil genieten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Binnen zitten, maar dan buiten.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Een tuinkamer van jullie over het hele beeld met een korte woordspeling, en jullie eigen zin dat hij het hele jaar door te gebruiken is."},
+  {"fase": "TOF", "ref": "N06", "titel": "Geplaatst door onze eigen vakmensen.", "invalshoek": "de makers", "vraag": "Wie komt er bij mij thuis?", "waarom": "Jullie foto van een montage met de kraan, met twee telefoonmeldingen: de monteurs zijn onderweg en de klus is klaar, inclusief elektra, hemelwaterafvoer en de bestrating, zoals in jullie zekerheden staat."},
+  {"fase": "MOF", "ref": "N09", "titel": "Jouw tuinkamer, stuk voor stuk.", "invalshoek": "transparantie", "vraag": "Wat kan ik kiezen?", "waarom": "Lijntjes naar de onderdelen van een tuinkamer van binnenuit: een dak uitsluitend van glas, ingebouwde verlichting, glazen schuifwanden en aluminium in je eigen kleur, uit jullie lijst met mogelijkheden."},
+  {"fase": "MOF", "ref": "N12", "titel": "…en hebben er al vele avonden gezeten.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Een zin uit een echte Google-review op jullie site als grote kop, met een van jullie overkappingen en de score die jullie zelf tonen: uitstekend, op basis van 29 recensies."},
+  {"fase": "BOF", "ref": "N18", "titel": "Kies je screens niet in februari.", "invalshoek": "een goede deal", "vraag": "Waarom nu?", "waarom": "Een omgekeerde kop met jullie januari-actie: wie in januari kiest voor solar screens of rolluiken van By Michèl, krijgt de montage gratis, t/m 31 januari 2027."},
+  {"fase": "BOF", "ref": "N17", "titel": "Wat je bij ons zeker weet.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Handgeschreven pijltjes op een van jullie overkappingen naar drie van jullie tien zekerheden: 10 jaar garantie op glas en coating, een vaste prijs en 5 jaar algehele garantie."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Meer genieten van je huis en tuin", "kop": "Meer genieten van je huis en tuin", "tekst": "Een welkomstmail met een rij zekerheden, jullie vier productgroepen met foto's, het montageteam sinds 2002, een klantquote en de vier stappen van showroom tot montage.", "punten": ["Zekerheden in één rij", "Vier productgroepen met eigen foto's", "Van showroom tot montage in vier stappen"]},
+  {"ref": "M12", "type": "Seizoen", "onderwerp": "Plan deze winter, geniet in het voorjaar", "kop": "Plan deze winter, geniet in het voorjaar.", "tekst": "Een wintermail met de productgroepen als tegels, de gratis montage van By Michèl in januari, jullie garanties en een uitnodiging voor de showroom.", "punten": ["Productgroepen als tegels", "Actie voor januari", "Garanties op papier"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P02", "P30", "P12", "P01"], "mails": ["M10", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
