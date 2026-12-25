@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "streker-s4uvp",
+ "merk": "'t Streker Tegelhuis",
+ "domein": "strekertegelhuis.nl",
+ "lead_id": "SP-strekertegelhuis.nl",
+ "lane": "verbouw",
+ "accent": "#d11a22",
+ "kop": "Zes advertenties voor 't Streker Tegelhuis, klaar om te testen.",
+ "kop_kort": "'t Streker Tegelhuis, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in West-Friesland die aan een nieuwe badkamer of toilet denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team 't Streker Tegelhuis, een showroom van 1.000 m² met meer dan 50 badkameropstellingen, 25 jaar ervaring en de keuze tussen losse tegels of alles uit handen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe badkamer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Badkamers, toiletten en vloeren uit Hoogkarspel",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteren sinds november op Meta, maar op de site vond ik geen Meta-pixel en geen nieuwsbrief voor mensen die nog aan het oriënteren zijn. Het afspraakformulier is nu de enige stap.",
+ "waarom_jullie": "Een tegel- en sanitairspeciaalzaak uit Hoogkarspel met een showroom van 1.000 m², meer dan 50 badkameropstellingen, 25 jaar ervaring en een CBW-erkenning.",
+ "kans": "Een badkamer kies je niet in een week: zes verschillende redenen en een nieuwsbrief houden jullie in beeld bij mensen die nog oriënteren, tot ze een afspraak in de showroom maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Plannen voor een nieuwe badkamer?", "invalshoek": "het gevoel", "vraag": "Waar begin ik?", "waarom": "Een melding op het vergrendelscherm boven een van jullie badkamers: wij bellen u terug, wanneer het u schikt. Precies wat jullie terugbelformulier belooft, als eerste kennismaking."},
+  {"fase": "TOF", "ref": "N05", "titel": "Badkamers eerst in het echt zien? 1.000 m².", "invalshoek": "zoekvraag en antwoord", "vraag": "Waar kan ik badkamers bekijken?", "waarom": "Eén groot getal in jullie rood: 1.000 m² showroom, met meer dan 50 badkameropstellingen en een foto van de showroom eronder."},
+  {"fase": "MOF", "ref": "N09", "titel": "Van eerste tegel tot laatste voeg.", "invalshoek": "transparantie", "vraag": "Hoe ziet het eruit?", "waarom": "Jullie eigen slogan op een van jullie projecten, met handgeschreven pijlen naar de details, en het 3D-ontwerp dat jullie vooraf laten zien."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zelf installeren of alles uit handen?", "invalshoek": "hoe het werkt", "vraag": "Moet ik alles bij jullie afnemen?", "waarom": "Twee cirkels: losse tegels en sanitair, of ontwerp en installatie met een montageteam. Jullie site zegt dat allebei kan, dat haalt een drempel weg."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zeker van uw nieuwe badkamer.", "invalshoek": "zekerheid", "vraag": "Waar ben ik aan toe?", "waarom": "Drie briefjes rond een van jullie projecten met de zekerheden van jullie site: fabrieksgarantie op alle producten, alleen A-merken en een CBW-erkende winkel."},
+  {"fase": "BOF", "ref": "N10", "titel": "Badkamer, toilet en vloer onder één dak.", "invalshoek": "alles in één", "vraag": "Kunnen jullie dit ook?", "waarom": "Een badkamer met drie kleine foto's eronder voor badkamers, toiletten en vloeren, en de knop die jullie site zelf gebruikt: maak een afspraak."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "1.000 m² om in rond te lopen", "kop": "1.000 m² om in rond te lopen", "tekst": "Een welkomstmail die opent met de showroom, met jullie tips voor een afspraak in drie stappen, het 3D-ontwerp en de keuze tussen alles uit handen of zelf installeren.", "punten": ["Zo haalt u alles uit uw afspraak", "Eerst zien in 3D", "Alles uit handen, of zelf aan de slag"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Vier projecten uit de regio", "kop": "Vier projecten uit de regio", "tekst": "Een inspiratiemail met vier van jullie projecten in een raster per stijl, de A-merken met fabrieksgarantie en vloeren.", "punten": ["Elke ruimte een eigen stijl", "Alleen A-merken", "Ook voor vloeren"]}
+ ],
+ "refs": {"ads": ["P05", "P13", "P01", "P17", "P10", "P23"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
