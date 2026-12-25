@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "tonscholten-vbubt",
+ "merk": "Ton Scholten",
+ "domein": "tonscholten.nl",
+ "lead_id": "SP-tonscholten.nl",
+ "lane": "verbouw",
+ "accent": "#6B5F55",
+ "kop": "Zes advertenties voor Ton Scholten, klaar om te testen.",
+ "kop_kort": "Ton Scholten, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Amsterdam, Haarlem en Alkmaar die aan een nieuwe badkamer denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Ton Scholten, sinds 1974 in Uitgeest, een showroom van 1800 m² met meer dan 65 badkamers, een gratis 3D-ontwerp en een eigen team tegelzetters en loodgieters: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe badkamer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Badkamers, tegels en sanitair uit Uitgeest", "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie advertenties in de advertentiebibliotheek van Meta gaan vooral over een afspraak maken en over vacatures. Op de site zag ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een specialist in tegels en sanitair die sinds 1974 badkamers ontwerpt, levert en realiseert, met een showroom van 1800 m² in Uitgeest, een gratis 3D-ontwerp en een eigen team tegelzetters en loodgieters.",
+ "kans": "Een badkamer koopt niemand in een opwelling: met zes verschillende redenen in plaats van alleen 'maak een afspraak', en een nieuwsbrief met jullie projecten voor wie nog twijfelt, blijven jullie in beeld tot iemand echt gaat verbouwen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Sinds 1974.", "invalshoek": "de maker", "vraag": "Wie zijn ze?", "waarom": "Jullie startjaar groot over een van jullie eigen badkamerfoto's, met wat jullie doen: badkamers, toiletten en tegelvloeren ontwerpen, leveren en realiseren."},
+  {"fase": "TOF", "ref": "N02", "titel": "Rust, elke ochtend.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Jullie Japandi badkamer in Aerdenhout als Instagram-post, zoals mensen hem in hun feed zien."},
+  {"fase": "MOF", "ref": "N05", "titel": "Welke badkamerstijl past bij jou?", "invalshoek": "zoekvraag en antwoord", "vraag": "Welke past bij mij?", "waarom": "Een stroomschema van wens naar stijl, met jullie eigen stijlen (Japandi, Hotel chique, Modern klassiek) en projecten."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eerst in 3D. Dan pas tegels.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Een grote kop over een van jullie badkamers: jullie adviseurs maken gratis en vrijblijvend een 3D-ontwerp."},
+  {"fase": "BOF", "ref": "N10", "titel": "Inhoud: je nieuwe badkamer.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik?", "waarom": "Een etiket als grap met alles wat erbij hoort: gratis advies en 3D-ontwerp, tegels en sanitair, eigen tegelzetters en loodgieters."},
+  {"fase": "BOF", "ref": "N17", "titel": "Kom gewoon langs.", "invalshoek": "zekerheid", "vraag": "Wat als ik twijfel?", "waarom": "Jullie tegelshowroom met drie feiten: 1800 m², zes dagen per week open en geen afspraak nodig, plus het adres en de bus voor de deur."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Projecten", "onderwerp": "Een nieuwe badkamer?", "kop": "Een nieuwe badkamer?", "tekst": "Een mail met stickerkoppen in jullie kleuren: de showroom, Japandi in Aerdenhout, de badkamer in een kerk en het gratis 3D-ontwerp.", "punten": ["Showroom van 1800 m²", "Twee eigen projecten", "Gratis 3D-ontwerp"]},
+  {"ref": "M06", "type": "Inspiratie", "onderwerp": "Vijf stijlen, één showroom", "kop": "Vijf stijlen, één showroom", "tekst": "Een inspiratiemail met kaarten per stijl en project, elk met een knop naar het project op jullie site.", "punten": ["Japandi, Modern klassiek, toilet", "Projecten uit de regio", "Sinds 1974, eigen tegelzetters"]}
+ ],
+ "refs": {"ads": ["P20", "P08", "P17", "P33", "P27", "P23"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
