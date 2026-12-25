@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "clubkarakter-2yn5y",
+ "merk": "Club Karakter",
+ "domein": "clubkarakter.nl",
+ "lead_id": "SP-clubkarakter.nl",
+ "lane": "fitness",
+ "accent": "#00468a",
+ "kop": "Zes advertenties voor Club Karakter, klaar om te testen.",
+ "kop_kort": "Club Karakter in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Castricum en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Club Karakter, wat opvalt op jullie site is hoe persoonlijk het is: 20 gecertificeerde coaches, een trainingsplan op maat, meer dan 50 groepslessen per week en een 4,8 op Google. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan De Bloemen",
+ "product": {
+  "naam": "Club Karakter",
+  "tekst": "Dezelfde sportschool in Castricum, zes verschillende redenen om een gratis dagpas aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool in Castricum sinds mei 2017, met 20 gecertificeerde coaches, meer dan 50 groepslessen per week, 3k+ leden en een 4,8 op Google.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dat jullie dit voorjaar advertenties draaiden en nu geen actieve meer, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen een drukke instapmaand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "We kennen je als persoon", "invalshoek": "de coaches", "vraag": "Wie helpt me daar?", "waarom": "Jullie eigen zin als kop, met een coach voor de logomuur en het woord KARAKTER groot erachter: de mensen zijn het verhaal."},
+  {"fase": "TOF", "ref": "P10", "titel": "Van jong tot oud, ieder op eigen manier", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Een lid van 60+ aan het toestel, met briefjes van lessen uit jullie rooster, van Senioren fit tot jeugd kickboksen."},
+  {"fase": "MOF", "ref": "P13", "titel": "4,8 sterren op Google", "invalshoek": "bewijs", "vraag": "Is het er echt goed?", "waarom": "Jullie Google-score als één groot getal over twee coaches, met de 3k+ leden die jullie op de site noemen."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo werkt Voed je Karakter", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er in die 12 weken?", "waarom": "De drie InBody-metingen van het programma als meldingen op een telefoon, over jullie eigen foto van de meting."},
+  {"fase": "BOF", "ref": "P09", "titel": "Eerst proberen, dan pas beslissen", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "De gratis dagpas als notitie: vrijblijvend proberen, binnen één werkdag contact en daarna een plan op maat."},
+  {"fase": "BOF", "ref": "P01", "titel": "Alles onder één dak", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn abonnement?", "waarom": "De fitnessvloer met twee handgeschreven pijlen naar wat er in het abonnement zit, met de vanafprijs van jullie tarievenpagina."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met abonnementen", "onderwerp": "Welkom bij Club Karakter", "kop": "Welkom bij Club Karakter.", "tekst": "Een welkomstmail voor nieuwe sporters: drie iconen (plan op maat, 4,8 op Google, 20 coaches), drie abonnementen met echte vanafprijzen en de groepslessen.", "punten": ["Drie abonnementen met prijs", "Plan op maat en coaches", "50+ groepslessen per week"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Club Karakter", "kop": "Jouw week bij Club Karakter.", "tekst": "Een mail over wanneer sporten past: vanaf 07:00, tot 22:00, groepslessen en het weekend, met jullie cijfers en het programma Voed je Karakter.", "punten": ["Vier momenten met openingstijden", "50+, 3k+ en 2017 in cijfers", "Voed je Karakter"]}
+ ],
+ "refs": {"ads": ["P19", "P10", "P13", "P05", "P09", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
