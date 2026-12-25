@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "mondzorgnieuwe-trd3e",
+ "merk": "Mondzorg Nieuwegein",
+ "domein": "mondzorgnieuwegein.nl",
+ "lead_id": "SP-mondzorgnieuwegein.nl",
+ "lane": "diensten",
+ "accent": "#b64004",
+ "kop": "Zes advertenties voor Mondzorg Nieuwegein, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor één praktijk in Nieuwegein.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen teamfoto's, praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Mondzorg Nieuwegein, al sinds 1980 tandarts in Nieuwegein, geen keten maar een klein en hecht team, en na de verbouwing is er weer plek voor nieuwe patiënten. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {"naam": "Mondzorg Nieuwegein aan de Mondriaanlaan", "tekst": "Dezelfde praktijk, zes verschillende redenen om patiënt te worden. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie meten met Google Ads of advertenties tot een aanmelding leiden, maar in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie.",
+ "waarom_jullie": "Sinds 1980 tandarts in Nieuwegein, geen keten maar een klein en hecht team met de twee eigenaren zelf als tandarts, een nieuwe praktijk aan de Mondriaanlaan sinds 2023 en weer plek voor nieuwe patiënten.",
+ "kans": "Op mondzorgnieuwegein.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: advertenties rond de nieuwe plek voor patiënten, de intake en de doorzichtige beugel, plus een welkomstmail, kunnen meer mensen uit Nieuwegein laten kennismaken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "1980: uw tandarts in Nieuwegein", "invalshoek": "de maker", "vraag": "Wie zijn jullie?", "waarom": "Het jaartal waarin de praktijk begon, groot over Sjoerds portret: meer dan 45 jaar tandarts in Nieuwegein, geen keten, en weer plek voor nieuwe patiënten."},
+  {"fase": "TOF", "ref": "N02", "titel": "Een nieuwe tandarts. Een vertrouwd gevoel.", "invalshoek": "het gevoel", "vraag": "Hoe voelt het daar?", "waarom": "Jullie eigen zin van de aanmeldpagina, met de wachtkamer en drie briefjes uit jullie beloftes: tijd en aandacht, een gemoedelijke sfeer en uitleg over zorg en kosten."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo gaat uw eerste afspraak", "invalshoek": "transparantie", "vraag": "Wat gebeurt er als ik me aanmeld?", "waarom": "Een notitie met de stappen van jullie site, inclusief wat de intake doorgaans kost en dat er vanaf € 250 eerst een begroting komt. Katja legt een röntgenfoto uit."},
+  {"fase": "MOF", "ref": "N15", "titel": "Doorzichtige beugel voor volwassenen", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt zo'n beugel?", "waarom": "TrioClear als drie meldingen op een telefoon: foto's en een 3D-scan in week 1, elke week een nieuw bitje, ongeveer 22 uur per dag dragen."},
+  {"fase": "BOF", "ref": "N14", "titel": "Hier wordt u behandeld", "invalshoek": "kenmerken", "vraag": "Hoe ziet de praktijk eruit?", "waarom": "Jullie behandelkamer met aantekeningen uit jullie site: nieuw sinds 2023, schoon en steriel, uitleg over zorg en kosten, Nederlands, Duits of Engels. Daarna de stap: meld u aan."},
+  {"fase": "BOF", "ref": "N17", "titel": "Persoonlijk én vakkundig", "invalshoek": "zekerheid", "vraag": "Waarom deze praktijk en geen keten?", "waarom": "Twee cirkels, een team dat u kent en uitstekende zorg, met Katja in het midden: de eigenaren behandelen zelf, en er is weer plek."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Er is weer plek in onze praktijk", "kop": "Er is weer plek in onze praktijk", "tekst": "Een mail voor wie zich wil aanmelden nu er weer ruimte is: het verhaal van Emmy, die hier als tweejarige patiënt was, de eigenaren en de nieuwe praktijk.", "punten": ["Eerst patiënt, nu collega", "Geen keten, maar een hecht team", "Schoon en steriel"]},
+  {"ref": "M05", "type": "Aanmelden", "onderwerp": "Zo wordt u patiënt bij ons", "kop": "Zo wordt u patiënt bij ons", "tekst": "Van aanmelden tot behandelplan in vier stappen, met wat de intake doorgaans kost.", "punten": ["Binnen een week bellen we u", "Intake van 30 minuten", "Vanaf € 250 eerst een begroting"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
