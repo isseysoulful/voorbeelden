@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "abmazonwering-2es3w",
+ "merk": "Abma Zonwering & Garagedeuren",
+ "domein": "abmazonwering.nl",
+ "lead_id": "SP-abmazonwering.nl",
+ "lane": "verbouw",
+ "accent": "#2084C5",
+ "kop": "Zes advertenties voor Abma Zonwering, klaar om te testen.",
+ "kop_kort": "Abma Zonwering, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Kampen, Dronten en Zwolle die aan zonwering, een overkapping of een buitenkeuken denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Abma, sinds 1992 in Kampen, een showroom aan de Handelsstraat, eigen monteurs die jullie op de site met naam voorstellen en standaard 5 jaar garantie: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zonwering, overkappingen en garagedeuren",
+ "product": {
+  "naam": "Zonwering, garagedeuren en buitenleven op maat uit Kampen",
+  "tekst": "Hetzelfde team en dezelfde showroom, zes verschillende redenen om advies aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan zo'n 17 advertenties van jullie uit het afgelopen jaar, allemaal met dezelfde boodschap: een vrijblijvend adviesgesprek. Jullie monteurs, de garantie en het buitenleven-aanbod komen daar niet als eigen verhaal in voor, en op de site staat geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een bedrijf uit Kampen dat sinds 1992 zonwering, rolluiken, garagedeuren en overkappingen levert en monteert, met een eigen showroom, gediplomeerde monteurs, standaard 5 jaar garantie en een oordeel 'uitstekend' op basis van 45 recensies.",
+ "kans": "Zonwering of een overkapping koopt niemand in een opwelling: met zes verschillende redenen in de regio Kampen, Dronten en Zwolle, en een nieuwsbrief voor wie in de winter het voorjaar plant, blijven jullie in beeld tot iemand echt advies wil.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Uw terras, elk seizoen.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Een overkapping van jullie over het hele beeld met een korte kop, gebaseerd op jullie eigen zin dat je er alle seizoenen van het terras kunt genieten."},
+  {"fase": "TOF", "ref": "N06", "titel": "Onze monteurs, uw zonwering.", "invalshoek": "de makers", "vraag": "Wie komt er bij mij thuis?", "waarom": "Jullie foto van de monteurs aan het werk, met twee telefoonmeldingen: Leroy en Twan zijn onderweg, en de klus is klaar met de eindcheck die jullie altijd doen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Uw overkapping op maat.", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies?", "waarom": "Handgeschreven pijltjes op een van jullie houten overkappingen: hout op maat, te combineren met een Ittalum dak en standaard 5 jaar garantie, allemaal van jullie site."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van showroom tot eindcheck", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Jullie teamfoto uit de showroom met vier plakbriefjes: advies, meetservice, montage en service en onderhoud, de vier stappen die jullie zelf op de homepage noemen."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zekerheid, ook na de montage", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Een label op jullie foto van markiezen met standaard 5 jaar garantie, gediplomeerde monteurs, altijd een eindcheck en het lidmaatschap van Romazo."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alles voor huis en tuin, op één adres", "invalshoek": "alles-in-één", "vraag": "Kan ik alles bij één partij kwijt?", "waarom": "Drie boogvensters met een buitenkeuken, een houten overkapping en een glazen overkapping van jullie, en de uitnodiging voor de showroom in Kampen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Abma", "kop": "Welkom bij Abma", "tekst": "Een welkomstmail met een rij zekerheden, vier productgroepen met eigen foto's, wie u in de showroom ontvangt en de monteurs aan het werk.", "punten": ["Zekerheden in één rij", "Vier productgroepen met eigen foto's", "Het team met naam"]},
+  {"ref": "M12", "type": "Seizoen", "onderwerp": "Klaar voor het buitenseizoen?", "kop": "Klaar voor het buitenseizoen?", "tekst": "Een seizoensmail voor wie in de winter plant: vier buitenplekken als tegels, jullie cijfers (sinds 1992, 5 jaar garantie, 45 recensies), de vier stappen en een uitnodiging voor de showroom.", "punten": ["Buitenplekken als tegels", "Cijfers van de site", "Van advies tot service in vier stappen"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P01", "P10", "P24", "P22"], "mails": ["M10", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
