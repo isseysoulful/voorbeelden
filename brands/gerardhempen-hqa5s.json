@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "gerardhempen-hqa5s",
+ "merk": "Gerard Hempen",
+ "domein": "gerardhempen.nl",
+ "lead_id": "SP-gerardhempen.nl",
+ "lane": "verbouw",
+ "accent": "#7A5D43",
+ "kop": "Zes advertenties voor Gerard Hempen, klaar om te testen.",
+ "kop_kort": "Gerard Hempen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Groningen, Drenthe en verder die aan een nieuwe houten keuken denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Gerard Hempen, sinds 1885 met hout bezig, een eigen werkplaats in Ter Apelkanaal en een showroom met 30+ houten keukens: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde werkplaats",
+ "product": {
+  "naam": "Handgemaakte houten keukens uit Ter Apelkanaal",
+  "tekst": "Dezelfde werkplaats en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta liepen in oktober en november drie advertenties van jullie met één boodschap, nu draait er niets. Op de site zag ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf uit Ter Apelkanaal dat sinds 1885 met hout werkt, met een eigen werkplaats, zo'n 25 mensen en een showroom met 30+ houten keukens.",
+ "kans": "Een houten keuken koopt niemand in een opwelling: met zes verschillende redenen in plaats van één boodschap, en een nieuwsbrief voor wie nog twijfelt, blijven jullie in beeld tot iemand echt langskomt in de showroom.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Sinds 1885 maken we het zelf.",
+   "invalshoek": "de maker",
+   "vraag": "Wie zijn ze?",
+   "waarom": "Een van jullie vakmensen in de werkplaats over het hele beeld, met het jaartal waar jullie zelf trots op zijn als kop."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een keuken kopen laten maken.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat levert het me op?",
+   "waarom": "Eén doorgestreept woord zegt het verschil: bij jullie koop je geen keuken uit een catalogus, je laat hem maken. Met een van jullie eiken keukens eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat er in een Hempen zit.",
+   "invalshoek": "transparantie",
+   "vraag": "Waar komt het vandaan?",
+   "waarom": "Een etiket zoals op een verpakking, met alleen feiten van jullie site: massief hout, eigen werkplaats, Ter Apelkanaal, zo'n 25 mensen, ontwerp vanaf de tekentafel, sinds 1885."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Er is heel goed meegedacht.",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn anderen tevreden?",
+   "waarom": "Een groot woord achter een van jullie keukens, met een echte Google-review van Jan en Marion Belt van Eck zoals die op jullie site staat."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Koop geen houten keuken, tenzij je hem eerst hebt gezien.",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik het eerst zien?",
+   "waarom": "Een omgekeerde kop die eindigt bij jullie showroom met 30+ houten keukens, met geheel vrijblijvend en donderdag tot 21:00 als vinkjes."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Showroomkeuken voor € 7.500.",
+   "invalshoek": "een goede deal",
+   "vraag": "Is er nu iets te halen?",
+   "waarom": "Lijntjes naar wat je ziet in de showroomkeuken van zwart hout met wit uit jullie uitverkoop, met de showroomprijs zoals die op jullie site staat."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M01",
+   "type": "Welkom",
+   "onderwerp": "Zo ontstaat jouw keuken bij Gerard Hempen",
+   "kop": "Van tekentafel tot jouw keuken",
+   "tekst": "Een welkomstmail in stappen: binnenlopen, ontwerp, maken in de werkplaats en plaatsen, met Gerard Hempen in cijfers en een echte review.",
+   "punten": [
+    "Van showroom tot plaatsing",
+    "1885, zo'n 25 mensen, 30+ keukens",
+    "Ook na de plaatsing bereikbaar"
+   ]
+  },
+  {
+   "ref": "M02",
+   "type": "Inspiratie",
+   "onderwerp": "Welke houten keuken past bij jou?",
+   "kop": "Welke houten keuken past bij jou?",
+   "tekst": "Een inspiratiemail met de stijlen van jullie site om en om: landelijk, zwart hout, industrieel en maatwerk, met jullie eigen projectfoto's.",
+   "punten": [
+    "Landelijk tot zwart hout",
+    "Kasten en badmeubels op maat",
+    "Loop vrijblijvend binnen"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P26",
+   "P11",
+   "P27",
+   "P19",
+   "P12",
+   "P02"
+  ],
+  "mails": [
+   "M01",
+   "M02"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

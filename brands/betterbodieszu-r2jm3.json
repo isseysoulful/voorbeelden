@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "betterbodieszu-r2jm3",
+ "merk": "Better Bodies",
+ "domein": "betterbodieszundert.nl",
+ "lead_id": "SP-betterbodieszundert.nl",
+ "lane": "fitness",
+ "accent": "#ec6730",
+ "kop": "Zes advertenties voor Better Bodies, klaar om te testen.",
+ "kop_kort": "Better Bodies in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Zundert, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Better Bodies, wat opvalt op jullie site is hoe compleet het is: fitness, groepslessen, sauna en fysio onder één dak, en elk abonnement begint met 4 weken Kickstart. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met januari in gedachten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde healthclub aan de Hofdreef in Zundert",
+ "product": {
+  "naam": "Better Bodies",
+  "tekst": "Dezelfde healthclub, zes verschillende redenen om te beginnen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Fitness op maat, groepslessen en sauna in elk abonnement, fysiotherapie en voedingsadvies onder één dak, sporten bij ruim 100 andere centra en 318 reviews op Google.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dat jullie in golven adverteren, het laatst in november met Body Balance, en voor januari is nog niets gestart. Op de site zag ik geen aanmelding voor een nieuwsbrief. Met vaste mails en advertenties met verschillende invalshoeken haal je meer uit de belangstelling rond januari.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Geen doel is te groot of te klein", "invalshoek": "jullie eigen belofte", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen zin als grote kop over een foto van twee leden die samen sporten."},
+  {"fase": "TOF", "ref": "P19", "titel": "Sterker worden of weer met je kleinkinderen spelen", "invalshoek": "het doel", "vraag": "Wat levert het me op?", "waarom": "Eén woord, STERK, en de doelen die jullie site zelf noemt, met een foto van begeleiding in de fitnesszaal."},
+  {"fase": "MOF", "ref": "P27", "titel": "Wat zit er in je abonnement?", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Wat in elk abonnement zit als etiket: groepslessen, begeleiding, sauna, ruim 100 andere centra, met de prijs bij een jaar."},
+  {"fase": "MOF", "ref": "P12", "titel": "Begin niet zomaar, begin met Kickstart", "invalshoek": "werkwijze", "vraag": "Hoe begin ik zonder dat het misgaat?", "waarom": "De vier stappen van jullie Kickstart, van intake tot evaluatie, naast een foto van een coachingsgesprek."},
+  {"fase": "BOF", "ref": "P02", "titel": "4 weken uitproberen voor € 50,-", "invalshoek": "laag instappen", "vraag": "Kan ik het eerst proberen?", "waarom": "Jullie proefperiode met wat erin zit als labels rond een foto van personal training."},
+  {"fase": "BOF", "ref": "P24", "titel": "Een jaar onbeperkt sporten", "invalshoek": "het aanbod", "vraag": "Wat kost het als ik blijf?", "waarom": "Het onbeperkte abonnement bij een jaar, € 66,50 per 4 weken, over een foto van een small group training."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom met stappen en abonnementen", "onderwerp": "Zo begin je bij Better Bodies", "kop": "Zo begin je bij Better Bodies", "tekst": "Een welkomstmail met de vier stappen van Kickstart, de vier abonnementen van de site en wat de club in cijfers biedt.", "punten": ["4 stappen Kickstart", "Vier abonnementen met prijs", "32 fietsen, 15 soorten lessen"]},
+  {"ref": "M02", "type": "Meer dan een sportschool", "onderwerp": "Meer dan een gewone sportschool", "kop": "Meer dan een gewone sportschool", "tekst": "Een mail die laat zien wat er naast fitness is, van groepslessen en personal training tot sauna en fysio, met een quote van sportcoach Peter.", "punten": ["Gratis proefles groepslessen", "Fysio en voedingsadvies onder één dak", "Quote van Peter"]}
+ ],
+ "refs": {"ads": ["P33", "P19", "P27", "P12", "P02", "P24"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

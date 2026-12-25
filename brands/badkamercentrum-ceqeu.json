@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "badkamercentrum-ceqeu",
+ "merk": "Badkamer-Centrum",
+ "domein": "badkamer-centrum.nl",
+ "lead_id": "SP-badkamer-centrum.nl",
+ "lane": "verbouw",
+ "accent": "#B08D57",
+ "kop": "Zes advertenties voor Badkamer-Centrum, klaar om te testen.",
+ "kop_kort": "Badkamer-Centrum, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Utrecht en omgeving die aan een nieuwe badkamer denken, gemaakt met jullie eigen showroomfoto's en informatie van jullie site.",
+ "noot": "Hoi team Badkamer-Centrum, een showroom van 1.000 m² met 24 complete badkamers, eigen montageteams en een 8,9 uit 70 beoordelingen op Qasa: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe badkamer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Badkamers op maat uit de showroom aan de Zonnebaan", "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, terwijl jullie showroom en de foto's van bezoekers daar juist goed werken. Op de site zag ik ook geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf in Utrecht met een showroom van 1.000 m² en 24 complete badkamers, eigen ontwerpers en montageteams, erkend CBW-lid met Nationale Badkamer Garantie en een 8,9 uit 70 beoordelingen op Qasa.",
+ "kans": "Een badkamer koopt iemand één keer in de twintig jaar en niet in een opwelling: met zes verschillende redenen om langs te komen, en een nieuwsbrief voor wie nog twijfelt, blijven jullie in beeld tot iemand echt binnenloopt aan de Zonnebaan.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een badkamer kiest u niet uit een folder.", "invalshoek": "het gevoel", "vraag": "Wat levert een bezoek me op?", "waarom": "Jullie eigen foto van een stel bij een vrijstaand bad in de showroom, over het hele beeld, met jullie eigen zin als kop en een uitnodiging om binnen te lopen."},
+  {"fase": "TOF", "ref": "N03", "titel": "24 complete badkamers op 1.000 m².", "invalshoek": "probleem en oplossing", "vraag": "Waarom niet gewoon online kiezen?", "waarom": "Het getal 24 groot in beeld met een van jullie showroombadkamers ervoor: op een scherm zie je het verschil niet, bij jullie draaien de kranen en staan de regendouches aan."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat er in uw badkamer zit.", "invalshoek": "transparantie", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Een etiket zoals op een verpakking, met jullie werkwijze: gratis 3D-ontwerp, gratis inmeten, een offerte per onderdeel, eigen montage, een vaste projectbegeleider en de Nationale Badkamer Garantie."},
+  {"fase": "MOF", "ref": "N12", "titel": "8,9 uit 70 beoordelingen op Qasa.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie score groot in beeld, met een echte quote van Danny van Barneveld en jullie eigen foto van een stel bij de tegelwand."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen badkamer, tenzij uw aanbetaling beschermd is.", "invalshoek": "zekerheid", "vraag": "Is mijn geld veilig?", "waarom": "Een omgekeerde kop die eindigt bij de Nationale Badkamer Garantie, met CBW-erkenning en garantie op product én installatie als vinkjes."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, levering en installatie. Eén partij.", "invalshoek": "alles in één", "vraag": "Moet ik alles los regelen?", "waarom": "Lijntjes naar wat je ziet in een van jullie showroomdouches, met de stap die het makkelijk maakt: gratis 3D-ontwerp en gratis inmeten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Zo komt uw badkamer tot stand", "kop": "Zo komt uw badkamer tot stand", "tekst": "Een welkomstmail voor wie aan het oriënteren is: jullie zes stappen van showroom tot oplevering, Badkamer-Centrum in cijfers en een echte quote van Qasa.", "punten": ["Zes stappen tot de oplevering", "1.000 m², 24 badkamers, 8,9", "Klaar in twee tot drie weken"]},
+  {"ref": "M02", "type": "Inspiratie", "onderwerp": "Vier badkamers uit onze showroom", "kop": "Vier badkamers uit onze showroom", "tekst": "Een inspiratiemail met vier opstellingen om en om, met jullie eigen showroomfoto's en een uitnodiging om ze in het echt te zien.", "punten": ["Vier opstellingen uit de showroom", "Alle materialen naast elkaar", "65 A-merken"]}
+ ],
+ "refs": {"ads": ["P25", "P19", "P27", "P13", "P12", "P02"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
