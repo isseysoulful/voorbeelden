@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "putskozijnen-ye5kh",
+ "merk": "Puts Kozijnen",
+ "domein": "puts-kozijnen.nl",
+ "lead_id": "SP-puts-kozijnen.nl",
+ "lane": "verbouw",
+ "accent": "#466C32",
+ "kop": "Zes advertenties voor Puts Kozijnen, klaar om te testen.",
+ "kop_kort": "Puts Kozijnen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Midden-Limburg die aan nieuwe houten kozijnen, ramen of deuren denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Puts Kozijnen, een familiebedrijf dat al 44 jaar kozijnen maakt, alleen met gecertificeerd hout werkt en de kozijnen meteen in de fabriek aflakt: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun huis nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kozijnen",
+ "product": {
+  "naam": "Houten kozijnen, ramen en deuren uit Herten",
+  "tekst": "Hetzelfde familiebedrijf, zes verschillende redenen om een gratis offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu vier advertenties van jullie, waarvan drie voor vacatures. Op de site staat een gratis e-book over energie en onderhoud, maar ik zag geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf uit Herten dat al 44 jaar houten kozijnen, ramen en deuren maakt, alleen PEFC-, FSC- of Keurhout gebruikt, STIP-gecertificeerd is en de kozijnen meteen in de fabriek kan aflakken.",
+ "kans": "Kozijnen koopt niemand in een opwelling: met zes verschillende redenen in Midden-Limburg, en een nieuwsbrief voor wie het e-book downloadt of nog twijfelt, blijven jullie in beeld tot iemand echt beslist.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "44 jaar. Het familiebedrijf Puts.", "invalshoek": "de makers", "vraag": "Wie zijn ze?", "waarom": "Een groot getal over een foto van iemand uit jullie eigen team: 44 jaar familiebedrijf, van renovatie tot nieuwbouw, met traditioneel vakmanschap en de modernste machines."},
+  {"fase": "TOF", "ref": "N03", "titel": "Schilderen? Uitstellen.", "invalshoek": "probleem en oplossing", "vraag": "Wat levert het me op?", "waarom": "Jullie eigen zin 'stel uw schilderbeurten uit' als doorgestreept woord: kozijnen meteen in de fabriek afgelakt, met een van jullie projecten eronder."},
+  {"fase": "MOF", "ref": "N09", "titel": "Waarom hout van Puts?", "invalshoek": "transparantie", "vraag": "Is het goed gemaakt?", "waarom": "Een notitie zoals op de telefoon, met alleen feiten van jullie site: PEFC-, FSC- of Keurhout, STIP-gecertificeerd, Nederlandse productie en de modernste machines."},
+  {"fase": "MOF", "ref": "N14", "titel": "Kijk eens goed naar deze deuren.", "invalshoek": "kenmerken", "vraag": "Waar zit het verschil?", "waarom": "Handgeschreven aantekeningen bij een van jullie projecten: afgelakt in RAL-kleur, gecertificeerd hout en hang- en sluitwerk van partners als AXA en Maco."},
+  {"fase": "BOF", "ref": "N10", "titel": "Wat zit er in een renovatie?", "invalshoek": "alles in één", "vraag": "Hoeveel gedoe is het?", "waarom": "Een etiket zoals op een verpakking met wat jullie bij een renovatie leveren: afgelakte kozijnen, beglazing, montage, hang- en sluitwerk en één aanspreekpunt."},
+  {"fase": "BOF", "ref": "N17", "titel": "Afspraak is afspraak.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Jullie eigen belofte als kop, drie projectfoto's in bogen en een klantquote van jullie site: 'Wat jullie beloven doen jullie.'"}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "44 jaar kozijnen uit Herten", "kop": "44 jaar kozijnen uit Herten.", "tekst": "Een welkomstmail die opent met een grote kop en jullie teamfoto, daarna de eerste drie stappen naar een nieuw kozijn, de familie Puts, een klantquote en de afgelakte kozijnen.", "punten": ["Grote kop met de teamfoto", "Gratis offerte en advies in drie stappen", "Familiebedrijf, eigen klantquote"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Van woning tot monument", "kop": "Van woning tot monument", "tekst": "Een projectmail met een raster voor renovatie, nieuwbouw, monumenten en HALU hout-aluminium, plus jullie gratis e-book en de showroom op afspraak.", "punten": ["Vier soorten projecten in één raster", "Het gratis e-book", "Showroom op afspraak in Herten"]}
+ ],
+ "refs": {"ads": ["P13", "P11", "P09", "P01", "P27", "P22"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
