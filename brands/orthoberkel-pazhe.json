@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "orthoberkel-pazhe",
+ "merk": "Ortho Berkel",
+ "domein": "orthoberkel.nl",
+ "lead_id": "SP-orthoberkel.nl",
+ "lane": "diensten",
+ "accent": "#398bbe",
+ "kop": "Zes advertenties voor Ortho Berkel, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor één orthodontistenpraktijk in Berkel en Rodenrijs.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Ortho Berkel, sinds 1 april 2019 maken Ruurd en Arjen met hun team rechte gebitten in een ontspannen sfeer, aan de Zilvergracht in Berkel en Rodenrijs. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Ortho Berkel aan de Zilvergracht",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een eerste consult te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: jullie Facebook en Instagram staan op de site, maar in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie.",
+ "waarom_jullie": "Twee orthodontisten, Ruurd en Arjen, sinds 1 april 2019 in Berkel en Rodenrijs, met een intra-orale scanner, Invisalign en reviews van ouders die de kleinschalige, persoonlijke aanpak noemen.",
+ "kans": "Op orthoberkel.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: een welkomstmail voor nieuwe patiënten en advertenties voor ouders in Lansingerland kunnen het eerste consult meer bekendheid geven.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Je orthodontist aan de Zilvergracht.",
+   "invalshoek": "de makers",
+   "vraag": "Wie zijn ze en waar zitten ze?",
+   "waarom": "Jullie eigen gevel over het hele beeld, met alleen de kop en jullie logo: Ruurd en Arjen en hun team, sinds 1 april 2019 in Berkel en Rodenrijs."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Dit kleinschalige en persoonlijke is vele malen fijner.",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Hoe ervaren andere ouders het?",
+   "waarom": "De woorden van een ouder uit jullie eigen reviews als kop, met plakbriefjes van drie andere reviews rond jullie wachtruimte."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Een orthodontist is een specialist.",
+   "invalshoek": "vergelijken",
+   "vraag": "Waarom niet gewoon bij de tandarts?",
+   "waarom": "Eén groot getal uit jullie veelgestelde vragen: 6 jaar tandheelkunde plus 4 jaar specialisatie, en een beschermde titel."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo start je bij Ortho Berkel.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Wat gebeurt er na de eerste afspraak?",
+   "waarom": "Handgeschreven stappen met pijlen rond jullie behandelkamer: consult, mondscan, begroting vooraf en dan pas de beugel."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Eerst weten waar je aan toe bent.",
+   "invalshoek": "zekerheid",
+   "vraag": "Waar begin ik en wat kost dat?",
+   "waarom": "Een label voor jullie gevel met het eerste consult: advies, een schatting van de kosten en geen verwijsbrief nodig."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Slotjes, plaat of onzichtbaar.",
+   "invalshoek": "varianten",
+   "vraag": "Welke beugel past bij mij?",
+   "waarom": "Jullie eigen foto's van de slotjesbeugel, de plaat en Invisalign naast elkaar onder de balie, met de knop om je in te schrijven."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Ortho Berkel",
+   "kop": "Welkom bij Ortho Berkel.",
+   "tekst": "Een welkomstmail voor nieuwe patiënten en ouders: hoe het begint in drie stappen, Ruurd en Arjen, een review en praktische tips zoals parkeren.",
+   "punten": [
+    "Zo begint het",
+    "Ruurd en Arjen",
+    "Parkeren en openingstijden"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Beugels",
+   "onderwerp": "Welke beugel past bij jou?",
+   "kop": "Welke beugel past bij jou?",
+   "tekst": "Een mail over het traject in vier momenten, van eerste consult tot nachtbeugel, met de beugels die jullie plaatsen.",
+   "punten": [
+    "Van consult tot nachtbeugel",
+    "Invisalign of witte slotjes",
+    "Altijd eerst een begroting"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P10",
+   "P13",
+   "P01",
+   "P24",
+   "P23"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
