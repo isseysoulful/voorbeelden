@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "weijver-rn2ev",
+ "merk": "Weijver Sport",
+ "domein": "weijver.nl",
+ "lead_id": "SP-weijver.nl",
+ "lane": "fitness",
+ "accent": "#8FB6BF",
+ "kop": "Zes advertenties voor Weijver Sport, klaar om te testen.",
+ "kop_kort": "Weijver Sport in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Hoogwoud en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Weijver, wat opvalt op jullie site is hoeveel er onder één dak zit: 1500 m² fitness, meer dan twintig groepslessen van Zumba tot HYROX, Reformer Pilates, padel en Wooods. Jullie advertenties gaan nu vooral over de cadeaubon en Reformer Pilates. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die ook de sportschool zelf laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcentrum aan De Weijver in Hoogwoud",
+ "product": {
+  "naam": "Weijver Sport",
+  "tekst": "Eén sportcentrum, zes verschillende redenen om een gratis proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportcentrum in Hoogwoud met 1500 m² fitness, meer dan twintig groepslessen, CrossFit, HYROX en Reformer Pilates, drie indoor padelbanen en restaurant Wooods, en volgens jullie site 2000+ tevreden leden die jullie een 9.5 geven.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dit najaar advertenties voor de cadeaubon en Reformer Pilates, maar niet voor fitness of de gratis proefles, en op de site zag ik geen aanmelding voor een nieuwsbrief. Juist in januari zoeken veel mensen een sportschool; met advertenties voor de proefles en een paar vaste mails voor nieuwe leden haal je daar meer uit.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Om zes uur al aan de stang", "invalshoek": "het gevoel", "vraag": "Past sporten wel in mijn dag?", "waarom": "Een grote kop over jullie CrossFit-foto, met een feit dat veel mensen niet weten: op maandag, woensdag en vrijdag zijn jullie al om 06:00 open."},
+  {"fase": "TOF", "ref": "P25", "titel": "Ik volg iedere week wel 3 verschillende lesjes", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "De woorden van een lid van jullie eigen site in een vlak in jullie blauw, onder een foto uit de Zumba-les. Een sporter overtuigt beter dan een sportschool."},
+  {"fase": "MOF", "ref": "P02", "titel": "1500 m² om in te trainen", "invalshoek": "kenmerken", "vraag": "Hoe ziet het er van binnen uit?", "waarom": "Jullie zaal met vier lijntjes naar wat de site zelf noemt: altijd een trainer aanwezig, vernieuwd in 2023, het poortje open met de app en ook in het weekend open."},
+  {"fase": "MOF", "ref": "P05", "titel": "Je hele week in één app", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt dat, boeken en binnenkomen?", "waarom": "Drie meldingen van de Weijver app op een vergrendelscherm: een les boeken, credits kopen en het poortje openen, zoals jullie app-pagina het uitlegt."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst een gratis proefles", "invalshoek": "zekerheid", "vraag": "Moet ik me meteen vastleggen?", "waarom": "De gratis proefles met handgeschreven pijltjes naar een foto uit de kickboksles: voor alle groepslessen, altijd een trainer erbij en een rondleiding kan ook."},
+  {"fase": "BOF", "ref": "P12", "titel": "Kies geen Platina", "invalshoek": "varianten", "vraag": "Welk abonnement past bij mij?", "waarom": "Een omgekeerde kop die nieuwsgierig maakt, met jullie drie jaarabonnementen en hun echte prijs per maand: Silver €38,00, Gold €48,50 en Platina €62,95."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Redactionele mail", "onderwerp": "Iedere training een stap vooruit", "kop": "Alles onder één dak.", "tekst": "Een welkomstmail als een kort magazine: fitness, groepslessen en Reformer Pilates elk met een eigen foto en tekst, een quote van een lid en daarna de jaarabonnementen met echte prijzen.", "punten": ["Drie onderdelen, elk met eigen foto", "Drie abonnementen met prijs", "Padel en Wooods na het sporten"]},
+  {"ref": "M09", "type": "Kleurblokken", "onderwerp": "Jouw week bij De Weijver", "kop": "Kies je moment.", "tekst": "Een mail in blauwe en zwarte blokken voor wie twijfelt: vroeg trainen, HYROX, Fifty Fit of in het weekend, met de gratis proefles en de cadeaubon.", "punten": ["Vier momenten in de week", "Gratis proefles", "Cadeaubon voor Wooods, Padel en Fitness"]}
+ ],
+ "refs": {"ads": ["P33", "P25", "P02", "P05", "P01", "P12"], "mails": ["M02", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
