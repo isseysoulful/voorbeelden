@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "tabonon-tf4ff",
+ "merk": "Tabonon",
+ "domein": "tabonon.nl",
+ "lead_id": "SP-tabonon.nl",
+ "lane": "fitness",
+ "accent": "#B4975A",
+ "kop": "Zes advertenties voor Tabonon, klaar om te testen.",
+ "kop_kort": "Tabonon in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Zwolle, Raalte en Hasselt, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Tabonon, wat opvalt op jullie site is hoe laag jullie de drempel maken: een gratis proefles op elke locatie, materiaal lenen, en voor wie dat nog te spannend vindt een introductiecursus kickboksen die in januari weer start. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vechtsportschool, vier locaties",
+ "product": {
+  "naam": "Tabonon",
+  "tekst": "Dezelfde vechtsportschool in Zwolle, Raalte en Hasselt, zes verschillende redenen om een proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "De grootste vechtsportschool in Oost-Nederland, met 85 medewerkers, locaties in Zwolle, Raalte en Hasselt, een breed aanbod van kickboksen tot BJJ, kracht en yoga, en tarieven die jullie gewoon op de site zetten.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dit jaar maar één eigen advertentie van Tabonon, terwijl de introductiecursus van januari, de gratis proefles en jullie Nieuwskick-lijst goed passen in een paar advertenties en vaste mails met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P10", "titel": "Wat ga jij in januari proberen?", "invalshoek": "keuze", "vraag": "Welke sport past bij mij?", "waarom": "Een foto van een kickboksles met plakbriefjes eromheen: kickboksen, BJJ, MMA en yoga, vier dingen die je bij jullie kunt proberen."},
+  {"fase": "TOF", "ref": "P19", "titel": "85 medewerkers, 5 locaties", "invalshoek": "groot getal", "vraag": "Is dit een serieuze club?", "waarom": "Het getal van jullie Over ons-pagina groot in goud, met jullie groepsfoto op de Tabonon-vloer ervoor. Laat zien hoe groot de familie is."},
+  {"fase": "MOF", "ref": "P09", "titel": "Mijn eerste les bij Tabonon", "invalshoek": "uitleg", "vraag": "Wat moet ik verwachten?", "waarom": "Een notitie in de stijl van iemand die zich voorbereidt op de eerste les, met alleen wat er op jullie proeflespagina staat: gratis, materiaal lenen, blote voeten."},
+  {"fase": "MOF", "ref": "P05", "titel": "Proefles nog te spannend?", "invalshoek": "drempel weg", "vraag": "Durf ik dit wel?", "waarom": "Twee meldingen over de introductiecursus kickboksen die in januari 2027 start, voor wie een proefles nog te spannend vindt. Jullie eigen woorden."},
+  {"fase": "BOF", "ref": "P13", "titel": "€36 per 4 weken", "invalshoek": "aanbod met prijs", "vraag": "Wat kost het?", "waarom": "De prijs van één training per week groot in beeld, met onbeperkt trainen eronder. Allebei van jullie tarievenpagina, met een sporter van jullie fotoshoot erboven."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eén lidmaatschap, meerdere locaties", "invalshoek": "wat je krijgt", "vraag": "Waar kan ik trainen?", "waarom": "Jullie foto van Tabonon Gym met handgeschreven labels, en eronder de locaties waar je als lid terecht kunt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkomstmail met grote kop", "onderwerp": "Welkom bij Tabonon", "kop": "Welkom bij Tabonon.", "tekst": "Een welkomstmail voor wie een proefles aanvraagt: drie stappen voor de eerste les, de sfeer van de club en de introductiecursus voor wie eerst de basis wil.", "punten": ["Zo werkt je eerste les", "Sfeer en gastvrouwen", "Introductiecursus in januari"]},
+  {"ref": "M05", "type": "Nieuwskick met momenten", "onderwerp": "Jouw week bij Tabonon", "kop": "Jouw week bij Tabonon.", "tekst": "Een Nieuwskick die laat zien hoe een week bij Tabonon eruit kan zien, van kickboksen voor beginners tot BJJ, kracht en yoga, met de familiekorting.", "punten": ["Vier momenten in de week", "Familiekorting", "Uit jullie missie"]}
+ ],
+ "refs": {"ads": ["P10", "P19", "P09", "P05", "P13", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
