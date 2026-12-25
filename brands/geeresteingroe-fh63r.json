@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "geeresteingroe-fh63r",
+ "merk": "Geeresteingroep",
+ "domein": "geeresteingroep.nl",
+ "lead_id": "SP-geeresteingroep.nl",
+ "lane": "diensten",
+ "accent": "#223988",
+ "kop": "Zes advertenties voor Geeresteingroep, klaar om te testen.",
+ "kop_kort": "Fysio, sport en zes advertenties voor januari.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Geeresteingroep, fysiotherapie en sport onder één dak, op locaties in Amersfoort, Woudenberg en Zeist, en vanaf 1 januari Hybrid Training bij ProFit. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportlocaties",
+ "product": {
+  "naam": "Sporten bij de fysiotherapeut",
+  "tekst": "Dezelfde sportlocaties, zes verschillende redenen om een intake te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan geen advertenties van Geeresteingroep, en op de site staat geen Meta-pixel. Voor sportabonnementen op vier locaties, met januari voor de deur, is daar veel ruimte.",
+ "waarom_jullie": "Meer dan 25 fysiotherapeuten, vier sportlocaties met groepslessen, Technogym en personal training, een eigen sport-app en vanaf 1 januari 2027 Hybrid Training in Zeist.",
+ "kans": "Op /sporten/ kun je je inschrijven voor de nieuwsbrief Fitness. Een welkomstmail en een mail over de start van Hybrid Training maken van een inschrijving een intake.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "Kracht. Conditie. Snelheid.",
+   "invalshoek": "nieuw",
+   "vraag": "Wat is er nieuw in januari?",
+   "waarom": "Drie grote woorden over jullie eigen foto van een hybrid-training: vanaf 1 januari 2027 start ProFit in Zeist met Hybrid Training, ook als voorbereiding op een HYROX."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Samen zetten we stappen.",
+   "invalshoek": "het gevoel",
+   "vraag": "Hoe voelt sporten daar?",
+   "waarom": "Jullie eigen slogan boven een Instagram-post met een groepsles onder begeleiding, zoals hij in de feed van iemand uit de regio zou staan."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N05",
+   "titel": "Welke training past bij jou?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Wat moet ik kiezen?",
+   "waarom": "Een stroomschema van wens naar aanbod: sterker worden, samen sporten of een eigen coach, elk met een eigen foto van jullie locaties."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Inhoud: sporten bij de fysiotherapeut",
+   "invalshoek": "transparantie",
+   "vraag": "Wat krijg ik bij een abonnement?",
+   "waarom": "Een etiket over jullie Technogym-circuit: altijd eerst een intake, fysio's en trainers, meer dan 25 fysiotherapeuten, vier sportlocaties en een eigen app."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Sporten bij Amerena Amersfoort",
+   "invalshoek": "varianten",
+   "vraag": "Wat kost het?",
+   "waarom": "Drie echte abonnementen uit jullie tarievenlijst 2026 naast elkaar, met de prijs per maand en een foto van elk: groepsles, fitness met banen zwemmen en personal training."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Fysio en sport onder één dak.",
+   "invalshoek": "alles-in-één",
+   "vraag": "Waarom hier en niet bij een gewone sportschool?",
+   "waarom": "Het woord SAMEN uit jullie slogan groot achter jullie eigen foto, met de belofte van de sportpagina: sportfaciliteiten en begeleiding onder één dak."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M09",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij de nieuwsbrief Fitness",
+   "kop": "Welkom",
+   "tekst": "Een welkomstmail voor nieuwe inschrijvers van de nieuwsbrief Fitness, in kleurblokken met stickers: zo begin je, eerst een intake, de vier sportlocaties en sporten via je werk.",
+   "punten": [
+    "Eerst een intake",
+    "Vier sportlocaties",
+    "Bedrijfsfitness Nederland"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Nieuw in Zeist",
+   "onderwerp": "Nieuw bij ProFit: Hybrid Training",
+   "kop": "Hybrid Training in Zeist.",
+   "tekst": "Een mail over de start van Hybrid Training op 1 januari 2027, met kaarten voor het Kwartaal Circuit, personal training en de locatie.",
+   "punten": [
+    "Hybrid Training vanaf 1 januari",
+    "Kwartaal Circuit",
+    "Personal training"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P20",
+   "P08",
+   "P17",
+   "P27",
+   "P23",
+   "P19"
+  ],
+  "mails": [
+   "M09",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
