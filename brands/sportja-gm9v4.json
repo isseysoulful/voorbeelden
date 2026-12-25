@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "sportja-gm9v4",
+ "merk": "SPORTJA",
+ "domein": "sportja.nl",
+ "lead_id": "SP-sportja.nl",
+ "lane": "fitness",
+ "accent": "#e03600",
+ "kop": "Zes advertenties voor SPORTJA, klaar om te testen.",
+ "kop_kort": "SPORTJA in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Leiden, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team SPORTJA, wat opvalt op jullie site: sinds 2014 een krachtsportschool in een grote hal in Leiden, 938 kg calibrated plates, groepslessen bij het abonnement en een gratis proefweek met een personal training erbij. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Krachtsport voor elk niveau, net buiten het centrum van Leiden",
+ "product": {
+  "naam": "SPORTJA",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een krachtsportschool in Leiden sinds 2014, met powerlifting, weightlifting, calisthenics en hybride training, groepslessen en op maat gemaakte programma's bij het abonnement, en een gratis proefweek met een personal training om mee te beginnen.",
+ "kans": "In de advertentiebibliotheek van Meta zie ik dit jaar vooral gepromote Instagram-posts zonder kop, en maar een paar advertenties die naar de gratis proefweek sturen. Op de site zag ik geen aanmelding voor een nieuwsbrief. Jullie hebben al een sterk aanbod om mee te starten: zeven dagen gratis trainen met een personal training erbij. Advertenties vanuit verschillende invalshoeken in Leiden en vaste mails tijdens en na de proefweek kunnen daar meer uithalen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Zeg ja tegen zwaar", "invalshoek": "het gevoel", "vraag": "Is dit een plek voor mij?", "waarom": "Een woordgrap op jullie naam in grote letters over een foto van een squat in jullie eigen hal, met krachttraining voor elk niveau eronder. Geen kaartje, alleen beeld en kop."},
+  {"fase": "TOF", "ref": "P05", "titel": "Een gym met een rauw randje", "invalshoek": "de makers", "vraag": "Wie zitten erachter?", "waarom": "Jullie verhaal als drie meldingen op een telefoon: begonnen in 2014 in een grote hal naar het voorbeeld van Amerikaanse garage gyms, nu met Ben aan het roer, en de eerste week gratis."},
+  {"fase": "MOF", "ref": "P14", "titel": "Meer dan een pasje", "invalshoek": "vergelijken", "vraag": "Wat krijg ik hier wat ik elders niet krijg?", "waarom": "Een tabel met wat bij jullie bij het abonnement hoort tegenover alleen een pasje: een gratis personal training in de proefweek, een programma op maat, groepslessen en 938 kg calibrated plates."},
+  {"fase": "MOF", "ref": "P02", "titel": "Gebouwd om zwaar te tillen", "invalshoek": "kenmerken", "vraag": "Is er genoeg materiaal?", "waarom": "Een deadlift in jullie hal met lijntjes naar wat jullie faciliteitenpagina noemt: 938 kg calibrated plates, 8 squatkooien en 4 deadlift platforms, plus dumbbells van 1 tot 45 kg."},
+  {"fase": "BOF", "ref": "P12", "titel": "Word nog geen lid", "invalshoek": "zekerheid", "vraag": "Kan ik eerst proberen?", "waarom": "Een omgekeerde kop die naar de proefweek stuurt: zeven dagen gratis trainen met een gratis personal training, de basis van vrije gewichten en tijd om de sfeer te proeven."},
+  {"fase": "BOF", "ref": "P01", "titel": "Kies je abonnement", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Jullie vier abonnementen met de prijzen van de site als labels rond een foto van een sled push: jaar, 12 weken, flex en daluren, met het inschrijfgeld en de gratis proefweek eronder."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met voordelen", "onderwerp": "Welkom bij SPORTJA", "kop": "Welkom bij SPORTJA", "tekst": "Een welkomstmail tijdens de proefweek, met persoonlijke aandacht, ervaren trainers en elk niveau als voordelen, de disciplines in beeld en jullie verhaal sinds 2014.", "punten": ["Drie voordelen op een rij", "Disciplines in beeld", "Sinds 2014"]},
+  {"ref": "M12", "type": "Seizoensmail", "onderwerp": "Sterk het jaar in", "kop": "Sterk het jaar in.", "tekst": "Een mail voor januari met de openingstijden, de groepslessen en personal training naast elkaar en de abonnementen met prijzen als menukaart.", "punten": ["Groepslessen en PT", "Abonnementen en prijzen", "Openingstijden"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P14", "P02", "P12", "P01"], "mails": ["M10", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
