@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "keukenland-e9ssr",
+ "merk": "Keukenland Wijhe",
+ "domein": "keukenland.nl",
+ "lead_id": "SP-keukenland.nl",
+ "lane": "verbouw",
+ "accent": "#2A344D",
+ "kop": "Zes advertenties voor Keukenland Wijhe, klaar om te testen.",
+ "kop_kort": "Keukenland Wijhe, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die een nieuwe keuken overwegen en nog aan het rondkijken zijn, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Keukenland, een familiebedrijf sinds 1994, 1200 m² showroom met vier stijlen naast elkaar en een Touch Reality-tafel waar je zelf je keuken in 3D schuift: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met foto's van jullie projecten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens van Keukenland Wijhe", "tekst": "Dezelfde showroom in Wijhe en hetzelfde familiebedrijf, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie draaien op Meta een paar advertenties, maar de meeste gaan over de vacature voor keukenmonteur, niet over de showroom. Op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 1994 een familiebedrijf in Wijhe, nu met een showroom van 1200 m², meer dan 20 topmerken, een Touch Reality-ontwerptafel en 6.500 opgeleverde keukens.",
+ "kans": "Een keuken koop je niet van vandaag op morgen, zoals jullie zelf schrijven. Advertenties die elk een andere vraag beantwoorden en een nieuwsbrief voor mensen die nog oriënteren houden Keukenland in beeld tot iemand een afspraak plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P09", "titel": "Ons verhaal in vijf regels.", "invalshoek": "de makers", "vraag": "Wie zitten er achter deze keukenzaak?", "waarom": "Een notitie met jullie geschiedenis van jullie eigen site: Fred en Ben in 1994, Fred en Sandra in 2008, de 3D-tafel, de grotere showroom en 6.500 keukens."},
+  {"fase": "TOF", "ref": "P10", "titel": "Een standaard keuken bestaat niet.", "invalshoek": "het gevoel", "vraag": "Vind ik hier iets dat echt bij mij past?", "waarom": "Jullie eigen zin als kop boven een landelijke keuken uit jullie projecten, met drie briefjes: eerst koffie, meer dan 20 topmerken, voor elke portemonnee."},
+  {"fase": "MOF", "ref": "P13", "titel": "1200 m² keukeninspiratie.", "invalshoek": "de showroom", "vraag": "Is het de rit naar Wijhe waard?", "waarom": "Het formaat van jullie showroom groot in beeld, met de vier stijlen en de vergelijkingskeuken, onder de moderne keuken in Olst."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo komt je keuken er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het als ik daar een keuken laat maken?", "waarom": "Jullie vier stappen van de werkwijze-pagina als meldingen op een telefoon: kennismaking, inspiratie, 3D-ontwerp en plaatsing."},
+  {"fase": "BOF", "ref": "P01", "titel": "Een moderne keuken in Olst.", "invalshoek": "het project", "vraag": "Hoe ziet zo'n keuken er in het echt uit?", "waarom": "Handgeschreven pijlen over een van jullie opgeleverde keukens, die wijzen naar wat je op de foto ziet, met een uitnodiging voor een adviesgesprek."},
+  {"fase": "BOF", "ref": "P23", "titel": "Welke stijl ben jij?", "invalshoek": "kiezen", "vraag": "Welke stijl past bij mij?", "waarom": "Jullie vier stijlen naast elkaar, elk met een foto uit jullie projecten, en de boodschap dat ze alle vier in de showroom staan."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Je keuken begint met een kop koffie", "kop": "Je keuken begint met een kop koffie.", "tekst": "Een welkomstmail met een grote kop en projectfoto, waarom jullie met meer dan 20 merken werken, de Touch Reality-tafel en een moderne keuken uit Olst.", "punten": ["Meer dan 20 topmerken, niet één fabrikant", "Zelf schuiven in 3D", "Familiebedrijf sinds 1994"]},
+  {"ref": "M05", "type": "Inspiratie", "onderwerp": "Welke stijl past bij jou?", "kop": "Welke stijl past bij jou?", "tekst": "Een inspiratiemail met de vier stijlen uit jullie projecten, elk met een korte omschrijving van jullie site, en wat je in de showroom vindt.", "punten": ["Modern, landelijk, stoer en tijdloos", "Vergelijkingskeuken in de showroom", "Vrijblijvend adviesgesprek"]}
+ ],
+ "refs": {"ads": ["P09", "P10", "P13", "P05", "P01", "P23"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
