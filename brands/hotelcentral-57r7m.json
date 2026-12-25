@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "hotelcentral-57r7m",
+ "merk": "Hotel Central & Restaurant Sistermans",
+ "domein": "hotelcentral.nl",
+ "lead_id": "SP-hotelcentral.nl",
+ "lane": "diensten",
+ "accent": "#464a33",
+ "kop": "Zes advertenties voor Hotel Central & Restaurant Sistermans, klaar om te testen.",
+ "kop_kort": "Hotel Central in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor meer overnachtingen, diners en private dining in Roosendaal, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Hotel Central & Restaurant Sistermans, wat opvalt op jullie site is hoe compleet het verhaal al is: een familiebedrijf sinds 1914, 22 kamers boven een restaurant met Gault&Millau 12/20, en twee ruimtes voor private dining, recht tegenover het station. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde hotel en restaurant aan het Stationsplein",
+ "product": {
+  "naam": "Hotel Central & Restaurant Sistermans",
+  "tekst": "Hetzelfde huis, zes verschillende redenen om te komen eten, slapen of samenkomen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "waarom_jullie": "Een viersterren-classique familiehotel met 22 kamers en Restaurant Sistermans (Gault&Millau 12/20 sinds 2020), sinds 1914 aan het Stationsplein in Roosendaal en hofleverancier.",
+ "kans": "Jullie draaien nu twee advertenties, over genieten bij Sistermans en over vergaderen of dineren. Voor de kamers en voor private dining zag ik er geen, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl zakelijke en terugkerende gasten daar goed op passen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P10", "titel": "Schuif aan bij 'Sis'", "invalshoek": "het gevoel", "vraag": "Waarom eten bij Sistermans?", "waarom": "Jullie eigen koosnaam als kop en drie handgeschreven briefjes met wat jullie site belooft, rond jullie restaurantfoto."},
+  {"fase": "TOF", "ref": "P13", "titel": "1914", "invalshoek": "de maker", "vraag": "Wie zijn jullie?", "waarom": "Het jaartal als groot getal over jullie gevel: een familiebedrijf en hofleverancier, recht tegenover het station."},
+  {"fase": "MOF", "ref": "P09", "titel": "Diner met uw eigen gezelschap", "invalshoek": "varianten", "vraag": "Kan ik een ruimte afhuren?", "waarom": "De Tuinkamer en de Lounge met hun echte aantallen gasten als notitielijstje, met jullie foto van de Lounge."},
+  {"fase": "MOF", "ref": "P05", "titel": "Slapen en dineren onder één dak", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet een verblijf eruit?", "waarom": "Inchecken, diner en uitchecken als drie meldingen op een telefoon, met de echte tijden van jullie site."},
+  {"fase": "BOF", "ref": "P01", "titel": "Luxe tweepersoonskamer", "invalshoek": "kenmerken", "vraag": "Hoe zijn de kamers?", "waarom": "Pijltjes naar wat jullie site noemt: gerenoveerd in 2020, Ecodown-dekbed, Nespresso en een regendouche met gouden tegeltjes."},
+  {"fase": "BOF", "ref": "P17", "titel": "Blijf slapen na het diner", "invalshoek": "zekerheid", "vraag": "Waarom niet gewoon blijven?", "waarom": "Overnachten en dineren als twee cirkels die elkaar raken, met de praktische zekerheden: inchecken vanaf 14:00, een nachtportier en het station om de hoek."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met beeld", "onderwerp": "Elegante klassieker sinds 1914", "kop": "Elegante klassieker sinds 1914.", "tekst": "Een mail voor terugkerende gasten die het hele huis laat zien: het restaurant met zijn openingstijden, de kamers en de bar.", "punten": ["Restaurant Sistermans", "22 kamers", "Gault&Millau 12/20"]},
+  {"ref": "M05", "type": "Momenten in een raster", "onderwerp": "Uw eigen tafel, uw eigen gezelschap", "kop": "Uw eigen tafel, uw eigen gezelschap.", "tekst": "Een mail over private dining die een avond in vier momenten laat zien, van aperitief tot blijven slapen.", "punten": ["Tuinkamer tot 16 personen", "Lounge tot 30 personen", "Op maat"]}
+ ],
+ "refs": {"ads": ["P10", "P13", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

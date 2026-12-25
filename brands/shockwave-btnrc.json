@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "shockwave-btnrc",
+ "merk": "Shockwave.nl",
+ "domein": "shockwave.nl",
+ "lead_id": "SP-shockwave.nl",
+ "lane": "diensten",
+ "accent": "#0067a2",
+ "kop": "Zes advertenties voor Shockwave.nl, klaar om te testen.",
+ "kop_kort": "Zes manieren om de echo te laten zien.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Shockwave.nl, sinds 2005 spier- en peesklachten, nu in zes vestigingen van Gouda tot De Lier, met echografie vooraf en shockwave, EMTT en EPTE. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen praktijkfoto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Shockwave, EMTT, EPTE en echografie",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu tien advertenties van jullie, met twee titels die allebei over de klacht gaan. De gratis echo, het live meekijken en jullie tarieven kwam ik in die titels niet tegen.",
+ "waarom_jullie": "Een fysiotherapiepraktijk met zes vestigingen in Gouda, Leidschendam, Alphen, Zoetermeer, Leiden en De Lier, sinds 2005 gespecialiseerd in hardnekkige spier- en peesklachten, met echografie als standaard voor elke behandeling.",
+ "kans": "Jullie draaien al advertenties, maar steeds met dezelfde boodschap, terwijl de gratis echo en het meekijken op het scherm sterke redenen zijn om te boeken, en een nieuwsbriefaanmelding zag ik niet op de site.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Pijn in uw pees die maar blijft?", "invalshoek": "herkenning", "vraag": "Is dit iets voor mijn klacht?",
+   "waarom": "Een Instagram-post met jullie eigen foto van een EMTT-behandeling, en in het onderschrift wat jullie anders doen: eerst de klacht in beeld met echografie, daarna pas behandelen."},
+  {"fase": "TOF", "ref": "N03", "titel": "Nog even rusten. Nog een pijnstiller. Eerst kijken.", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik niet gewoon afwachten?",
+   "waarom": "Doorgestreept wat mensen met een hardnekkige klacht al maanden doen, en dan jullie antwoord, met jullie foto van een therapeut aan de echo."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo gaat een traject bij Shockwave.nl.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er bij de eerste afspraak?",
+   "waarom": "Plakbriefjes rond jullie foto van een intake met wat er op jullie site staat: intake met echografie van ongeveer 30 minuten, live meekijken, behandelingen van ongeveer 15 minuten en de echobeelden gratis mee."},
+  {"fase": "MOF", "ref": "N16", "titel": "Zes vestigingen, van Gouda tot De Lier.", "invalshoek": "dichtbij", "vraag": "Is er een vestiging bij mij in de buurt?",
+   "waarom": "Drie van jullie gevels in bogen naast elkaar, met alle zes de plaatsen en de avondopening in Leiden. Wie twijfelt, wil weten of het om de hoek is."},
+  {"fase": "BOF", "ref": "N07", "titel": "Wat kost het, als het niet vergoed wordt?", "invalshoek": "varianten met prijs", "vraag": "Wat kost het mij?",
+   "waarom": "Jullie echte tarieven op een rij: €86 voor de intake met echo, €52 per behandeling, en binnen het pakket als iemand aanvullend verzekerd is."},
+  {"fase": "BOF", "ref": "N06", "titel": "Gratis echo bij uw online afspraak.", "invalshoek": "drempel weg", "vraag": "Wat als het toch niets voor mij is?",
+   "waarom": "Een etiket met jullie aanbod van de site: een echo met een waarde van €73, gratis bij een online afspraak, met live uitleg en de beelden mee naar huis."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij Shockwave.nl", "kop": "Welkom bij Shockwave.nl.",
+   "tekst": "Een welkomstmail na de eerste online afspraak: zo ziet het eerste bezoek eruit, met uitleg over shockwave en EMTT.",
+   "punten": ["De eerste afspraak in drie stappen", "Echobeelden gratis mee naar huis", "Uitleg over shockwave en EMTT"]},
+  {"ref": "M05", "type": "Per klacht", "onderwerp": "Waar zit uw klacht?", "kop": "Waar zit uw klacht?",
+   "tekst": "Een mail per klachtgebied, met de gratis blessuretest als eerste stap.",
+   "punten": ["Schouder, heup, nek en hand", "De gratis blessuretest in 5 vragen", "Zes vestigingen, sinds 2005"]}
+ ],
+ "refs": {"ads": ["P08", "P11", "P10", "P22", "P23", "P27"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
