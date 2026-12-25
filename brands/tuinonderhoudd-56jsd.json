@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "tuinonderhoudd-56jsd",
+ "merk": "Tuinonderhoud Drenthe",
+ "domein": "tuinonderhouddrenthe.nl",
+ "lead_id": "SP-tuinonderhouddrenthe.nl",
+ "lane": "verbouw",
+ "accent": "#186c2c",
+ "kop": "Zes advertenties voor Tuinonderhoud Drenthe, klaar om te testen.",
+ "kop_kort": "Tuinonderhoud Drenthe, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Emmen en omgeving die hun tuin willen laten aanleggen, renoveren of onderhouden, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Tuinonderhoud Drenthe, een team van 8 hoveniers en stratenmakers, duurzaam materieel en een gemiddelde feedbackscore van 4.9: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die iets met hun tuin willen, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde tuinen",
+ "product": {
+  "naam": "Tuinen van Tuinonderhoud Drenthe",
+  "tekst": "Dezelfde hoveniers uit Emmen, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één actieve advertentie van jullie, gestart in december. Op de site zag ik een blog met nieuws en tips, maar geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 2018 het hoveniersbedrijf van Emmen en omgeving, met 8 hoveniers en stratenmakers onder leiding van Sjoerd Waalkens, emissievrij accu-gereedschap en machines met minimaal Euro 6, en een gemiddelde feedbackscore van 4.9.",
+ "kans": "Een tuin laat je niet elke maand aanleggen. Advertenties in de regio Emmen houden jullie in beeld tot iemand in het voorjaar een offerte aanvraagt, en een nieuwsbrief met projecten en tips houdt bestaande klanten dichtbij voor onderhoud.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P33",
+   "titel": "Samen de wereld een stukje groener.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wie maakt mijn tuin mooi?",
+   "waarom": "Jullie eigen slogan als kop over een foto van een strak gazon over het hele beeld, met Emmen en sinds 2018 eronder."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P13",
+   "titel": "8 vakmensen.",
+   "invalshoek": "de makers",
+   "vraag": "Wie komen er in mijn tuin werken?",
+   "waarom": "Eén groot getal: 8 hoveniers en stratenmakers onder leiding van Sjoerd Waalkens, met een foto van het plantwerk eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P10",
+   "titel": "Alles voor uw tuin.",
+   "invalshoek": "wat ze doen",
+   "vraag": "Kan ik voor alles bij één bedrijf terecht?",
+   "waarom": "Vier plakbriefjes rond een projectfoto: tuinaanleg, renovatie, bestrating en onderhoud, periodiek of eenmalig."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P17",
+   "titel": "Duurzaam aan het werk.",
+   "invalshoek": "het verschil",
+   "vraag": "Waarom zij en niet een ander?",
+   "waarom": "Twee cirkels met accu-gereedschap en Euro 6 machines, met jullie onderhoudsbus in het midden: emissieloos werken staat op jullie Over ons-pagina."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P01",
+   "titel": "Wat een klant ons nageeft.",
+   "invalshoek": "bewijs",
+   "vraag": "Hoe is het om met ze te werken?",
+   "waarom": "Handgeschreven pijlen over een gerenoveerde tuin in Emmen, met wat Patrick in zijn review noemt: duidelijke offerte, container direct afgevoerd, zorgvuldige afwerking en na afloop nog gebeld."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P09",
+   "titel": "Uw tuin aanpakken in het voorjaar?",
+   "invalshoek": "de volgende stap",
+   "vraag": "Hoe vraag ik een offerte aan?",
+   "waarom": "Een notitie voor als jullie op 4 januari weer open zijn: vrijblijvend een offerte via de offerte-tool, aanleg, renovatie en onderhoud, materialen en de score van 4.9."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Een tuin waar u weer van geniet",
+   "kop": "Een tuin waar u weer van geniet.",
+   "tekst": "Een welkomstmail met grote letters en een aangelegd terras, waarom klanten voor jullie kiezen, een review, de offerte-tool en recente projecten.",
+   "punten": [
+    "8 vakmensen onder leiding van Sjoerd Waalkens",
+    "Duurzaam materieel",
+    "Vrijblijvend een offerte"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Projecten",
+   "onderwerp": "Zo pakken wij het aan",
+   "kop": "Zo pakken wij het aan",
+   "tekst": "Een mail voor het nieuwe seizoen met vier projecten uit Drenthe als raster, jullie materieel en een review over bestrating.",
+   "punten": [
+    "Emmen, Coevorden en meer",
+    "Onderhoudsbus met accu-gereedschap",
+    "Review van Maik Hogenberg"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P13",
+   "P10",
+   "P17",
+   "P01",
+   "P09"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
