@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "diofit-9u2jf",
+ "merk": "DioFit",
+ "domein": "diofit.nl",
+ "lead_id": "SP-diofit.nl",
+ "lane": "fitness",
+ "accent": "#C41A1C",
+ "kop": "Zes advertenties voor DioFit, klaar om te testen.",
+ "kop_kort": "DioFit in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Venray en Sevenum, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team DioFit, wat opvalt op jullie site is hoeveel er voor die €32,95 per vier weken in zit: 24/7 open, live groepslessen, inbody metingen en een trainingsschema op maat, plus de eGym cirkel voor wie weinig tijd heeft. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool in Venray en Sevenum",
+ "product": {
+  "naam": "DioFit",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefles te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een allround sportschool met twee eigen vestigingen in Venray en Sevenum, 24/7 open voor leden, met de eGym cirkel, een inhouse fysiotherapeut en karate in hetzelfde pand.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief en geen reviewscore, terwijl de gratis eGym proefles, de 24/7 openingstijden en de maandkaart zonder inschrijfbedrag goed passen in een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Geen tijd? 30 minuten", "invalshoek": "probleem en oplossing", "vraag": "Heb ik hier wel tijd voor?", "waarom": "Geen tijd doorgestreept en vervangen door 30 minuten in handschrift, met jullie eigen tekst over de total body workout op de eGym en een foto van de cirkel."},
+  {"fase": "TOF", "ref": "P05", "titel": "Sporten wanneer het jou uitkomt", "invalshoek": "het gevoel", "vraag": "Past sporten in mijn rooster?", "waarom": "Een melding van de DioFit-app op een slotscherm om 21:00, na je late dienst, over een foto uit jullie zaal: 24/7 open met je ledenpas of QR-code."},
+  {"fase": "MOF", "ref": "P17", "titel": "Wat zoek jij in een sportschool?", "invalshoek": "zoekvraag en antwoord", "vraag": "Past DioFit bij wat ik zoek?", "waarom": "Een stroomschema van vier vragen naar jullie antwoord: eGym, groepslessen, 24/7 en een schema op maat, met een foto van de eGym-cardio eronder."},
+  {"fase": "MOF", "ref": "P13", "titel": "1000m², zes ruimtes", "invalshoek": "transparantie", "vraag": "Hoe ziet de gym eruit?", "waarom": "Eén groot getal van jullie site over een foto van de zaal, met de zones en het merk van de apparatuur eronder, zonder kader eromheen."},
+  {"fase": "BOF", "ref": "P01", "titel": "Alles voor €32,95 per vier weken", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Jullie populairste lidmaatschap als kop, met handgeschreven pijlen naar wat erin zit en de knop Direct inschrijven van jullie site."},
+  {"fase": "BOF", "ref": "P24", "titel": "Eerst vier weken proberen?", "invalshoek": "zekerheid", "vraag": "Zit ik meteen een jaar vast?", "waarom": "Jullie maandkaart als prijskaartje: vier weken, geen inschrijfbedrag en niet automatisch verlengd."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop als opening", "onderwerp": "Een complete training in 30 minuten", "kop": "Een complete training in 30 minuten.", "tekst": "Een eGym-mail: zo werkt de cirkel in cijfers, de coach die alles één keer instelt, een review van een lid en de lidmaatschappen met echte prijzen.", "punten": ["8 toestellen, 10 cardioapparaten", "Echte review", "Lidmaatschap vanaf €32,95"]},
+  {"ref": "M05", "type": "Momenten van de dag", "onderwerp": "Sport wanneer het jou uitkomt", "kop": "Sport wanneer het jou uitkomt.", "tekst": "Een 24/7-mail: een dag bij DioFit in vier blokken, met wanneer er begeleiding is, een review, de trainingsruimtes en karate op dinsdag en vrijdag.", "punten": ["Een dag in vier blokken", "Begeleiding 08:00 tot 12:00 en 16:00 tot 21:00", "Karate, fysio en zonnestudio"]}
+ ],
+ "refs": {"ads": ["P11", "P05", "P17", "P13", "P01", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
