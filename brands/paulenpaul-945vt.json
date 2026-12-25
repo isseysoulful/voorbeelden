@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "paulenpaul-945vt",
+ "merk": "Paul & Paul",
+ "domein": "paulenpaul.nl",
+ "lead_id": "SP-paulenpaul.nl",
+ "lane": "verbouw",
+ "accent": "#dc902f",
+ "kop": "Zes advertenties voor Paul & Paul, klaar om te testen.",
+ "kop_kort": "Paul & Paul, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Zuid-Holland die aan nieuwe kozijnen, een schuifpui of een overkapping denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Paul & Paul, drie showrooms waar alles op ware grootte staat, eigen opgeleide monteurs en projecten als de poldervilla in Reeuwijk: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showrooms",
+ "product": {"naam": "Kozijnen, zonwering en overkappingen van Paul & Paul", "tekst": "Dezelfde drie showrooms, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu vooral één boodschap, 'Kom langs in de showroom'. Jullie projecten en de mensen achter Paul & Paul zag ik nog niet terug in de advertenties.",
+ "waarom_jullie": "Sinds 2002 in kozijnen, deuren, schuifpuien, zonwering en overkappingen, met drie showrooms in Bergschenhoek, Krimpen aan den IJssel en Alphen aan den Rijn, A-merken als Profel, Brustor, ROMA en Unilux en eigen, opgeleide monteurs.",
+ "kans": "Kozijnen of een overkapping kies je niet in één avond. Advertenties met jullie echte projecten houden Paul & Paul in beeld tot iemand gaat kiezen, en een nieuwsbrief kan oriënteerders meenemen tot ze een showroomafspraak maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Meer thuis, ook buiten.", "invalshoek": "het gevoel", "vraag": "Hoe voelt zo'n overkapping eigenlijk?", "waarom": "Jullie eigen 'Meer thuis' als grote kop over de terrasoverkapping aan het water bij de poldervilla in Reeuwijk. Eén beeld, één gevoel."},
+  {"fase": "TOF", "ref": "P12", "titel": "Kies geen kozijnen. Tenzij...", "invalshoek": "de omkering", "vraag": "Waarom niet gewoon online kiezen?", "waarom": "Een kop die even doet schrikken en dan de showroom als voorwaarde noemt: eerst op ware grootte zien en uitproberen. Met jullie eigen 'de koffie staat klaar'."},
+  {"fase": "MOF", "ref": "P02", "titel": "Contrast dat klopt.", "invalshoek": "het detail", "vraag": "Hoe ziet het er bij een echt huis uit?", "waarom": "Lijntjes naar rieten dak, donkere kozijnen en witte steen bij de villa aan het water, precies zoals jullie het project zelf beschrijven."},
+  {"fase": "MOF", "ref": "P15", "titel": "Dit of dat?", "invalshoek": "vergelijken", "vraag": "Waarom zou ik naar de showroom gaan als ik online kan kijken?", "waarom": "Een tweedeling: kozijnen kiezen vanaf een scherm of alles op ware grootte zien en uitproberen, met jullie showroomfoto op de naad."},
+  {"fase": "BOF", "ref": "P01", "titel": "Hier staat het allemaal.", "invalshoek": "de drempel", "vraag": "Waar moet ik heen, en wanneer kan ik langs?", "waarom": "De showroom in Bergschenhoek met handgeschreven pijltjes naar het adres en de zaterdag-openingstijden. Maakt de stap naar een bezoek klein."},
+  {"fase": "BOF", "ref": "P06", "titel": "Van eerste idee tot de laatste schroef.", "invalshoek": "zekerheid", "vraag": "Wie doet wat, en kan ik erop vertrouwen?", "waarom": "Vier zekerheden als lijstje: gratis adviesgesprek, A-merken, eigen opgeleide monteurs en sinds 2002. Met jullie eigen zin als kop en de monteurs aan het werk."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Projecten", "onderwerp": "Meer thuis, project voor project", "kop": "Meer thuis, project voor project", "tekst": "Een mail als een tijdschrift: de poldervilla in Reeuwijk, de villa aan het water en de kubistische villa, elk met een eigen foto en jullie eigen uitleg, daarna de uitnodiging voor de showroom.", "punten": ["Drie projecten uitgelicht", "In jullie eigen woorden", "Afsluiter: alles op ware grootte"]},
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Zo kies je kozijnen die bij je huis passen", "kop": "Zo kies je kozijnen die bij je huis passen.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: waarom je beter in de showroom kiest, vier redenen als iconen en een uitnodiging om met Bas en het team te kijken wat past.", "punten": ["Gratis advies, A-merken, eigen monteurs", "Samen kijken wat past", "Schuifpui en overkapping als inspiratie"]}
+ ],
+ "refs": {"ads": ["P33", "P12", "P02", "P15", "P01", "P06"], "mails": ["M02", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
