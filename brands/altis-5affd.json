@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "altis-5affd",
+ "merk": "Altis Keukens",
+ "domein": "altiskeukens.nl",
+ "lead_id": "SP-altiskeukens.nl",
+ "lane": "verbouw",
+ "accent": "#007a5c",
+ "kop": "Zes advertenties voor Altis Keukens, klaar om te testen.",
+ "kop_kort": "Altis Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Oss die aan een nieuwe keuken denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Altis Keukens, zestig complete keukenopstellingen, adviseurs die gemiddeld twintig jaar in het vak zitten, eigen monteurs en meteen de juiste prijs zonder kortingencircus: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Keukens van de Woonboulevard Oss",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie adverteerden dit jaar op Meta (showroomsale, Quooker, inspiratie), nu staat er niets actief. Op de site vond ik geen Meta-pixel en geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een Brabants familiebedrijf op de Woonboulevard Oss sinds 2000, met zestig keukenopstellingen, eigen monteurs en alleen A-merken.",
+ "kans": "Een keuken kies je niet in een week: zes verschillende redenen en een nieuwsbrief houden jullie in beeld bij mensen die nog oriënteren, tot ze een afspraak in de showroom maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Zestig keukens onder één dak.", "invalshoek": "groot aanbod", "vraag": "Waar kan ik veel keukens zien?", "waarom": "Een van jullie showroomkeukens over het hele beeld, met het getal dat jullie site zelf noemt: zestig complete opstellingen."},
+  {"fase": "TOF", "ref": "N06", "titel": "Kortingencircus? Doen we niet.", "invalshoek": "tegendraads", "vraag": "Waarom Altis?", "waarom": "Een notitie in telefoonstijl met jullie eigen standpunt: meteen de juiste prijs in een transparante offerte, met een foto van een adviesgesprek."},
+  {"fase": "MOF", "ref": "N09", "titel": "Eigen monteurs.", "invalshoek": "mensen achter het werk", "vraag": "Wie plaatst mijn keuken?", "waarom": "Jullie eigen monteurs in beeld, met de belofte van jullie site: ze gaan pas weg als u tevreden bent."},
+  {"fase": "MOF", "ref": "N13", "titel": "Zo gaat het bij Altis.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat dat?", "waarom": "Vier geeltjes rond een showroomfoto met de stappen van jullie werkwijze, van rondje showroom tot eerlijke offerte."},
+  {"fase": "BOF", "ref": "N10", "titel": "Kom langs in Oss.", "invalshoek": "drempel weg", "vraag": "Wat als ik langskom?", "waarom": "Drie knoppen zoals in een app: gratis advies, gratis parkeren en ook op zondag open."},
+  {"fase": "BOF", "ref": "N17", "titel": "Tot uw keuken kookklaar is.", "invalshoek": "zekerheid", "vraag": "Waar ben ik aan toe?", "waarom": "Drie keukens in bogen met alleen A-merken en alles van inmeten tot oplevering, en een knop voor een afspraak."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M08", "type": "Welkom", "onderwerp": "Welkom bij Altis Keukens", "kop": "Welkom bij Altis Keukens", "tekst": "Een welkomstmail met een korte brief over waarom jullie geen kortingen strooien, de eigen monteurs en de A-merken.", "punten": ["Meteen de juiste prijs", "Trots op onze monteurs", "Alleen A-merken"]},
+  {"ref": "M12", "type": "Werkwijze", "onderwerp": "Van eerste rondje tot kookklare keuken", "kop": "Van eerste rondje tot kookklare keuken", "tekst": "Een mail die jullie werkwijze in vijf stappen laat zien, met de showroomkeukens als buitenkansje en gratis advies.", "punten": ["Onze werkwijze", "Showroomkeukens", "Gratis advies"]}
+ ],
+ "refs": {"ads": ["P33", "P09", "P34", "P10", "P06", "P22"], "mails": ["M08", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

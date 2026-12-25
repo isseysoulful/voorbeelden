@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "delangekeukens-bd5by",
+ "merk": "De Lange Keukens",
+ "domein": "delangekeukens.nl",
+ "lead_id": "SP-delangekeukens.nl",
+ "lane": "verbouw",
+ "accent": "#1c3540",
+ "kop": "Zes advertenties voor De Lange Keukens, klaar om te testen.",
+ "kop_kort": "De Lange Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Ommen die aan een nieuwe keuken denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team De Lange Keukens, meer dan 40 complete keukenopstellingen in Ommen, ruim 25 jaar familiebedrijf en een duidelijk verhaal over eerlijke vaste prijzen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken denken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens van De Lange Keukens", "tekst": "Dezelfde showroom aan de Eskampweg, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één actieve advertentie van jullie, terwijl jullie keukens door heel Nederland leveren. Op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Al meer dan 25 jaar een familiebedrijf in Ommen, met meer dan 40 complete keukenopstellingen, eerlijke vaste prijzen zonder kortingsacties en een totaalservice van het afvoeren van de oude keuken tot stukadoor en schilder.",
+ "kans": "Een keuken kies je niet in één avond. Advertenties richting een showroomafspraak houden De Lange Keukens in beeld tot iemand gaat kiezen, en een nieuwsbrief kan oriënteerders op de hoogte houden van nieuwe showroomaanbiedingen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Meer dan 40 keukens om in rond te lopen.", "invalshoek": "het gevoel", "vraag": "Waar kan ik veel keukens in het echt zien?", "waarom": "Een showroomfoto over het hele beeld met jullie wildrek, en de meer dan 40 opstellingen uit jullie Over ons-pagina als kop."},
+  {"fase": "TOF", "ref": "P13", "titel": "25+ jaar. Begonnen door Dick en Gery de Lange.", "invalshoek": "de makers", "vraag": "Wie zitten er achter dit bedrijf?", "waarom": "Eén groot getal met jullie eigen verhaal: ruim 25 jaar, begonnen door Dick en Gery, nu een familiebedrijf, met een landelijke showroomkeuken eronder."},
+  {"fase": "MOF", "ref": "P10", "titel": "Zo komt uw keuken er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het kopen van een keuken bij hen?", "waarom": "Vier plakbriefjes rond een foto met stalen en een kop koffie: online een afspraak plannen, de vragenlijst vooraf, samen om de tafel en de montage."},
+  {"fase": "MOF", "ref": "P17", "titel": "Landelijk of modern?", "invalshoek": "vergelijken", "vraag": "Hebben ze mijn stijl?", "waarom": "Twee cirkels met jullie grote landelijke collectie en de unieke moderne keukens, met een kookeiland uit de showroom in het midden."},
+  {"fase": "BOF", "ref": "P01", "titel": "Ook wat er omheen zit, regelen wij.", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf een loodgieter en stukadoor regelen?", "waarom": "Handgeschreven pijlen over een showroomkeuken: oude keuken afgevoerd, leidingwerk, stukadoor en schilder, ervaren monteurs. Dat is jullie totaalservice."},
+  {"fase": "BOF", "ref": "P09", "titel": "Showroomkeukens met korting", "invalshoek": "een goede deal", "vraag": "Kan ik ergens scherp een complete keuken kopen?", "waarom": "Een notitie met drie showroomaanbiedingen die nu op jullie site staan, inclusief garantie en service, met de foto van de industriële eiken keuken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Eindelijk de keuken die u zocht", "kop": "Eindelijk de keuken die u zocht.", "tekst": "Een welkomstmail die opent met grote letters en een showroomkeuken, met waarom klanten voor jullie kiezen, een review, de afspraak aan tafel en de handgemaakte elementen.", "punten": ["Eerlijk advies en eerlijke vaste prijzen", "Samen om de tafel", "Handgemaakt: wildrekken en schouwen"]},
+  {"ref": "M05", "type": "Collectie en aanbiedingen", "onderwerp": "Welke stijl past bij u?", "kop": "Welke stijl past bij u?", "tekst": "Een mail met vier stijlen uit de showroom als raster en twee showroomkeukens die nu met korting te koop zijn.", "punten": ["Landelijk, greeploos, klassiek, modern", "Nu als showroomaanbieding", "Inclusief garantie en service"]}
+ ],
+ "refs": {"ads": ["P33", "P13", "P10", "P17", "P01", "P09"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
