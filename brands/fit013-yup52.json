@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "fit013-yup52",
+ "merk": "Fit 013",
+ "domein": "fit013.nl",
+ "lead_id": "SP-fit013.nl",
+ "lane": "fitness",
+ "accent": "#ffbf00",
+ "kop": "Zes advertenties voor Fit 013, klaar om te testen.",
+ "kop_kort": "Fit 013 in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Tilburg Noord, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Fit 013, wat opvalt op jullie site is de combinatie van ervaring en aandacht: sinds 1990 bezig, nu in Tilburg Noord, 24/7 open, alles van Milon tot small group onder één dak, en elk nieuw lid begint met een gratis motivatieplan van 12 weken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club aan de Von Suppéstraat",
+ "product": {
+  "naam": "Fit 013",
+  "tekst": "Dezelfde club in Tilburg Noord, zes verschillende redenen om een proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een premium club in Tilburg Noord, sinds 1990 bezig en na 32 jaar in de gemeente Heusden nu aan de Von Suppéstraat, met fitness, Milon, small group training, personal training en InBody Healthscans, 24/7 toegankelijk.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dat jullie net één advertentie zijn gestart, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari een drukke instapmaand is en jullie een proefles van een dag hebben.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P04", "titel": "Krachtig naar de tachtig", "invalshoek": "jullie missie", "vraag": "Waarom zou ik nu beginnen?", "waarom": "Jullie missie als een balk die van vandaag naar tachtig loopt, over een foto van jullie eigen bankdrukstation."},
+  {"fase": "TOF", "ref": "P22", "titel": "24/7 open. Jij kiest wanneer.", "invalshoek": "gemak", "vraag": "Past dit in mijn week?", "waarom": "Drie bogen met jullie loopbanden, dumbbells en halterbank, en de begeleiding tijdens de bemande uren eronder."},
+  {"fase": "MOF", "ref": "P02", "titel": "Alles onder één dak", "invalshoek": "het complete aanbod", "vraag": "Wat kan ik er allemaal doen?", "waarom": "Een foto uit de club met lijntjes naar fitness, Milon, InBody Healthscan en small group met maximaal tien personen."},
+  {"fase": "MOF", "ref": "P12", "titel": "Word geen lid, tenzij", "invalshoek": "hoe het werkt", "vraag": "Word ik niet gewoon aan mijn lot overgelaten?", "waarom": "Een omgekeerde kop die eindigt bij het gratis motivatieplan van 12 weken: healthcheck met InBody, sportplan, evaluaties en een weegmoment."},
+  {"fase": "BOF", "ref": "P06", "titel": "Eerst een dag proberen?", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "De proefles als focusmodi op een telefoon: één dag, een vriend of vriendin mag mee, helemaal vrijblijvend."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kies je lidmaatschap", "invalshoek": "prijs en keuze", "vraag": "Wat kost het?", "waarom": "Jullie bus met 'sinds 1990' boven de drie lidmaatschappen per 4 weken, met Fit for Life als meest populair."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Seizoenskop met aanbod", "onderwerp": "Nieuw jaar, jouw ritme", "kop": "Nieuw jaar, jouw ritme.", "tekst": "Een januarimail met grote kop en vier tegels voor fitness, small group, Milon en personal training, met jullie cijfers eronder.", "punten": ["Fitness en small group vanaf € 45 per 4 weken", "Milon en personal training", "24/7, sinds 1990, 12 weken plan"]},
+  {"ref": "M08", "type": "Verhaal van de club", "onderwerp": "Sinds 1990, nu in Tilburg Noord", "kop": "Komen, zien en verbaasd zijn.", "tekst": "Een brief van het team over 32 jaar Heusden en de stap naar Tilburg Noord, met het motivatieplan en de proefles als afsluiter.", "punten": ["Jullie verhaal in jullie woorden", "Gratis motivatieplan van 12 weken", "Proefles voor één dag"]}
+ ],
+ "refs": {"ads": ["P04", "P22", "P02", "P12", "P06", "P23"], "mails": ["M12", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
