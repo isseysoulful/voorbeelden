@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "deza-35n8e",
+ "merk": "DEZA Kozijnen",
+ "domein": "deza.nl",
+ "lead_id": "SP-deza.nl",
+ "lane": "verbouw",
+ "accent": "#454545",
+ "kop": "Zes advertenties voor DEZA Kozijnen, klaar om te testen.",
+ "kop_kort": "DEZA Kozijnen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Heerhugowaard die aan nieuwe kozijnen denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team DEZA Kozijnen, een eigen team van adviseurs en monteurs, 15 jaar garantie en een showroom vol echte projecten uit de regio: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan nieuwe kozijnen denken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kozijnen",
+ "product": {
+  "naam": "Kozijnen van DEZA Kozijnen",
+  "tekst": "Dezelfde kozijnen en dezelfde showroom aan de Foxtrot, zes verschillende redenen om contact op te nemen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  6
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 25 actieve advertenties van jullie, allemaal met dezelfde boodschap over subsidie op kunststof kozijnen. Jullie team, de showroom en de projecten uit de regio komen er niet in voor. Op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Al sinds 2000 een familiebedrijf in Heerhugowaard, met eigen adviseurs en monteurs onder VKG Keurmerk, 15 jaar garantie op kunststof kozijnen, ramen, deuren en schuifpuien, en een showroom waar alle producten op ware grootte staan.",
+ "kans": "Nieuwe kozijnen kies je niet in één avond. Naast de subsidie-advertenties kunnen advertenties met jullie team, werkwijze en projecten iemand richting een showroomafspraak brengen, en een nieuwsbrief houdt mensen die een offerte aanvroegen op de hoogte tot ze beslissen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P33",
+   "titel": "Van adviseur tot monteur: één team.",
+   "invalshoek": "de makers",
+   "vraag": "Wie komt er eigenlijk bij mij thuis?",
+   "waarom": "Jullie teamfoto voor het pand over het hele beeld: adviseurs en monteurs in DEZA-kleding, al sinds 2000 vanuit Heerhugowaard."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P13",
+   "titel": "15 jaar garantie.",
+   "invalshoek": "zekerheid",
+   "vraag": "Hoe lang heb ik er plezier van?",
+   "waarom": "Eén groot getal: 15 jaar garantie op kunststof kozijnen, ramen, deuren en schuifpuien, met jullie eigen monteurs in een raamkozijn eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P10",
+   "titel": "Van advies tot montage.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat zo'n traject?",
+   "waarom": "Vier plakbriefjes rond een foto van een adviesgesprek, met de stappen uit jullie werkwijze: advies, inmeten, productie in Noord-Holland en montage door het eigen team."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P17",
+   "titel": "Kunststof dat lijkt op hout.",
+   "invalshoek": "vergelijken",
+   "vraag": "Ziet kunststof er niet goedkoop uit?",
+   "waarom": "Twee cirkels met Schüco-profielen en maatwerk, met een referentiedeur in het midden: jullie kozijnen zijn amper van hout te onderscheiden."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P01",
+   "titel": "Alles op ware grootte in onze showroom.",
+   "invalshoek": "zelf zien",
+   "vraag": "Waar kan ik het in het echt bekijken?",
+   "waarom": "Handgeschreven pijlen over een foto van jullie showroom: voordeuren, schuifpuien, ramen en kozijnen, en advies aan tafel."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P09",
+   "titel": "Plan in januari uw adviesgesprek",
+   "invalshoek": "de volgende stap",
+   "vraag": "Wat gebeurt er als ik een afspraak maak?",
+   "waarom": "Een notitie voor januari met wat een afspraak oplevert: advies in de showroom of thuis, een vrijblijvende offerte na inmeten en 15 jaar garantie, met Martijn en Melinda bij de deur."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Nieuwe kozijnen, één vast team",
+   "kop": "Nieuwe kozijnen, één vast team.",
+   "tekst": "Een welkomstmail die opent met grote letters en jullie monteurs aan het werk, met waarom klanten voor DEZA kiezen, advies aan tafel, de vtwonen-metamorfose en de gewilde producten.",
+   "punten": [
+    "Eigen monteurs onder VKG Keurmerk",
+    "15 jaar garantie",
+    "Samen aan tafel in de showroom"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Referenties",
+   "onderwerp": "Binnenkijken bij onze klanten",
+   "kop": "Binnenkijken bij onze klanten",
+   "tekst": "Een mail met vier projecten uit de regio als raster en hoe jullie werken, van showroom tot montage.",
+   "punten": [
+    "Hoorn, Heerhugowaard, Alkmaar, Hensbroek",
+    "Showroom op ware grootte",
+    "Montage door het eigen team"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P13",
+   "P10",
+   "P17",
+   "P01",
+   "P09"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
