@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "kloostermankeu-5nv3j",
+ "merk": "Kloosterman Keukens & Badkamers",
+ "domein": "kloostermankeukens.nl",
+ "lead_id": "SP-kloostermankeukens.nl",
+ "lane": "verbouw",
+ "accent": "#00253e",
+ "kop": "Zes advertenties voor Kloosterman Keukens & Badkamers, klaar om te testen.",
+ "kop_kort": "Kloosterman, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in het Gooi en omgeving die aan een nieuwe keuken of badkamer denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Kloosterman, ruim veertig jaar familiebedrijf, een 9.7 uit 337 beoordelingen en alles geregeld van ontwerp tot aansluiten: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken of badkamer denken, met foto's uit jullie eigen inspiratiegalerij. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens en badkamers van Kloosterman", "tekst": "Dezelfde showroom aan de Ambachtsweg in Huizen, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan actieve advertenties van jullie met titels als Laat u inspireren en Maak een afspraak, maar jullie 9.7 uit 337 beoordelingen zag ik er niet in terug. Op de site zag ik een magazine per post, maar geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Ruim veertig jaar familiebedrijf, begonnen in Bussum, nu met een showroom vol keukens en badkamers in Huizen. Eén prijs vooraf, alles geregeld van ontwerp in 3D tot stucwerk en aansluiten, en een 9.7 gemiddeld uit 337 beoordelingen.",
+ "kans": "Een keuken of badkamer kies je niet in één avond. Advertenties met jullie beoordelingen en totaalaanpak houden Kloosterman in beeld tot iemand gaat kiezen, en een e-mailversie van het magazine kan oriënteerders op de hoogte houden van nieuwe projecten en showroomaanbiedingen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "40+ jaar familiebedrijf, van Bussum naar Huizen.", "invalshoek": "de makers", "vraag": "Wie zitten er achter dit bedrijf?", "waarom": "Eén groot getal met jullie eigen verhaal: begonnen door vader Kloosterman in Bussum, nu een showroom in Huizen, over een handgemaakte keuken uit jullie galerij."},
+  {"fase": "TOF", "ref": "P10", "titel": "Een keuken kies je niet van een plaatje.", "invalshoek": "het gevoel", "vraag": "Waar kan ik alle stijlen in het echt zien?", "waarom": "Drie plakbriefjes rond een landelijke keuken uit Laren: alle stijlen onder één dak, ook zonder afspraak welkom en eerst in 3D zien hoe het wordt."},
+  {"fase": "MOF", "ref": "P09", "titel": "Wat wij voor u regelen", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf een stukadoor en loodgieter zoeken?", "waarom": "Een notitie met jullie stappen uit Alles geregeld door Kloosterman: ontwerp, inmeten, slopen en stucen, leidingwerk, schilderen en aansluiten."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo gaat het bij Kloosterman", "invalshoek": "hoe het werkt", "vraag": "Hoe verloopt zo'n traject?", "waarom": "Drie meldingen op een vergrendelscherm: het ontwerp in 3D, het inmeten bij u thuis en jullie één prijs vooraf, zonder meerprijzen."},
+  {"fase": "BOF", "ref": "P01", "titel": "Uw badkamer, van A tot Z", "invalshoek": "de ruimte zelf", "vraag": "Doen ze ook badkamers helemaal?", "waarom": "Handgeschreven pijlen over een badkamer uit jullie galerij, met wat jullie regelen en jullie 9.7 uit 337 beoordelingen eronder."},
+  {"fase": "BOF", "ref": "P17", "titel": "Showroomkeukens met korting", "invalshoek": "een goede deal", "vraag": "Kan ik ergens scherp een keuken kopen?", "waarom": "Twee cirkels: uit jullie showroom en tot wel 60% korting, zoals op jullie pagina met showroomaanbiedingen staat."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Uw droomkeuken begint aan onze tafel", "kop": "Uw droomkeuken begint aan onze tafel.", "tekst": "Een welkomstmail die opent met grote letters en jullie showroom bij avond, met de handgemaakte keukens, alles geregeld door Kloosterman en een project uit Naarden.", "punten": ["Ontwerp aan tafel, in 3D", "Al 30 jaar handgemaakte keukens", "Eén prijs, geen meerprijzen"]},
+  {"ref": "M05", "type": "Stijlen en aanbiedingen", "onderwerp": "Welke stijl past bij u?", "kop": "Welke stijl past bij u?", "tekst": "Een mail met vier stijlen uit jullie projecten als raster en de showroomkeukens die nu met korting weg mogen.", "punten": ["Landelijk, klassiek, modern, handgemaakt", "Tot wel 60% korting op showroomkeukens", "Met én zonder afspraak welkom"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
