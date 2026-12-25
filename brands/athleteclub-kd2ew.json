@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "athleteclub-kd2ew",
+ "merk": "Athlete Club",
+ "domein": "athleteclub.nl",
+ "lead_id": "SP-athleteclub.nl",
+ "lane": "fitness",
+ "accent": "#1f4c95",
+ "kop": "Zes advertenties voor Athlete Club, klaar om te testen.",
+ "kop_kort": "Athlete Club in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Veendam, gemaakt met jullie eigen clubfoto's en de informatie van jullie site.",
+ "noot": "Hoi team Athlete Club, wat opvalt op jullie site is hoe breed de club is: EGYM, fitness, vechtsport en training voor 50-plussers, van 8 tot 80+, en altijd met een gediplomeerde trainer erbij. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club aan de Transportweg in Veendam",
+ "product": {
+  "naam": "Athlete Club",
+  "tekst": "Dezelfde club, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Sinds 2015 een sportclub in Veendam met EGYM, fitness, vechtsport en personal training onder één dak, zeven dagen per week open en een gediplomeerd team dat iedereen begeleidt, van 8 tot 80+.",
+ "kans": "Jullie adverteren zelf met gratis proeflessen, maar op de homepage zag ik geen Meta-pixel en geen aanmelding voor een nieuwsbrief. Mensen die een proefles aanvragen of op een advertentie klikken zijn zo lastig terug te vinden en op te volgen. Met een paar vaste mails en advertenties met verschillende invalshoeken haal je meer uit dezelfde proeflessen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "30 minuten, je hele lichaam getraind", "invalshoek": "het gevoel", "vraag": "Heb ik hier wel tijd voor?", "waarom": "De 30 minuten van EGYM als één groot getal over een foto van een toestel in jullie zaal: kort, compleet en vanzelf ingesteld."},
+  {"fase": "TOF", "ref": "P10", "titel": "Geen idee waar je moet beginnen?", "invalshoek": "probleem en oplossing", "vraag": "Is dit iets voor een beginner?", "waarom": "De twijfel van iemand die nog nooit gesport heeft als kop, met briefjes uit jullie eigen tekst rond een foto van een trainer met een lid."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo begin je bij Athlete Club", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik me aanmeld?", "waarom": "Jullie drie stappen, kennismaking, intake en aan de slag, als meldingen op een telefoon over een foto uit de vechtsportzaal."},
+  {"fase": "MOF", "ref": "P11", "titel": "Zelf je stoel instellen? Gewoon trainen.", "invalshoek": "vergelijken", "vraag": "Wat is er anders aan EGYM?", "waarom": "Wat je bij gewone toestellen zelf moet doen, doorgestreept, en wat EGYM voor je regelt, met het scherm van een toestel eronder."},
+  {"fase": "BOF", "ref": "P09", "titel": "Eerst voelen, dan pas beslissen", "invalshoek": "zekerheid", "vraag": "Moet ik me meteen vastleggen?", "waarom": "De gratis proefles en de rondleiding als notitie op de telefoon, met een van jullie trainers in beeld."},
+  {"fase": "BOF", "ref": "P01", "titel": "Welk lidmaatschap past bij jou?", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Vier echte prijzen van jullie site als labels op een foto van de krachtzone: Premium Fit, jeugd, junior vechtsport en personal training."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met prijslijst", "onderwerp": "Van je eerste training tot je doel", "kop": "Van je eerste training tot je doel.", "tekst": "Een welkomstmail met jullie belofte als grote kop, vier lidmaatschappen met echte prijzen en de InBody-scan die elke 12 weken laat zien hoe je ervoor staat.", "punten": ["Vier lidmaatschappen met prijs", "Sinds 2015 in Veendam", "Elke 12 weken een InBody-scan"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Athlete Club", "kop": "Jouw week bij Athlete Club.", "tekst": "Een mail die laat zien hoe de club in een week past, van half acht voor je werk tot het weekend, met EGYM, vechtsport en training voor 50-plussers.", "punten": ["Open vanaf 7.30", "EGYM in 30 minuten", "Ook in het weekend open"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P05", "P11", "P09", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
