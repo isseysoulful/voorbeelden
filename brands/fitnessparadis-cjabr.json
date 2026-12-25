@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "fitnessparadis-cjabr",
+ "merk": "Fitness Paradise",
+ "domein": "fitnessparadise.nl",
+ "lead_id": "SP-fitnessparadise.nl",
+ "lane": "fitness",
+ "accent": "#d61016",
+ "kop": "Zes advertenties voor Fitness Paradise, klaar om te testen.",
+ "kop_kort": "Fitness Paradise in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in de Hoeksche Waard, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Fitness Paradise, wat opvalt op jullie site is hoe breed het is: al meer dan 23 jaar een begrip in de Hoeksche Waard, een fysiotherapeut in het pand, HYROX, zeven dagen per week groepslessen en een gratis proefweek. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Prinses Irenestraat",
+ "product": {
+  "naam": "Fitness Paradise",
+  "tekst": "Dezelfde sportschool in Oud-Beijerland, zes verschillende redenen om de gratis proefweek te proberen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sport-medisch fitnesscentrum in Oud-Beijerland, al meer dan 23 jaar, met gediplomeerde trainers, een fysiotherapeut in het pand, Official HYROX Gym en groepslessen zeven dagen per week.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik één actieve advertentie, en op de site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen een drukke instapmaand is en jullie een gratis proefweek hebben.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P11", "titel": "Ik begin deze week", "invalshoek": "probleem en oplossing", "vraag": "Waarom zou ik niet wachten tot januari?", "waarom": "Het bekende uitstelgedrag doorgestreept, met een handgeschreven 'Ik begin deze week' en jullie spinningzaal eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Een sportieve familie, van jong tot oud", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen woorden over de sportieve familie, met een groepsles en briefjes over koffie na de ochtendtraining, de sauna, 65+ lessen en de fysio in het pand."},
+  {"fase": "MOF", "ref": "P13", "titel": "23+ jaar een begrip in de Hoeksche Waard", "invalshoek": "transparantie", "vraag": "Kan ik ze vertrouwen?", "waarom": "Het getal van jullie over-ons-pagina groot over de teamfoto, met de gediplomeerde trainers en het medisch trainen."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo begin je bij ons", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik begin?", "waarom": "Intake, lichaamsanalyse en trainingsschema uit jullie abonnementen als drie meldingen op een telefoon, om 07:00 als jullie opengaan."},
+  {"fase": "BOF", "ref": "P09", "titel": "Eerst 7 dagen proberen, dan pas beslissen", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "De spelregels van de gratis proefweek als notitie: een hele week zonder beperking, € 15 die verrekend wordt en zelf de startdag kiezen."},
+  {"fase": "BOF", "ref": "P01", "titel": "Alles in één abonnement", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn abonnement?", "waarom": "Een volle groepsles met twee handgeschreven pijlen naar wat in elk abonnement zit: groepslessen, sauna en koffie corner."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met abonnementen", "onderwerp": "Welkom bij Fitness Paradise", "kop": "Welkom bij Fitness Paradise.", "tekst": "Een welkomstmail voor nieuwe sporters: drie iconen (intake, fysio in het pand, Official HYROX Gym), drie abonnementsvormen en de groepslessen.", "punten": ["All in, 65+ en Junior/Student", "Intake en fysio in het pand", "Groepslessen van Spinning tot Yoga"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Fitness Paradise", "kop": "Jouw week bij Fitness Paradise.", "tekst": "Een mail over wanneer sporten past: vanaf 07:00, tot 22:00, yoga en het weekend, met jullie cijfers en HYROX.", "punten": ["Vier momenten met openingstijden", "23+, 361 en 12 in cijfers", "Official HYROX Gym"]}
+ ],
+ "refs": {"ads": ["P11", "P10", "P13", "P05", "P09", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
