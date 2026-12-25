@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "rijnlandkozijn-fdt76",
+ "merk": "Rijnland Kozijnen",
+ "domein": "rijnlandkozijnen.nl",
+ "lead_id": "SP-rijnlandkozijnen.nl",
+ "lane": "verbouw",
+ "accent": "#1B50FE",
+ "kop": "Zes advertenties voor Rijnland Kozijnen, klaar om te testen.",
+ "kop_kort": "Rijnland Kozijnen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren in de Duin- en Bollenstreek en regio Leiden die aan nieuwe kozijnen of een dakkapel denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Rijnland, een familiebedrijf dat sinds 1998 kozijnen en dakkapellen plaatst, met vaste monteurs, een showroom in Katwijk en een 9,2 uit 255 reviews: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun kozijnen nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kozijnen",
+ "product": {
+  "naam": "Kunststof kozijnen, deuren en dakkapellen uit Katwijk",
+  "tekst": "Dezelfde kozijnen en hetzelfde team, zes verschillende redenen om een showroom-afspraak te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan op dit moment geen advertenties van jullie. Op de site kun je een offerte of showroom-afspraak aanvragen, maar er is geen nieuwsbrief die mensen daarna verder helpt.",
+ "waarom_jullie": "Een familiebedrijf uit Katwijk dat sinds 1998 kunststof kozijnen, dakkapellen en gevelbekleding plaatst, met vaste teams van vakmensen werkt, het VKG-Keurmerk heeft en een showroom aan de Heerenweg.",
+ "kans": "Nieuwe kozijnen kies je niet in een opwelling: met zes verschillende redenen in beeld, en een nieuwsbrief na de offerte-aanvraag, blijven jullie in beeld tot iemand een showroom-afspraak plant.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Het ontbrekende stuk van uw huis?", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Twee puzzelstukjes: een van jullie dakkapellen en de belofte die erbij hoort, meer ruimte en daglicht op zolder. Met de vergunningsaanvraag die jullie kunnen verzorgen."},
+  {"fase": "TOF", "ref": "N01", "titel": "Echte vakmannen, die ook goed meedenken.", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Een echte review als kop boven een post met jullie project aan het water in Roelofarendsveen, in de woorden van een klant."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in een kozijn van ons?", "invalshoek": "transparantie", "vraag": "Hoe zit het in elkaar?", "waarom": "De feiten als etiket: Kömmerling K-VISION, de drie series, glad, houtnerf of mat, geen schilderwerk en profielen die 100% recyclebaar zijn."},
+  {"fase": "MOF", "ref": "N13", "titel": "Weer schilderen? Of nooit meer.", "invalshoek": "vergelijken", "vraag": "Waarom nu?", "waarom": "Nu tegenover straks: de kwast, kozijnen die er moe uitzien en kou bij het raam, naast een van jullie nieuwe kozijnen met de kleur in de folie."},
+  {"fase": "BOF", "ref": "N17", "titel": "10 jaar garantie. Zwart op wit.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Lijntjes naar wat het VKG-Keurmerk betekent: garantie op productie en montage, een waarborgfonds en jullie vaste monteurs, op een woning die jullie in Katwijk vernieuwden."},
+  {"fase": "BOF", "ref": "N13", "titel": "Koop geen kozijnen.", "invalshoek": "eerst zien", "vraag": "Wat is de volgende stap?", "waarom": "Een omgekeerde kop met een voorwaarde: tenzij u ze eerst in het echt hebt gezien. Met jullie showroom in Katwijk, vrijblijvend en kosteloos."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Zo gaat een afspraak in onze showroom", "kop": "Zo gaat een afspraak in onze showroom", "tekst": "Een welkomstmail voor wie een offerte aanvroeg: in vier stappen van kennismaken tot inmeten, met jullie vaste monteurs en de belangrijkste feiten.", "punten": ["Vier stappen, van showroom tot inmeten", "Vaste monteurs", "Ook voor uw dakkapel"]},
+  {"ref": "M02", "type": "Inspiratie", "onderwerp": "Kunstenaars met kunststof", "kop": "Kunstenaars met kunststof", "tekst": "Een redactionele mail met een paar van jullie projecten in de regio, van Katwijk tot Roelofarendsveen, en de uitnodiging om de materialen zelf te komen zien.", "punten": ["Projecten in Katwijk en Noordwijkerhout", "Meer uit de regio", "Eerst een prijsindicatie"]}
+ ],
+ "refs": {"ads": ["P18", "P08", "P27", "P16", "P02", "P12"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

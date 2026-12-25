@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "orthovenray-pu4mn",
+ "merk": "Orthodontistenpraktijk Venray",
+ "domein": "orthovenray.nl",
+ "lead_id": "SP-orthovenray.nl",
+ "lane": "diensten",
+ "accent": "#5f7268",
+ "kop": "Zes advertenties voor Orthodontistenpraktijk Venray, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor één familiepraktijk in Venray en Horst.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Orthodontistenpraktijk Venray, sinds 1990 een familiepraktijk met vier orthodontisten, sinds april 2023 ook in Horst, zonder wachtlijst en zonder verwijzing nodig. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Orthodontistenpraktijk Venray en Horst",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, terwijl jullie met twee praktijken nieuwe patiënten aannemen zonder wachtlijst.",
+ "waarom_jullie": "Sinds 1990 een familiepraktijk met vier orthodontisten uit één familie, sinds april 2023 ook in Horst, geen wachtlijst, geen verwijzing nodig en altijd gezien door een van de orthodontisten zelf.",
+ "kans": "Op orthovenray.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: een welkomstmail en advertenties rond aligners, volwassenen en de praktijk in Horst kunnen meer nieuwe patiënten laten kennismaken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Een familiepraktijk voor jong en oud.", "invalshoek": "de makers", "vraag": "Wie zitten er achter de praktijk?",
+   "waarom": "Jullie eigen gevelbord met een label: vier orthodontisten uit één familie, sinds 1990, in Venray en Horst. Een warm eerste beeld."},
+  {"fase": "TOF", "ref": "N03", "titel": "Blokbeugel, verleden tijd.", "invalshoek": "probleem en oplossing", "vraag": "Moet het per se een blokbeugel zijn?",
+   "waarom": "Jullie eigen zin van de site, doorgestreept en vervangen: aligners met elke week een nieuw bitje, ook voor jongeren."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo verloopt uw behandeling.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik me aanmeld?",
+   "waarom": "Jullie vier stappen als rij focusmodi op een foto uit de behandelzaal, met de belofte dat altijd een orthodontist zelf kijkt."},
+  {"fase": "MOF", "ref": "N09", "titel": "Eerst goed onderzoek, dan uw plan.", "invalshoek": "transparantie", "vraag": "Hoe weten jullie wat ik nodig heb?",
+   "waarom": "Lijntjes naar wat er in het onderzoek gebeurt: foto's, een digitale scan in plaats van happen, röntgen en een plan met kostenbegroting."},
+  {"fase": "BOF", "ref": "N05", "titel": "Uw vragen, ons antwoord.", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik zomaar langskomen?",
+   "waarom": "De drie vragen uit jullie FAQ naast elkaar, met het antwoord in één zin: geen verwijzing, geen wachtlijst, geen leeftijdsgrens."},
+  {"fase": "BOF", "ref": "N17", "titel": "Twee praktijken, dezelfde orthodontisten.", "invalshoek": "zekerheid", "vraag": "Kan ik ook in Horst terecht?",
+   "waarom": "Venray en Horst naast elkaar met het team op de naad: wie dichter bij Horst woont, ziet dat het dezelfde familie blijft."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom in onze familiepraktijk", "kop": "Welkom in onze familiepraktijk.",
+   "tekst": "Een welkomstmail met een grote kop: de vier orthodontisten, de cijfers van de praktijk, hoe een behandeling begint en de open praktijk.",
+   "punten": ["Vier orthodontisten, één familie", "Zo begint u", "Even kennismaken"]},
+  {"ref": "M05", "type": "Behandeling", "onderwerp": "Doorzichtige bitjes in plaats van een blokbeugel", "kop": "Doorzichtige bitjes in plaats van een blokbeugel.",
+   "tekst": "Een mail over aligners in vier stappen met foto's, van consult tot controle, en wat er voor volwassenen kan.",
+   "punten": ["Zo werkt het", "Ook voor jongeren", "Volwassen en toch een beugel?"]}
+ ],
+ "refs": {"ads": ["P24", "P11", "P06", "P02", "P16", "P15"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
