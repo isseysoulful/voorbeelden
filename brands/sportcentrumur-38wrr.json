@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "sportcentrumur-38wrr",
+ "merk": "Sportcentrum URSUS",
+ "domein": "sportcentrumursus.nl",
+ "lead_id": "SP-sportcentrumursus.nl",
+ "lane": "fitness",
+ "accent": "#1f5e8c",
+ "kop": "Zes advertenties voor Sportcentrum URSUS, klaar om te testen.",
+ "kop_kort": "URSUS in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Leeuwarden, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team URSUS, wat opvalt op jullie site: 50 jaar URSUS, in 1998 een van de eerste clubs van Nederland met BodyPump, als enige in Nederland THE TRIP en voor iedereen die begint een traject van 12 weken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcentrum aan de Leeuwerikstraat in Leeuwarden",
+ "product": {
+  "naam": "Sportcentrum URSUS",
+  "tekst": "Hetzelfde sportcentrum, zes verschillende redenen om te komen trainen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "50 jaar URSUS in Leeuwarden, in 1998 een van de eerste clubs van Nederland met BodyPump, de enige club in Nederland met THE TRIP en een begeleid traject van 12 weken voor iedereen die begint.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, en op de site geen aanmelding voor een nieuwsbrief. Juist nu lopen jullie Open Dagen en de actie met vier gratis weken, tot 18 januari.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Fiets door een andere wereld", "invalshoek": "het gevoel", "vraag": "Is sporten hier anders dan bij een gewone sportschool?", "waarom": "THE TRIP in jullie Cycling Cinema over het hele beeld: een scherm van 10 meter breed, en de enige club in Nederland waar het kan."},
+  {"fase": "TOF", "ref": "P34", "titel": "Sinds 1998 BodyPump", "invalshoek": "het verhaal van de club", "vraag": "Is dit een club met ervaring?", "waarom": "Een typografische kop met kleine foto's erin: al sinds 1998 BodyPump, als een van de eerste clubs van Nederland."},
+  {"fase": "MOF", "ref": "P05", "titel": "Niet zomaar losgelaten in de zaal", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik als ik weinig ervaring heb?", "waarom": "Jullie 12-weken traject als drie meldingen op een telefoon: plan, afspraken onderweg, schema bijgestuurd."},
+  {"fase": "MOF", "ref": "P01", "titel": "Kracht opbouwen, gecontroleerd", "invalshoek": "kenmerken", "vraag": "Wat voor apparatuur staat er?", "waarom": "Jullie eigen foto van de Artis-zaal met handgeschreven aantekeningen uit jullie eigen tekst over de apparatuur."},
+  {"fase": "BOF", "ref": "P12", "titel": "Begin niet zomaar ergens", "invalshoek": "een goede deal", "vraag": "Waarom zou ik nu lid worden?", "waarom": "Een omgekeerde kop met jullie actie van nu: wie zich tot 18 januari inschrijft, sport de eerste 4 weken gratis."},
+  {"fase": "BOF", "ref": "P02", "titel": "Open Dagen, 8 t/m 18 januari", "invalshoek": "seizoen", "vraag": "Kan ik eerst eens een les proberen?", "waarom": "De vier categorieën van jullie URSUS Bingo rond een foto van de Conquer-zaal, voor wie in januari wil beginnen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Welkom bij URSUS", "kop": "Welkom bij URSUS.", "tekst": "Een welkomstmail voor nieuwe leden: het 12-weken traject, THE TRIP, de Reformer Studio en de stappen van je start.", "punten": ["12-weken traject", "THE TRIP en Reformer Studio", "Zo gaat je start"]},
+  {"ref": "M08", "type": "Verhaal en seizoen", "onderwerp": "50 jaar URSUS", "kop": "50 jaar URSUS.", "tekst": "Het verhaal van Henk en Feiko en het krachthonk van 600 gulden, met daaronder de Open Dagen in januari en de actie van nu.", "punten": ["Het verhaal van de club", "Open Dagen 8 t/m 18 januari", "Eerste 4 weken gratis"]}
+ ],
+ "refs": {"ads": ["P33", "P34", "P05", "P01", "P12", "P02"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
