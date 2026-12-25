@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "mondzorgamster-mvcsu",
+ "merk": "Mondzorg Amsterdam",
+ "domein": "mondzorgamsterdam.nl",
+ "lead_id": "SP-mondzorgamsterdam.nl",
+ "lane": "diensten",
+ "accent": "#298683",
+ "kop": "Zes advertenties voor Mondzorg Amsterdam, klaar om te testen.",
+ "kop_kort": "Tandarts, mondhygiënist, tandprotheticus en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Mondzorg Amsterdam, sinds 1982 een praktijk in Amsterdam, nu met zeven behandelkamers aan de Postjesweg, alle disciplines onder één dak en ook op zaterdag open. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Mondzorg Amsterdam aan de Postjesweg",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan drie advertenties van jullie pagina uit mei 2026, die nu niet meer lopen. Voor een praktijk die nieuwe patiënten aanneemt, is daar nog veel ruimte.",
+ "waarom_jullie": "Sinds 1982 in Amsterdam, zeven behandelkamers met tandarts, mondhygiënist en tandprotheticus onder één dak, ook op zaterdag open, en een 4,1 van 5 uit 78 recensies op Google.",
+ "kans": "Op mondzorgamsterdam.nl zag ik geen nieuwsbrief, terwijl een kunstgebit of implantaat uit meerdere afspraken bestaat: een welkomstmail en een mail over het digitale kunstgebit houden nieuwe patiënten dichtbij.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Wie staat er voor u klaar?", "invalshoek": "de makers", "vraag": "Wie behandelt mij daar?", "waarom": "Plakbriefjes rond jullie eigen teamfoto: zes tandartsen, vier mondhygiënisten, een eigen tandprotheticus en open op zaterdag. Een gezicht bij de praktijk."},
+  {"fase": "TOF", "ref": "N01", "titel": "4,1 van 5 op Google", "invalshoek": "iemand zoals ik", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie Google-score groot in beeld, met de woorden van een patiënt die al jaren komt, naast jullie eigen wachtkamer."},
+  {"fase": "MOF", "ref": "N13", "titel": "Eén adres in plaats van drie.", "invalshoek": "vergelijken", "vraag": "Moet ik voor alles ergens anders heen?", "waarom": "Jullie balie met de MZA-letters over het hele beeld: tandarts, mondhygiënist en tandprotheticus onder één dak, zonder een andere praktijk te noemen."},
+  {"fase": "MOF", "ref": "N15", "titel": "Een nieuw kunstgebit in twee afspraken.", "invalshoek": "hoe het werkt", "vraag": "Hoe lang duurt een kunstgebit?", "waarom": "Twee meldingen op een telefoon over het digitaal ontworpen kunstgebit dat jullie aanmeten, en dat de behandeling al in twee afspraken kan."},
+  {"fase": "BOF", "ref": "N17", "titel": "U weet vooraf waar u aan toe bent.", "invalshoek": "zekerheid", "vraag": "Wat gaat het kosten?", "waarom": "Jullie gevel aan de Postjesweg met handgeschreven pijltjes, en de belofte van jullie eigen tarievenpagina: boven € 150 eerst een begroting op papier."},
+  {"fase": "BOF", "ref": "N04", "titel": "Ik schrijf me vandaag in.", "invalshoek": "herkenning", "vraag": "Nemen ze nog nieuwe patiënten aan?", "waarom": "Het voornemen dat iedereen kent, doorgestreept en vervangen door de stap: jullie nemen nog nieuwe patiënten aan, aan de balie of online."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij Mondzorg Amsterdam", "kop": "Welkom bij Mondzorg Amsterdam.", "tekst": "Een welkomstmail voor nieuwe patiënten: wat ze meenemen naar het eerste bezoek, jullie cijfers en het team.", "punten": ["Wat u meeneemt", "Sinds 1982, 7 behandelkamers", "Het team en de eigenaren"]},
+  {"ref": "M05", "type": "Kunstgebit", "onderwerp": "Een kunstgebit dat digitaal past", "kop": "Een kunstgebit dat digitaal past.", "tekst": "Een mail over het digitale kunstgebit: de vier voordelen, de vergoeding bij de tandprotheticus en implantologie als vaste oplossing.", "punten": ["Vier voordelen", "Vergoeding", "Implantologie"]}
+ ],
+ "refs": {"ads": ["P10", "P13", "P09", "P05", "P01", "P11"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

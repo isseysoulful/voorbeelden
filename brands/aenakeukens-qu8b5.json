@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "aenakeukens-qu8b5",
+ "merk": "A&A Keukens",
+ "domein": "aenakeukens.nl",
+ "lead_id": "SP-aenakeukens.nl",
+ "lane": "verbouw",
+ "accent": "#e2061c",
+ "kop": "Zes advertenties voor A&A Keukens, klaar om te testen.",
+ "kop_kort": "A&A Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Apeldoorn die aan een nieuwe keuken of een opgeknapte keuken denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team A&A Keukens, een showroom van 1.400 m² met tien opstellingen, ruim 2.000 apparaten op voorraad en 277 Google-recensies met \u201cUitstekend\u201d: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan hun keuken denken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens en apparaten van A&A Keukens", "tekst": "Dezelfde showroom aan de Kayersdijk en dezelfde monteurs, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 6],
+ "funnel_obs": "Wat ik zag: jullie adverteren via Google, maar in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie. Op de site zag ik ook geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 2002 keukenadviseur in Apeldoorn, met een showroom van 1.400 m² en tien opstellingen, ruim 2.000 apparaten op voorraad, eigen monteurs en 277 Google-recensies met \u201cUitstekend\u201d.",
+ "kans": "Een keuken kies je niet in één avond. Advertenties in de regio richting een showroomafspraak houden A&A in beeld tot iemand gaat kiezen, en omdat jullie ook apparaten, onderhoud en renovatie doen, kan een nieuwsbrief klanten van vroeger terugbrengen als hun oven of vaatwasser het opgeeft.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P29", "titel": "Van een nieuwe keuken tot alleen een nieuwe kraan.", "invalshoek": "één adres", "vraag": "Waar kan ik terecht voor alles rond mijn keuken?", "waarom": "Vier foto's uit jullie eigen fotoshoot met advies, ontwerp, montage en onderhoud, en de zin van jullie homepage eronder."},
+  {"fase": "TOF", "ref": "P34", "titel": "Kom keukens proeven.", "invalshoek": "het gevoel", "vraag": "Waar kan ik keukens in het echt zien?", "waarom": "Jullie eigen uitnodiging uit de tekst over de showroom, met kleine showroomfoto's tussen de woorden en tien opstellingen op 1.400 m² eronder."},
+  {"fase": "MOF", "ref": "P17", "titel": "Nieuwe keuken of renoveren?", "invalshoek": "eerlijk advies", "vraag": "Moet ik echt een hele nieuwe keuken?", "waarom": "Twee cirkels met nieuwe keuken en nieuw blad of frontjes: jullie site zegt dat renoveren kan volstaan als de basis goed is, en dat jullie dat samen bekijken."},
+  {"fase": "MOF", "ref": "P10", "titel": "Zo komt je keuken er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het kopen van een keuken bij hen?", "waarom": "Vier plakbriefjes rond een foto van een adviesgesprek: showroom, ontwerp met prijsopgave, inmeten bij je thuis en montage door jullie monteurs."},
+  {"fase": "BOF", "ref": "P09", "titel": "Waarom A&A Keukens?", "invalshoek": "transparantie", "vraag": "Waarom zou ik daar kopen?", "waarom": "Een notitie in de notities-app: sinds 2002, de showroom, 2.000 apparaten, de all-in service en 277 Google-recensies, met een foto van jullie pand."},
+  {"fase": "BOF", "ref": "P22", "titel": "Ruim 2.000 apparaten op voorraad.", "invalshoek": "aanbod", "vraag": "Kan ik er ook alleen een nieuw apparaat halen?", "waarom": "Drie bogen met de apparatenwand, een monteur bij een vaatwasser en de showroomkeuken, met de belofte dat jullie monteurs plaatsen en aansluiten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Kom keukens proeven", "kop": "Kom keukens proeven.", "tekst": "Een welkomstmail met de showroom, drie iconen met wat A&A anders maakt, kleuren en bladen kiezen met een adviseur, een review en twee beelden uit de showroom.", "punten": ["Sinds 2002, 2.000 apparaten, 277 recensies", "Kleuren en bladen in het echt", "Uit onze showroom"]},
+  {"ref": "M07", "type": "Voor oud-klanten", "onderwerp": "Je keuken een tweede leven", "kop": "Je keuken een tweede leven.", "tekst": "Een mail voor wie al een keuken heeft: renovatie en onderhoud als menukaart, van een nieuw blad en nieuwe frontjes tot een nieuw apparaat.", "punten": ["Nieuw blad of nieuwe frontjes", "Nieuw apparaat, geplaatst en aangesloten", "Onderhoud aan deuren, lades en blad"]}
+ ],
+ "refs": {"ads": ["P29", "P34", "P17", "P10", "P09", "P22"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
