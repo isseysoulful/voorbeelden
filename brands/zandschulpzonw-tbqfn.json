@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "zandschulpzonw-tbqfn",
+ "merk": "Zandschulp Zonwering",
+ "domein": "zandschulpzonwering.nl",
+ "lead_id": "SP-zandschulpzonwering.nl",
+ "lane": "verbouw",
+ "accent": "#F89826",
+ "kop": "Zes advertenties voor Zandschulp Zonwering, klaar om te testen.",
+ "kop_kort": "Zandschulp Zonwering, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren rond Veenendaal, Wijchen, Leusden en Lelystad die aan zonwering, screens of een overkapping denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Zandschulp, sinds 1983 een familiebedrijf, vier showrooms, eigen monteurs en een garantie waarbij onderdelen en uren voor jullie rekening zijn: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nog aan het oriënteren zijn, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vakmensen",
+ "product": {
+  "naam": "Zonwering, rolluiken, overkappingen en raamdecoratie uit Veenendaal",
+  "tekst": "Hetzelfde team en dezelfde showrooms, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties op jullie domein, en op de site geen nieuwsbrief voor mensen die nog aan het oriënteren zijn of een offerte hebben aangevraagd.",
+ "waarom_jullie": "Sinds 1983 een familiebedrijf in zonwering en raamdecoratie, met showrooms in Veenendaal, Wijchen, Leusden en Lelystad, eigen monteurs en een van de weinige HR-zonweringspecialisten in Nederland.",
+ "kans": "Jullie hebben honderden eigen projectfoto's op de site staan, maar die zie ik niet terug in advertenties. En zonder nieuwsbrief blijven jullie na een eerste bezoek of offerte niet in beeld bij wie nog twijfelt, terwijl zonwering vaak pas in het voorjaar gekocht wordt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Weer een heerlijke zomeravond",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat levert het me op?",
+   "waarom": "Een doorgestreept 'te warme' wordt 'heerlijke', boven jullie eigen foto van een gele pergolazonwering in de tuin."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Geplaatst door onze eigen monteurs",
+   "invalshoek": "de makers",
+   "vraag": "Wie zijn jullie?",
+   "waarom": "Twee meldingen op een telefoonscherm boven een foto van jullie monteur aan het werk: onderweg, en later nog steeds bereikbaar voor onderhoud."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Screens, zoals u ze wilt",
+   "invalshoek": "kenmerken",
+   "vraag": "Wat zijn de mogelijkheden?",
+   "waarom": "Een gerealiseerde screen met handgeschreven aantekeningen uit jullie eigen productpagina: windvast, verduisterend, elektrisch, ook voor de veranda."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo komt uw zonwering tot stand",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe gaat het in zijn werk?",
+   "waarom": "Een notitie met de stappen van showroom tot onderhoud, met jullie foto van een adviesgesprek aan tafel."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "1983, en nog steeds voor u klaar",
+   "invalshoek": "zekerheid",
+   "vraag": "Waarom bij Zandschulp?",
+   "waarom": "Jullie pand in Veenendaal met de bussen, het jaartal groot en de garantie zoals jullie die zelf beschrijven."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Alles onder één dak",
+   "invalshoek": "alles-in-één",
+   "vraag": "Kan ik alles bij jullie kwijt?",
+   "waarom": "Jullie showroom met plakbriefjes: zonwering en screens, rolluiken, raamdecoratie en horren, met een knop voor een showroombezoek."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkom",
+   "onderwerp": "Schaduw die past",
+   "kop": "Schaduw die past.",
+   "tekst": "Een welkomstmail met een grote kop: overkappingen en screens uit jullie eigen projecten, de bussen voor het pand en de drie dingen waar Zandschulp voor staat.",
+   "punten": [
+    "Grote kop en beeld",
+    "Twee productblokken",
+    "Familiebedrijf sinds 1983"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Zo werkt het",
+   "onderwerp": "Van showroom tot montage",
+   "kop": "In vier stappen.",
+   "tekst": "Een mail als tijdlijn: showroom, advies, montage door eigen monteurs en service, met Zandschulp in het kort in drie tegels.",
+   "punten": [
+    "Vier stappen met foto's",
+    "1983, 4 showrooms, HR-specialist",
+    "Bel of plan een afspraak"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P11",
+   "P05",
+   "P01",
+   "P09",
+   "P13",
+   "P10"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

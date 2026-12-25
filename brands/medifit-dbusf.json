@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "medifit-dbusf",
+ "merk": "Medifit Helmond",
+ "domein": "medifithelmond.nl",
+ "lead_id": "SP-medifithelmond.nl",
+ "lane": "fitness",
+ "accent": "#005BA9",
+ "kop": "Zes advertenties voor Medifit Helmond, klaar om te testen.",
+ "kop_kort": "Medifit Helmond in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Helmond, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Medifit, wat opvalt op jullie site: een sportschool die fysiotherapeuten zijn begonnen, met begeleiding door instructeurs en fysio's in de zaal, een abonnement per maand in plaats van per 4 weken en drie keer winnaar van de Dutch Fitness Awards. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Molenstraat in Helmond",
+ "product": {
+  "naam": "Medifit Helmond",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een gratis proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een fitness- en gezondheidscentrum in het centrum van Helmond, opgezet vanuit de fysiotherapie, met een schema op maat, begeleiding door instructeurs en fysiotherapeuten en winnaar van de Dutch Fitness Awards in 2019, 2020 en 2022.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van Medifit Helmond, en op de site geen aanmelding voor een nieuwsbrief. Januari is juist de maand waarin mensen een sportschool zoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Fitness, bedacht door fysiotherapeuten", "invalshoek": "het gevoel", "vraag": "Wat is dit voor sportschool?", "waarom": "Jullie ontstaansverhaal in één zin, groot over een foto van jullie eigen zaal: een sportschool die therapeuten zijn begonnen."},
+  {"fase": "TOF", "ref": "P01", "titel": "Dit team staat met je in de zaal", "invalshoek": "de makers", "vraag": "Wie helpt mij daar?", "waarom": "Jullie teamfoto met handgeschreven aantekeningen: fysiotherapeuten, gediplomeerde instructeurs, een osteopaat en een sportmasseur."},
+  {"fase": "MOF", "ref": "P02", "titel": "Dit zit in elk abonnement", "invalshoek": "transparantie", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Lijntjes naar een van jullie trainers met wat in elk abonnement zit: intake, schema op maat, begeleiding en small group training."},
+  {"fase": "MOF", "ref": "P32", "titel": "Per maand, niet per 4 weken", "invalshoek": "vergelijken", "vraag": "Hoe zit het met de kosten?", "waarom": "Twee helften naast elkaar: jullie eigen punt dat je per maand betaalt en niet per 4 weken, met de echte maandprijzen."},
+  {"fase": "BOF", "ref": "P05", "titel": "Je eerste les is gratis", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "De gratis proefles in drie stappen als meldingen op een telefoon: aanmelden, intake in de zaal, schema op maat."},
+  {"fase": "BOF", "ref": "P12", "titel": "Begin niet aan een afvalplan, tenzij", "invalshoek": "seizoen", "vraag": "Hoe hou ik het deze keer wel vol?", "waarom": "Een omgekeerde kop voor januari, met jullie eigen zin over volhouden en wat er in het BenFit-programma van 12 weken zit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Welkom bij Medifit Helmond", "kop": "Welkom bij Medifit Helmond.", "tekst": "Een welkomstmail na de aanvraag van een proefles: wat Medifit anders maakt in vier iconen, de abonnementen met prijs en de stappen om te beginnen.", "punten": ["Begeleiding door instructeurs en fysio's", "Vier abonnementen met prijs", "Zo begin je in drie stappen"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Waarom therapeuten een sportschool begonnen", "kop": "Waarom therapeuten een sportschool begonnen.", "tekst": "Een persoonlijke mail over waarom Medifit is begonnen, het gezondheidscentrum onder één dak, de drie Dutch Fitness Awards en het BenFit-programma.", "punten": ["Het verhaal achter Medifit", "Fysio, podo en logo onder één dak", "BenFit-programma vanaf € 105 per maand"]}
+ ],
+ "refs": {"ads": ["P33", "P01", "P02", "P32", "P05", "P12"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

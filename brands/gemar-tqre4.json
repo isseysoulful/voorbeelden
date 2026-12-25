@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "gemar-tqre4",
+ "merk": "Gemar Keukens",
+ "domein": "gemar.nl",
+ "lead_id": "SP-gemar.nl",
+ "lane": "verbouw",
+ "accent": "#5E7A57",
+ "kop": "Zes advertenties voor Gemar Keukens, klaar om te testen.",
+ "kop_kort": "Gemar Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Cuijk die aan een nieuwe keuken denken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Gemar, al 49 jaar een keukenzaak in Cuijk, 300 beoordelingen op Klantenvertellen met gemiddeld een 9, en klanten die voor hun derde keuken terugkomen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe keuken nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {
+  "naam": "Italiaanse keukens op maat uit Cuijk",
+  "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan alleen jullie vacature-advertenties voor een keukenadviseur, geen advertenties voor klanten. Op de site zag ik wel het Inspiratieboek, maar geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een keukenspeciaalzaak in Cuijk die al 49 jaar bestaat, gespecialiseerd in Italiaanse keukens, die alles van A tot Z regelt en op Klantenvertellen gemiddeld een 9 krijgt over 300 beoordelingen.",
+ "kans": "Jullie betalen Meta al voor werving. Met zes verschillende redenen voor klanten, en een nieuwsbrief voor wie het Inspiratieboek downloadt, blijven jullie in beeld tot iemand echt een afspraak maakt in de showroom.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Ciao, droomkeuken.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?",
+   "waarom": "Een korte woordgrap over jullie specialiteit, Italiaanse keukens, groot over een van jullie eigen projectfoto's."},
+  {"fase": "TOF", "ref": "N06", "titel": "Keukenadvies bij een kop koffie.", "invalshoek": "de maker", "vraag": "Hoe gaat dat bij hen?",
+   "waarom": "Twee meldingen op een telefoonscherm, zoals je die vlak voor je afspraak krijgt: de koffie staat klaar in de showroom. Zo voelt een bezoek aan jullie al vertrouwd."},
+  {"fase": "MOF", "ref": "N13", "titel": "Een nieuwe keuken. Hoeveel partijen bel jij?", "invalshoek": "vergelijken", "vraag": "Waarom bij hen?",
+   "waarom": "Twee kolommen naast elkaar: alles zelf regelen tegenover Gemar, dat sloop, leidingen, meterkast, stucwerk en montage van A tot Z doet. Precies zoals op jullie site."},
+  {"fase": "MOF", "ref": "N15", "titel": "Eerst bladeren, dan kiezen.", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?",
+   "waarom": "Handgeschreven pijltjes op jullie eigen foto van het Inspiratieboek met stalen: de eerste stap is gratis en zonder verplichting."},
+  {"fase": "BOF", "ref": "N12", "titel": "Koop geen keuken, tenzij je eerst de reviews leest.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?",
+   "waarom": "Een omgekeerde kop die eindigt bij jullie echte cijfers op Klantenvertellen: 300 beoordelingen, gemiddeld een 9, en 100% beveelt jullie aan."},
+  {"fase": "BOF", "ref": "N17", "titel": "Afspraak is afspraak.", "invalshoek": "zekerheid", "vraag": "Kan ik erop rekenen?",
+   "waarom": "Jullie eigen belofte als kop, met lijntjes naar wat jullie doen (thuis opmeten, op maat, plaatsing door het team) en een echte klantquote over op tijd en compleet leveren."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Jouw keuken, van A tot Z", "kop": "Jouw keuken, van A tot Z",
+   "tekst": "Een welkomstmail voor wie het Inspiratieboek downloadt: een rij met vier redenen, de twee stijlen van jullie site, een echte review en jullie pand.",
+   "punten": ["Advies, 9 gemiddeld, van A tot Z, 49 jaar", "Modern & design en landelijk", "Een echte review van Klantenvertellen"]},
+  {"ref": "M08", "type": "Verhaal", "onderwerp": "Een keuken kies je niet in een middag", "kop": "Een keuken kies je niet in een middag",
+   "tekst": "Een persoonlijke mail in briefvorm namens Marc en het team: hoe een traject bij jullie gaat, van koffie in de showroom tot meten bij de klant thuis.",
+   "punten": ["Persoonlijk, in briefvorm", "Klanten die voor keuken drie terugkomen", "Inspiratieboek en thuis meten"]}
+ ],
+ "refs": {"ads": ["P33", "P05", "P32", "P01", "P12", "P02"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

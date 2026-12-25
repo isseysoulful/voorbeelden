@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "zoldermeesters-njvcp",
+ "merk": "Zoldermeesters",
+ "domein": "zoldermeesters.nl",
+ "lead_id": "SP-zoldermeesters.nl",
+ "lane": "verbouw",
+ "accent": "#E2551F",
+ "kop": "Zes advertenties voor Zoldermeesters, klaar om te testen.",
+ "kop_kort": "Zoldermeesters in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor gezinnen die meer ruimte zoeken, gemaakt met jullie eigen projectfoto's en de informatie van jullie site.",
+ "noot": "Hoi team Zoldermeesters, wat opvalt op jullie site is hoe concreet de projecten zijn: per zolder de vierkante meters, het aantal dagen, de ruimtes en de prijs. Dat soort bewijs zie je bijna nooit in advertenties. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die het gebruiken. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde zolder",
+ "product": {
+  "naam": "Zolderverbouwing",
+  "tekst": "Dezelfde dienst, zes verschillende redenen om een adviesgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu zeven advertenties van jullie, allemaal met dezelfde boodschap 'Meer woonruimte zonder uitbouw'. De projecten met hun prijzen, de klantquote uit Etten-Leur en jullie werkwijze in drie stappen zag ik er niet in terug.",
+ "waarom_jullie": "Een team van acht vakmensen in Nieuwkuijk met ruim 25 jaar bouwervaring, dat zolders van ontwerp tot afwerking regelt, met een vaste prijs en vanaf 21 dagen klaar.",
+ "kans": "Jullie advertenties hebben nu één boodschap. Advertenties met echte projecten, prijzen en een klantquote, en een nieuwsbrief voor mensen die nog oriënteren, kunnen laten zien waarom juist jullie.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P35", "titel": "Alsof we elke avond in een hotelkamer slapen", "invalshoek": "iemand zoals ik", "vraag": "Hoe voelt zo'n zolder als hij klaar is?", "waarom": "De woorden van Steffi en Vincent uit Etten-Leur als kop, met hun privésuite die het beeld in schuift."},
+  {"fase": "TOF", "ref": "P02", "titel": "Een hotelervaring op je eigen zolder", "invalshoek": "transparantie", "vraag": "Wat kan er allemaal op een zolder?", "waarom": "Het project in Woudenberg met lijntjes naar het ligbad en de LUXboX, en wat er onder de vloer is weggewerkt."},
+  {"fase": "MOF", "ref": "P12", "titel": "Verhuis niet", "invalshoek": "vergelijken", "vraag": "Verhuizen, aanbouwen of de zolder?", "waarom": "Een omgekeerde kop met de voorwaarde eronder, uit jullie eigen site: vrijwel elke zolder is geschikt."},
+  {"fase": "MOF", "ref": "P05", "titel": "Jij kiest, wij regelen de rest", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat zo'n verbouwing in zijn werk?", "waarom": "Jullie drie stappen als meldingen op een telefoon: adviesgesprek, ontwerp met offerte, verbouwen met opleverdatum."},
+  {"fase": "BOF", "ref": "P01", "titel": "Wat kost een zolderverbouwing?", "invalshoek": "zoekvraag en antwoord", "vraag": "Wat kost het?", "waarom": "De vraag die mensen googelen, beantwoord met het project in Drunen: 80 m², 25 dagen, €79.000, en de bandbreedte van jullie site."},
+  {"fase": "BOF", "ref": "P33", "titel": "Vaste prijs. Geen verrassingen.", "invalshoek": "zekerheid", "vraag": "Valt het straks niet duurder uit?", "waarom": "Wat jullie beloven, groot over een afgeronde zolder: vaste prijs, opleverdatum vooraf en starten binnen 8 weken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Meer ruimte, zonder te verhuizen", "kop": "Meer ruimte, zonder te verhuizen.", "tekst": "Een welkomstmail voor nieuwe inschrijvers: jullie vier beloftes in een rij iconen, vier echte projecten met prijs en Charles en Sander.", "punten": ["Van A tot Z, vaste prijs", "Vier projecten met prijs", "Maak kennis met het team"]},
+  {"ref": "M08", "type": "Verhaal van de maker", "onderwerp": "Waarom wij één team houden", "kop": "Waarom wij één team houden.", "tekst": "Een persoonlijke mail uit de werkplaats over waarom één team alles regelt, met het project in Etten-Leur en de vraag om foto's van je zolder te sturen.", "punten": ["Vaste bouwteams", "Starten binnen 8 weken", "Stuur foto's van je zolder"]}
+ ],
+ "refs": {"ads": ["P35", "P02", "P12", "P05", "P01", "P33"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
