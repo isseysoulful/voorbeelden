@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "fitnessfactory-rvhyw",
+ "merk": "Fitness Factory Assen",
+ "domein": "fitnessfactoryassen.nl",
+ "lead_id": "SP-fitnessfactoryassen.nl",
+ "lane": "fitness",
+ "accent": "#E3062C",
+ "kop": "Zes advertenties voor Fitness Factory Assen, klaar om te testen.",
+ "kop_kort": "Fitness Factory Assen in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Assen, gemaakt met jullie eigen clubfoto's en de informatie van jullie site.",
+ "noot": "Hoi team Fitness Factory, wat opvalt op jullie site is hoeveel er in één club zit: sinds 1982 in Assen, 3.500 m², 24/7 open, EGYM, HYROX en kickboksen in een eigen ring, en een gratis rondleiding. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Eén club, zes redenen om langs te komen",
+ "product": {
+  "naam": "Fitness Factory Assen",
+  "tekst": "Dezelfde club aan de Marktstraat in Assen, zes verschillende redenen om een rondleiding te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "waarom_jullie": "Al 40+ jaar een begrip in Assen: 3.500 m² sportruimte, 24/7 open, EGYM, HYROX en kickboksen onder één dak, gratis parkeren in het centrum en een 4,6 uit 232 Google-reviews.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik vooral één boodschap, EGYM gratis proberen, en op de site geen aanmelding voor een nieuwsbrief, terwijl HYROX, kickboksen, de gratis rondleiding en Gezin All-In ook elk een eigen advertentie en een paar vaste mails kunnen dragen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P13",
+   "titel": "24/7, train wanneer het jou uitkomt",
+   "invalshoek": "het gevoel",
+   "vraag": "Past sporten wel in mijn week?",
+   "waarom": "Eén groot getal van jullie homepage, 24/7, in jullie rood op zwart, met de lege trainingsvloer eronder. Vroeg, na het werk of laat: het past altijd."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P22",
+   "titel": "Geen idee waar je moet beginnen?",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Welke training past bij mij?",
+   "waarom": "Drie boogvensters met de ring, de rode sledbaan en de dumbbells, en als antwoord jullie gratis lidmaatschapstest."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P09",
+   "titel": "Wat zit er in All-In?",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat krijg ik bij een lidmaatschap?",
+   "waarom": "Een notitie met wat jullie site zelf noemt: onbeperkt fitnessen, HYROX, kickboksen, yoga, pilates en circuittraining, een schema van de trainers en gratis parkeren."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P33",
+   "titel": "Het apparaat stelt alles voor je in",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Is EGYM iets voor een beginner?",
+   "waarom": "Jullie eigen foto van twee leden aan de EGYM-toestellen over het hele beeld, met de drie stappen van jullie EGYM-pagina in één zin."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P01",
+   "titel": "Kom gratis rondkijken",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik eerst komen kijken?",
+   "waarom": "De trainingsvloer met handgeschreven pijlen naar wat je ziet tijdens de rondleiding: 20 à 30 minuten, gratis en vrijblijvend, ook samen met iemand."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P17",
+   "titel": "Samen trainen, samen sparen",
+   "invalshoek": "een goede deal",
+   "vraag": "Kan mijn gezin ook mee?",
+   "waarom": "Een venn-diagram van jij en je gezin met de club in het midden, voor Gezin All-In: iedereen kan meedoen, met een persoonlijk pasje."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Welkomstmail met grote kop",
+   "onderwerp": "Welkom bij Fitness Factory",
+   "kop": "Sterker worden is geen trend.",
+   "tekst": "Een welkomstmail voor wie een rondleiding plant of een dagpas haalt: jullie manifest als opening, de club in getallen, EGYM in drie stappen en de zithoek voor koffie na het sporten.",
+   "punten": [
+    "Jullie manifest als opening",
+    "40+ jaar, 3.500 m², 24/7",
+    "EGYM in drie stappen"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Lesmail per moment",
+   "onderwerp": "Jouw week bij Fitness Factory",
+   "kop": "Jouw week bij Fitness Factory.",
+   "tekst": "Een mail met lessen uit jullie rooster per moment van de dag: circuittraining in de ochtend, pilates in de middag, kickboksen in de avond en HYROX in het weekend, plus de lidmaatschappen.",
+   "punten": [
+    "Lessen per moment",
+    "HYROX voor beginners",
+    "Zilver, Goud en Gezin"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P13",
+   "P22",
+   "P09",
+   "P33",
+   "P01",
+   "P17"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
