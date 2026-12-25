@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "achteromme-uerjp",
+ "merk": "d'Achteromme",
+ "domein": "achteromme.nl",
+ "lead_id": "SP-achteromme.nl",
+ "lane": "verbouw",
+ "accent": "#c99e64",
+ "kop": "Zes advertenties voor d'Achteromme, klaar om te testen.",
+ "kop_kort": "d'Achteromme, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen op Schouwen-Duiveland en in de regio die aan een nieuwe keuken, badkamer of verbouwing denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team d'Achteromme, keukens, badkamers, verbouw en interieur onder één dak, altijd vijftien badkameropstellingen en een eigen ploeg adviseurs, timmerlieden en monteurs: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde woonwinkel",
+ "product": {"naam": "De showroom van d'Achteromme in Nieuwerkerk", "tekst": "Dezelfde woonwinkel aan de Deltastraat en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, en op de site zag ik geen inschrijving voor een nieuwsbrief. Wel een eigen magazine dat mensen online kunnen bestellen.",
+ "waarom_jullie": "Een vernieuwde woonwinkel in Nieuwerkerk met keukens, badkamers, verbouw en interieur op één adres, altijd vijftien badkameropstellingen, een 3D-ontwerp voor elke keuken en eigen timmerlieden en monteurs.",
+ "kans": "Een keuken of badkamer kies je niet in één avond. Advertenties in de regio richting een showroomafspraak houden d'Achteromme in beeld tot iemand gaat kiezen, en wie het magazine bestelt kan daarna een nieuwsbrief krijgen in plaats van niets.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P28", "titel": "Eén adres voor uw hele huis.", "invalshoek": "één adres", "vraag": "Waar kan ik terecht voor keuken, badkamer en interieur tegelijk?", "waarom": "Vier boogbanen met jullie eigen showroomfoto's: keuken, badkamer, maatwerk en interieur, met het adres aan de Deltastraat eronder."},
+  {"fase": "TOF", "ref": "P34", "titel": "Heerlijk thuiskomen.", "invalshoek": "het gevoel", "vraag": "Waar krijg ik inspiratie voor mijn huis?", "waarom": "Jullie eigen slogan in grote letters, met kleine showroomfoto's tussen de woorden en de zin over wandelen van woonsfeer naar woonsfeer."},
+  {"fase": "MOF", "ref": "P22", "titel": "Van schets tot oplevering.", "invalshoek": "de makers", "vraag": "Wie doet het werk eigenlijk?", "waarom": "Drie bogen met een adviseur aan tafel, een showroomkeuken en een bad, en eronder dat jullie eigen timmerlieden en monteurs bouwen en strak opleveren."},
+  {"fase": "MOF", "ref": "P17", "titel": "Keuken of badkamer eerst?", "invalshoek": "zoekvraag", "vraag": "Waar begin ik als ik allebei wil vernieuwen?", "waarom": "Twee cirkels met nieuwe keuken en nieuwe badkamer, met in het midden jullie adviseurs: zij zijn keuken- én badkameradviseur, en de showroom heeft altijd vijftien badkameropstellingen."},
+  {"fase": "BOF", "ref": "P09", "titel": "Waarom d'Achteromme?", "invalshoek": "transparantie", "vraag": "Waarom zou ik daar kopen?", "waarom": "Een notitie in de notities-app met vijf feiten van jullie site en de foto van het hele team voor het pand."},
+  {"fase": "BOF", "ref": "P10", "titel": "U weet vooraf waar u aan toe bent.", "invalshoek": "zekerheid", "vraag": "Weet ik vooraf wat het wordt en kost?", "waarom": "Vier plakbriefjes rond een showroomkeuken: eerst een ontwerp in 3D, een kraakheldere offerte, strakke regie en afspraken, en eigen vakmensen tot de oplevering."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Heerlijk thuiskomen begint hier", "kop": "Heerlijk thuiskomen begint hier.", "tekst": "Een welkomstmail met de vernieuwde woonwinkel, drie iconen met wat d'Achteromme anders maakt, stalen kiezen met een interieuradviseur, drie showroomonderdelen en het team voor het pand.", "punten": ["Eén adres, vijftien badkameropstellingen, eigen vakmensen", "Kleuren en stalen in het echt", "Uit onze showroom"]},
+  {"ref": "M03", "type": "Werkwijze", "onderwerp": "Zo komt uw keuken er", "kop": "Zo komt uw keuken er.", "tekst": "Een mail voor wie het magazine bestelde of de showroom bezocht: de werkwijze in drie stappen met handgeschreven notities, van advies tot plaatsing en oplevering.", "punten": ["Advies in de showroom", "3D-ontwerp en een kraakheldere offerte", "Plaatsing door eigen monteurs"]}
+ ],
+ "refs": {"ads": ["P28", "P34", "P22", "P17", "P09", "P10"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

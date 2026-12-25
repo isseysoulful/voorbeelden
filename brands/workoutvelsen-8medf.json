@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "workoutvelsen-8medf",
+ "merk": "Work-Out 2.0 Velsen",
+ "domein": "workoutvelsen.nl",
+ "lead_id": "SP-workoutvelsen.nl",
+ "lane": "fitness",
+ "accent": "#0f4164",
+ "kop": "Zes advertenties voor Work-Out 2.0, klaar om te testen.",
+ "kop_kort": "Work-Out 2.0 in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Velsen en IJmuiden, gemaakt met jullie eigen clubfoto's en de informatie van jullie site.",
+ "noot": "Hoi team Work-Out 2.0, wat opvalt op jullie site is hoeveel er onder één dak zit: 24/7 trainen op 1.300 m², 26 groepslessen per week, squash en een sauna in iedere kleedkamer, en je eerste training is gratis. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Eén club, zes redenen om langs te komen",
+ "product": {
+  "naam": "Work-Out 2.0 Velsen",
+  "tekst": "Dezelfde club aan de Kanaalstraat in IJmuiden, zes verschillende redenen om een gratis training aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een complete club in IJmuiden: 24/7 open, 1.300 m² trainingsruimte, 26 groepslessen per week, squash en sauna's, met tarieven die gewoon op de site staan en een 4,6 uit 105 reviews.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dat jullie laatste advertentie in september 2026 startte en dat er nu geen meer loopt, vlak voor januari, terwijl de gratis eerste training en jullie tarieven goed passen in advertenties met verschillende invalshoeken en een paar vaste mails.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P34", "titel": "Eerst trainen, dan de sauna in", "invalshoek": "het gevoel", "vraag": "Hoe voelt een avond in deze club?", "waarom": "Een kop met ronde uitsnedes van jullie krachtruimte, een groepsles en de sauna ertussen, met de club eronder. Het hele rondje in één beeld."},
+  {"fase": "TOF", "ref": "P28", "titel": "Samen of alleen?", "invalshoek": "keuze", "vraag": "Groepsles of zelf trainen?", "waarom": "Twee foto's boven elkaar, een groepsles en de vrije krachtruimte, met een keuzeknop op de naad. Het antwoord: bij jullie zit het allebei in het lidmaatschap."},
+  {"fase": "MOF", "ref": "P22", "titel": "1.300 m² om in te trainen", "invalshoek": "kenmerken", "vraag": "Is er genoeg ruimte en keuze?", "waarom": "Drie boogvensters met fitness, een groepsles en de squashbaan, onder het getal van jullie homepage."},
+  {"fase": "MOF", "ref": "P17", "titel": "Alles in één lidmaatschap", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een schema: sterker worden, conditie, samen sporten en herstellen lopen allemaal naar één club, lid vanaf €46,50 per maand."},
+  {"fase": "BOF", "ref": "P10", "titel": "Je eerste training is gratis", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Jullie foto van DOK 1 met plakbriefjes uit jullie eigen pagina: zonder verplichtingen, jij kiest het moment, persoonlijk welkom en uitleg."},
+  {"fase": "BOF", "ref": "P09", "titel": "Lid vanaf €46,50 per maand", "invalshoek": "prijzen", "vraag": "Wat kost het?", "waarom": "Een notitie met de echte tarieven van jullie site: 24 en 12 maanden, onder 21, en wat er altijd bij zit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Welkomstmail met notities", "onderwerp": "Welkom bij Work-Out 2.0", "kop": "Welkom bij Work-Out 2.0.", "tekst": "Een welkomstmail voor wie een gratis training aanvraagt: drie dingen om te weten in handgeschreven notities, hoe de gratis training werkt en de club in getallen.", "punten": ["Trainschema om de 6–8 weken", "Zo werkt je gratis training", "24/7, 1.300 m², 26 lessen"]},
+  {"ref": "M07", "type": "Clubmail als menukaart", "onderwerp": "Kies jouw ritme", "kop": "Kies jouw ritme.", "tekst": "Een mail die de club als menukaart laat zien: fitness, groepslessen, squash, sauna's en DOK 1, met 24/7 toegang en de tarieven voor onder de 21.", "punten": ["De club als menukaart", "24/7 met eigen sleutel", "Tarieven onder 21"]}
+ ],
+ "refs": {"ads": ["P34", "P28", "P22", "P17", "P10", "P09"], "mails": ["M07", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

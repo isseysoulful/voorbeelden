@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "dierenkliniekw-qq2bt",
+ "merk": "Dierenkliniek Waalwijk",
+ "domein": "dierenkliniekwaalwijk.nl",
+ "lead_id": "SP-dierenkliniekwaalwijk.nl",
+ "lane": "diensten",
+ "accent": "#6F2276",
+ "kop": "Zes advertenties voor Dierenkliniek Waalwijk, klaar om te testen.",
+ "kop_kort": "Honden, katten, bijzondere dieren en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen kliniekfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Dierenkliniek Waalwijk, sinds 2017 bij Geldof in Waalwijk, op afspraak zodat niemand lang wacht, met een eigen laboratorium en reële prijzen. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Dierenkliniek Waalwijk aan de Professor Keesomweg",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: jullie adverteren al via Google, maar in de advertentiebibliotheek van Meta staan geen advertenties van jullie, en op de site staat geen Meta-pixel. Op Instagram en Facebook is daar nog veel ruimte.",
+ "waarom_jullie": "Sinds 2017 in Waalwijk, werken op afspraak, een eigen laboratorium met een uitslag in ongeveer 10 minuten, 24/7 bereikbaar voor spoed en ook zorg voor bijzondere dieren.",
+ "kans": "Op dierenkliniekwaalwijk.nl zag ik geen nieuwsbrief, terwijl entingen en controles elk jaar terugkomen: een welkomstmail en een mail over hoe jullie werken houden klanten dichtbij.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Nooit lang in de wachtkamer.",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Moet ik daar lang wachten?",
+   "waarom": "Jullie eigen foto van een bulldog op de behandeltafel over het hele beeld, met wat jullie site belooft: op afspraak, dus uw hond of kat hoeft niet te stressen in de wachtkamer."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Met zorg en passie.",
+   "invalshoek": "de makers",
+   "vraag": "Wie helpt mijn dier?",
+   "waarom": "Drie bogen met jullie eigen kliniekfoto's en jullie missie als kop: Rob Heijmans en zijn team, sinds 2017 in Waalwijk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Uitslag in ongeveer 10 minuten.",
+   "invalshoek": "kenmerken",
+   "vraag": "Kunnen ze hier alles zelf?",
+   "waarom": "Een laadbalk die bijna vol is: bloedonderzoek in jullie eigen laboratorium, plus digitale röntgen, echo en een operatiekamer."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Pup of kitten?",
+   "invalshoek": "vergelijken",
+   "vraag": "Wat kost de eerste enting?",
+   "waarom": "Grote woorden met jullie eigen foto's van pups en een kitten ertussen, en de twee echte prijzen uit jullie tarievenlijst naast elkaar."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Reële prijzen, alles in overleg.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat kost een consult?",
+   "waarom": "Een prijskaartje over jullie eigen consultfoto: consult € 44,00, op afspraak en 24/7 bereikbaar voor spoed, met jullie belofte van reële prijzen."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N15",
+   "titel": "Uw vraag, zo werkt het.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe maak ik een afspraak?",
+   "waarom": "Links de redenen om te komen, rechts de stappen: bellen, op afspraak komen en voor spoed 24/7, naast jullie eigen foto aan de balie."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Dierenkliniek Waalwijk",
+   "kop": "Welkom bij Dierenkliniek Waalwijk.",
+   "tekst": "Een welkomstmail voor nieuwe klanten, met tegels voor honden, katten, gebitsreiniging en echo en röntgen.",
+   "punten": [
+    "Voor elk dier",
+    "Op afspraak",
+    "24/7 voor spoed"
+   ]
+  },
+  {
+   "ref": "M02",
+   "type": "Zo werken wij",
+   "onderwerp": "Een kijkje in de kliniek",
+   "kop": "Zo werken wij.",
+   "tekst": "Een redactionele mail in vier hoofdstukken: op afspraak, uitslag in ongeveer 10 minuten, een eigen operatiekamer en de kliniek bij Geldof.",
+   "punten": [
+    "Op afspraak",
+    "Eigen laboratorium",
+    "Bij Geldof"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P22",
+   "P04",
+   "P34",
+   "P24",
+   "P16"
+  ],
+  "mails": [
+   "M12",
+   "M02"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
