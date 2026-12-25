@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "absports-32ame",
+ "merk": "AB Sports",
+ "domein": "absports.nl",
+ "lead_id": "SP-absports.nl",
+ "lane": "fitness",
+ "accent": "#ED1C24",
+ "kop": "Zes advertenties voor AB Sports, klaar om te testen.",
+ "kop_kort": "AB Sports in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Winschoten, gemaakt met beelden uit jullie eigen zaal en de informatie van jullie site.",
+ "noot": "Hoi team AB Sports, wat opvalt op jullie site is hoeveel er onder één dak zit: een fitnessvloer met meer dan 60 toestellen die 24/7 open is, een Training Box, een officiële Hyrox Gym en sinds maart de titel eerste Official Mr. Olympia Gym van Nederland. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym aan de Industrieweg in Winschoten",
+ "product": {
+  "naam": "AB Sports",
+  "tekst": "Dezelfde gym, zes verschillende redenen om lid te worden. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een fitnesscentrum en Training Box in Winschoten met meer dan 60 toestellen van Panatta, Hammer Strength, Life Fitness en Newtech, 24/7 open voor leden, een officiële Hyrox Gym en sinds maart 2026 de eerste Official Mr. Olympia Gym van Nederland.",
+ "kans": "Begin 2026 draaiden jullie drie Meta-advertenties, sinds maart zag ik er geen meer. Op de site staat geen Meta-pixel en geen aanmelding voor een nieuwsbrief, dus wie de site bezoekt of een proefles overweegt is lastig terug te vinden. Met advertenties vanuit verschillende invalshoeken en een paar vaste mails haal je meer uit januari, zeker nu de Reformer Pilates lessen starten.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "24/7: train wanneer het jóu uitkomt", "invalshoek": "het gevoel", "vraag": "Past sporten wel in mijn week?", "waarom": "Jullie 24/7 als één groot getal over een beeld uit jullie eigen zaal: vroeg, laat of tussendoor, met je pas kom je altijd binnen."},
+  {"fase": "TOF", "ref": "P10", "titel": "Wat leden over AB Sports zeggen", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het daar echt?", "waarom": "Drie echte reviews van jullie homepage als briefjes rond een foto van de krachtvloer: Crossfit en fitness in één gym, bijzondere apparatuur en vriendelijk personeel."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo begin je bij AB Sports", "invalshoek": "hoe het werkt", "vraag": "Hoe word ik lid?", "waarom": "Online inschrijven, je persoonlijke pas en je eigen trainingsschema als drie meldingen op een telefoon, over een beeld van jullie toestellen."},
+  {"fase": "MOF", "ref": "P11", "titel": "Vastzitten aan een jaarcontract? Maandelijks opzegbaar.", "invalshoek": "vergelijken", "vraag": "Zit ik dan meteen een jaar vast?", "waarom": "De zorg om een lang contract doorgestreept en jullie maandelijks opzegbare abonnement ernaast, met de Panatta-zaal eronder."},
+  {"fase": "BOF", "ref": "P01", "titel": "Welk abonnement past bij jou?", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "Drie echte prijzen van jullie tarievenpagina als labels op een beeld van de zaal: onbeperkt sporten, jongeren tot 18 en het gezinspakket."},
+  {"fase": "BOF", "ref": "P17", "titel": "Alleen trainen of in een groep?", "invalshoek": "alles-in-één", "vraag": "Moet ik kiezen tussen fitness en lessen?", "waarom": "Een Venn-diagram met 24/7 fitness en alle groepslessen, die bij Onbeperkt sporten allebei in één vast tarief zitten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met prijslijst", "onderwerp": "De eerste Mr. Olympia Gym van Nederland", "kop": "De eerste Mr. Olympia Gym van Nederland.", "tekst": "Een welkomstmail met de Mr. Olympia-titel als grote kop, vier abonnementen met echte prijzen en de officiële Hyrox Gym.", "punten": ["Vier abonnementen met prijs", "Meer dan 60 toestellen", "Officiële Hyrox Gym"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij AB Sports", "kop": "Jouw week bij AB Sports.", "tekst": "Een mail die laat zien hoe de gym in een week past: Hyrox op maandag, elke dag een WOD, 24/7 fitness en mobility op zondag, met personal training erbij.", "punten": ["Hyrox op het rooster", "Elke dag een WOD", "Personal training met gratis intake"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P05", "P11", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "caesardenhaag-4vpcg",
+ "merk": "Caesar Fitness & Spa Resort",
+ "domein": "caesar-denhaag.nl",
+ "lead_id": "SP-caesar-denhaag.nl",
+ "lane": "fitness",
+ "accent": "#3E547A",
+ "kop": "Zes advertenties voor Caesar, klaar om te testen.",
+ "kop_kort": "Caesar in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Den Haag, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Caesar, wat opvalt op jullie site is hoeveel er onder één dak zit: fitness, groepslessen, reformer pilates, zes sauna's en een zwembad uit 1883, allemaal in één lidmaatschap. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde resort, zes redenen",
+ "product": {
+  "naam": "Caesar Fitness & Spa Resort",
+  "tekst": "Hetzelfde lidmaatschap aan de Mauritskade, zes verschillende redenen om een rondleiding te boeken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 5],
+ "waarom_jullie": "Een fitness & spa resort van 5.000 m² in het centrum van Den Haag, met het oudste zwembad van de stad (1883), zes sauna's, een reformerstudio met 12 machines en een Kidsclub die voor leden kosteloos is.",
+ "kans": "Jullie draaiden dit najaar Meta-advertenties voor een rondleiding (de laatste die ik zag startte half november). In januari kiezen veel mensen een nieuwe sportschool; dan helpt het als die rondleiding weer in beeld is, met een mail erachter voor wie nog twijfelt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Baantjes zwemmen in een bad uit 1883", "invalshoek": "het gevoel", "vraag": "Wat maakt Caesar anders?", "waarom": "Jullie zwembad over het hele beeld, met het bouwjaar groot over het water: het oudste zwembad van Den Haag en het eerste overdekte van Nederland."},
+  {"fase": "TOF", "ref": "P08", "titel": "Eerst trainen, dan de sauna in", "invalshoek": "iemand zoals ik", "vraag": "Is dit iets voor mij?", "waarom": "Twee leden in een Instagram-post over een wazige fitnessfoto: zo ziet het eruit in de feed, met in het onderschrift wat er in één lidmaatschap zit."},
+  {"fase": "MOF", "ref": "P32", "titel": "Alleen sporten, of alles erbij?", "invalshoek": "vergelijken", "vraag": "Waarom niet een gewone sportschool?", "waarom": "Twee routes naast elkaar, zonder concurrent te noemen: alleen fitness tegenover fitness, sauna's, zwembad en een Kidsclub die voor leden kosteloos is."},
+  {"fase": "MOF", "ref": "P27", "titel": "Wat er in je lidmaatschap zit", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies?", "waarom": "Het lidmaatschap als etiket, met de cijfers van jullie site: 5.000 m², 6 sauna's, 12 reformers, meer dan 30 reformerlessen per week."},
+  {"fase": "BOF", "ref": "P23", "titel": "Eerst rondkijken? Dat kan gewoon.", "invalshoek": "zekerheid", "vraag": "Kan ik eerst kijken?", "waarom": "De aqualounge groot, eronder Movement, Balance en Wellness in jullie boogvorm, en jullie eigen belofte: elk lidmaatschap begint met een persoonlijke rondleiding."},
+  {"fase": "BOF", "ref": "P12", "titel": "Word geen lid.", "invalshoek": "een goede deal", "vraag": "Welk lidmaatschap kies ik?", "waarom": "Een omgekeerde kop die blijft hangen, met daaronder de drie extra's van het jaarlidmaatschap dat jullie zelf 'meest gekozen' noemen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom per pijler", "onderwerp": "Welkom bij Caesar", "kop": "Welkom bij Caesar.", "tekst": "Een welkomstmail met Movement, Balance en Wellness in drie bogen, Caesar in cijfers, reformer pilates en een review van een lid.", "punten": ["Drie pijlers", "5.000 m² in cijfers", "Reformer inbegrepen"]},
+  {"ref": "M02", "type": "Wellness in hoofdstukken", "onderwerp": "Vertragen, herstellen, opladen", "kop": "Vertragen, herstellen, opladen.", "tekst": "Een mail als tijdschrift: de sauna's, het dagelijkse Löyly-ritueel met alle tijden van de Kelo sauna, en het zwembad uit 1883.", "punten": ["Zes sauna's", "Löyly-tijden", "Zwembad uit 1883"]}
+ ],
+ "refs": {"ads": ["P19", "P08", "P32", "P27", "P23", "P12"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
