@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "orthodenbosch-hvmx4",
+ "merk": "Ortho Den Bosch",
+ "domein": "orthodenbosch.nl",
+ "lead_id": "SP-orthodenbosch.nl",
+ "lane": "diensten",
+ "accent": "#dd1b83",
+ "kop": "Zes advertenties voor Ortho Den Bosch, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor een orthodontist in Den Bosch en Rosmalen.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Ortho Den Bosch, twee praktijken in Den Bosch en Rosmalen, Renske aan het roer sinds 2014, op dit moment geen wachtlijst en Invisalign als nieuwe behandeling. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Ortho Den Bosch",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, terwijl jullie nieuwe patiënten zonder wachtlijst online laten inschrijven.",
+ "waarom_jullie": "Renske Kruger-Hiemstra leidt sinds 2014 de praktijk aan de Schubertsingel en sinds 2021 ook die in De Groote Wielen. Op dit moment is er geen wachtlijst, inschrijven kan online en Invisalign staat als nieuw op jullie site.",
+ "kans": "Op orthodenbosch.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: advertenties rond geen wachtlijst, Invisalign en de twee locaties kunnen meer nieuwe patiënten laten inschrijven.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Eerst maanden op een wachtlijst? Hier niet.", "invalshoek": "probleem en oplossing", "vraag": "Kan ik snel terecht?",
+   "waarom": "Een doorgestreepte zorg en jullie antwoord met de hand eronder: op dit moment geen wachtlijst. Dat is voor veel ouders de eerste vraag."},
+  {"fase": "TOF", "ref": "N06", "titel": "Renske en haar team.", "invalshoek": "de makers", "vraag": "Wie zitten er achter de praktijk?",
+   "waarom": "Jullie teamfoto als post in de feed, met sinds 2014 aan de Schubertsingel en sinds 2021 in De Groote Wielen. Een vertrouwd eerste beeld."},
+  {"fase": "MOF", "ref": "N14", "titel": "NIEUW: Invisalign.", "invalshoek": "kenmerken", "vraag": "Hoe werkt een onzichtbare beugel?",
+   "waarom": "Het woord dat al in jullie menu staat, groot boven jullie eigen foto van de aligner, met de kenmerken eronder: op maat, elke 1 tot 2 weken een nieuwe, uitneembaar."},
+  {"fase": "MOF", "ref": "N09", "titel": "Eerst onderzoek, dan pas een beugel.", "invalshoek": "transparantie", "vraag": "Wat gebeurt er bij het onderzoek?",
+   "waarom": "Jullie uitgebreide onderzoek als etiket: lichtfoto's, röntgenfoto's, afdrukken en een gedetailleerde kostenbegroting. Duidelijk vooraf."},
+  {"fase": "BOF", "ref": "N05", "titel": "Orthodontist in Den Bosch of Rosmalen?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is er een orthodontist bij mij in de buurt?",
+   "waarom": "De zoekvraag van mensen in de regio met als antwoord: allebei. Twee adressen, drie van jullie foto's en geen verwijzing nodig."},
+  {"fase": "BOF", "ref": "N17", "titel": "Inschrijven kan zonder verwijzing.", "invalshoek": "zekerheid", "vraag": "Hoe schrijf ik me in?",
+   "waarom": "De drie manieren om in te schrijven als knoppen, met jullie balie eronder en de gespecificeerde kostenbegroting na het eerste consult."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M06", "type": "Behandeling", "onderwerp": "Zo verloopt uw behandeling", "kop": "Een gezond gebit en een stralende lach.",
+   "tekst": "Een mail met vier kaarten, van eerste consult tot na afloop, met jullie eigen foto's en Invisalign als nieuwe behandeling.",
+   "punten": ["Zo verloopt uw behandeling", "Duidelijke uitleg bij elke controle", "Nieuw: Invisalign"]},
+  {"ref": "M08", "type": "Verhaal van de praktijk", "onderwerp": "Achter elke stralende lach zit een plan", "kop": "Achter elke stralende lach zit een plan.",
+   "tekst": "Een mail over Renske en de praktijk: haar opleiding, sinds 2014 in Den Bosch, sinds 2021 in Rosmalen en het team.",
+   "punten": ["Renske Kruger-Hiemstra", "U weet wat er komt", "Het team"]}
+ ],
+ "refs": {"ads": ["P11", "P08", "P19", "P27", "P22", "P06"], "mails": ["M06", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
