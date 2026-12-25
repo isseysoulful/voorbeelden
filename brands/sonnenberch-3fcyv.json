@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "sonnenberch-3fcyv",
+ "merk": "Sportcentrum Sonnenberch",
+ "domein": "sonnenberch.nl",
+ "lead_id": "SP-sonnenberch.nl",
+ "lane": "fitness",
+ "accent": "#ED1A3D",
+ "kop": "Zes advertenties voor Sportcentrum Sonnenberch, klaar om te testen.",
+ "kop_kort": "Sonnenberch in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in IJsselmuiden en Kampen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sonnenberch, wat opvalt op jullie site is hoe compleet het centrum is: fitness, groepslessen, judo, een 25 meter zwembad en een Finse sauna onder één dak, en een eerste les die altijd gratis is. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde sportcentrum aan de Oosterholtseweg in IJsselmuiden",
+ "product": {
+  "naam": "Sportcentrum Sonnenberch",
+  "tekst": "Hetzelfde sportcentrum, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "waarom_jullie": "Een compleet sportcentrum in IJsselmuiden met fitness (altijd een instructeur in de zaal), groepslessen zoals Bodypump en RPM, judo, een 25 meter zwembad met zwemles vanaf 4 jaar, een grote Finse sauna die gratis is bij een sportabonnement, en een eerste les die altijd gratis is.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, en op de site zie ik geen aanmelding voor een nieuwsbrief. Juist na de feestdagen zoeken veel mensen in de omgeving een plek om te sporten of te zwemmen; met een paar advertenties met verschillende invalshoeken en vaste mails voor wie een proefles deed, haal je meer uit die weken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P15",
+   "titel": "Dit of dat? Allebei",
+   "invalshoek": "vergelijken",
+   "vraag": "Moet ik kiezen tussen fitness en zwemmen?",
+   "waarom": "Twee helften: fitness links, zwemmen rechts, met jullie eigen foto's. Het antwoord eronder: met een onbeperkt abonnement zwem je na het sporten gratis in het 25 meter bad."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P09",
+   "titel": "Na de feestdagen",
+   "invalshoek": "het moment",
+   "vraag": "Wanneer begin ik?",
+   "waarom": "Een notitie op een telefoon met een lijstje voor januari: gratis proefles plannen, fitness of een groepsles, daarna de sauna in. Met een foto van jullie fitnesszaal."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P34",
+   "titel": "Fitness, lessen, zwemmen, judo, sauna",
+   "invalshoek": "het aanbod",
+   "vraag": "Wat kan ik daar allemaal doen?",
+   "waarom": "Een kop die bestaat uit jullie onderdelen, met tussen de woorden kleine foto's uit jullie eigen zalen en het zwembad. Alles onder één dak in één beeld."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P06",
+   "titel": "Wat doe jij vandaag?",
+   "invalshoek": "keuze",
+   "vraag": "Welke sport past bij mij?",
+   "waarom": "Vier keuzes als knoppen over een foto van jullie zwembad: fitness, groepsles, banenzwemmen en sauna, elk met één regel uitleg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P27",
+   "titel": "Wat zit erin?",
+   "invalshoek": "transparantie",
+   "vraag": "Wat krijg ik voor mijn geld?",
+   "waarom": "Het All-in abonnement als etiket: fitness en groepslessen onbeperkt, de sauna inbegrepen, zwemmen na het sporten gratis en de prijs per maand, zoals op jullie site."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P17",
+   "titel": "Eerst sporten, dan bijkomen",
+   "invalshoek": "het geheel",
+   "vraag": "Waarom hier en niet bij een gewone sportschool?",
+   "waarom": "Twee cirkels die elkaar overlappen: sporten en bijkomen in de sauna en het zwembad. Met jullie telefoonnummer voor de gratis proefles."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M03",
+   "type": "Keuzemail met notities",
+   "onderwerp": "Weer beginnen na de feestdagen?",
+   "kop": "Weer beginnen na de feestdagen?",
+   "tekst": "Een welkomstmail die drie abonnementen laat zien met een foto en een handgeschreven notitie ernaast, daarna het zwembad en de sauna en een paar dingen die goed zijn om te weten.",
+   "punten": [
+    "Fitness, groepsles of All-in, met prijs per maand",
+    "Zwemmen en sauna na het sporten",
+    "20% jongerenkorting en een gratis eerste les"
+   ]
+  },
+  {
+   "ref": "M10",
+   "type": "Mail voor het hele gezin",
+   "onderwerp": "Sporten voor het hele gezin",
+   "kop": "Sporten voor het hele gezin.",
+   "tekst": "Een mail met een rij iconen bovenaan en daarna zwemles, jeugdkickboksen en de 55+ middag, elk met een eigen foto.",
+   "punten": [
+    "Zwemles vanaf 4 jaar",
+    "Elke vrijdag jeugdkickboksen",
+    "55+ middag: eerste 2 weken gratis"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P15",
+   "P09",
+   "P34",
+   "P06",
+   "P27",
+   "P17"
+  ],
+  "mails": [
+   "M03",
+   "M10"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
