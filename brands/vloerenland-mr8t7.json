@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "vloerenland-mr8t7",
+ "merk": "Vloerenland",
+ "domein": "vloerenland.com",
+ "lead_id": "SP-vloerenland.com",
+ "lane": "verbouw",
+ "accent": "#5C6E4F",
+ "kop": "Zes advertenties voor Vloerenland, klaar om te testen.",
+ "kop_kort": "Vloerenland, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de regio Eindhoven die aan een nieuwe vloer of trap denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Vloerenland, een familiebedrijf sinds 2010, een Experience Center waar je alle vloertypes naast elkaar ziet en stalen mee naar huis neemt, en vakmensen die ook de ondergrond en afwerking doen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe vloer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde Experience Center",
+ "product": {"naam": "Vloeren en traprenovatie uit Beek en Donk", "tekst": "Hetzelfde Experience Center en hetzelfde team, zes verschillende redenen om een adviesafspraak te maken. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie advertenties in de advertentiebibliotheek van Meta nodigen vooral uit voor een gratis adviesgesprek. Op de site zag ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn of stalen meenamen.",
+ "waarom_jullie": "Een Brabants familiebedrijf dat sinds 2010 vloeren levert en legt, met een Experience Center in Beek en Donk, stylisten voor woonadvies, traprenovatie en een groot deel van het assortiment op voorraad.",
+ "kans": "Een nieuwe vloer kiest niemand in een opwelling: met zes verschillende redenen in plaats van steeds hetzelfde adviesgesprek, en een nieuwsbrief voor wie stalen meenam, blijven jullie in beeld tot iemand de knoop doorhakt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "2010. Familiebedrijf uit Beek en Donk.", "invalshoek": "de maker", "vraag": "Wie zijn ze?", "waarom": "Jullie startjaar groot onder een foto van jullie pand in Beek en Donk, met PVC, laminaat, hout en traprenovatie en een uitnodiging voor het Experience Center."},
+  {"fase": "TOF", "ref": "N02", "titel": "Voel eerst, kies daarna.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Jullie styliste tussen de stalen als foto op een prikbord, met plakbriefjes over alle vloertypes onder één dak, stalen mee naar huis en advies van een styliste."},
+  {"fase": "MOF", "ref": "N05", "titel": "Welke vloer past bij mij?", "invalshoek": "zoekvraag en antwoord", "vraag": "Welke past bij mij?", "waarom": "De vraag uit jullie eigen veelgestelde vragen als notitie op een telefoon, met per vloertype de belangrijkste eigenschap: PVC, laminaat, hout en traprenovatie."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van advies tot gelegde vloer.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Drie meldingen op een vergrendelscherm: een gratis adviesafspraak in het Experience Center, stalen mee naar huis, en jullie vakmensen die de ondergrond, het leggen en de afwerking doen."},
+  {"fase": "BOF", "ref": "N14", "titel": "Je trap passend bij je vloer.", "invalshoek": "kenmerken", "vraag": "Wat kan er allemaal?", "waarom": "Handgeschreven pijlen naar de traprenovaties in jullie showroom: dichte trap renoveren, Trenovo, zelf bekijken in Beek en Donk en de 3D-trapconfigurator."},
+  {"fase": "BOF", "ref": "N17", "titel": "Zelf leggen? Of laat het ons doen.", "invalshoek": "zekerheid", "vraag": "Komt het goed bij mij thuis?", "waarom": "Egaliseren, leggen en afwerken doorgestreept, met jullie eigen legger aan het werk: de vakmensen van Vloerenland nemen het complete werk uit handen."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Inspiratie", "onderwerp": "Welke vloer past bij jouw huis?", "kop": "Welke vloer past bij jouw huis?", "tekst": "Een inspiratiemail voor wie twijfelt tussen PVC, laminaat en hout: het Experience Center, stalen meenemen, de trap erbij en laten leggen, met de openingstijden bovenaan.", "punten": ["Alle vloertypes naast elkaar", "Stalen mee naar huis", "Trap passend bij de vloer"]},
+  {"ref": "M05", "type": "Werkwijze", "onderwerp": "Zo kies je je nieuwe vloer", "kop": "Zo kies je je nieuwe vloer", "tekst": "Een mail voor wie nog oriënteert: het vierstappenplan van jullie styliste met jullie eigen foto's, Vloerenland in het kort en een blok voor zakelijke klanten.", "punten": ["Inspiratie, woonstijl, advies, realisatie", "Sinds 2010, veel op voorraad", "Ook vloeren voor bedrijven"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P11"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

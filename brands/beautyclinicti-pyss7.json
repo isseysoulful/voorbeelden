@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "beautyclinicti-pyss7",
+ "merk": "Beauty Clinic Tiel",
+ "domein": "beautyclinictiel.nl",
+ "lead_id": "SP-beautyclinictiel.nl",
+ "lane": "diensten",
+ "accent": "#2F3327",
+ "kop": "Zes advertenties voor Beauty Clinic Tiel, klaar om te testen.",
+ "kop_kort": "Een gratis consult, nooit meer scheren en zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en de teksten van jullie site.",
+ "noot": "Hoi team Beauty Clinic Tiel, een kliniek op de hoek van de Sint Agnietenstraat met een gratis consult en huidanalyse, definitief ontharen met SHR en een eigen winkel met Universkin. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kliniek",
+ "product": {
+  "naam": "Gratis consult, definitief ontharen, huidbehandelingen en een eigen winkel",
+  "tekst": "Dezelfde kliniek, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat één advertentie van jullie pagina, over laserontharing in september. Het gratis consult, de gratis proefbehandeling en de winkel zag ik daar nog niet terug.",
+ "waarom_jullie": "Een kliniek in het centrum van Tiel met 7 jaar ervaring en een 4.9 op Google, waar 6.580 mensen je voorgingen. Elk consult is gratis en begint met een huidanalyse, en de intake en proefbehandeling voor definitief ontharen kosten niets.",
+ "kans": "Op de site zag ik een gratis anti-rimpel checklist om te downloaden, maar geen nieuwsbrief. Met een ontharingstraject van 6 tot 8 behandelingen en een eigen webshop zijn er vaste momenten om klanten weer te mailen: een welkomstmail en een mail per moment.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Elke week scheren. Nooit meer.", "invalshoek": "het probleem", "vraag": "Kan het anders?", "waarom": "Een doorgestreept 'scheren' en daaronder 'nooit meer', met jullie eigen foto van een SHR-behandeling. De zin eronder komt van jullie site: oksels of bikinilijn duren gemiddeld vijf minuten."},
+  {"fase": "TOF", "ref": "N06", "titel": "6.580 gingen je voor.", "invalshoek": "de mensen", "vraag": "Wie zit erachter?", "waarom": "Jullie eigen foto in de deur van de kliniek, over het hele beeld, met het getal van jullie homepage. Een label wijst het adres aan, zodat iemand uit Tiel meteen ziet waar het is."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat je in onze winkel vindt.", "invalshoek": "transparantie", "vraag": "Kan ik er ook producten halen?", "waarom": "Een notitie met de merken uit jullie winkel en webshop: Universkin, Prescription, Decaar en Loveli, plus gratis verzending vanaf €75. Veel mensen weten niet dat een kliniek ook een winkel heeft."},
+  {"fase": "MOF", "ref": "N13", "titel": "OxyGeneo of TriPollar?", "invalshoek": "vergelijken", "vraag": "Welke behandeling past bij mij?", "waarom": "Twee plakbriefjes bij jullie behandelstoel met in één zin wat elke behandeling doet, uit jullie eigen uitleg. Zo kiest iemand makkelijker, of boekt het gratis consult om het te vragen."},
+  {"fase": "BOF", "ref": "N18", "titel": "Proefbehandeling: gratis.", "invalshoek": "een goede deal", "vraag": "Wat kost het om te proberen?", "waarom": "Een prijskaartje uit jullie tarieven: de intake en een proefbehandeling voor definitief ontharen kosten €0, daarna vanaf €25 per zone. Wie twijfelt, kan eerst voelen hoe het is."},
+  {"fase": "BOF", "ref": "N17", "titel": "Het consult is gratis.", "invalshoek": "zekerheid", "vraag": "Waarom zou ik nu boeken?", "waarom": "Eén groot getal, jullie Google-score van 4.9, met 7 jaar en 6.580 klanten eronder. Daaronder het antwoord op elke twijfel: het consult is gratis."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij Beauty Clinic Tiel", "kop": "Wij staan klaar voor jou.", "tekst": "Een welkomstmail voor nieuwe aanmeldingen: hoe een gratis consult gaat, waar de kliniek zit en wat definitief ontharen inhoudt.", "punten": ["Zo gaat een gratis consult", "7 jaar in hartje Tiel", "Nooit meer scheren"]},
+  {"ref": "M05", "type": "Per moment", "onderwerp": "Voor elk moment een behandeling", "kop": "Voor elk moment een behandeling.", "tekst": "Een mail per moment: een gladde huid, een frisse huid, snel tussendoor of iemand verrassen, met jullie prijzen en de winkel.", "punten": ["Intake ontharen €0", "OxyGeneo en TriPollar", "Cadeaubon vanaf €99"]}
+ ],
+ "refs": {"ads": ["P11", "P01", "P09", "P10", "P24", "P13"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

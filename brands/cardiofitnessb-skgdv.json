@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "cardiofitnessb-skgdv",
+ "merk": "Cardio Fitness Beverwijk",
+ "domein": "cardiofitnessbeverwijk.nl",
+ "lead_id": "SP-cardiofitnessbeverwijk.nl",
+ "lane": "fitness",
+ "accent": "#e9332b",
+ "kop": "Zes advertenties voor Cardio Fitness Beverwijk, klaar om te testen.",
+ "kop_kort": "Cardio Fitness Beverwijk in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Beverwijk en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Cardio Fitness Beverwijk, wat opvalt op jullie site is hoeveel er onder één dak zit: 3000 m² met fitness, drie groepszalen, een buikspiermat van 100 m², een eigen vechtsportploeg en doordeweeks open van 05.00 tot 24.00 uur. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club aan de Parallelweg in Beverwijk",
+ "product": {
+  "naam": "Cardio Fitness Beverwijk",
+  "tekst": "Dezelfde club, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "3000 m² met fitness, kracht en cardio, groepslessen in drie zalen, Team Spirit voor vechtsport, doordeweeks open van 05.00 tot 24.00 uur en onbeperkt trainen vanaf €22,50 per 4 weken zonder lang contract.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van Cardio Fitness Beverwijk, en op de site zag ik geen aanmelding voor een nieuwsbrief. Wie een rondleiding of dagpas overweegt, ziet jullie nu alleen als hij zelf gaat zoeken. Juist rond januari kunnen advertenties met verschillende invalshoeken en een paar vaste mails die belangstelling omzetten in leden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Alles onder één dak, op 3000 m²", "invalshoek": "het gevoel", "vraag": "Wat kan ik daar allemaal doen?", "waarom": "Drie eigen foto's naast elkaar, kracht, kickboksen en een groepsles, met jullie oppervlakte als kop."},
+  {"fase": "TOF", "ref": "P06", "titel": "Wanneer train jij het liefst?", "invalshoek": "zoekvraag en antwoord", "vraag": "Past het in mijn dag?", "waarom": "Jullie openingstijden als keuzelijst op de telefoon: vroeg, laat of in het weekend, over een foto van de trainingsvloer."},
+  {"fase": "MOF", "ref": "P12", "titel": "Geen lang contract", "invalshoek": "vergelijken", "vraag": "Zit ik dan een jaar vast?", "waarom": "Wat je bij jullie niet hebt, een lang contract, als grote kop, met de opzegtermijn van 1 maand en de vanafprijs van de site."},
+  {"fase": "MOF", "ref": "P27", "titel": "Wat zit erin?", "invalshoek": "transparantie", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Het abonnement voor volwassenen als etiket, regel voor regel uit jullie tarievenpagina, met een foto van een groepsles."},
+  {"fase": "BOF", "ref": "P24", "titel": "Eerst een keer proberen? Dagpas €10,00", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "De dagpas als prijskaartje, met dat hij bij inschrijving van het inschrijfgeld afgaat, over een foto van de ring."},
+  {"fase": "BOF", "ref": "P28", "titel": "Kies je abonnement", "invalshoek": "varianten met echte prijzen", "vraag": "Wat kost het voor mij?", "waarom": "Jeugd, volwassenen en 60-plus in drie banen in jullie kleuren, met de echte prijzen per 4 weken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met abonnementen", "onderwerp": "Welkom op 3000 m²", "kop": "Welkom op 3000 m².", "tekst": "Een welkomstmail met jullie oppervlakte als grote kop, de drie abonnementen van de site en de personal trainers als hulp bij het begin.", "punten": ["Drie abonnementen met prijs", "3000 m² en 3 groepszalen", "Personal training en voedingsschema"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Cardio Fitness", "kop": "Jouw week bij Cardio Fitness.", "tekst": "Een mail die laat zien hoe de club in een week past, van vijf uur 's ochtends tot het weekend, met groepslessen, Team Spirit en kickboksen voor de jeugd.", "punten": ["Doordeweeks open vanaf 05.00", "HYROX en Powerhour", "Team Spirit voor jeugd en volwassenen"]}
+ ],
+ "refs": {"ads": ["P22", "P06", "P12", "P27", "P24", "P28"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
