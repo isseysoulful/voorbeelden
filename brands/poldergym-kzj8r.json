@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "poldergym-kzj8r",
+ "merk": "Poldergym",
+ "domein": "poldergym.nl",
+ "lead_id": "SP-poldergym.nl",
+ "lane": "fitness",
+ "accent": "#E8B630",
+ "kop": "Zes advertenties voor Poldergym, klaar om te testen.",
+ "kop_kort": "Poldergym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Bergambacht en omgeving, gemaakt met jullie eigen foto's uit de gym en de informatie van jullie site.",
+ "noot": "Hoi team Poldergym, wat opvalt op jullie site is hoe persoonlijk de club is: 600+ leden, toch coaches die je naam en je schema kennen, een Technogym Biocircuit en een 4.6 uit 113 Google Reviews. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym aan de Ambachtstraat in Bergambacht",
+ "product": {
+  "naam": "Poldergym",
+  "tekst": "Dezelfde gym, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool in Bergambacht met 880 m² ruimte, 600+ actieve leden, altijd een coach op de vloer, een Technogym Biocircuit, Small Group Training, training voor fitnessraces als Hyrox en een gratis proefles waarbij jullie binnen 24 uur terugbellen.",
+ "kans": "Jullie draaien al het hele jaar advertenties in golven, maar de homepage toont nog de Nazomeractie die op 30 september afliep, en er is geen aanmelding voor een nieuwsbrief. Wie op een advertentie klikt, ziet dus eerst een verlopen actie, en wie nog twijfelt, kun je daarna niet opvolgen. Met een actuele landingsplek, een paar vaste mails en advertenties met verschillende invalshoeken haal je meer uit dezelfde bezoekers.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "600+ leden, en de coaches kennen je naam", "invalshoek": "iemand zoals ik", "vraag": "Word ik daar wel gezien?", "waarom": "Jullie grootste verschil, persoonlijke aandacht in een drukke club, als één groot getal onder een foto van een coach met een lid aan het Biocircuit."},
+  {"fase": "TOF", "ref": "P10", "titel": "Geen idee waar je moet beginnen?", "invalshoek": "probleem en oplossing", "vraag": "Kan ik dit als beginner wel?", "waarom": "De twijfel van iemand die nog nooit in een sportschool stond als kop, met briefjes uit jullie eigen site rond een foto van personal training."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo werkt je gratis proefles", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik me aanmeld?", "waarom": "Formulier, binnen 24 uur gebeld worden en de rondleiding met intake en eerste training als drie meldingen op een telefoon, over een foto van jullie balie."},
+  {"fase": "MOF", "ref": "P17", "titel": "Technogym Biocircuit: slim trainen, snel klaar", "invalshoek": "kenmerken", "vraag": "Wat maakt deze gym anders?", "waarom": "Op jouw niveau en in 30 minuten klaar als twee cirkels die elkaar raken, met een lid aan het Biocircuit precies in het midden."},
+  {"fase": "BOF", "ref": "P09", "titel": "Eerst kijken of het bij je past?", "invalshoek": "zekerheid", "vraag": "Zit ik dan meteen vast?", "waarom": "Gratis, vrijblijvend, geen automatische inschrijving en gratis parkeren als notitie op de telefoon, met het team in beeld."},
+  {"fase": "BOF", "ref": "P01", "titel": "Vraag het gewoon aan onze leden", "invalshoek": "bewijs", "vraag": "Zijn anderen er tevreden over?", "waarom": "De 4.6 uit 113 Google Reviews, de 600+ leden en sinds 2019 als handgeschreven labels rond jullie groepsfoto, met een echte review van Luuk eronder."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met keuzelijst", "onderwerp": "Sterker worden begint hier", "kop": "Sterker worden begint hier.", "tekst": "Een welkomstmail met jullie eigen slogan als grote kop, vier manieren om te trainen, de cijfers van de club en het voedingsadvies van de coaches.", "punten": ["Biocircuit, Small Group Training, fitnessraces en PT", "880 m² en 4.6 uit 113 Google Reviews", "Voedingsadvies zonder strenge diëten"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Poldergym", "kop": "Jouw week bij Poldergym.", "tekst": "Een mail die laat zien hoe de gym in een week past: vroeg voor je werk, een Biocircuit van 30 minuten, een groepsles en het weekend, met het team en het gratis parkeren.", "punten": ["Open vanaf 07:00", "Biocircuit in 30 minuten", "Gratis parkeren voor de deur"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P05", "P17", "P09", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

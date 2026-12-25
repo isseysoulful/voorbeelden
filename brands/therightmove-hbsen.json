@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "therightmove-hbsen",
+ "merk": "The Right Move",
+ "domein": "therightmove.nl",
+ "lead_id": "SP-therightmove.nl",
+ "lane": "fitness",
+ "accent": "#0099df",
+ "kop": "Zes advertenties voor The Right Move, klaar om te testen.",
+ "kop_kort": "The Right Move in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Noordwijkerhout en de Bollenstreek, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team The Right Move, wat opvalt op jullie site is hoeveel er onder één dak zit: fitness, ruim 15 groepslessen, een Power Zone voor HYROX en een Finse sauna, en dat de vakjury jullie dit jaar landelijk tweede maakte. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club, zes redenen",
+ "product": {
+  "naam": "The Right Move",
+  "tekst": "Hetzelfde sportcentrum aan de Walserij, zes verschillende redenen om een proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een allround sportcentrum in Noordwijkerhout met fitness, ruim 15 groepslessen, een officiële Hyrox Training Club (sinds 2025) en een Finse sauna, landelijk tweede bij de Dutch Fitness Awards 2026.",
+ "kans": "Jullie draaien advertenties op Meta, maar op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P12", "titel": "Zoek geen sportschool", "invalshoek": "omgekeerde kop", "vraag": "Waarom juist deze club?", "waarom": "Een kop die even tegendraads is, met daaronder de voorwaarde: tenzij je fitness, groepslessen, HYROX en een sauna onder één dak wilt. Naast jullie foto van de trainingsvloer."},
+  {"fase": "TOF", "ref": "P02", "titel": "Train voor je eerste HYROX", "invalshoek": "het moment", "vraag": "Kan ik daar voor HYROX trainen?", "waarom": "Jullie foto van de Power Zone met lijntjes naar de sled track, de sleds en wall balls, en de status van officiële Hyrox Training Club."},
+  {"fase": "MOF", "ref": "P08", "titel": "2e van Nederland", "invalshoek": "bewijs", "vraag": "Is het er echt goed?", "waarom": "De uitslag van de Dutch Fitness Awards 2026 als Instagram-post, met jullie foto van het gebouw bij avond."},
+  {"fase": "MOF", "ref": "P19", "titel": "Onthaast", "invalshoek": "het gevoel", "vraag": "Wat doe ik na mijn training?", "waarom": "Jullie eigen woord, groot achter de foto van de lounge: gratis koffie en thee, de Finse sauna en de zonnebank."},
+  {"fase": "BOF", "ref": "P27", "titel": "Wat kost sporten bij The Right Move?", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "De drie looptijden met de prijzen van jullie abonnementenpagina, als etiket, met de vrije gewichten eronder."},
+  {"fase": "BOF", "ref": "P04", "titel": "Eerst een proefles", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Een meter die laat zien dat de proefles van € 15 al van het startgeld afgaat als je lid wordt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M12", "type": "Tegels per onderdeel", "onderwerp": "Alles onder één dak", "kop": "Alles onder één dak.", "tekst": "Een mail met vier tegels om te kiezen waar je mee begint: fitness, groepslessen, HYROX of ontspanning, en een echte review van een lid.", "punten": ["Vier onderdelen", "Proefles", "Echte review"]},
+  {"ref": "M02", "type": "Redactioneel", "onderwerp": "Landelijk tweede", "kop": "Landelijk tweede.", "tekst": "Een langere mail in delen: de Dutch Fitness Awards, HYROX met begeleiding, kickboksen en de lounge na je training.", "punten": ["Dutch Fitness Awards", "HYROX", "Lounge en sauna"]}
+ ],
+ "refs": {"ads": ["P12", "P02", "P08", "P19", "P27", "P04"], "mails": ["M12", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

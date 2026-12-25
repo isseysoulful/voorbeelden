@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "winkkozijnen-aubrk",
+ "merk": "Wink Kozijnen",
+ "domein": "winkkozijnen.nl",
+ "lead_id": "SP-winkkozijnen.nl",
+ "lane": "verbouw",
+ "accent": "#CAA05C",
+ "kop": "Zes advertenties voor Wink Kozijnen, klaar om te testen.",
+ "kop_kort": "Wink Kozijnen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in Doetinchem, Zutphen en de rest van de Achterhoek die aan nieuwe kozijnen, een schuifpui of een voordeur denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Wink Kozijnen, eigen monteurs, een eigen montagekraan voor de grote ramen en twee showrooms waar je alles naast elkaar ziet: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun huis nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kozijnen",
+ "product": {
+  "naam": "Kunststof en aluminium kozijnen op maat uit de Achterhoek",
+  "tekst": "Hetzelfde team en dezelfde showrooms, zes verschillende redenen om een adviesgesprek te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu advertenties van jullie over gratis kozijnadvies, subsidie en een prijs op maat. Jullie projecten, zoals de grote ramen in Bemmel met jullie kraan, komen er niet in voor, en op de site staat geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een kozijnenbedrijf uit de Achterhoek dat al 30 jaar kozijnen, deuren en schuifpuien op maat maakt en plaatst, met eigen monteurs, een eigen montagekraan, 15 jaar garantie op kozijnen en showrooms in Doetinchem en Zutphen.",
+ "kans": "Kozijnen koopt niemand in een opwelling: met zes verschillende redenen in de regio Doetinchem en Zutphen, en een nieuwsbrief voor wie nog twijfelt, blijven jullie in beeld tot iemand echt beslist.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N03", "titel": "Mist je woonkamer nog één stuk?", "invalshoek": "probleem en oplossing", "vraag": "Wat levert het me op?", "waarom": "Een van jullie schuifpuien als het ontbrekende puzzelstuk, met jullie eigen zin dat een schuifpui van woonkamer en tuin één grote leefruimte maakt."},
+  {"fase": "TOF", "ref": "N06", "titel": "Wij zetten het erin, met onze eigen kraan.", "invalshoek": "de makers", "vraag": "Kunnen ze dit bij mijn huis?", "waarom": "Jullie foto uit Bemmel, waar jullie monteurs een groot raam met jullie eigen kraan plaatsen, met twee grote woorden erover. Laat zien wat andere bedrijven vaak niet zelf doen."},
+  {"fase": "MOF", "ref": "N09", "titel": "Wat zit er in een kozijn van Wink?", "invalshoek": "transparantie", "vraag": "Is het goed gemaakt?", "waarom": "Een etiket zoals op een verpakking, met alleen feiten van jullie site: 15 jaar garantie op kozijnen, 10 jaar op glas en beslag, meer dan 50 kleuren, Modern of Accent en eigen vakmensen."},
+  {"fase": "MOF", "ref": "N13", "titel": "Kunststof of aluminium?", "invalshoek": "vergelijken", "vraag": "Wat past bij mijn huis?", "waarom": "Twee cirkels met het verschil in jullie eigen woorden: onderhoudsarm en betaalbaar tegenover slank met veel glas, en de uitnodiging om ze in de showroom naast elkaar te zien."},
+  {"fase": "BOF", "ref": "N17", "titel": "15 jaar garantie op je kozijnen.", "invalshoek": "zekerheid", "vraag": "Kan ik ze vertrouwen?", "waarom": "Een grote kop met jullie eigen foto's tussen de woorden: 15 jaar garantie op kozijnen en 10 jaar op beglazing, hang- en sluitwerk, schriftelijk vastgelegd."},
+  {"fase": "BOF", "ref": "N10", "titel": "Eén aanspreekpunt, van advies tot montage.", "invalshoek": "alles in één", "vraag": "Hoeveel gedoe is het?", "waarom": "Een rij focusmodi zoals op de telefoon, met jullie werkwijze: adviesgesprek in de showroom, inmeten bij je thuis, een heldere offerte en montage door jullie eigen team."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Zo kies je je nieuwe kozijnen", "kop": "Zo kies je je nieuwe kozijnen", "tekst": "Een welkomstmail met het adviesgesprek in drie stappen met foto's, jullie eigen montagekraan, een klantquote van jullie site en jullie monteurs aan het werk.", "punten": ["Adviesgesprek in drie stappen", "Grote ramen met de eigen kraan", "15 jaar garantie, eigen monteurs"]},
+  {"ref": "M04", "type": "Producten", "onderwerp": "Kunststof of aluminium?", "kop": "Kunststof of aluminium?", "tekst": "Een keuzemail met grote cirkels voor kunststof, aluminium, drievoudig glas en houtlook, het project in Gaanderen en de showroom in Zutphen.", "punten": ["Vier keuzes in één oogopslag", "Project met aluminium voordeur", "Meer dan 50 kleuren in de showroom"]}
+ ],
+ "refs": {"ads": ["P18", "P19", "P27", "P17", "P34", "P06"], "mails": ["M01", "M04"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
