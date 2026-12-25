@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "kfitness-rfj3r",
+ "merk": "K-Fitness",
+ "domein": "k-fitness.nl",
+ "lead_id": "SP-k-fitness.nl",
+ "lane": "fitness",
+ "accent": "#c90000",
+ "kop": "Zes advertenties voor K-Fitness, klaar om te testen.",
+ "kop_kort": "K-Fitness in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Oosterhout en omgeving, gemaakt met jullie eigen foto's uit De Gecroonde Bel en de informatie van jullie site.",
+ "noot": "Hoi team K-Fitness, wat opvalt op jullie site is hoeveel er onder één dak zit: ruim 1000 m2 in het oude fabriekspand De Gecroonde Bel, een Hyroxhouse met een officiële Hyrox coach, groepslessen en Shape Up personal training. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde fabriekspand aan de Bredaseweg in Oosterhout",
+ "product": {
+  "naam": "K-Fitness",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Al meer dan twintig jaar een Sport, Health & Carecenter in Oosterhout, met ruim 1000 m2 fitness in een oud fabriekspand, een Hyroxhouse als officiële Hyrox gympartner, groepslessen van Pilates tot Spinning en personal training met voedingsschema.",
+ "kans": "Jullie advertenties gingen dit jaar vooral over personal training en afvallen, en de laatste nieuwsbrief op de site is van september 2024. Wie in januari wil beginnen, ziet dus weinig van de fitness, de lessen of het Hyroxhouse, en wie twijfelt, kun je daarna niet opvolgen. Met advertenties vanuit verschillende invalshoeken en een paar vaste mails haal je meer uit dezelfde bezoekers.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Trainen in een oude fabriek", "invalshoek": "het gevoel", "vraag": "Hoe voelt het om daar te trainen?", "waarom": "Jullie pand zelf als blikvanger: het Hyroxhouse onder de oude dakspanten over het hele beeld, met alleen een korte kop en de ruim 1000 m2."},
+  {"fase": "TOF", "ref": "P19", "titel": "Officiële Hyrox gympartner in Oosterhout", "invalshoek": "iemand zoals ik", "vraag": "Kan ik hier voor Hyrox trainen?", "waarom": "Het woord HYROX groot in jullie rood, met een lid dat de sled duwt, voor sporters die in de regio een Hyrox-gym zoeken."},
+  {"fase": "MOF", "ref": "P01", "titel": "Dit staat er in ons Hyroxhouse", "invalshoek": "transparantie", "vraag": "Wat staat er eigenlijk?", "waarom": "Een foto van de ruimte met handgeschreven pijltjes naar de squat racks, de baan voor de Hyrox-oefeningen en de boxen, zoals jullie site ze noemt."},
+  {"fase": "MOF", "ref": "P05", "titel": "Je eerste stap is gratis", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er als ik een intake aanvraag?", "waarom": "Het Shape Up traject als drie meldingen op een telefoon: gratis intake, samen doelen, conditie en voeding bepalen, en een schema op maat."},
+  {"fase": "BOF", "ref": "P12", "titel": "Kies niet alleen fitness", "invalshoek": "varianten", "vraag": "Welk abonnement past bij mij?", "waarom": "Een omgekeerde kop met de twee abonnementen van jullie homepage: fitness voor €35,95 of met alle groepslessen en Hyrox voor €44,95 per 4 weken."},
+  {"fase": "BOF", "ref": "P02", "titel": "Personal training, met alles erin", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik voor mijn geld?", "waarom": "Een foto van een trainer met een lid, met lijntjes naar wat erbij zit: schema en voedingsschema op maat, alleen of als duo, vanaf € 75,- per 4 weken."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Redactionele mail", "onderwerp": "Al meer dan twintig jaar in Oosterhout", "kop": "Al meer dan twintig jaar in Oosterhout.", "tekst": "Een welkomstmail als magazine: per onderdeel een eigen kop en foto, van de fitness en de groepslessen tot het Hyroxhouse en Shape Up.", "punten": ["Ruim 1000 m2 in De Gecroonde Bel", "Groepslessen van Pilates tot Spinning", "Hyrox met een officiële coach"]},
+  {"ref": "M09", "type": "Kleurblokken", "onderwerp": "Kies hoe jij traint", "kop": "Kies hoe jij traint.", "tekst": "Een keuzemail in jullie geel en rood met de abonnementen en prijzen, de zalen, de cijfers van de club en de stappen naar personal training.", "punten": ["Fitness € 35,95, all-in € 44,95 per 4 weken", "Free Weights, Leg Room en Hyroxhouse", "7 dagen per week open"]}
+ ],
+ "refs": {"ads": ["P33", "P19", "P01", "P05", "P12", "P02"], "mails": ["M02", "M09"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
