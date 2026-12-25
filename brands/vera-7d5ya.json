@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "vera-7d5ya",
+ "merk": "Vera Venray",
+ "domein": "vera.nl",
+ "lead_id": "SP-vera.nl",
+ "lane": "verbouw",
+ "accent": "#FFDC00",
+ "kop": "Zes advertenties voor Vera Venray, klaar om te testen.",
+ "kop_kort": "Vera Venray, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor huiseigenaren rond Venray die aan zonwering, screens, rolluiken of een terrasoverkapping denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Vera Venray, zestig jaar zonwering, alles op maat, montage door jullie eigen vakmensen en standaard minimaal 5 jaar garantie op product én plaatsing: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die nog aan het oriënteren zijn, met jullie eigen realisatiefoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde vakmensen",
+ "product": {
+  "naam": "Zonwering, screens, rolluiken en terrasoverkappingen uit Oostrum",
+  "tekst": "Hetzelfde team en dezelfde aanpak, zes verschillende redenen om een adviesafspraak bij u thuis te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien nu drie advertenties van jullie, over zonwering in één keer geregeld en een montage- en inmeetafspraak. Een advertentie met een realisatie of een klantverhaal zag ik niet, en op de site vond ik geen nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Al zestig jaar specialist in zonwering en rolluiken in Oostrum, met eigen vakmensen voor de montage, alles op maat en standaard minimaal 5 jaar garantie op product en plaatsing.",
+ "kans": "Jullie hebben echte realisaties en een klantverhaal op de site staan, maar die zie ik niet terug in de advertenties. En zonder nieuwsbrief blijven jullie na een eerste bezoek niet in beeld bij wie nog twijfelt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "60 jaar zonwering uit Oostrum", "invalshoek": "de maker", "vraag": "Wie zijn jullie?", "waarom": "Een adviseur van Vera met tablet voor een woning met screens, met het grote getal van jullie eigen site: 60 jaar."},
+  {"fase": "TOF", "ref": "N03", "titel": "Daglicht in huis, zonder de hitte", "invalshoek": "probleem en oplossing", "vraag": "Lost dit mijn probleem op?", "waarom": "Jullie screen onder een lichtstraat, met plakbriefjes in jullie geel en de woorden uit jullie eigen nieuwsbericht."},
+  {"fase": "MOF", "ref": "N07", "titel": "Welke zonwering past?", "invalshoek": "varianten", "vraag": "Wat zijn de mogelijkheden?", "waarom": "Een notitie met de vier soorten zonwering zoals jullie ze zelf uitleggen in de veelgestelde vragen, met een realisatiefoto."},
+  {"fase": "MOF", "ref": "N15", "titel": "Van advies tot montage", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Drie meldingen op een telefoonscherm: adviesafspraak bij u thuis, een plan op maat en montage door eigen vakmensen."},
+  {"fase": "BOF", "ref": "N14", "titel": "De Vera VS Z screen", "invalshoek": "kenmerken", "vraag": "Wat krijg ik precies?", "waarom": "Een gerealiseerde screen met aantekeningen: glasvezeldoek, tot 6 meter breed, Somfy-motor en stabiel tot 145 km/h."},
+  {"fase": "BOF", "ref": "N17", "titel": "Minimaal 5 jaar garantie", "invalshoek": "zekerheid", "vraag": "Waarom bij Vera?", "waarom": "Op maat en eigen montage als twee cirkels, met in het midden jullie garantie op zowel product als plaatsing."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Beleef buiten met Vera", "kop": "Beleef buiten met Vera.", "tekst": "Een welkomstmail met een grote kop: lamellendaken, lichtstraatscreens, jullie team voor het pand en de drie dingen waar Vera voor staat.", "punten": ["Grote kop en beeld", "Twee productblokken", "Team en garantie"]},
+  {"ref": "M05", "type": "Zo werkt het", "onderwerp": "Zo komt uw zonwering tot stand", "kop": "In vier stappen.", "tekst": "Een mail als tijdlijn: advies bij u thuis, een plan op maat, montage door eigen vakmensen en genieten, met Vera in het kort in drie tegels.", "punten": ["Vier stappen met foto's", "60 jaar, 5 jaar garantie, 6 meter", "Advies bij u thuis"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
