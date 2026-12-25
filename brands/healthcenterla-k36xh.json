@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "healthcenterla-k36xh",
+ "merk": "HealthCenter Lansingerland",
+ "domein": "healthcenterlansingerland.nl",
+ "lead_id": "SP-healthcenterlansingerland.nl",
+ "lane": "fitness",
+ "accent": "#025395",
+ "kop": "Zes advertenties voor HealthCenter Lansingerland, klaar om te testen.",
+ "kop_kort": "HealthCenter Lansingerland in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Lansingerland, gemaakt met jullie eigen clubfoto's en de informatie van jullie site.",
+ "noot": "Hoi team HealthCenter Lansingerland, wat opvalt op jullie site is hoeveel ruimte er is: 1800 m² met Technogym en Panatta, groepslessen bij het abonnement, sauna's en een lounge, en dat al ruim 33 jaar. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club aan de Bergweg-Noord in Bergschenhoek",
+ "product": {
+  "naam": "HealthCenter Lansingerland",
+  "tekst": "Dezelfde club, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "waarom_jullie": "Al ruim 33 jaar de grootste fitnessclub van Bergschenhoek: 1800 m² met Technogym en Panatta, groepslessen bij het abonnement, sauna's, een lounge en fysiotherapie in het pand.",
+ "kans": "Ik zag geen eigen advertenties op Meta en geen aanmelding voor een nieuwsbrief op de site. Jullie hebben wel een sterke eerste stap: een gratis, vrijblijvende dagpas. Met advertenties vanuit verschillende invalshoeken en een paar vaste mails voor wie een dagpas aanvraagt, haal je meer uit januari.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P19",
+   "titel": "1800 m²: de grootste fitnessclub van Bergschenhoek",
+   "invalshoek": "grootte",
+   "vraag": "Wat voor club is dit?",
+   "waarom": "Jullie oppervlakte als één groot getal boven een foto uit de zaal, met in één zin wat er onder één dak zit."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P27",
+   "titel": "Eén club, alles erin",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat krijg ik er allemaal bij?",
+   "waarom": "Een etiket zoals op een verpakking, met wat er in een bezoek zit: zaal, apparatuur, groepslessen, sauna, lounge en begeleiding."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P02",
+   "titel": "Ruim opgezet, alles binnen handbereik",
+   "invalshoek": "de zaal",
+   "vraag": "Hoe ziet de zaal eruit?",
+   "waarom": "Een foto van jullie functionele zone met labels erin, en de merken van de apparatuur eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P12",
+   "titel": "Meld je nog niet aan",
+   "invalshoek": "tegendraads",
+   "vraag": "Moet ik meteen lid worden?",
+   "waarom": "Een kop die je laat stoppen met scrollen en dan de gratis dagpas als eerste stap, met een foto van jullie lounge."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P06",
+   "titel": "Jouw gratis dagpas",
+   "invalshoek": "drempel weg",
+   "vraag": "Wat kan ik met een dagpas?",
+   "waarom": "Fitness, een groepsles en de sauna als keuzes op een telefoon, over een foto van jullie bokszakken."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P16",
+   "titel": "Twijfel? Zo start je",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Waar begin ik als beginner?",
+   "waarom": "Drie twijfels links, rechts hoe jullie start eruitziet: een Tanita-meting en een schema op maat."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Kaarten",
+   "onderwerp": "Meer dan fitness: probeer dit eens",
+   "kop": "Meer dan fitness.",
+   "tekst": "Een mail voor leden met drie dingen om te proberen: bokszaktraining, circuit training en de lounge.",
+   "punten": [
+    "Groepslessen inbegrepen",
+    "Sauna",
+    "Begeleiding in de zaal"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Welkomstbrief",
+   "onderwerp": "Fijn dat je er bent",
+   "kop": "Fijn dat je er bent.",
+   "tekst": "Een welkomstmail van het team: de start met Tanita-meting en schema, groepslessen reserveren, en de sauna en lounge na je training.",
+   "punten": [
+    "Tanita-meting bij de start",
+    "Sauna",
+    "Lounge"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P19",
+   "P27",
+   "P02",
+   "P12",
+   "P06",
+   "P16"
+  ],
+  "mails": [
+   "M12",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
