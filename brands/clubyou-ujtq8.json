@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "clubyou-ujtq8",
+ "merk": "Club You",
+ "domein": "clubyou.nl",
+ "lead_id": "SP-clubyou.nl",
+ "lane": "fitness",
+ "accent": "#f18e00",
+ "kop": "Zes advertenties voor Club You, klaar om te testen.",
+ "kop_kort": "Club You in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Alblasserdam en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Club You, wat opvalt op jullie site is hoe persoonlijk jullie het houden: al 18+ jaar aan de Plantageweg, trainers die je bij naam kennen en advies zonder afspraak tijdens je training. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club, zes redenen",
+ "product": {
+  "naam": "Club You",
+  "tekst": "Dezelfde club van 1.100 m² in Alblasserdam, zes verschillende redenen om een proefweek aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een sportschool die sinds 2008 aan de Plantageweg in Alblasserdam zit, met 1.100 m², 14 groepslessen per week, 1.500+ leden en een 4,4 op Google uit 96 reviews.",
+ "kans": "Jullie draaiden dit jaar Meta-advertenties (tot ongeveer juni), maar op jullie site zag ik geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P01", "titel": "Jouw plek. Jouw doel.", "invalshoek": "het gevoel", "vraag": "Hoe voelt sporten daar?", "waarom": "Jullie eigen slogan als kop, boven jullie foto van een trainer die meekijkt, met twee aantekeningen in handschrift: coaches die je bij naam kennen, op jouw tempo."},
+  {"fase": "TOF", "ref": "P11", "titel": "Wij kennen je bij naam", "invalshoek": "probleem en oplossing", "vraag": "Word ik daar niet een nummer?", "waarom": "De anonieme sportschool doorgestreept, met jullie antwoord in handschrift. Precies wat jullie zelf op de site zeggen: geen anonieme massa."},
+  {"fase": "MOF", "ref": "P13", "titel": "4,4 op Google", "invalshoek": "bewijs", "vraag": "Wat vinden leden ervan?", "waarom": "Jullie Google-score als groot getal over de foto van jullie trainers, met de quote van Marianne de V. eronder."},
+  {"fase": "MOF", "ref": "P10", "titel": "Zo gaat je proefweek", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "Drie plakbriefjes over jullie zaalfoto, met de stappen van jullie proefweekpagina: rondleiding, eerste training met begeleiding, kort gesprek over je doel."},
+  {"fase": "BOF", "ref": "P09", "titel": "Wat kost sporten bij Club You?", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "De drie looptijden met de prijzen van jullie tarievenpagina, als notitie op de telefoon, met de spinningstudio eronder."},
+  {"fase": "BOF", "ref": "P24", "titel": "Eerst een week proberen", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Jullie proefweek als kaartje: zeven dagen onbeperkt, geen contract, gratis als je binnen 7 dagen lid wordt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met beeld", "onderwerp": "Jouw plek. Jouw doel.", "kop": "Jouw plek. Jouw doel.", "tekst": "Een mail met jullie slogan als grote kop: de club in cijfers, advies zonder afspraak, de spinningstudio en de krachtzaal, en een echte review van een lid.", "punten": ["Proefweek", "Club in cijfers", "Echte review"]},
+  {"ref": "M05", "type": "Momenten op een rij", "onderwerp": "Je eerste week bij Club You", "kop": "Je eerste week bij Club You.", "tekst": "Een welkomstmail die stap voor stap laat zien hoe de proefweek verloopt, met personal training als tweede keuze.", "punten": ["Stap voor stap", "Begeleiding vanaf dag 1", "PT vanaf €37,50 per maand"]}
+ ],
+ "refs": {"ads": ["P01", "P11", "P13", "P10", "P09", "P24"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
