@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "primegym-yryj9",
+ "merk": "Prime Gym",
+ "domein": "primegym.nl",
+ "lead_id": "SP-primegym.nl",
+ "lane": "fitness",
+ "accent": "#3E8E99",
+ "kop": "Zes advertenties voor Prime Gym, klaar om te testen.",
+ "kop_kort": "Prime Gym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Gemert en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Prime Gym, wat opvalt op jullie site: sinds 2019 een bewust kleinschalige sportschool in Gemert, met 200+ leden, 5,0 uit 84 Google-reviews en vanaf januari een HYROX-traject van twaalf weken. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Industrieweg in Gemert",
+ "product": {
+  "naam": "Prime Gym",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om een week mee te trainen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Sinds 2019 een bewust kleinschalige sportschool in Gemert met 200+ leden, 5,0 uit 84 Google-reviews, personal training als grote kracht en een gratis proefweek zonder rekeningnummer.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik jullie laatste advertenties in december 2025 en dit jaar geen, en op de site geen aanmelding voor een nieuwsbrief. Juist januari is de maand waarin mensen een sportschool zoeken, en jullie HYROX-traject start dan.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Iedereen kent je naam", "invalshoek": "het gevoel", "vraag": "Is dit een plek waar ik me thuis voel?", "waarom": "Jullie eigen belofte in grote letters over een foto van personal training: bewust kleinschalig, sinds 2019 in Gemert."},
+  {"fase": "TOF", "ref": "P11", "titel": "Nog nooit gesport?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is dit iets voor mij als ik nog nooit gesport heb?", "waarom": "De vraag die veel beginners hebben, met het antwoord van jullie site: bijna de helft van wie binnenkomt sportte ook nog nooit."},
+  {"fase": "MOF", "ref": "P01", "titel": "Dit zijn je coaches", "invalshoek": "de maker", "vraag": "Wie gaat mij begeleiden?", "waarom": "Jullie team met handgeschreven aantekeningen: gecertificeerd, altijd een coach op de vloer en coaching op training, voeding en herstel."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo gaat de gratis proefweek", "invalshoek": "hoe het werkt", "vraag": "Hoe begin ik?", "waarom": "De drie stappen van jullie proefweek als meldingen op een telefoon, met de knop die jullie site ook gebruikt."},
+  {"fase": "BOF", "ref": "P12", "titel": "Neem geen abonnement, tenzij", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Een omgekeerde kop die de drempel weghaalt: eerst zeven dagen gratis, geen rekeningnummer en geen opzegtermijn."},
+  {"fase": "BOF", "ref": "P02", "titel": "In 12 weken naar HYROX Rotterdam", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik in dat HYROX-traject?", "waarom": "Wat er in jullie HYROX-traject zit, met lijntjes naar een foto van jullie eigen event, voor wie in januari een doel zoekt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met USP-rij", "onderwerp": "Je komt voor de training, je blijft voor de mensen", "kop": "Je komt voor de training. Je blijft voor de mensen.", "tekst": "Een welkomstmail na de aanvraag van een proefweek: wat Prime Gym anders maakt, personal training en boxing, een echte Google-review en de stappen van de proefweek.", "punten": ["5,0 uit 84 Google-reviews", "Gratis koffie, 24/7 open", "Stappen van de proefweek"]},
+  {"ref": "M12", "type": "Seizoensmail met tegels", "onderwerp": "Januari bij Prime Gym", "kop": "Januari bij Prime Gym.", "tekst": "Een januarimail met het HYROX-traject voorop en daaronder vier manieren van trainen als tegels, jullie cijfers en de Prime Gym Games.", "punten": ["HYROX-traject vanaf januari", "Vier manieren van trainen", "200+ leden, 24/7 open"]}
+ ],
+ "refs": {"ads": ["P33", "P11", "P01", "P05", "P12", "P02"], "mails": ["M10", "M12"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
