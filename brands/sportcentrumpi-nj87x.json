@@ -1,0 +1,33 @@
+{
+ "v": 9,
+ "slug": "sportcentrumpi-nj87x",
+ "merk": "Sportcentrum Pijnacker",
+ "domein": "sportcentrumpijnacker.nl",
+ "lead_id": "SP-sportcentrumpijnacker.nl",
+ "lane": "fitness",
+ "accent": "#ED1C24",
+ "kop": "Zes advertenties voor Sportcentrum Pijnacker, klaar om te testen.",
+ "kop_kort": "Sportcentrum Pijnacker in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Pijnacker en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sportcentrum Pijnacker, wat opvalt op jullie site: 1000 m² sportplezier voor het hele gezin midden in het winkelcentrum, van fitness tot kickboksen en sauna, en nu 25% korting op alle jaarabonnementen. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Fitness, groepslessen, boksen en sauna onder één dak",
+ "product": {"naam": "Sportcentrum Pijnacker", "tekst": "Hetzelfde sportcentrum, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportcentrum van 1000 m² in het hart van winkelcentrum Pijnacker, met fitness, groepslessen, boksen, kickboksen, sauna, een sportwinkel en gratis parkeren, voor het hele gezin.",
+ "kans": "In de advertentiebibliotheek van Meta staan acht ads van jullie sinds december 2025, telkens los en vaak met dezelfde kop. Op de site zag ik geen aanmelding voor een nieuwsbrief. Juist in januari haal je met advertenties vanuit verschillende invalshoeken en vaste mails na een proefles meer uit dezelfde belangstelling.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "1000 m² sportplezier voor het hele gezin", "invalshoek": "het getal", "vraag": "Wat is dit voor sportschool?", "waarom": "Jullie oppervlakte als één groot getal over een groepsfoto van jullie leden, met het aanbod en de plek in het winkelcentrum eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Fitness, boksen of toch de sauna?", "invalshoek": "keuze", "vraag": "Is er iets dat bij mij past?", "waarom": "Briefjes met jullie aanbod rond een foto van jullie eigen zaal: fitness, kickboksen en boksen, boxing bootcamp en sauna."},
+  {"fase": "MOF", "ref": "P09", "titel": "All-in-one: wat zit erin?", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik bij een abonnement?", "waarom": "Wat er in het All-in-one abonnement zit als notitie op de telefoon, met een foto uit jullie zaal. Alleen wat de tarievenpagina zelf noemt."},
+  {"fase": "MOF", "ref": "P05", "titel": "Sporten in het hart van Pijnacker", "invalshoek": "praktisch", "vraag": "Past het in mijn week?", "waarom": "Openingstijden en gratis parkeren als drie meldingen met jullie eigen icoon, over een foto van de groepslesruimte."},
+  {"fase": "BOF", "ref": "P17", "titel": "25% korting op je jaarabonnement", "invalshoek": "de deal", "vraag": "Wat kost het mij?", "waarom": "De actie van jullie site als keuzeschema: wat je wilt, welk abonnement daarbij hoort en de prijs met en zonder korting. Met de voorwaarden erbij."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst een keer gratis meetrainen?", "invalshoek": "zekerheid", "vraag": "Kan ik eerst proberen?", "waarom": "De gratis proefles als label op een foto van jullie leden, met zeven dagen per week open en de kantine en sportwinkel."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met aanbod", "onderwerp": "1000 m² sportplezier in Pijnacker", "kop": "1000 m² sportplezier in Pijnacker.", "tekst": "Een welkomstmail na een proefles, met de vier abonnementen en hun actieprijs, en het nieuwe kickboksen met Enfusion-wereldkampioen Muhammed Simsek.", "punten": ["Vier abonnementen met prijs", "1000 m², 7 dagen open", "Kickboksen uitgelicht"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Sportcentrum Pijnacker", "kop": "Jouw week bij Sportcentrum Pijnacker.", "tekst": "Een mail die laat zien hoe het sportcentrum in een week past: 's ochtends fitness, een groepsles, kickboksen op de avond en vrij trainen in het weekend, met de gezinskorting als afsluiter.", "punten": ["Open vanaf 07:00", "Lessen, boksen en weekend", "25% gezinskorting"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P17", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
