@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "scmaassluis-wgm68",
+ "merk": "Sport Center Maassluis",
+ "domein": "sportcentermaassluis.nl",
+ "lead_id": "SP-sportcentermaassluis.nl",
+ "lane": "fitness",
+ "accent": "#000A26",
+ "kop": "Zes advertenties voor Sport Center Maassluis, klaar om te testen.",
+ "kop_kort": "Sport Center Maassluis in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Maassluis, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sport Center Maassluis, wat opvalt op jullie site is hoe breed het aanbod is: vrij trainen op Techno Gym-apparatuur, groepslessen 7 dagen per week, small group training in groepjes van 3 tot 8 en een gratis 14 dagen pas. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Maasweg",
+ "product": {
+  "naam": "Sport Center Maassluis",
+  "tekst": "Dezelfde sportschool in Maassluis, zes verschillende redenen om de gratis 14 dagen pas te proberen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "waarom_jullie": "Een sportschool in Maassluis voor jong en oud, beginner en gevorderd, met Techno Gym-apparatuur op twee verdiepingen, groepslessen 7 dagen per week, small group training en een eigen studio in Maasland.",
+ "kans": "Op jullie site zag ik geen inschrijving voor een nieuwsbrief, en de advertenties die nu lopen zijn van begin september, terwijl de gratis 14 dagen pas en de overstapservice goed passen bij januari, als veel mensen weer willen beginnen.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P09",
+   "titel": "Sporten vanaf januari: waar let ik op?",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Waar moet een sportschool aan voldoen?",
+   "waarom": "Een notitie op de telefoon met het lijstje dat veel mensen in januari maken, ingevuld met wat jullie echt bieden, en jullie foto van een small group training."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P10",
+   "titel": "Welke training past bij jou?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Welke vorm van sporten past bij mij?",
+   "waarom": "Plakbriefjes met de vier manieren van trainen bij jullie rond jullie eigen foto uit de zaal."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P13",
+   "titel": "3-8 personen per small group",
+   "invalshoek": "transparantie",
+   "vraag": "Krijg ik genoeg aandacht?",
+   "waarom": "Eén groot getal uit jullie site, de groepsgrootte bij small group training, met de foto van zo'n training eronder."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P01",
+   "titel": "Uitleg bij elk toestel",
+   "invalshoek": "bewijs",
+   "vraag": "Word ik geholpen als ik net begin?",
+   "waarom": "Jullie foto van een trainer die uitleg geeft, met handgeschreven pijlen en de echte review van Danielle van jullie homepage."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P24",
+   "titel": "Sport gratis tot je oude contract stopt",
+   "invalshoek": "een goede deal",
+   "vraag": "Wat als ik nog ergens anders lid ben?",
+   "waarom": "Jullie overstapservice als prijskaartje over een foto bij de loopbanden, met de voorwaarden van jullie site."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P17",
+   "titel": "14 dagen gratis, zo werkt het",
+   "invalshoek": "zekerheid",
+   "vraag": "Zit ik meteen vast?",
+   "waarom": "De vier stappen van jullie gratis 14 dagen pas als stroomschema, met hoe je op dag 14 nog kunt stoppen."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M11",
+   "type": "Grote kop",
+   "onderwerp": "Meer dan sport",
+   "kop": "Meer dan sport.",
+   "tekst": "Een welkomstmail: jullie visie in één grote kop, het aanbod in drie cijfers, een echte review en hoe de gratis 14 dagen pas werkt.",
+   "punten": [
+    "Jullie eigen visie",
+    "Echte review van Danielle",
+    "Zo werkt de 14 dagen pas"
+   ]
+  },
+  {
+   "ref": "M05",
+   "type": "Momenten in de week",
+   "onderwerp": "Train wanneer het jou uitkomt",
+   "kop": "Train wanneer het jou uitkomt.",
+   "tekst": "Een mail over de week bij jullie: vrij trainen, groepslessen, personal training en small group, met de openingstijden en de abonnementen met echte vanafprijzen.",
+   "punten": [
+    "Openingstijden 07:00 tot 22:00",
+    "Vier manieren van trainen",
+    "Abonnement vanaf € 11,99 per week"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P09",
+   "P10",
+   "P13",
+   "P01",
+   "P24",
+   "P17"
+  ],
+  "mails": [
+   "M11",
+   "M05"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
