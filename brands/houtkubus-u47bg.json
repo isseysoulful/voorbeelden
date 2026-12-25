@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "houtkubus-u47bg",
+ "merk": "Houtkubus",
+ "domein": "houtkubus.nl",
+ "lead_id": "SP-houtkubus.nl",
+ "lane": "verbouw",
+ "accent": "#a91733",
+ "kop": "Zes advertenties voor Houtkubus, klaar om te testen.",
+ "kop_kort": "Houtkubus, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in en rond Apeldoorn die een nieuwe vloer overwegen, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Houtkubus, meer dan 50 jaar vloeren, een team van meer dan 25 vakmannen met eigen vloerenleggers en een showroom met meer dan 1000 vloersoorten: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe vloer nadenken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Vloeren van Houtkubus", "tekst": "Dezelfde showroom aan de Dijkgraafweg en dezelfde eigen vloerenleggers, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie draaien op Meta een flink aantal advertenties, met vaak dezelfde algemene titel als 'Dé vloerspecialist van Apeldoorn'. Op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Al meer dan 50 jaar vloeren in Apeldoorn, met een team van meer dan 25 vakmannen, eigen vloerenleggers in dienst en een showroom met meer dan 1000 vloersoorten.",
+ "kans": "Een nieuwe vloer kies je niet in één avond. Advertenties die elk een andere vraag beantwoorden, van legrichting tot traprenovatie, en een nieuwsbrief voor mensen die nog rondkijken houden Houtkubus in beeld tot iemand langskomt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Al meer dan 50 jaar vloeren uit Apeldoorn.", "invalshoek": "de makers", "vraag": "Wie zijn ze eigenlijk?", "waarom": "Jullie pand met de rij gele bussen over het hele beeld: dat laat in één blik zien dat hier een echt team van vakmannen werkt."},
+  {"fase": "TOF", "ref": "P19", "titel": "Visgraat.", "invalshoek": "het gevoel", "vraag": "Welke vloer past bij mijn huis?", "waarom": "Eén groot woord boven een visgraatvloer van jullie site, met de andere legrichtingen die jullie noemen: band en bies, recht of planken."},
+  {"fase": "MOF", "ref": "P27", "titel": "Wat er in een Houtkubus-vloer zit.", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik precies bij hen?", "waarom": "Een etiket als knipoog met alleen wat jullie site noemt: advies, 1000+ vloersoorten, eigen leggers, trap, onderhoud en 50 jaar ervaring."},
+  {"fase": "MOF", "ref": "P11", "titel": "Een vloer kies je niet van een foto.", "invalshoek": "zien en voelen", "vraag": "Waarom zou ik naar de winkel gaan?", "waarom": "Een doorgestreepte regel en jullie eigen 'de koffie staat klaar' boven een foto van de showroom vol stalen."},
+  {"fase": "BOF", "ref": "P08", "titel": "Kom de vloer eerst voelen.", "invalshoek": "de afspraak", "vraag": "Moet ik een afspraak maken?", "waarom": "Een post zoals op Instagram met jullie showroom en jullie eigen zin: met of zonder afspraak welkom."},
+  {"fase": "BOF", "ref": "P02", "titel": "Ook uw trap krijgt een nieuwe look.", "invalshoek": "erbij", "vraag": "Kunnen ze de trap ook doen?", "waarom": "Een gerenoveerde trap van jullie site met labels uit jullie eigen tekst: hout, PVC of tapijt, meer grip en geluiddempend."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M04", "type": "Inspiratie", "onderwerp": "Welke vloer past bij uw huis?", "kop": "Welke vloer past bij uw huis?", "tekst": "Een inspiratiemail met vier vloeren uit jullie aanbod in cirkels, de legrichtingen en wat jullie onderscheidt.", "punten": ["Hout, PVC, laminaat en tapijt", "Visgraat, band en bies of recht", "Eigen vloerenleggers"]},
+  {"ref": "M10", "type": "Onderhoud", "onderwerp": "Uw houten vloer weer als nieuw", "kop": "Uw houten vloer weer als nieuw.", "tekst": "Een mail voor bestaande klanten over schuren, oliën en onderhoudsproducten, met traprenovatie als volgende stap.", "punten": ["Schuren en oliën door eigen vakmannen", "Onderhoudsproducten in de showroom", "Ook uw trap"]}
+ ],
+ "refs": {"ads": ["P33", "P19", "P27", "P11", "P08", "P02"], "mails": ["M04", "M10"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
