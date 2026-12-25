@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "elevatethegym-uny9d",
+ "merk": "Elevate the Gym",
+ "domein": "elevatethegym.nl",
+ "lead_id": "SP-elevatethegym.nl",
+ "lane": "fitness",
+ "accent": "#9e9a73",
+ "kop": "Zes advertenties voor Elevate the Gym, klaar om te testen.",
+ "kop_kort": "Elevate the Gym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Helmond en Nuenen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Elevate the Gym, wat opvalt op jullie site is hoe duidelijk jullie kiezen: kleinschalig, geen drukte, een persoonlijk schema bij elk lidmaatschap en een 5.0 uit 86 recensies. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien, voor allebei de clubs. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde twee clubs, zes redenen",
+ "product": {
+  "naam": "Elevate the Gym",
+  "tekst": "Dezelfde clubs in Helmond en Nuenen, zes verschillende redenen om een gratis proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 4, 6],
+ "waarom_jullie": "Twee eigen clubs in Helmond en Nuenen met vrij fitness, Small Group-lessen en personal training, coaches die op de site met naam en foto staan, een 5.0 uit 86 recensies en een gratis proefles om het te proberen.",
+ "kans": "In januari 2026 draaiden jullie één eigen Meta-advertentie (proefles boeken), daarna zag ik er geen meer. Op de site zag ik ook geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Geen drukte. Wel aandacht.", "invalshoek": "het gevoel", "vraag": "Is dit een gym voor mij?", "waarom": "Jullie eigen foto van een lid tijdens een squat, met LEVEL groot erachter (van jullie Your Next Level) en jullie belofte: kleinschalig, met coaches die je kennen."},
+  {"fase": "TOF", "ref": "P12", "titel": "Neem geen abonnement bij een drukke gym", "invalshoek": "omgekeerde kop", "vraag": "Waarom niet gewoon de goedkoopste keten?", "waarom": "Een kop die je even laat stoppen, met de voorwaarde eronder: tenzij je wilt trainen zonder te wachten op apparaten. Met eigenaar Jeroen in beeld."},
+  {"fase": "MOF", "ref": "P08", "titel": "Wat leden zeggen", "invalshoek": "bewijs", "vraag": "Wat vinden anderen ervan?", "waarom": "De teamfoto als Instagram-post, met een echte Google-review van Jasper: de sportschool waar je je thuis voelt."},
+  {"fase": "MOF", "ref": "P27", "titel": "Lees het etiket", "invalshoek": "wat zit erin", "vraag": "Wat krijg ik precies?", "waarom": "Jullie meest gekozen Premium-lidmaatschap als etiket: €95 per 4 weken, onbeperkt vrij fitness, Small Group Training en je schema met uitleg."},
+  {"fase": "BOF", "ref": "P23", "titel": "Kies jouw concept", "invalshoek": "varianten", "vraag": "Wat kost het?", "waarom": "De drie concepten op een rij met de prijzen van jullie site, onder een foto van de zaal, met de knop naar de gratis proefles."},
+  {"fase": "BOF", "ref": "P13", "titel": "5.0 uit 86 recensies", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Jullie score als groot getal over een foto van een coach aan het werk, met een review van Dionne en de gratis proefles als volgende stap."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "In stappen", "onderwerp": "Zo begin je bij Elevate", "kop": "Zo begin je bij Elevate.", "tekst": "Een mail voor wie twijfelt: in drie stappen van proefles naar je eigen schema, met de coaches en een review over de rust in de zaal.", "punten": ["Drie stappen", "De coaches", "Echte review"]},
+  {"ref": "M02", "type": "Redactioneel", "onderwerp": "Discipline creëert vrijheid", "kop": "Discipline creëert vrijheid.", "tekst": "Een mail in tijdschriftstijl met jullie missie als kop: de lessen, hybride training in Helmond en personal training, afgesloten met een review.", "punten": ["Jullie missie", "Lessen en training", "Echte review"]}
+ ],
+ "refs": {"ads": ["P19", "P12", "P08", "P27", "P23", "P13"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
