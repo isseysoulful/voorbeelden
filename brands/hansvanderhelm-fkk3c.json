@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "hansvanderhelm-fkk3c",
+ "merk": "Hans van der Helm Keukens",
+ "domein": "hansvanderhelm.nl",
+ "lead_id": "SP-hansvanderhelm.nl",
+ "lane": "verbouw",
+ "accent": "#f29102",
+ "kop": "Zes advertenties voor Hans van der Helm Keukens, klaar om te testen.",
+ "kop_kort": "Hans van der Helm Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in en rond Den Haag die aan een nieuwe keuken denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Hans van der Helm, ruim 60 jaar keukens in Den Haag, een showroom over zeven aaneengesloten winkels en een 9.3 gebaseerd op 89 reviews: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken denken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens van Hans van der Helm", "tekst": "Dezelfde showroom aan de Weimarstraat, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu vooral advertenties voor de sale op showroomkeukens en voor een afspraak. De klantreviews van jullie site zag ik er niet in terug, en op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds begin 1965 keukens in Den Haag, een showroom over zeven aaneengesloten winkels, een collectie van trendy tot klassiek en een 9.3 gebaseerd op 89 reviews.",
+ "kans": "Een keuken kies je niet in één avond. Advertenties met jullie echte keukens en reviews houden Hans van der Helm in beeld tot iemand gaat kiezen, en een nieuwsbrief kan oriënteerders meenemen tot ze een afspraak in de showroom maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P10", "titel": "Wat klanten na hun nieuwe keuken zeggen", "invalshoek": "iemand zoals ik", "vraag": "Hoe is het om daar een keuken te kopen?", "waarom": "Plakbriefjes met korte stukjes uit echte reviews van jullie site rond een keuken in Leidschendam. Woorden van klanten, niet van de verkoper."},
+  {"fase": "TOF", "ref": "P13", "titel": "60 jaar. Al ruim 60 jaar keukens in Den Haag.", "invalshoek": "de makers", "vraag": "Wie zitten er achter dit bedrijf?", "waarom": "Het getal heel groot in jullie oranje, over de oude straatfoto van jullie over-ons-pagina. Laat in één blik zien hoe lang jullie er al zijn."},
+  {"fase": "MOF", "ref": "P09", "titel": "Waar je bij ons een keuken uitzoekt", "invalshoek": "transparantie", "vraag": "Wat vind ik in die showroom?", "waarom": "Een notitie op de telefoon met feiten van de site: van trendy tot klassiek, Duits, Nederlands en Italiaans design, zeven aaneengesloten winkels en erkend Quooker-dealer."},
+  {"fase": "MOF", "ref": "P05", "titel": "Wat klanten zeggen", "invalshoek": "bewijs", "vraag": "Kan ik ze vertrouwen?", "waarom": "Jullie 9.3 groot als een vergrendelscherm, met drie echte reviews als meldingen, over jullie rode showroomkeuken."},
+  {"fase": "BOF", "ref": "P01", "titel": "Deze showroomkeuken mag weg.", "invalshoek": "een goede deal", "vraag": "Is er nu een reden om te kiezen?", "waarom": "De showroomkeuken in warmeiken met massief RVS blad met handgeschreven pijltjes naar het materiaal en de eindejaarsprijs, zoals hij nu op de site staat."},
+  {"fase": "BOF", "ref": "P11", "titel": "Zelf een aannemer zoeken? Wij regelen het.", "invalshoek": "zekerheid", "vraag": "Moet ik zelf een loodgieter en stukadoor regelen?", "waarom": "Doorgestreept wat de klant niet hoeft te doen, met alles wat jullie aannemer overneemt en levering volgens de voorwaarden van het CBW."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Collectie", "onderwerp": "Van trendy tot klassiek", "kop": "Van trendy tot klassiek.", "tekst": "Een mail die opent met een grote kop en jullie showroom, met daaronder vier showroomkeukens uit de eindejaarssale, een echte review en wat de aannemer voor je regelt.", "punten": ["Vier showroomkeukens met prijs", "Echte review van de site", "Aannemer geregeld"]},
+  {"ref": "M05", "type": "Projecten", "onderwerp": "Keukens uit de buurt", "kop": "Keukens uit de buurt", "tekst": "Een raster met keukens uit Den Haag, Voorburg, Rijswijk en Zoetermeer, daarna jullie teamfoto en de uitnodiging om langs te komen voor advies en een kop koffie.", "punten": ["Vier projecten uit de regio", "Vertrouwde gezichten", "Uitnodiging voor de showroom"]}
+ ],
+ "refs": {"ads": ["P10", "P13", "P09", "P05", "P01", "P11"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
