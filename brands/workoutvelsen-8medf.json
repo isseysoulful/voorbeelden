@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "workoutvelsen-8medf",
+ "merk": "Work-Out 2.0",
+ "domein": "workoutvelsen.nl",
+ "lead_id": "SP-workoutvelsen.nl",
+ "lane": "fitness",
+ "accent": "#0f4164",
+ "kop": "Zes advertenties voor Work-Out 2.0, klaar om te testen.",
+ "kop_kort": "Work-Out 2.0 in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in IJmuiden en Velsen, gemaakt met jullie eigen foto's van de club en de informatie van jullie site.",
+ "noot": "Hoi team Work-Out 2.0, wat opvalt op jullie site is hoeveel er onder één dak zit: 1.300 m², 24/7 open, 26 groepslessen, sauna's en squash, en de eerste training is gratis. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Eén club aan de Kanaalstraat in IJmuiden",
+ "product": {
+  "naam": "Work-Out 2.0",
+  "tekst": "Dezelfde club, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Eén grote club in IJmuiden met 1.300 m² in zes trainingsruimtes, 24/7 open met een eigen sleutel, 26 groepslessen per week en sauna's en squash bij het lidmaatschap.",
+ "kans": "In de advertentiebibliotheek van Meta startte jullie laatste advertentie in september, en op jullie site zag ik geen aanmelding voor een nieuwsbrief. Juist mensen die een gratis eerste training aanvragen zijn goed op te volgen met een paar vaste mails en advertenties met verschillende invalshoeken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Meer uit iedere workout.", "invalshoek": "het gevoel", "vraag": "Is dit een club voor mij?", "waarom": "Jullie eigen slogan boven één foto van de sprintbaan, door drie bogen heen: ruimte en energie in één beeld."},
+  {"fase": "TOF", "ref": "P34", "titel": "Om 6:00 trainen? Of 23:00?", "invalshoek": "probleem en oplossing", "vraag": "Past sporten in mijn week?", "waarom": "Twee tijden als kop met kleine foto's van de cardio- en krachtruimte ertussen: met jullie sleutel kan het allebei."},
+  {"fase": "MOF", "ref": "P28", "titel": "Waar begin jij?", "invalshoek": "vergelijken", "vraag": "Wat krijg ik voor mijn abonnement?", "waarom": "Fitness, groepslessen en sauna als drie banen naast elkaar, met de boodschap dat alles in één lidmaatschap zit."},
+  {"fase": "MOF", "ref": "P17", "titel": "Welke ruimte past bij jou?", "invalshoek": "hoe het werkt", "vraag": "Waar moet ik beginnen?", "waarom": "Een stroomschema 'als je... kies dan' van vier wensen naar power racks, cardio, groepslessen en squash, met jullie eigen foto's."},
+  {"fase": "BOF", "ref": "P09", "titel": "Wat kost het?", "invalshoek": "varianten", "vraag": "Wat kost het en hoe lang zit ik vast?", "waarom": "De tarieven als notitie op de telefoon: van € 46,50 per maand tot maandelijks opzegbaar, met wat er altijd bij zit."},
+  {"fase": "BOF", "ref": "P10", "titel": "Je eerste training is gratis.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Plakbriefjes uit jullie eigen tekst over de gratis kennismaking op een foto van een trainer die helpt."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M07", "type": "Lessen als menukaart", "onderwerp": "Kies je les voor deze week", "kop": "Kies je les voor deze week.", "tekst": "Een mail die drie groepslessen als menukaart laat zien met jullie eigen lesfoto's, met de sauna als afsluiter na de training.", "punten": ["BBB, Spinning en Crossfun", "Alle lessen in je lidmaatschap", "Sauna na je training"]},
+  {"ref": "M03", "type": "Waar begin jij?", "onderwerp": "Zes ruimtes, één club", "kop": "Zes ruimtes. Eén club.", "tekst": "Een mail voor nieuwe sporters met korte handgeschreven tips per ruimte, de drie lidmaatschappen en hoe de gratis training werkt.", "punten": ["Tips per ruimte", "Drie lidmaatschappen met prijs", "Gratis training in drie stappen"]}
+ ],
+ "refs": {"ads": ["P22", "P34", "P28", "P17", "P09", "P10"], "mails": ["M07", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
