@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "verhagen-f6fcq",
+ "merk": "Verhagen Volledig Mondzorg",
+ "domein": "volledigmondzorg.nl",
+ "lead_id": "SP-volledigmondzorg.nl",
+ "lane": "diensten",
+ "accent": "#645ef8",
+ "kop": "Zes advertenties voor Verhagen Volledig Mondzorg, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor één team in de Achterhoek.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Verhagen Volledig Mondzorg, al meer dan 40 jaar een begrip in de Achterhoek, met vier praktijken, ruim tachtig mensen en open tot 21:00 uur. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Verhagen Volledig Mondzorg in de Achterhoek",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, terwijl jullie met vier praktijken nieuwe patiënten aannemen en een gratis online consult hebben.",
+ "waarom_jullie": "Al meer dan 40 jaar in de Achterhoek, vier praktijken in Aalten, Groenlo, Lichtenvoorde en Winterswijk, alle mondzorg onder één dak en open van 07:00 tot 21:00 uur op maandag tot en met donderdag.",
+ "kans": "Op volledigmondzorg.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: een welkomstmail en advertenties per praktijk kunnen de inschrijvingen en de virtual check meer bekendheid geven.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Met een lach maken we die van jou stralend.", "invalshoek": "het gevoel", "vraag": "Wat voor praktijk is het?", "waarom": "Jullie eigen belofte als kop, met drie boogvensters op jullie team en de grote teamfoto eronder: een warm eerste beeld."},
+  {"fase": "TOF", "ref": "N03", "titel": "Voor of na je werk naar de tandarts.", "invalshoek": "probleem en oplossing", "vraag": "Past een afspraak in mijn week?", "waarom": "Plakbriefjes rond jullie balie: open van 07:00 tot 21:00 uur, ook op zaterdag, vier locaties en online inschrijven."},
+  {"fase": "MOF", "ref": "N05", "titel": "Rechte tanden, maar geen blokjesbeugel?", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan het ook zonder beugel met blokjes?", "waarom": "Een Venn-diagram met de vraag die mensen zelf stellen, en het antwoord van jullie site: de doorzichtige Spark Aligner."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo gaat je eerste afspraak", "invalshoek": "transparantie", "vraag": "Wat gebeurt er als ik me inschrijf?", "waarom": "Een notitie met precies wat jullie inschrijfpagina belooft: een uur, een preventieassistente en een tandarts, reinigen en een 3D-gebitsscan."},
+  {"fase": "BOF", "ref": "N10", "titel": "Alle mondzorg onder één dak.", "invalshoek": "alles in één", "vraag": "Moet ik voor een specialisme ergens anders heen?", "waarom": "Vier tegels rond jullie team: kinderen, orthodontie, implantologie en laser, op vier locaties, met de knop om je in te schrijven."},
+  {"fase": "BOF", "ref": "N18", "titel": "Eerst gratis online laten kijken?", "invalshoek": "een goede deal", "vraag": "Kan ik eerst vrijblijvend advies krijgen?", "waarom": "Een foto over het hele beeld met jullie gratis virtual check: foto's uploaden, het team bespreekt je vraag, vrijblijvend."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij Verhagen Volledig Mondzorg", "kop": "Welkom bij Verhagen Volledig Mondzorg.", "tekst": "Een welkomstmail voor nieuwe patiënten: de eerste afspraak in drie stappen, kinderen apart, het team en de vier locaties.", "punten": ["Je eerste afspraak", "Kom je met kinderen?", "Vier locaties"]},
+  {"ref": "M07", "type": "Behandelingen", "onderwerp": "Van eerste tandje tot implantaat", "kop": "Van eerste tandje tot implantaat.", "tekst": "Een mail als menukaart van jullie zorg: kinderen, mondhygiënist, Spark Aligner en angst voor de tandarts, plus het nieuws over Groenlo.", "punten": ["Waarvoor kun je terecht?", "Ruime openingstijden", "Groenlo gaat verhuizen"]}
+ ],
+ "refs": {"ads": ["P22", "P10", "P17", "P09", "P29", "P33"], "mails": ["M10", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
