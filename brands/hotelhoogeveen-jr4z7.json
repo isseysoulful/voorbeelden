@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "hotelhoogeveen-jr4z7",
+ "merk": "Hotel Hoogeveen",
+ "domein": "hotelhoogeveen.nl",
+ "lead_id": "SP-hotelhoogeveen.nl",
+ "lane": "diensten",
+ "accent": "#aa8453",
+ "kop": "Zes advertenties voor Hotel Hoogeveen, klaar om te testen.",
+ "kop_kort": "Hotel Hoogeveen in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor meer overnachtingen, arrangementen en zaalverhuur in Hoogeveen, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Hotel Hoogeveen, wat opvalt op jullie site is hoeveel er onder één dak zit: 51 kamers aan de vijver, twee restaurants met YUME Sushi&Grill, vijf zalen voor tot 100 gasten en arrangementen voor Wildlands en halfpension. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde hotel aan de vijver in Hoogeveen",
+ "product": {
+  "naam": "Hotel Hoogeveen",
+  "tekst": "Hetzelfde hotel, zes verschillende redenen om te komen slapen, eten of samenkomen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "waarom_jullie": "Een onafhankelijk hotel met 51 kamers in tien kamertypes, twee restaurants (het Hotel-Restaurant en YUME Sushi&Grill) en vijf zalen, rustig aan een vijver bij het centrum van Hoogeveen en vlak bij de A28.",
+ "kans": "Jullie draaien al eigen advertenties, onder meer voor zaalverhuur, maar op de site zag ik geen Meta-pixel, dus wie klikt kun je later niet opnieuw bereiken of meten. Ook zag ik geen inschrijving voor een nieuwsbrief, terwijl arrangementen en terugkerende zakelijke gasten daar goed op passen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "51 kamers aan de vijver", "invalshoek": "de maker", "vraag": "Wie zijn jullie?", "waarom": "Het aantal kamers als groot getal over jullie eigen foto van het hotel met het terras aan het water."},
+  {"fase": "TOF", "ref": "P10", "titel": "Even bijkomen in Drenthe", "invalshoek": "het gevoel", "vraag": "Waarom hier logeren?", "waarom": "Jullie lounge met drie handgeschreven briefjes over wat jullie site belooft: gratis parkeren, laadpalen en het Dwingelderveld om de hoek."},
+  {"fase": "MOF", "ref": "P09", "titel": "Drie manieren om te blijven", "invalshoek": "varianten", "vraag": "Welke arrangementen zijn er?", "waarom": "De drie arrangementen van 2026 als notitielijstje, met jullie foto van het restaurant."},
+  {"fase": "MOF", "ref": "P05", "titel": "Slapen en eten onder één dak", "invalshoek": "hoe het werkt", "vraag": "Hoe ziet een verblijf eruit?", "waarom": "Inchecken, diner bij YUME en het ontbijtbuffet als drie meldingen op een telefoon, met de echte tijden van jullie site."},
+  {"fase": "BOF", "ref": "P01", "titel": "Uw kamer in Hoogeveen", "invalshoek": "kenmerken", "vraag": "Hoe zijn de kamers?", "waarom": "Pijltjes naar wat jullie site over elke kamer zegt: boxspringbed, werkplek, gratis WiFi en een eigen badkamer."},
+  {"fase": "BOF", "ref": "P17", "titel": "Vergaderen, feesten en blijven slapen", "invalshoek": "zekerheid", "vraag": "Kan alles op één plek?", "waarom": "Zaal en kamer als twee cirkels die elkaar raken, met de echte aantallen: vijf zalen, tot 100 gasten en de techniek al aanwezig."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met beeld", "onderwerp": "Rust aan de vijver, midden in Drenthe", "kop": "Rust aan de vijver, midden in Drenthe.", "tekst": "Een mail voor terugkerende gasten die het hele hotel laat zien: de kamers, de twee restaurants en de lounge.", "punten": ["51 kamers", "Twee restaurants", "Gratis annuleren tot 24 uur"]},
+  {"ref": "M05", "type": "Momenten in een raster", "onderwerp": "Uw vergadering of feest, alles in één hotel", "kop": "Uw vergadering of feest, alles in één hotel.", "tekst": "Een mail over zaalverhuur die een dag in vier momenten laat zien, van ontbijtbuffet tot blijven slapen.", "punten": ["5 zalen", "Tot 100 gasten", "Terras met barbecue"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
