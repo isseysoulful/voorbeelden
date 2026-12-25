@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "diepeveen-uysm7",
+ "merk": "Diepeveen",
+ "domein": "diepeveen.nl",
+ "lead_id": "SP-diepeveen.nl",
+ "lane": "verbouw",
+ "accent": "#5F3C2E",
+ "kop": "Zes advertenties voor Diepeveen, klaar om te testen.",
+ "kop_kort": "Diepeveen, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in het Land van Altena, de Bommelerwaard en omgeving die aan een nieuwe keuken, badkamer of maatwerk denken, gemaakt met jullie eigen foto's en informatie van jullie site.",
+ "noot": "Hoi team Diepeveen, een familiebedrijf sinds 1995, een eigen werkplaats, eigen monteurs en een 9,2 uit 202 beoordelingen: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun keuken of badkamer nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens, badkamers en interieurs op maat uit Giessen", "tekst": "Dezelfde showroom en hetzelfde team, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta lopen nu vijf advertenties van jullie, en ze vragen allemaal om de inspiratiebrochure. Op de site zag ik geen nieuwsbrief voor mensen die de brochure aanvroegen en nog aan het oriënteren zijn.",
+ "waarom_jullie": "Een familiebedrijf uit Giessen dat sinds 1995 keukens, badkamers en interieurs op maat ontwerpt, met een eigen werkplaats, eigen monteurs en een 9,2 uit 202 beoordelingen op Klantenvertellen.",
+ "kans": "Een keuken of badkamer koopt niemand in een opwelling: met zes verschillende redenen naast de brochure, en een nieuwsbrief na de aanvraag, blijven jullie in beeld tot iemand echt langskomt in de showroom.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N02", "titel": "Een bezoek maakt je huis mooier.", "invalshoek": "het gevoel", "vraag": "Wat levert het me op?", "waarom": "Een van jullie eiken keukens over het hele beeld, met jullie eigen belofte als kop en een uitnodiging voor de showroom in Giessen."},
+  {"fase": "TOF", "ref": "N06", "titel": "Het zit in de familie.", "invalshoek": "de makers", "vraag": "Wie zijn ze?", "waarom": "Een Instagram-post met jullie team aan tafel en het begin van het verhaal: Jan Diepeveen in 1995 bij de Kamer van Koophandel, nu een familiebedrijf met 15 medewerkers."},
+  {"fase": "MOF", "ref": "N09", "titel": "Zo ontstaat jouw keuken.", "invalshoek": "transparantie", "vraag": "Hoe gaat het in zijn werk?", "waarom": "Een etiket zoals op een verpakking, met wat er in een Diepeveen zit: advies in de showroom, een ontwerp met de hand uitgetekend, een 3D-tekening, eigen werkplaats en eigen monteurs."},
+  {"fase": "MOF", "ref": "N12", "titel": "9,2 uit 202 beoordelingen.", "invalshoek": "bewijs", "vraag": "Zijn anderen tevreden?", "waarom": "Jullie score van Klantenvertellen groot in beeld, met een echte quote van een klant uit Aalst en een van jullie keukens ervoor."},
+  {"fase": "BOF", "ref": "N17", "titel": "Koop geen keuken, tenzij je weet wie hem plaatst.", "invalshoek": "zekerheid", "vraag": "Komt het goed bij mij thuis?", "waarom": "Een omgekeerde kop die eindigt bij jullie eigen monteurs, met de eigen werkplaats en sinds 1995 als vinkjes."},
+  {"fase": "BOF", "ref": "N10", "titel": "Ontwerp, maatwerk en montage. Eén adres.", "invalshoek": "alles in één", "vraag": "Moet ik het overal los regelen?", "waarom": "Lijntjes naar wat je ziet in een van jullie keukens, met de stap die jullie advertenties nu ook vragen: de gratis inspiratiebrochure."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Zo ontstaat jouw keuken bij Diepeveen", "kop": "Je huis wordt mooier", "tekst": "Een welkomstmail voor wie de brochure aanvroeg: de vier stappen van showroom tot vervolgafspraak, Diepeveen in cijfers en een echte quote.", "punten": ["Van inspiratie tot vervolgafspraak", "1995, 15 medewerkers, 9,2", "Geplaatst door het eigen team"]},
+  {"ref": "M02", "type": "Inspiratie", "onderwerp": "Keuken, badkamer of interieur", "kop": "Keuken, badkamer of interieur", "tekst": "Een inspiratiemail met drie blokken om en om: keukens, badkamers en interieurs, met jullie eigen projectfoto's en de werkplaats.", "punten": ["Keukens in elke stijl", "Badkamers en interieurs op maat", "Gemaakt in de eigen werkplaats"]}
+ ],
+ "refs": {"ads": ["P18", "P08", "P27", "P19", "P12", "P02"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
