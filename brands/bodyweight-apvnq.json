@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "bodyweight-apvnq",
+ "merk": "Bodyweight Sports",
+ "domein": "bodyweightsports.nl",
+ "lead_id": "SP-bodyweightsports.nl",
+ "lane": "fitness",
+ "accent": "#6e66cc",
+ "kop": "Zes advertenties voor Bodyweight Sports, klaar om te testen.",
+ "kop_kort": "Bodyweight Sports in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Heesch, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Bodyweight Sports, wat opvalt op jullie site is hoe laagdrempelig jullie calisthenics maken: zes soorten lessen voor ieder niveau, een gratis proefles waarin de coach alles aanpast, en 80% van jullie leden die vanaf nul begon. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club, zes redenen",
+ "product": {
+  "naam": "Bodyweight Sports",
+  "tekst": "Dezelfde calisthenics-groepslessen in Heesch, zes verschillende redenen om een gratis proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Een calisthenics-school met een eigen hal van 500m² in Heesch, 250+ actieve members, 20+ lessen per week, vier coaches en een 5,0 op Google uit 110+ ervaringen.",
+ "kans": "Jullie draaien in golven Meta-advertenties voor een proefles (de laatste op 12 december), maar een e-mailinschrijving zag ik alleen voor evenementen, niet voor iemand die na een advertentie of proefles nog twijfelt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P22", "titel": "Word sterker dan je ooit dacht", "invalshoek": "het gevoel", "vraag": "Wat kan ik daar leren?", "waarom": "Jullie eigen slogan als kop, met een foto van een coach op de parallettes door drie bogen, in jullie navy en groen."},
+  {"fase": "TOF", "ref": "P34", "titel": "Nog geen pull-up? Prima.", "invalshoek": "probleem en oplossing", "vraag": "Kan ik wel meedoen als beginner?", "waarom": "De grootste drempel als kop, met foto's tussen de woorden en jullie eigen antwoord: 80% van de leden begon vanaf nul."},
+  {"fase": "MOF", "ref": "P14", "titel": "Alleen trainen of bij de club?", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon zelf trainen?", "waarom": "Een eerlijke tabel: coach, lessen op niveau, 500m² met 50+ hangstangen en 250+ members tegenover alleen trainen."},
+  {"fase": "MOF", "ref": "P17", "titel": "Welke les past bij jou?", "invalshoek": "hoe het werkt", "vraag": "Welke les moet ik kiezen?", "waarom": "Een stroomschema met het lesadvies van jullie site: lang niet gesport naar Basis, skills naar Techniek, kracht naar Reps & Sets, conditie naar Workout."},
+  {"fase": "BOF", "ref": "P09", "titel": "Wat kost het?", "invalshoek": "varianten", "vraag": "Wat kost een lidmaatschap?", "waarom": "De drie leslidmaatschappen met de prijzen van jullie site als notitie op de telefoon, plus dat je altijd kunt pauzeren of opzeggen."},
+  {"fase": "BOF", "ref": "P10", "titel": "Eerst proberen? Dat is gratis.", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "Plakbriefjes over jullie groepsfoto: gratis proefles, een coach die alles aanpast, vrijblijvend advies, en dat de club bijna vol zit."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom met iconenrij", "onderwerp": "Welkom bij de club", "kop": "Welkom bij de club.", "tekst": "Een welkomstmail met jullie cijfers als iconenrij, de vier lessen voor beginners en hoe een proefles verloopt.", "punten": ["250+ members", "Proefles in 3 stappen", "Geen pull-up nodig"]},
+  {"ref": "M03", "type": "Notities bij de lessen", "onderwerp": "Welke les kies jij?", "kop": "Welke les kies jij?", "tekst": "Een mail die helpt kiezen: per les een korte notitie in handschrift, de lidmaatschappen op een rij en personal training als tweede keuze.", "punten": ["Lesadvies", "Prijzen per 28 dagen", "1-op-1 of duo"]}
+ ],
+ "refs": {"ads": ["P22", "P34", "P14", "P17", "P09", "P10"], "mails": ["M10", "M03"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
