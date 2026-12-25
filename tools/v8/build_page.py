@@ -57,8 +57,13 @@ def build(slug, preview=False):
     order = {"TOF": 0, "MOF": 1, "BOF": 2}
     assert all(a["fase"] in order for a in ads), "fase moet TOF/MOF/BOF zijn"
     if (ROOT / slug / "src" / "ad1.png").exists():
-        from build_page import imgs  # tools/v7/build_page.py: zelfde beeldformaten
-        imgs(slug, d)
+        # tools/v7/build_page.py: zelfde beeldformaten. Op pad laden: "build_page"
+        # zou anders dit v8-script zelf importeren (tools/v8 staat eerst in sys.path).
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("v7_build_page", ROOT / "tools" / "v7" / "build_page.py")
+        v7 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(v7)
+        v7.imgs(slug, d)
     assert (ROOT / slug / "img" / "ad1.jpg").exists(), f"geen beelden in {slug}/img/"
     phones(slug)
 
