@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "pauwenco-z2uc9",
+ "merk": "Pauw & Co",
+ "domein": "pauwenco.nl",
+ "lead_id": "SP-pauwenco.nl",
+ "lane": "diensten",
+ "accent": "#b3814f",
+ "kop": "Zes advertenties voor Pauw & Co, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor één praktijk in Barneveld.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Pauw & Co, sinds 2018 midden in Barneveld, met een 8,8 uit 1372 beoordelingen, geen wachtlijst en op maandag en dinsdag open tot 21.00 uur. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Pauw & Co in Barneveld",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, terwijl jullie nieuwe patiënten aannemen zonder wachtlijst.",
+ "waarom_jullie": "Een 8,8 uit 1372 beoordelingen op Klantenvertellen, sinds 2018 in het centrum van Barneveld, 16 teamleden in 5 behandelkamers, geen wachtlijst en op maandag en dinsdag open tot 21.00 uur.",
+ "kans": "Op pauwenco.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: een welkomstmail en advertenties rond de avondopening, de Spark-beugel en de reviews kunnen meer nieuwe patiënten laten kennismaken.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een lach waar je blij van wordt.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat voor praktijk is het?",
+   "waarom": "Jullie eigen woorden over een lach waar je blij van wordt, met Corine voor het woord 'stralen' uit jullie missie: een warm eerste beeld."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Tandarts 's avonds in Barneveld?",
+   "invalshoek": "zoekvraag en antwoord",
+   "vraag": "Kan ik na mijn werk nog terecht?",
+   "waarom": "De vraag die mensen zelf googelen, als Instagram-post met het antwoord van jullie site: op maandag en dinsdag tot 21.00 uur."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Eerst kennismaken, dan behandelen.",
+   "invalshoek": "transparantie",
+   "vraag": "Wat gebeurt er bij mijn eerste afspraak?",
+   "waarom": "Een etiket met jullie intake: onderzoek, foto's, een behandelplan met begroting en samen beslissen. Geen verrassingen achteraf."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "8,8 uit 1372 beoordelingen",
+   "invalshoek": "bewijs",
+   "vraag": "Zijn andere patiënten tevreden?",
+   "waarom": "Jullie score van Klantenvertellen groot in beeld, met een echte quote over rust en tijd en de balie die lacht."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N10",
+   "titel": "Van controle tot implantaat, gewoon hier.",
+   "invalshoek": "alles onder één dak",
+   "vraag": "Kan ik er met alles terecht?",
+   "waarom": "Jullie wachtkamer met drie behandelingen eronder en de rest in één zin: alles in je eigen praktijk, met een knop om je aan te melden."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N01",
+   "titel": "“Elk bezoek wordt die angst minder.”",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Is het ook iets voor mij als ik het spannend vind?",
+   "waarom": "Een echte quote van een angstige patiënt over een foto uit de behandelkamer, en dan de stap: geen wachtlijst, meld je online aan."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M02",
+   "type": "Welkom",
+   "onderwerp": "Welkom bij Pauw & Co",
+   "kop": "Welkom bij Pauw & Co.",
+   "tekst": "Een welkomstmail voor nieuwe patiënten in redactionele vorm: wie jullie zijn, een echte quote, de intake in drie stappen, kinderen en waar je parkeert.",
+   "punten": [
+    "Wie we zijn",
+    "Zo gaat je intake",
+    "Kom je met kinderen?"
+   ]
+  },
+  {
+   "ref": "M01",
+   "type": "Behandeling",
+   "onderwerp": "Rechtere tanden, zonder blokjes en draadjes",
+   "kop": "Rechtere tanden, zonder blokjes en draadjes.",
+   "tekst": "Een mail over de Spark aligners in vier stappen, van onderzoek tot controle bij Corine, met de begroting vooraf.",
+   "punten": [
+    "Zo gaat het",
+    "Eerst een begroting",
+    "Vragen over Spark?"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P19",
+   "P08",
+   "P27",
+   "P12",
+   "P23",
+   "P25"
+  ],
+  "mails": [
+   "M02",
+   "M01"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
