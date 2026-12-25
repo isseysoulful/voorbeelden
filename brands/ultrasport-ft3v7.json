@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "ultrasport-ft3v7",
+ "merk": "Ultrasport",
+ "domein": "ultrasport.nl",
+ "lead_id": "SP-ultrasport.nl",
+ "lane": "fitness",
+ "accent": "#077189",
+ "kop": "Zes advertenties voor Ultrasport, klaar om te testen.",
+ "kop_kort": "Ultrasport in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Nijmegen en Oosterhout, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Ultrasport, wat opvalt is dat jullie zo duidelijk zeggen dat er altijd een coach in de zaal loopt, op 1200 m² met meer dan 100 apparaten. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, elk vanuit een andere reden om een gratis proefles te plannen. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool, zes redenen",
+ "product": {
+  "naam": "Ultrasport",
+  "tekst": "Dezelfde sportschool aan de Rondweg in Oosterhout, zes verschillende redenen om een gratis proefles te plannen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool met ruim 25 jaar ervaring, 1200 m² trainingsvloer met meer dan 100 apparaten, altijd begeleiding in de zaal en fysio en massage in hetzelfde pand.",
+ "kans": "Jullie draaien nu Meta-advertenties voor een gratis proefles. Met zes verschillende vormen naast elkaar zie je in januari welke boodschap de meeste aanvragen oplevert, en de nieuwsbrieven houden nieuwe aanmeldingen warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P19", "titel": "Geen idee hoe dat apparaat werkt?", "invalshoek": "probleem en oplossing", "vraag": "Wat als ik niet weet hoe het werkt?", "waarom": "Het bekende gevoel van een beginner als kop, met jullie foto van een coach naast een lid en het grote ULTRA uit jullie logo erachter."},
+  {"fase": "TOF", "ref": "P08", "titel": "Sportschool met begeleiding in Nijmegen?", "invalshoek": "zoekvraag en antwoord", "vraag": "Waar vind ik een sportschool met begeleiding?", "waarom": "De vraag die mensen in januari stellen, beantwoord in een Instagram-post met jullie foto van een coach bij een lid op de fiets."},
+  {"fase": "MOF", "ref": "P27", "titel": "Inhoud per bezoek", "invalshoek": "transparantie", "vraag": "Wat krijg ik daar precies?", "waarom": "Een etiket met de feiten van jullie site: 1200 m², meer dan 100 apparaten, altijd coaches, airco en wifi, over een foto van jullie zaal."},
+  {"fase": "MOF", "ref": "P14", "titel": "Thuis trainen of bij Ultrasport?", "invalshoek": "vergelijken", "vraag": "Waarom niet gewoon thuis?", "waarom": "Een eerlijke vergelijkingstabel tegen thuis trainen, zonder concurrent bij naam, met jullie eigen foto uit de zaal."},
+  {"fase": "BOF", "ref": "P33", "titel": "Eerst proberen, dan beslissen", "invalshoek": "zekerheid", "vraag": "Zit ik dan meteen vast?", "waarom": "Jullie foto van de ULTRASPORT-wand over het hele beeld, met de gratis proefles zonder verplichtingen van jullie contactpagina."},
+  {"fase": "BOF", "ref": "P10", "titel": "Je eerste training is gratis", "invalshoek": "een goede deal", "vraag": "Hoe begin ik?", "waarom": "Plakbriefjes op jullie foto van een personal training: dag en tijd kies je zelf, en parkeren is gratis."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M03", "type": "Uitgelicht met notities", "onderwerp": "Wat je bij Ultrasport krijgt", "kop": "Wat je bij Ultrasport krijgt.", "tekst": "Een mail met drie dingen uitgelicht in handgeschreven notities: begeleiding in de zaal, personal training en gratis parkeren, plus de cijfers op een rij.", "punten": ["Altijd een coach", "Personal training", "1200 m²"]},
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Train zoals jij wilt", "kop": "Train zoals jij wilt.", "tekst": "Een mail die de vloer als menukaart laat zien: vrije gewichten, cardio, functioneel en personal training, met de stappen naar een proefles.", "punten": ["Kies je onderdeel", "Altijd iemand om te vragen", "Zo plan je je proefles"]}
+ ],
+ "refs": {"ads": ["P19", "P08", "P27", "P14", "P33", "P10"], "mails": ["M03", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
