@@ -1,0 +1,33 @@
+{
+ "v": 9,
+ "slug": "potentiagym-zavjt",
+ "merk": "Potentia Gym",
+ "domein": "potentiagym.nl",
+ "lead_id": "SP-potentiagym.nl",
+ "lane": "fitness",
+ "accent": "#E1AC46",
+ "kop": "Zes advertenties voor Potentia Gym, klaar om te testen.",
+ "kop_kort": "Potentia Gym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Maarheeze, Geldrop en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Potentia, wat opvalt op jullie site: een hybride gym op twee plekken, groepjes van maximaal vijf met elke week een check-up, en in Maarheeze 24/7 open. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym in Maarheeze en Geldrop",
+ "product": {"naam": "Potentia Gym", "tekst": "Dezelfde gym, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een hybride gym in Maarheeze en Geldrop met vijf manieren van trainen, van Gym Only 24/7 tot reformer pilates, small group training met maximaal vijf mensen en volgens jullie site meer dan 300 succesvolle transformaties.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik tien ads van jullie tussen december 2025 en mei 2026, en sindsdien niets meer, terwijl Geldrop erbij kwam. Op de site zag ik geen aanmelding voor een nieuwsbrief. Juist in januari haal je met advertenties vanuit verschillende invalshoeken en vaste mails na een proefles meer uit dezelfde belangstelling.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "5 mensen per groep. Maximaal.", "invalshoek": "het getal", "vraag": "Wat maakt deze gym anders?", "waarom": "Jullie groepsgrootte als één groot getal over een foto van jullie eigen zaal, met de wekelijkse check-up en het schema op maat eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Eén gym, vijf manieren van trainen", "invalshoek": "keuze", "vraag": "Is er iets dat bij mij past?", "waarom": "Briefjes met jullie aanbod rond een teamfoto: Gym Only 24/7, 1 op 5, groepslessen en reformer pilates."},
+  {"fase": "MOF", "ref": "P09", "titel": "Alles-in-één: wat zit erin?", "invalshoek": "kenmerken", "vraag": "Wat krijg ik bij een abonnement?", "waarom": "Wat er in het alles-in-één abonnement van Geldrop zit als notitie op de telefoon, met een foto van jullie reformer. Alleen wat de site zelf noemt."},
+  {"fase": "MOF", "ref": "P05", "titel": "De aandacht van personal training, in een groep", "invalshoek": "zo werkt het", "vraag": "Krijg ik genoeg begeleiding?", "waarom": "Small group training als drie meldingen: maximaal vijf personen, elke week een check-up en training en voeding op maat, met jullie eigen icoon."},
+  {"fase": "BOF", "ref": "P11", "titel": "Maandelijks opzegbaar", "invalshoek": "drempel weg", "vraag": "Zit ik dan meteen vast?", "waarom": "Vastzitten aan een contract doorgestreept, met de prijs van €80 per maand voor alles-in-één in Geldrop eronder. Geen verzonnen korting."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst een keer meetrainen?", "invalshoek": "zekerheid", "vraag": "Kan ik eerst proberen?", "waarom": "De gratis proefles als label op een foto van een groepsles, met 24/7 open in Maarheeze en de tweede locatie in Geldrop."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met aanbod", "onderwerp": "Welke training past bij jou?", "kop": "Welke training past bij jou?", "tekst": "Een welkomstmail na een proefles, met vier manieren van trainen uit jullie aanbod, 300+ transformaties en 24/7 open als bewijs.", "punten": ["Vier trainingsvormen", "300+ transformaties, 24/7", "Reformer pilates uitgelicht"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Potentia", "kop": "Jouw week bij Potentia.", "tekst": "Een mail die laat zien hoe Potentia in een week past: HIIT, Bodypump, boksen en reformer, met alles-in-één in Geldrop als afsluiter.", "punten": ["HIIT in 30-45 minuten", "Bodypump en boksen", "Maandelijks opzegbaar"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P11", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
