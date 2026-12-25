@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "pvanhoek-asexk",
+ "merk": "P. van Hoek Montage",
+ "domein": "pvanhoekmontage.nl",
+ "lead_id": "SP-pvanhoekmontage.nl",
+ "lane": "verbouw",
+ "accent": "#FC7C25",
+ "kop": "Zes advertenties voor P. van Hoek Montage, klaar om te testen.",
+ "kop_kort": "P. van Hoek Montage, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die over een schutting, overkapping of glazen schuifwanden nadenken, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team van P. van Hoek Montage, schuttingen, overkappingen en glazen schuifwanden uit eigen fabriek, met een showtuin in Meijel en projectfoto's die zo een advertentie kunnen zijn. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over hun tuin nadenken, met jullie eigen beelden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde projecten",
+ "product": {
+  "naam": "Schuttingen, overkappingen en glazen schuifwanden uit Meijel",
+  "tekst": "Dezelfde projecten en hetzelfde team, zes verschillende redenen om een offerte aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan 13 actieve advertenties van jullie, dus adverteren doen jullie al. Op de site zag ik geen aanmelding voor een nieuwsbrief voor mensen die nog aan het oriënteren zijn.",
+ "waarom_jullie": "Ruim 10 jaar specialist in houtbeton schuttingen, met eigen fabriek en eigen montagedienst, een showtuin in Meijel en een 9,0 uit 930 beoordelingen op Klantenvertellen.",
+ "kans": "Een overkapping of schuifwand koop je niet in een opwelling: met zes verschillende redenen om een offerte aan te vragen, en een nieuwsbrief voor wie nog oriënteert, blijven jullie in beeld tot iemand de configurator opent.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Het hele jaar buiten.",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat levert het me op?",
+   "waarom": "Jullie avondfoto van een douglas overkapping over het hele beeld, met alleen een korte kop: het moment, niet het bouwwerk."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N06",
+   "titel": "Eerst plaatsen. Dan betalen.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het tegenvalt?",
+   "waarom": "Twee meldingen op een telefoonscherm met jullie eigen beloftes: een offerte binnen 2 dagen en betalen pas na plaatsing via iDeal."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N01",
+   "titel": "Elke diepte. Elke breedte.",
+   "invalshoek": "maatwerk",
+   "vraag": "Past het bij mijn tuin?",
+   "waarom": "Een douglas overkapping met glazen schuifwanden in een Instagram-kader, met jullie zin over hoogwaardig douglas hout dat altijd glad geschaafd is."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Open of dicht? Allebei.",
+   "invalshoek": "de keuze",
+   "vraag": "Overkapping of tuinkamer?",
+   "waarom": "Twee cirkels die de twijfel laten zien, met in het midden een overkapping met glazen schuifwanden en de knop naar de 3D-configurator."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N07",
+   "titel": "Eigen fabriek. Eigen monteurs.",
+   "invalshoek": "alles in één",
+   "vraag": "Wie doet wat?",
+   "waarom": "Jullie pand in Meijel met daaronder schuttingen, overkappingen en schuifwanden op een rij, en een uitnodiging voor de showtuin."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Glazen schuifwand vanaf €400,-",
+   "invalshoek": "de prijs",
+   "vraag": "Wat kost het?",
+   "waarom": "Een prijskaartje met jullie eigen vanafprijs per paneel inclusief montage, inmeten door vakspecialisten en 5 jaar garantie."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M09",
+   "type": "Waarom wij",
+   "onderwerp": "Het hele jaar buiten",
+   "kop": "Het hele jaar buiten",
+   "tekst": "Een mail met kleurblokken in jullie oranje en bruin: drie redenen om voor jullie te kiezen, een project met glas, wat er uit de eigen fabriek komt en een echte klantzin.",
+   "punten": [
+    "10 jaar garantie, offerte in 2 dagen",
+    "Alles uit eigen fabriek",
+    "Echte klantbeoordeling"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Keuzehulp",
+   "onderwerp": "Welke past bij jouw tuin?",
+   "kop": "Welke past bij jouw tuin?",
+   "tekst": "Een mail voor wie oriënteert: schutting, overkapping en glazen schuifwanden als drie kaarten met eigen foto en knop, en een uitnodiging voor de showtuin.",
+   "punten": [
+    "Drie producten als kaarten",
+    "3D-configurator",
+    "Showtuin in Meijel"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P05",
+   "P08",
+   "P17",
+   "P23",
+   "P24"
+  ],
+  "mails": [
+   "M09",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

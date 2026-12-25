@@ -1,0 +1,118 @@
+{
+ "v": 9,
+ "slug": "trapgenie-ca4eq",
+ "merk": "Trapgenie",
+ "domein": "trapgenie.nl",
+ "lead_id": "SP-trapgenie.nl",
+ "lane": "verbouw",
+ "accent": "#8D7600",
+ "kop": "Zes advertenties voor Trapgenie, klaar om te testen.",
+ "kop_kort": "Trapgenie, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen die hun trap willen laten renoveren, gemaakt met jullie eigen projectfoto's en informatie van jullie site.",
+ "noot": "Hoi team Trapgenie, een mal per trede, zagen in jullie eigen werkplaats in Zutphen en een prijs per trede die gewoon op de site staat: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die over een nieuwe trap nadenken, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde trap",
+ "product": {
+  "naam": "Traprenovatie op maat uit Zutphen",
+  "tekst": "Dezelfde werkplaats en hetzelfde team, zes verschillende redenen om advies aan te vragen of de prijscheck te doen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  3,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu drie advertenties van jullie, sinds half december, over trapkleur, prijs en led. Op de site kun je je prijs berekenen en advies plannen, maar er is geen nieuwsbrief die mensen daarna verder helpt.",
+ "waarom_jullie": "Een traprenovatiebedrijf uit Zutphen dat sinds 2017 meer dan 2.000 trappen renoveerde, met een eigen werkplaats, een showroom die zes dagen per week open is en een eigen montageteam.",
+ "kans": "Een traprenovatie beslis je niet in een opwelling: met zes verschillende redenen in beeld, en een nieuwsbrief na de prijscheck, blijven jullie in beeld tot iemand advies aanvraagt.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Een trap die past bij jouw huis",
+   "invalshoek": "het gevoel",
+   "vraag": "Wat levert het op?",
+   "waarom": "Jullie eigen zin in grote letters over een gesloten trap met donkere treden en warme verlichting. Geen uitleg, alleen het gevoel van thuiskomen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Welke trap past bij jouw huis?",
+   "invalshoek": "de zoekvraag",
+   "vraag": "Wat past bij mij?",
+   "waarom": "De vraag die iedereen heeft, met drie echte trappen in bogen: zwart, licht eiken en grijs. Het antwoord is advies in de showroom of thuis."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Wij zagen in Zutphen",
+   "invalshoek": "vergelijken",
+   "vraag": "Wordt mijn huis een bouwplaats?",
+   "waarom": "Zaagstof en lawaai doorgestreept, met het handgeschreven antwoord: jullie zagen de treden vooraf in de eigen werkplaats. Dat bezwaar haal je zo weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N15",
+   "titel": "Zo maken we jouw trap",
+   "invalshoek": "het proces",
+   "vraag": "Hoe gaat het in zijn werk?",
+   "waarom": "Een Instagram-post met de papieren mal en jullie drie stappen: mal per trede, zagen in de werkplaats, afkitten in dezelfde kleur."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "Alles inbegrepen",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat kost het echt?",
+   "waarom": "Een etiket met de prijs per trede voor Easy SPC en wat er allemaal in zit, tot en met 15 jaar garantie. Duidelijkheid over de prijs haalt de drempel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Winterdeal",
+   "invalshoek": "een goede deal",
+   "vraag": "Waarom nu?",
+   "waarom": "Het groot woord Winterdeal met een trap met ledverlichting: wie twee trappen tegelijk laat doen in Premium SPC krijgt montagevoordeel, zoals nu op jullie site staat."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M09",
+   "type": "Welkom",
+   "onderwerp": "Een trap die past bij jouw huis",
+   "kop": "Een trap die past bij jouw huis",
+   "tekst": "Een welkomstmail in kleurblokken met stickers: de mal per trede, 15 jaar garantie met het onderhoudspakket, en de prijs per trede met een knop naar de prijscheck.",
+   "punten": [
+    "Iedere trede op maat",
+    "15 jaar garantie",
+    "Vanaf € 125 per trede"
+   ]
+  },
+  {
+   "ref": "M06",
+   "type": "Inspiratie",
+   "onderwerp": "Drie trappen, drie sferen",
+   "kop": "Drie trappen, drie sferen.",
+   "tekst": "Projectkaarten met jullie eigen trappen, van donker en sfeervol tot trap en vloer in één, en daarna de showroom in Zutphen.",
+   "punten": [
+    "Uit onze projecten",
+    "Kom kijken en voelen",
+    "Advies bij jou thuis"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P20",
+   "P22",
+   "P11",
+   "P08",
+   "P27",
+   "P19"
+  ],
+  "mails": [
+   "M09",
+   "M06"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "desportfabrik-qc2dt",
+ "merk": "De Sport Fabrik",
+ "domein": "desportfabrik.nl",
+ "lead_id": "SP-desportfabrik.nl",
+ "lane": "fitness",
+ "accent": "#FCDB00",
+ "kop": "Zes advertenties voor De Sport Fabrik, klaar om te testen.",
+ "kop_kort": "De Sport Fabrik in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Losser en omgeving, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team De Sport Fabrik, wat opvalt op jullie site is hoeveel er onder één dak zit: 18 uur per dag open, meer dan 35 groepslessen per week, een sauna, en dat al sinds 2005 in een oude breierij in Losser. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Smitsbreeweg in Losser",
+ "product": {
+  "naam": "De Sport Fabrik",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "waarom_jullie": "Sinds 2005 in Losser, 18 uur per dag open met de 18/7-pas, meer dan 35 groepslessen per week, een sauna en lounge, en een gratis dagpas om het eerst te proberen.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik geen advertenties van De Sport Fabrik, en op de site zag ik geen aanmelding voor een nieuwsbrief. Wie een gratis dagpas aanvraagt en nog twijfelt, hoort daarna niets vasts meer. Juist rond januari kunnen advertenties met verschillende invalshoeken en een paar vaste mails die belangstelling omzetten in leden.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P03", "titel": "Morgen beginnen uit, vandaag beginnen aan", "invalshoek": "herkenning", "vraag": "Begin ik nu of na de feestdagen?", "waarom": "Twee schakelaars over twee foto's van jullie zaal: het uitstelgevoel dat iedereen in januari kent, met een groepstraining als antwoord. Luchtig, zoals jullie eigen 'Feel fit with a smile'."},
+  {"fase": "TOF", "ref": "P12", "titel": "Geen tijd om te sporten?", "invalshoek": "probleem en oplossing", "vraag": "Past het in mijn dag?", "waarom": "Het meest gehoorde excuus als kop, met jullie 18 uur per dag open als antwoord en een foto uit jullie eigen shoot op zwart."},
+  {"fase": "MOF", "ref": "P09", "titel": "Waarom heet het De Sport Fabrik?", "invalshoek": "transparantie", "vraag": "Wat is dit voor club?", "waarom": "Het verhaal van jullie pand, van spoelmachines en breierij tot sportschool, als notitie op de telefoon met een foto van het pand. Alleen wat jullie site zelf vertelt."},
+  {"fase": "MOF", "ref": "P16", "titel": "Alleen trainen, of hier", "invalshoek": "vergelijken", "vraag": "Krijg ik hulp als ik begin?", "waarom": "Alleen trainen naast trainen met begeleiding: eerst samen je doelen bespreken, dan een plan in de Technogym App. Met een foto van een trainer aan het werk."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst een dag gratis sporten", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "Jullie gratis, vrijblijvende dagpas als labels op een foto uit jullie shoot, met de laagste maandprijs eronder."},
+  {"fase": "BOF", "ref": "P02", "titel": "Welk abonnement past bij jou?", "invalshoek": "varianten met echte prijzen", "vraag": "Wat kost het?", "waarom": "De vier abonnementen van jullie tarievenpagina met hun echte prijs, rond één foto, in jullie eigen geel."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Verhaal in blokken", "onderwerp": "Feel fit with a smile", "kop": "Feel fit with a smile.", "tekst": "Een welkomstmail voor wie een dagpas aanvroeg: wat er onder één dak zit, van groepslessen en een plan op maat tot de sauna, met een echte quote van een lid van jullie site.", "punten": ["Meer dan 35 lessen per week", "Plan op maat in de Technogym App", "Sauna en lounge na je training"]},
+  {"ref": "M07", "type": "Menukaart met lessen", "onderwerp": "Welke les kies jij in januari?", "kop": "Welke les kies jij in januari?", "tekst": "Vier groepslessen als menukaart, met duur en één zin uit jullie eigen lesbeschrijving, en de 18/7-pas voor wie liever op eigen tijd traint.", "punten": ["Bokszaktraining, Balance, Groupchallenge, Power Fitness", "Duur per les", "18/7-pas: 06:00 tot 24:00"]}
+ ],
+ "refs": {"ads": ["P03", "P12", "P09", "P16", "P01", "P02"], "mails": ["M02", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

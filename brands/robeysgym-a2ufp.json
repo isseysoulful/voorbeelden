@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "robeysgym-a2ufp",
+ "merk": "Robey's Gym",
+ "domein": "robeysgym.nl",
+ "lead_id": "SP-robeysgym.nl",
+ "lane": "fitness",
+ "accent": "#E4007D",
+ "kop": "Zes advertenties voor Robey's Gym, klaar om te testen.",
+ "kop_kort": "Robey's Gym in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Nieuwkoop en omgeving, gemaakt met jullie eigen foto's uit de club en de informatie van jullie site.",
+ "noot": "Hoi team Robey's Gym, wat opvalt op jullie site is hoe breed de club is: fitness, eGym, EMS, 14 groepslessen, jeugdlessen en een eerste proefles die gratis is. En een lid noemt jullie in een Google review \"de gezelligste sportschool van Nieuwkoop\". Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club aan de Maarten Freeke Wije in Nieuwkoop",
+ "product": {
+  "naam": "Robey's Gym",
+  "tekst": "Dezelfde club, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool in Nieuwkoop met fitness, de eGym-cirkel (2x 30 minuten per week), EMS training van 20 minuten, 14 groepslessen in zalen met airco en een verende vloer, lessen voor kinderen vanaf 4 jaar, gratis inschrijven en een eerste proefles voor € 0,00.",
+ "kans": "Vorig jaar draaiden jullie in december en januari de actie '4 weken gratis sporten' en in de zomer en herfst een EMS-proefles, maar sinds oktober staan er geen advertenties meer live en op de site zie ik geen aanmelding voor een nieuwsbrief. Juist in januari zoeken veel mensen een sportschool; met een paar advertenties met verschillende invalshoeken en vaste mails voor wie een proefles deed, haal je meer uit die drukke weken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P03", "titel": "Sporten, maar dan gezellig", "invalshoek": "het gevoel", "vraag": "Is het daar leuk om te sporten?", "waarom": "Twee schakelaars, alleen op de loopband uit en samen in de les aan, over een foto van een groepsles. Zo voelt iemand meteen waar jullie club om draait."},
+  {"fase": "TOF", "ref": "P05", "titel": "Druk met werk en gezin?", "invalshoek": "probleem en oplossing", "vraag": "Heb ik daar wel tijd voor?", "waarom": "De drukke agenda als kop, met eGym in 2x 30 minuten, EMS van 20 minuten en de daluren als drie meldingen op een telefoon, over een foto van jullie eGym-cirkel."},
+  {"fase": "MOF", "ref": "P01", "titel": "Hier sport je in Nieuwkoop", "invalshoek": "transparantie", "vraag": "Hoe ziet het er daar uit?", "waarom": "Jullie grote zaal met handgeschreven labels: airco in alle zalen, de verende vloer en de bokszakken. Wie twijfelt, ziet waar hij straks staat."},
+  {"fase": "MOF", "ref": "P16", "titel": "Welke les past bij jou?", "invalshoek": "zoekvraag en antwoord", "vraag": "Welke les moet ik kiezen?", "waarom": "Vijf van jullie lessen als knoppen links en het antwoord rechts: 14 groepslessen, met een foto van een les en de gratis proefles eronder."},
+  {"fase": "BOF", "ref": "P02", "titel": "Eerst proberen, dan beslissen", "invalshoek": "zekerheid", "vraag": "Wat kost het me om het te proberen?", "waarom": "Proefles € 0,00, gratis inschrijven, geen administratiekosten en dat jullie zelf contact opnemen, met lijntjes naar een foto van jullie balie."},
+  {"fase": "BOF", "ref": "P12", "titel": "Word geen lid, tenzij...", "invalshoek": "bewijs", "vraag": "Zijn anderen er tevreden over?", "waarom": "Een omgekeerde kop die afsluit met een echte Google review van Annemarie: de gezelligste sportschool van Nieuwkoop, met een foto van leden aan jullie bar."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M02", "type": "Redactionele mail", "onderwerp": "Sporten op een gezellige manier", "kop": "Sporten op een gezellige manier.", "tekst": "Een welkomstmail als een klein magazine: per onderdeel een eigen kop en foto, van eGym en groepslessen tot de lessen voor kinderen, met een echte review en hoe je begint.", "punten": ["eGym in 2x 30 minuten per week", "14 groepslessen en lessen voor kinderen", "Proefles € 0,00 en gratis inschrijven"]},
+  {"ref": "M07", "type": "Menukaart", "onderwerp": "Kies wat bij jou past", "kop": "Kies wat bij jou past.", "tekst": "Een mail die het aanbod als menukaart laat zien: fitness, eGym, Spinning en Club Power met ronde foto's, plus de lounge en de bar voor na de training.", "punten": ["Vier manieren om te trainen", "Bar en lounge voor na de training", "Lid van NL Actief, airco in alle zalen"]}
+ ],
+ "refs": {"ads": ["P03", "P05", "P01", "P16", "P02", "P12"], "mails": ["M02", "M07"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

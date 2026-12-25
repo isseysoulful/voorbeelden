@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "jvdkeukens-uneq5",
+ "merk": "JVD Keukens & Interieur",
+ "domein": "jvdkeukens.nl",
+ "lead_id": "SP-jvdkeukens.nl",
+ "lane": "verbouw",
+ "accent": "#8c7b57",
+ "kop": "Zes advertenties voor JvD, klaar om te testen.",
+ "kop_kort": "JvD Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen in de Kempen en rond Eindhoven die aan een nieuwe keuken of maatwerk interieur denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team JvD, maatwerk keukens sinds 1989, met de hand gemaakt in jullie eigen werkplaats en geplaatst door eigen monteurs, en ruim vijftig projecten op de site: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken denken, met foto's van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde werkplaats",
+ "product": {"naam": "Maatwerk keukens en interieur van JvD", "tekst": "Dezelfde werkplaats in Bergeijk en dezelfde vakmensen, zes verschillende redenen om een afspraak te maken. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie advertenties op Meta gaan nu over vacatures en jullie profiel, niet over de showroom of jullie projecten. Op de site zag ik ook geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 1989 maatwerk keukens en interieur uit jullie eigen werkplaats in Bergeijk, met 5-assige cnc machines, eigen monteurs, een 3D-ontwerp bij de eerste afspraak en ruim vijftig projecten op de site.",
+ "kans": "Een maatwerkkeuken kies je niet in één avond. Advertenties in de regio met jullie eigen projecten houden JvD in beeld tot iemand een afspraak maakt, en een nieuwsbrief met projecten houdt mensen die nog oriënteren warm.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Jouw ruimte. Geen standaardmaat.", "invalshoek": "het gevoel", "vraag": "Kan mijn keuken echt precies passen?", "waarom": "Een warme eiken keuken uit jullie projecten over het hele beeld, met de belofte van jullie over-pagina: geen rekening houden met standaardmaten."},
+  {"fase": "TOF", "ref": "P02", "titel": "Gemaakt in onze eigen werkplaats.", "invalshoek": "de maker", "vraag": "Wie maakt mijn keuken eigenlijk?", "waarom": "Lijntjes naar een eiken keuken met wat jullie site over de werkplaats zegt: met de hand gemaakt, eigen vaklieden, 5-assige cnc machines en eigen monteurs."},
+  {"fase": "MOF", "ref": "P14", "titel": "Standaardmaat of maatwerk?", "invalshoek": "vergelijken", "vraag": "Wat is het verschil met een standaardkeuken?", "waarom": "Een eerlijke tabel onder een foto van een zwarte keuken: alleen wat maatwerk per definitie anders maakt, zonder een concurrent te noemen."},
+  {"fase": "MOF", "ref": "P01", "titel": "Zo komt jouw keuken er.", "invalshoek": "hoe het werkt", "vraag": "Hoe gaat het als ik bij hen een keuken laat maken?", "waarom": "Handgeschreven stappen met pijlen over een van jullie keukens: 3D-ontwerp, vrijblijvende offerte, inmeten als de vloer ligt en gebruiksklaar opgeleverd, zoals op jullie keukenpagina."},
+  {"fase": "BOF", "ref": "P12", "titel": "Koop geen keuken. Tenzij je hem eerst in 3D hebt gezien.", "invalshoek": "zekerheid", "vraag": "Hoe weet ik vooraf dat het goed wordt?", "waarom": "Een omgekeerde kop naast jullie eiken kastenwand, met de vrijblijvende offerte en de tweede afspraak om aan te passen."},
+  {"fase": "BOF", "ref": "P05", "titel": "Plan je showroomafspraak online.", "invalshoek": "de afspraak", "vraag": "Hoe maak ik makkelijk een afspraak?", "waarom": "Een agendamelding voor de showroom aan de Geestenberg op een vergrendelscherm, met de knop die jullie site al heeft: maak online je afspraak."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkom", "onderwerp": "Welkom bij JvD", "kop": "Welkom bij JvD.", "tekst": "Een welkomstmail met een projectfoto, vier iconen met wat JvD anders maakt, keukens, interieur, trappen en totaalprojecten in een raster, en de drie stappen van jullie werkwijze.", "punten": ["Eigen werkplaats, 3D-ontwerp, eigen monteurs", "Keukens, interieur en totaalprojecten", "Zo werken we, in drie stappen"]},
+  {"ref": "M08", "type": "Uit de werkplaats", "onderwerp": "Waarom wij alles zelf maken", "kop": "Waarom wij alles zelf maken.", "tekst": "Een brief uit de werkplaats over maatwerk zonder standaardmaten, met jullie eigen zin over kempische nuchterheid en twee projecten.", "punten": ["Een brief uit de werkplaats", "Keuken en interieur in één stijl", "Loop eens binnen in de showroom"]}
+ ],
+ "refs": {"ads": ["P33", "P02", "P14", "P01", "P12", "P05"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}

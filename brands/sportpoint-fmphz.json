@@ -1,0 +1,117 @@
+{
+ "v": 9,
+ "slug": "sportpoint-fmphz",
+ "merk": "Sport Point",
+ "domein": "sportpoint.nu",
+ "lead_id": "SP-sportpoint.nu",
+ "lane": "fitness",
+ "accent": "#9fa588",
+ "kop": "Zes advertenties voor Sport Point, klaar om te testen.",
+ "kop_kort": "Sport Point in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Hellevoetsluis, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Sport Point, wat opvalt op jullie site is hoeveel er onder één dak zit: fitness, EGYM, 41 groepslessen per week en een gratis kinderoppas. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met januari in gedachten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde sportschool aan de Fazantenlaan in Hellevoetsluis",
+ "product": {
+  "naam": "Sport Point",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om te beginnen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  4
+ ],
+ "waarom_jullie": "Al meer dan 25 jaar de gezelligste sportschool van Hellevoetsluis, met het grootste Les Mills-aanbod in de regio, een EGYM-circuit, apparatuur van Life Fitness, Hammer Strength en Matrix, en als enige in Voorne aan Zee een gratis kinderoppas.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dat jullie tot mei advertenties draaiden, ook in januari, en dat er sinds juni niets loopt. Op de site zag ik geen aanmelding voor een nieuwsbrief. Met vaste mails en advertenties met verschillende invalshoeken haal je meer uit de belangstelling rond januari.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "P33",
+   "titel": "De gezelligste sportschool van Hellevoetsluis",
+   "invalshoek": "identiteit",
+   "vraag": "Wat voor sportschool is het?",
+   "waarom": "Jullie eigen zin over 25 jaar gezelligheid groot over een foto uit jullie zaal, met wat er allemaal is in één regel."
+  },
+  {
+   "fase": "TOF",
+   "ref": "P11",
+   "titel": "Sporten terwijl wij op de kids passen",
+   "invalshoek": "probleem en oplossing",
+   "vraag": "Wat doe ik met de kinderen?",
+   "waarom": "De gewone uitwegen doorgestreept, met jullie gratis kinderoppas als antwoord en een foto van de kidsspeelkamer."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P05",
+   "titel": "Zo begin je in januari bij Sport Point",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe begin ik?",
+   "waarom": "De eerste stappen als meldingen op een telefoon: gratis proefles, schema op maat van de fitcoach en lessen boeken in de app."
+  },
+  {
+   "fase": "MOF",
+   "ref": "P01",
+   "titel": "Wat vind je bij Sport Point?",
+   "invalshoek": "alles-in-één",
+   "vraag": "Wat krijg ik daar allemaal?",
+   "waarom": "Apparatuur, EGYM, groepslessen en kinderoppas als aantekeningen rond een foto uit jullie gym."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P10",
+   "titel": "Eerst de sfeer komen proeven?",
+   "invalshoek": "zekerheid",
+   "vraag": "Kan ik het eerst proberen?",
+   "waarom": "Jullie eigen woorden van de proefles-pagina als kop, met de drie soorten proefles als briefjes rond een foto."
+  },
+  {
+   "fase": "BOF",
+   "ref": "P22",
+   "titel": "Kom gratis een proefles doen",
+   "invalshoek": "actie",
+   "vraag": "Wat moet ik doen?",
+   "waarom": "Drie foto's uit jullie zaal en een duidelijke stap: kies een proefles en jullie nemen contact op."
+  }
+ ],
+ "nieuwsbrieven": [
+  {
+   "ref": "M12",
+   "type": "Tegels en splits",
+   "onderwerp": "Januari begint bij Sport Point",
+   "kop": "Januari begint bij Sport Point",
+   "tekst": "Een welkomstmail in jullie groen en crème: wat er onder één dak zit, schema op maat, Les Mills en de kinderoppas.",
+   "punten": [
+    "41 groepslessen per week",
+    "Schema op maat",
+    "Gratis kinderoppas"
+   ]
+  },
+  {
+   "ref": "M08",
+   "type": "Iconen en stappen",
+   "onderwerp": "In 30 minuten klaar",
+   "kop": "In 30 minuten klaar",
+   "tekst": "Een mail over EGYM: acht slimme toestellen, twee keer per week, en hoe je begint met een gratis kennismaking.",
+   "punten": [
+    "EGYM in 30 minuten",
+    "Zo werkt het in 3 stappen",
+    "Groepsles of personal trainer"
+   ]
+  }
+ ],
+ "refs": {
+  "ads": [
+   "P33",
+   "P11",
+   "P05",
+   "P01",
+   "P10",
+   "P22"
+  ],
+  "mails": [
+   "M12",
+   "M08"
+  ]
+ },
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
