@@ -1,0 +1,34 @@
+{
+ "v": 9,
+ "slug": "manderskeukens-fqc7j",
+ "merk": "Manders Keukens",
+ "domein": "manderskeukens.nl",
+ "lead_id": "SP-manderskeukens.nl",
+ "lane": "verbouw",
+ "accent": "#374e93",
+ "kop": "Zes advertenties voor Manders Keukens, klaar om te testen.",
+ "kop_kort": "Manders Keukens, in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor mensen rond Schaijk die aan een nieuwe keuken denken, gemaakt met foto's en informatie van jullie eigen site.",
+ "noot": "Hoi team Manders, een showroom van 1.400 m² met 44 opstellingen, al 50 jaar een familiebedrijf en geen aanbetaling voor de meeste opdrachten: daar zit veel sterk materiaal in. Ik heb zes advertenties en twee nieuwsbrieven gemaakt voor mensen die aan een nieuwe keuken denken, met jullie eigen projectfoto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde showroom",
+ "product": {"naam": "Keukens van Manders", "tekst": "Dezelfde showroom aan de Hoekstraat, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."},
+ "fan": [1, 2, 6],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta draaien jullie nu één boodschap, voor een showroombezoek in Schaijk. Op de site zag ik geen inschrijving voor een nieuwsbrief.",
+ "waarom_jullie": "Sinds 1976 een familiebedrijf in Schaijk, met een showroom van 1.400 m² en 44 opstellingen, maatwerk uit de eigen werkplaats, eigen monteurs en geen aanbetaling voor de meeste opdrachten.",
+ "kans": "Een keuken kies je niet in één avond. Advertenties met jullie echte projecten houden Manders in beeld tot iemand gaat kiezen, en een nieuwsbrief kan oriënteerders meenemen tot ze een showroomafspraak maken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P08", "titel": "Een keuken die klopt tot in elk detail.", "invalshoek": "het gevoel", "vraag": "Hoe ziet zo'n keuken er bij iemand thuis uit?", "waarom": "Jullie keuken in Grave als Instagram-post over een wazige keukenfoto, met jullie eigen slogan als kop. Voelt als een post van een bekende, niet als reclame."},
+  {"fase": "TOF", "ref": "P19", "titel": "1976. Al 50 jaar een familiebedrijf in Schaijk.", "invalshoek": "de makers", "vraag": "Wie zitten er achter dit bedrijf?", "waarom": "Het jaartal uit jullie logo heel groot, met de familiefoto van jullie site ervoor en jullie eigen woorden: eerlijk, zonder poespas en scherp op trends."},
+  {"fase": "MOF", "ref": "P27", "titel": "Keukenwaarden", "invalshoek": "transparantie", "vraag": "Wat krijg ik precies bij Manders?", "waarom": "Een etiket zoals op een verpakking, met echte feiten van de site: 1.400 m², 44 opstellingen, eigen werkplaats, eigen monteurs, 5 jaar garantie en nul snelle verkopers."},
+  {"fase": "MOF", "ref": "P15", "titel": "Dit of dat?", "invalshoek": "vergelijken", "vraag": "Waarom zou ik naar de showroom gaan als ik online kan kijken?", "waarom": "Een tweedeling: avonden scrollen langs keukenfoto's of 44 keukens zien, voelen en beleven, met de showroomfoto op de naad. Jullie zin 'je moet het zien, voelen en beleven' als idee."},
+  {"fase": "BOF", "ref": "P02", "titel": "Geen zorgen; wij regelen het.", "invalshoek": "alles-in-één", "vraag": "Moet ik zelf een loodgieter en stukadoor regelen?", "waarom": "Lijntjes naar alles wat jullie uit handen nemen: oude keuken demonteren, leidingwerk, stukadoorswerk en plaatsing door eigen monteurs, met jullie eigen kop."},
+  {"fase": "BOF", "ref": "P06", "titel": "Een nieuwe keuken, zonder zorgen vooraf.", "invalshoek": "zekerheid", "vraag": "Wat als het tegenvalt?", "waarom": "Vier zekerheden als lijstje op de telefoon: geen aanbetaling voor de meeste opdrachten, een vast aanspreekpunt en twee keer 5 jaar garantie. Over jullie keuken in Berghem."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M01", "type": "Welkom", "onderwerp": "Zo komt jouw keuken er", "kop": "Zo komt jouw keuken er.", "tekst": "Een welkomstmail die de werkwijze in vier stappen laat zien, van oriëntatie in de showroom tot montage en nazorg, met het maatwerk uit de eigen werkplaats.", "punten": ["Vier stappen, één vast aanspreekpunt", "Geen snelle keuze", "Maatwerk uit eigen werkplaats"]},
+  {"ref": "M02", "type": "Projecten", "onderwerp": "Keukens uit de regio", "kop": "Keukens uit de regio", "tekst": "Een mail als een tijdschrift: drie keukens uit Grave, Heesch en Berghem, elk met een eigen foto en een korte uitleg, en daarna de uitnodiging voor de showroom.", "punten": ["Grave, Heesch en Berghem", "Materialen en details uitgelegd", "44 opstellingen in Schaijk"]}
+ ],
+ "refs": {"ads": ["P08", "P19", "P27", "P15", "P02", "P06"], "mails": ["M01", "M02"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
