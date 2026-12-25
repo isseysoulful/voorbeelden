@@ -1,0 +1,47 @@
+{
+ "v": 9,
+ "slug": "hennemanhees-73hz6",
+ "merk": "Henneman van Hees Orthodontisten",
+ "domein": "orthobreda.nl",
+ "lead_id": "SP-orthobreda.nl",
+ "lane": "diensten",
+ "accent": "#0083bb",
+ "kop": "Zes advertenties voor Henneman van Hees Orthodontisten, klaar om te testen.",
+ "kop_kort": "Zes advertenties voor één familiepraktijk in Breda, Etten-Leur en Oosterhout.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen praktijkfoto's en de teksten van jullie site.",
+ "noot": "Hoi team Henneman van Hees, al 20 jaar samen orthodontist, vier praktijken in de regio, altijd twee specialisten die meekijken en een Invisalign-praktijk die in Europa bij de top 1% hoort. Daar heb ik zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en jullie eigen woorden. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde praktijk",
+ "product": {
+  "naam": "Henneman van Hees Orthodontisten",
+  "tekst": "Dezelfde praktijk, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van jullie, terwijl jullie met vier praktijken nieuwe patiënten online laten aanmelden.",
+ "waarom_jullie": "Nancy en Sjoerd werken al 20 jaar samen als orthodontist, in vier praktijken in Breda, Etten-Leur en Oosterhout. Er kijken altijd twee specialisten mee, je hoeft dankzij de mondscanner niet te happen en jullie horen in Europa bij de top 1% van de Invisalign-behandelaars.",
+ "kans": "Op orthobreda.nl zag ik geen nieuwsbrief en in de advertentiebibliotheek van Meta geen advertenties: een welkomstmail en advertenties rond kinderen in groep 7, volwassenen en Invisalign kunnen meer nieuwe patiënten laten kennismaken.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Twee orthodontisten, één familie.", "invalshoek": "de makers", "vraag": "Wie zitten er achter de praktijk?",
+   "waarom": "Nancy en Sjoerd zelf, met plakbriefjes eromheen: 20 jaar samen, vier praktijken en altijd twee specialisten die meekijken. Een warm eerste beeld."},
+  {"fase": "TOF", "ref": "N03", "titel": "Scheve tandjes? Kom eerst kijken.", "invalshoek": "probleem en oplossing", "vraag": "Wanneer moet mijn kind naar de orthodontist?",
+   "waarom": "Een melding op het slotscherm voor ouders: in groep 7 zien jullie een kind graag, en een verwijzing van de tandarts is niet nodig."},
+  {"fase": "MOF", "ref": "N12", "titel": "Top 1% van Europa.", "invalshoek": "bewijs", "vraag": "Waarom Invisalign bij jullie?",
+   "waarom": "Jullie Diamond Apex-status als één groot getal over jullie eigen foto van de aligners, met de ruim 1000 behandelingen eronder."},
+  {"fase": "MOF", "ref": "N15", "titel": "Zo start je bij ons.", "invalshoek": "hoe het werkt", "vraag": "Wat gebeurt er na de aanmelding?",
+   "waarom": "Jullie stappenplan als notitie: kennismaken met een globale begroting, foto's en een 3D-scan zonder happen, en pas dan de beugel."},
+  {"fase": "BOF", "ref": "N05", "titel": "Te oud voor een beugel? Nee.", "invalshoek": "zoekvraag en antwoord", "vraag": "Kan ik als volwassene nog een beugel?",
+   "waarom": "De vraag die volwassenen googelen, met jullie antwoord in handgeschreven pijltjes: geen leeftijdsgrens, doorzichtige bitjes en 6 maanden tot 2 jaar."},
+  {"fase": "BOF", "ref": "N17", "titel": "Elke praktijk, dezelfde orthodontisten.", "invalshoek": "zekerheid", "vraag": "Maakt het uit naar welke praktijk ik ga?",
+   "waarom": "Blokjesbeugel en doorzichtige beugel als twee cirkels met Nancy en Sjoerd in het midden: in alle vier de praktijken dezelfde orthodontisten."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Welkom", "onderwerp": "Welkom bij onze familiepraktijk", "kop": "Welkom bij onze familiepraktijk.",
+   "tekst": "Een welkomstmail met een grote kop: Nancy en Sjoerd, de praktijk in cijfers, hoe een behandeling begint en het vier-ogen-principe.",
+   "punten": ["Nancy en Sjoerd, al 20 jaar samen", "Zo begin je", "Vier ogen zien meer"]},
+  {"ref": "M05", "type": "Behandeling", "onderwerp": "Recht zonder dat het opvalt", "kop": "Recht zonder dat het opvalt.",
+   "tekst": "Een mail over Invisalign in vier stappen met foto's, van consult tot controle, en wat er voor volwassenen kan.",
+   "punten": ["Zo werkt het", "Ruim 1000 aligner-behandelingen", "Volwassen en toch een beugel?"]}
+ ],
+ "refs": {"ads": ["P10", "P05", "P13", "P09", "P01", "P17"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
