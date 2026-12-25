@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "healthclubveen-kb63m",
+ "merk": "Healthclub Veenendaal",
+ "domein": "healthclubveenendaal.nl",
+ "lead_id": "SP-healthclubveenendaal.nl",
+ "lane": "fitness",
+ "accent": "#059B9A",
+ "kop": "Zes advertenties voor Healthclub Veenendaal, klaar om te testen.",
+ "kop_kort": "Healthclub Veenendaal in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leden in Veenendaal, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Healthclub Veenendaal, wat opvalt op jullie site is hoeveel er onder één dak zit: fitness, 20 soorten groepslessen, CrossFit in kleine groepen, een fysiotherapeut, de sauna en de bar. En dat al meer dan 25 jaar in Veenendaal. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club, zes redenen",
+ "product": {
+  "naam": "Healthclub Veenendaal",
+  "tekst": "Dezelfde club aan de Zandstraat, zes verschillende redenen om langs te komen voor een proefles. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 6],
+ "waarom_jullie": "Al meer dan 25 jaar een sportclub in Veenendaal met fitness, 20 soorten groepslessen, CrossFit in groepen van maximaal 12, een eigen fysiotherapiepraktijk, sauna en bar, en leden die op jullie site vertellen over de rustige, persoonlijke sfeer.",
+ "kans": "Tussen maart en september 2026 draaiden jullie zo'n tien eigen Meta-advertenties, daarna zag ik er geen nieuwe meer. Op de site zag ik ook geen inschrijving voor een nieuwsbrief, terwijl januari voor sportscholen de drukste maand is.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P09", "titel": "Sporten is gezond. Maar waar begin je?", "invalshoek": "probleem en oplossing", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen vraag van de homepage als notitie op je telefoon, met het antwoord in vier regels: geen druk, veel lessen, fysio in huis en de sauna na afloop."},
+  {"fase": "TOF", "ref": "P05", "titel": "In beweging, op jouw tempo", "invalshoek": "het gevoel", "vraag": "Past dit in mijn week?", "waarom": "Een week bij jullie als meldingen op een vergrendelscherm: vroeg sporten, CrossFit in een kleine groep en daarna de sauna, met jullie eigen slogan eronder."},
+  {"fase": "MOF", "ref": "P10", "titel": "Wat zit er in Basis?", "invalshoek": "alles in één", "vraag": "Wat krijg ik voor mijn abonnement?", "waarom": "Jullie Basis-abonnement uitgelegd met plakbriefjes rond een foto van een groepsles: fitness, alle groepslessen, sauna en zonnebank en vrij trainen in de CrossFit-ruimte."},
+  {"fase": "MOF", "ref": "P01", "titel": "Wat leden zeggen", "invalshoek": "bewijs", "vraag": "Wat vinden anderen ervan?", "waarom": "Een foto uit jullie club met handgeschreven pijlen naar wat leden op jullie site noemen: drie ruimtes, jong en oud en de bar, met de quote van Stephanie."},
+  {"fase": "BOF", "ref": "P17", "titel": "Je wilt fitness én CrossFit", "invalshoek": "varianten", "vraag": "Welk abonnement past bij mij?", "waarom": "Twee cirkels die overlappen: wie fitness en CrossFit wil, komt uit bij Allround. Met de prijzen van jullie site, vanaf € 47,50 per 4 weken."},
+  {"fase": "BOF", "ref": "P13", "titel": "€0 inschrijfkosten", "invalshoek": "een goede deal", "vraag": "Waarom nu beginnen?", "waarom": "Jullie actie van de homepage, géén inschrijfkosten, als groot getal over een foto van een lid aan het werk, met de proefles bij de balie als lagere drempel."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop", "onderwerp": "In beweging, op jouw tempo", "kop": "In beweging, op jouw tempo.", "tekst": "Een mail met jullie slogan groot bovenaan, daarna wat er bij jullie te doen is: groepslessen, CrossFit, Reformer Pilates en personal training, en de sauna om af te sluiten.", "punten": ["Jullie slogan", "Alles onder één dak", "Sauna en bar"]},
+  {"ref": "M05", "type": "Momenten", "onderwerp": "Jouw week bij Healthclub", "kop": "Jouw week bij Healthclub.", "tekst": "Een mail die laat zien hoe sporten in een week past: voor je werk, een kwartier buikspieren, CrossFit en het weekend, met een review van Anita.", "punten": ["Vier momenten", "Openingstijden", "Echte review"]}
+ ],
+ "refs": {"ads": ["P09", "P05", "P10", "P01", "P17", "P13"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
