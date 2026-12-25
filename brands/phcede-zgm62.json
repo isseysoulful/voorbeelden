@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "phcede-zgm62",
+ "merk": "Premium Health Club",
+ "domein": "phc-ede.nl",
+ "lead_id": "SP-phc-ede.nl",
+ "lane": "fitness",
+ "accent": "#739a2e",
+ "kop": "Zes advertenties voor Premium Health Club, klaar om te testen.",
+ "kop_kort": "Premium Health Club in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Ede, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team PHC, wat opvalt op jullie site: sinds 2007 de sportschool in Ede, twee locaties, de EGYM-cirkel in de Topsporthal en meer dan tien vaste groepslessen per week. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien, met de foto's van jullie eigen site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde club, op twee locaties in Ede",
+ "product": {
+  "naam": "Premium Health Club",
+  "tekst": "Dezelfde sportschool, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een sportschool in Ede sinds 2007, met twee locaties, fitness, EGYM, personal training en meer dan tien vaste groepslessen per week, en een gratis proeftraining en fittest om mee te beginnen.",
+ "kans": "In de advertentiebibliotheek van Meta vond ik geen advertenties van PHC, en op de site zag ik geen aanmelding voor een nieuwsbrief. Jullie hebben al een sterk aanbod om mee te starten: een gratis proeftraining met fittest. Advertenties vanuit verschillende invalshoeken in de buurt van Ede en vaste mails na een proeftraining kunnen daar meer uithalen.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "Sinds 2007 in Ede", "invalshoek": "het getal", "vraag": "Wat voor club is het?", "waarom": "Jullie jaartal als één groot getal over een foto van jullie eigen zaal, met fitness, EGYM, personal training en groepslessen op twee locaties eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Liever samen trainen?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is er iets voor mij als ik niet alleen wil sporten?", "waarom": "Een vraag als kop, met briefjes uit jullie rooster rond een foto van jullie studio: meer dan tien vaste lessen per week, yoga, Pilates, Zumba en Virtual Cycling."},
+  {"fase": "MOF", "ref": "P09", "titel": "Wat is de EGYM-cirkel?", "invalshoek": "kenmerken", "vraag": "Hoe werkt dat slimme circuit?", "waarom": "Wat jullie zelf over de EGYM-cirkel schrijven als notitie op de telefoon, met een foto van een lid aan een EGYM-toestel. Alleen wat de site noemt, geen resultaatbelofte."},
+  {"fase": "MOF", "ref": "P05", "titel": "In drie stappen lid", "invalshoek": "zo werkt het", "vraag": "Hoe begin ik?", "waarom": "Jullie drie stappen van de proeftrainingspagina als meldingen: aanvragen, meetrainen met een gratis fittest en persoonlijk lid worden aan de balie."},
+  {"fase": "BOF", "ref": "P17", "titel": "Twee locaties in Ede", "invalshoek": "keuze", "vraag": "Welke locatie past bij mij?", "waarom": "De twee locaties als overlappende cirkels: EGYM in de Topsporthal en lessen aan de Hoorn, met jullie balie in het midden en de proeftraining als volgende stap."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst vrijblijvend meetrainen?", "invalshoek": "zekerheid", "vraag": "Kan ik eerst kijken?", "waarom": "Wat de gratis proeftraining inhoudt als labels op een foto van een training: gratis fittest, kennismaken met het team en antwoord binnen één werkdag."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met aanbod", "onderwerp": "Welke training past bij jou?", "kop": "Welke training past bij jou?", "tekst": "Een welkomstmail na een proeftraining, met fitness, EGYM, personal training en groepslessen naast elkaar, en sinds 2007 en 10+ lessen per week als bewijs.", "punten": ["Vier manieren van trainen", "Sinds 2007, 10+ lessen", "Proeftraining en fittest"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij PHC", "kop": "Jouw week bij PHC.", "tekst": "Een mail die laat zien hoe PHC in een week past: yoga op maandag, Zumba op dinsdag, Virtual Cycling wanneer het jou past en een EGYM-ronde van 30 minuten.", "punten": ["Yoga en Zumba", "Virtual Cycling", "EGYM in 30 minuten"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P09", "P05", "P17", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
