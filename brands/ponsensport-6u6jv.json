@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "ponsensport-6u6jv",
+ "merk": "Ponsen",
+ "domein": "ponsensport.nl",
+ "lead_id": "SP-ponsensport.nl",
+ "lane": "fitness",
+ "accent": "#ce143d",
+ "kop": "Zes advertenties voor Ponsen, klaar om te testen.",
+ "kop_kort": "Ponsen in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Dinxperlo en over de grens, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Ponsen, wat opvalt op jullie site is het verhaal: van een zelfgebouwde sportschool van 250 m² in 1986 naar 4000 m² binnen en 8000 m² buiten, en nog steeds een familiebedrijf. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde centrum aan de Europastraat in Dinxperlo",
+ "product": {
+  "naam": "Ponsen",
+  "tekst": "Hetzelfde sport- en gezondheidscentrum, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Sinds 1986 een familiebedrijf in Dinxperlo, gegroeid naar 4000 m² binnen en 8000 m² buiten, gespecialiseerd in rug en houding, met leden uit Nederland en Duitsland.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik dit jaar een paar losse advertenties, rond januari en rond de open dag in september, en op de site geen aanmelding voor een nieuwsbrief. Wie een proefles doet en nog twijfelt, hoort daarna niets vasts meer. Met vaste mails en advertenties met verschillende invalshoeken haal je meer uit dezelfde belangstelling.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "1986, sindsdien een familiebedrijf in Dinxperlo", "invalshoek": "de maker", "vraag": "Wie zitten erachter?", "waarom": "Het oprichtingsjaar als één groot getal over jullie eigen familiefoto, met wie het bedrijf runt."},
+  {"fase": "TOF", "ref": "P10", "titel": "Sporten zonder elkaar in de weg te zitten?", "invalshoek": "zoekvraag en antwoord", "vraag": "Is het daar niet te druk?", "waarom": "De twijfel van iemand die een sportschool zoekt als kop, met briefjes uit jullie eigen site rond een foto van de fitnesszaal."},
+  {"fase": "MOF", "ref": "P05", "titel": "Van 250 naar 4000 m²", "invalshoek": "transparantie", "vraag": "Kan ik deze club vertrouwen?", "waarom": "Drie momenten uit jullie geschiedenis, 1986, 2002 en 2018, als meldingen over een foto van jullie pand."},
+  {"fase": "MOF", "ref": "P09", "titel": "Gespecialiseerd in rug en houding", "invalshoek": "kenmerken", "vraag": "Kan ik hier terecht met mijn rug?", "waarom": "Wat rugscholing bij jullie inhoudt als notitie op de telefoon, met een foto van staande rugscholing eronder. Alleen wat jullie site zelf zegt, geen beloftes."},
+  {"fase": "BOF", "ref": "P01", "titel": "Eerst een gratis proefles", "invalshoek": "zekerheid", "vraag": "Zit ik meteen ergens aan vast?", "waarom": "De gratis proefles en jullie flexibele voorwaarden, 3 maanden contract en 1 maand opzegtermijn, als labels op de foto van een intake."},
+  {"fase": "BOF", "ref": "P27", "titel": "Ponsen: alles onder één dak", "invalshoek": "alles-in-één", "vraag": "Wat krijg ik allemaal?", "waarom": "Wat er bij Ponsen zit in de vorm van een etiket, met het basisabonnement inclusief groepslessen en een spinningfoto eronder."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met abonnementen", "onderwerp": "Wat is jouw sportdoel?", "kop": "Wat is jouw sportdoel?", "tekst": "Een welkomstmail met jullie eigen vraag als grote kop, vier abonnementen van de site en de flexibele voorwaarden als reden om te beginnen.", "punten": ["Vier abonnementen met prijs", "Sinds 1986, 4000 m²", "3 maanden contract, 1 maand opzegtermijn"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Ponsen", "kop": "Jouw week bij Ponsen.", "tekst": "Een mail die laat zien hoe Ponsen in een week past, van acht uur 's ochtends tot zaterdag, met bootcamp buiten, rugscholing en personal training met Nick.", "punten": ["Open vanaf 8:00", "Bootcamp op eigen buitenterrein", "Personal training solo of duo"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P05", "P09", "P01", "P27"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
