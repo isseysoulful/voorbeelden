@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "donutspolefit-2zdte",
+ "merk": "Donuts Polefit",
+ "domein": "donutspolefit.nl",
+ "lead_id": "SP-donutspolefit.nl",
+ "lane": "fitness",
+ "accent": "#af4264",
+ "kop": "Zes advertenties voor Donuts Polefit, klaar om te testen.",
+ "kop_kort": "Donuts Polefit in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe leerlingen in Berlicum en rond Den Bosch, gemaakt met jullie eigen foto's en de informatie van jullie site.",
+ "noot": "Hoi team Donuts Polefit, wat opvalt op jullie site is hoe laagdrempelig jullie het maken: je hoeft niet sterk of lenig te zijn, de les past zich aan je niveau aan en een proefles is gratis. Daarnaast hebben jullie twee studio's met de officiële NK- en WK-opstelling. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die precies dat laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde studio aan de Milrooijseweg in Berlicum",
+ "product": {
+  "naam": "Donuts Polefit",
+  "tekst": "Eén studio, zes verschillende redenen om een gratis proefles aan te vragen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een paaldans- en aerialstudio in Berlicum met twee studio's op één adres, paaldansen, aerial hoop, aerial silk en stretch voor beginners tot gevorderden, tien instructrices en workshops voor vrijgezellenfeesten, teamuitjes en kinderfeestjes.",
+ "kans": "In de advertentiebibliotheek van Meta zag ik één actieve advertentie van jullie, en op de site zag ik geen aanmelding voor een nieuwsbrief. Juist in januari zoeken veel mensen een nieuwe sport; met advertenties voor de gratis proefles en een paar vaste mails voor wie een proefles deed, haal je daar meer uit.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P33", "titel": "Do nuts. Get polefit.", "invalshoek": "het gevoel", "vraag": "Is dit iets voor mij?", "waarom": "Jullie eigen slogan in grote letters over de foto uit de aerial silk-shoot. Valt op in een tijdlijn en zegt meteen waar het om draait."},
+  {"fase": "TOF", "ref": "P32", "titel": "Niet sterk of lenig? Prima.", "invalshoek": "het bezwaar", "vraag": "Moet ik eerst fit zijn?", "waarom": "Twee kolommen: wat mensen denken dat nodig is, en hoe het bij jullie gaat volgens jullie FAQ. Haalt de grootste drempel weg."},
+  {"fase": "MOF", "ref": "P02", "titel": "Hoge palen, veel ruimte", "invalshoek": "kenmerken", "vraag": "Hoe ziet de studio eruit?", "waarom": "Jullie studio met vier lijntjes naar wat de site zelf noemt: 7 danspalen per studio, 3 meter tussen de palen, brass SunPoles van 4 meter en de NK- en WK-opstelling."},
+  {"fase": "MOF", "ref": "P05", "titel": "Zo makkelijk is je eerste les", "invalshoek": "hoe het werkt", "vraag": "Wat moet ik regelen en meenemen?", "waarom": "Drie meldingen op een vergrendelscherm: proefles geboekt, wat je meeneemt en de tip om geen bodylotion te gebruiken, zoals jullie dat zelf uitleggen."},
+  {"fase": "BOF", "ref": "P01", "titel": "Je eerste les is gratis", "invalshoek": "zekerheid", "vraag": "Kan ik het eerst proberen?", "waarom": "De gratis proefles met handgeschreven pijltjes over een foto uit jullie studio: paal, hoop, silk of stretch, vanaf 8 jaar en van warming-up tot cooling-down."},
+  {"fase": "BOF", "ref": "P12", "titel": "Boek geen gewoon uitje", "invalshoek": "varianten", "vraag": "Wat kost een workshop met een groep?", "waarom": "Een omgekeerde kop voor vrijgezellen en teamuitjes, met jullie echte workshopprijzen: € 80 voor 1 t/m 5 personen, € 130 voor 6 t/m 10 en aerial hoop vanaf € 105."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M10", "type": "Welkomstmail", "onderwerp": "Welkom bij Donuts Polefit", "kop": "Kies je les.", "tekst": "Een welkomstmail voor nieuwe aanmeldingen: drie redenen in een rij, de vier lessen met eigen foto, wie Abigaïl en Loes zijn en de workshops.", "punten": ["Vier lessen met eigen foto", "Wie zijn wij", "Workshops voor groepen"]},
+  {"ref": "M08", "type": "Verhaal van de makers", "onderwerp": "Hoi, wij zijn Abigaïl en Loes", "kop": "Zo gaat je gratis proefles.", "tekst": "Een persoonlijke mail van de eigenaressen voor wie twijfelt: waarom ze de studio begonnen, hoe een proefles verloopt en dat je niet sterk of lenig hoeft te zijn.", "punten": ["Persoonlijk verhaal", "De proefles in vier stappen", "Vraag je proefles aan"]}
+ ],
+ "refs": {"ads": ["P33", "P32", "P02", "P05", "P01", "P12"], "mails": ["M10", "M08"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
