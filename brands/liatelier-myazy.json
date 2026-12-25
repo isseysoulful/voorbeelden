@@ -1,0 +1,37 @@
+{
+ "v": 9,
+ "slug": "liatelier-myazy",
+ "merk": "LiAtelier",
+ "domein": "liatelier.nl",
+ "lead_id": "SP-liatelier.nl",
+ "lane": "retail",
+ "accent": "#9a7425",
+ "kop": "Zes advertenties voor LiAtelier, klaar om te testen.",
+ "kop_kort": "Edelstenen uit hartje Groningen, zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi Emil en Hilde, een edelstenenwinkel in hartje Groningen met een eigen atelier, waar 90% van de collectie alleen in de winkel ligt: daar zitten veel meer advertenties in dan één. Ik heb er zes advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's en teksten van jullie site. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "sieraden met natuurlijke edelstenen, veel uit het eigen atelier, in de winkel aan de Zwanestraat in Groningen en online",
+ "product": {
+  "naam": "LiAtelier",
+  "tekst": "Dezelfde winkel vol edelstenen, zes verschillende redenen om langs te komen of te bestellen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta vonden we op 24-12-2026 geen eigen advertenties van LiAtelier, terwijl de Meta-pixel wel op de site staat. Onderaan de site staat een inschrijving voor de nieuwsbrief.",
+ "waarom_jullie": "Een edelstenenwinkel en juwelier in het centrum van Groningen, sinds 1983, met een eigen atelier waar veel sieraden met de hand gesmeed worden, en een team dat klanten persoonlijk helpt.",
+ "kans": "De Meta-pixel staat al op de site, maar er draaien geen eigen advertenties. En omdat 90% van de collectie alleen in de winkel ligt, kunnen advertenties mensen uit Groningen en omgeving naar de Zwanestraat halen, terwijl de nieuwsbrief vaste klanten op de hoogte houdt.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N06", "titel": "Veelal met de hand gesmeed.", "invalshoek": "vakmanschap", "vraag": "Wie maakt deze sieraden?", "waarom": "Jullie foto van de hanger in een bronzen hand over het hele beeld, met wat jullie zelf schrijven: sieraden met edelsteen, veelal met de hand gesmeed in het eigen atelier."},
+  {"fase": "TOF", "ref": "N03", "titel": "90% ligt in de winkel.", "invalshoek": "nieuwsgierigheid", "vraag": "Waarom zou ik langskomen?", "waarom": "Eén groot getal van jullie site boven de foto van de winkel: maar een fractie staat online, de rest ligt aan de Zwanestraat."},
+  {"fase": "MOF", "ref": "N13", "titel": "Echt en natuurlijk.", "invalshoek": "vertrouwen", "vraag": "Is het wel echt?", "waarom": "Namaak doorgestreept, met in handschrift wat jullie beloven: natuurlijke edelstenen. Met Emil, oud-scheikundedocent, die glas en kristal uit elkaar houdt."},
+  {"fase": "MOF", "ref": "N09", "titel": "LiAtelier, kort.", "invalshoek": "overzicht", "vraag": "Wat kan ik er allemaal?", "waarom": "Een notitie in de vorm van een telefoon-app met de punten van jullie site: natuurlijke stenen, eigen atelier, reparaties, gratis verzending vanaf € 70 en ophalen in de winkel."},
+  {"fase": "BOF", "ref": "N16", "titel": "Een ring met een eigen steen.", "invalshoek": "keuze", "vraag": "Welke ring past bij mij?", "waarom": "Drie ringen uit de webshop met hun echte prijs: maansteen 'Jaipur' € 79, aquamarijn 'Aqua' € 89 en vuuropaal 'Opaali' € 129."},
+  {"fase": "BOF", "ref": "N18", "titel": "VERRAS.", "invalshoek": "cadeau", "vraag": "Wat geef ik?", "waarom": "Eén groot woord boven jullie foto, voor de verrassingsring met edelsteen van € 44,95: voor jezelf of als cadeau."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M09", "type": "Welkom", "onderwerp": "Welkom in ons edelsteen-Walhalla", "kop": "Welkom in ons edelsteen-Walhalla.", "tekst": "Een welkomstmail met de winkel, drie blokken over wat je bij LiAtelier vindt, drie ringen met hun prijs en het team achter de toonbank.", "punten": ["Echt, atelier en 1983", "Drie ringen vanaf € 79", "Emil, Hilde en het team"]},
+  {"ref": "M06", "type": "Langskomen", "onderwerp": "90% ligt in de winkel", "kop": "90% ligt in de winkel.", "tekst": "Een mail met kaarten over waarvoor je langskomt: ringen, losse stenen, reparaties en sjaals uit Nepal, plus nieuwe ringen en de openingstijden.", "punten": ["Ringen en losse stenen", "Reparaties door de goudsmid", "Open dinsdag tot en met zondag"]}
+ ],
+ "refs": {"ads": ["P33", "P13", "P11", "P09", "P23", "P19"], "mails": ["M09", "M06"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
