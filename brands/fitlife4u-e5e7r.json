@@ -1,0 +1,36 @@
+{
+ "v": 9,
+ "slug": "fitlife4u-e5e7r",
+ "merk": "Fitlife4U",
+ "domein": "fitlife4u.nl",
+ "lead_id": "SP-fitlife4u.nl",
+ "lane": "fitness",
+ "accent": "#e20f0f",
+ "kop": "Zes advertenties voor Fitlife4U, klaar om te testen.",
+ "kop_kort": "Fitlife4U in zes advertenties.",
+ "intro": "Zes advertenties en twee nieuwsbrieven voor nieuwe sporters in Deventer, gemaakt met jullie eigen foto's uit de gym en de informatie van jullie site.",
+ "noot": "Hoi team Fitlife4U, wat opvalt op jullie site is hoe compleet de gym is: 24/7 open, 1000 m² met 110 apparaten en 20.000 kg ijzer, een crew die je bij naam kent en een eigen supplementenshop. Ik heb zes advertenties en twee nieuwsbrieven gemaakt die die kanten laten zien. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde gym aan de Hannoverstraat in Deventer",
+ "product": {
+  "naam": "Fitlife4U",
+  "tekst": "Dezelfde gym, zes verschillende redenen om langs te komen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "waarom_jullie": "Een 24/7 gym in Deventer met 1000 m² vloer, 110 apparaten en 20.000 kg ijzer, personal training met Zeno, Perry en René, een eigen supplementenshop en gratis parkeren voor de deur van het Run Shopping Centre.",
+ "kans": "Jullie draaiden in augustus advertenties met gratis proefweken, maar op de homepage zag ik geen Meta-pixel en geen aanmelding voor een nieuwsbrief. Mensen die op zo'n advertentie klikken of een dagpas halen zijn daardoor lastig terug te vinden en op te volgen. Met een paar vaste mails en advertenties met verschillende invalshoeken haal je meer uit dezelfde bezoekers.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "P13", "titel": "24/7 open, ook als Deventer slaapt", "invalshoek": "het gevoel", "vraag": "Past sporten wel in mijn dag?", "waarom": "Jullie grootste verschil, 24/7 open, als één groot getal over de wolf op jullie muur, met de 1000 m² en 110 apparaten eronder."},
+  {"fase": "TOF", "ref": "P10", "titel": "Train jij wanneer het jou uitkomt?", "invalshoek": "probleem en oplossing", "vraag": "Kan ik trainen op mijn eigen tijden?", "waarom": "De vraag van iemand met wisselende tijden als kop, met briefjes uit jullie eigen site rond een foto van de zaal met de rode loper."},
+  {"fase": "MOF", "ref": "P05", "titel": "Vandaag lid, vandaag trainen", "invalshoek": "hoe het werkt", "vraag": "Hoe snel kan ik beginnen?", "waarom": "Inschrijven, 24/7 kiezen en gelijk beginnen als drie meldingen op een telefoon, over een foto van jullie dumbbellrek."},
+  {"fase": "MOF", "ref": "P17", "titel": "Zwaar trainen, op jouw tijd", "invalshoek": "vergelijken", "vraag": "Waarom deze gym en geen andere?", "waarom": "Zware apparatuur en altijd open als twee cirkels die elkaar raken, met een lid aan het trainen precies in het midden."},
+  {"fase": "BOF", "ref": "P09", "titel": "Eerst een dag proberen?", "invalshoek": "zekerheid", "vraag": "Moet ik me meteen vastleggen?", "waarom": "De dagpas van € 15 met gratis eiwitshake, de bemande tijden en het gratis parkeren als notitie op de telefoon, met René in beeld."},
+  {"fase": "BOF", "ref": "P01", "titel": "Welk abonnement past bij jou?", "invalshoek": "varianten", "vraag": "Welke keuzes heb ik?", "waarom": "24/7, Regular, de dagpas en personal training als labels op een foto van de zaal, met de gratis shaker en inschrijven aan de balie eronder."}
+ ],
+ "nieuwsbrieven": [
+  {"ref": "M11", "type": "Grote kop met keuzelijst", "onderwerp": "Your second home in Deventer", "kop": "Your second home in Deventer.", "tekst": "Een welkomstmail met jullie eigen slogan als grote kop, vier manieren om te trainen, de cijfers van de gym en de supplementenshop met korting voor 24/7-leden.", "punten": ["24/7, Regular, dagpas en PT", "1000 m² en 110 apparaten", "10% korting op supplementen voor 24/7-jaarleden"]},
+  {"ref": "M05", "type": "Momenten in de week", "onderwerp": "Jouw week bij Fitlife4U", "kop": "Jouw week bij Fitlife4U.", "tekst": "Een mail die laat zien hoe de gym in een week past: 24/7 als je wilt, de crew vanaf 12.00 uur, het bemande weekend en personal training, met de route en het gratis parkeren.", "punten": ["24/7 toegang", "Crew doordeweeks 12.00 tot 21.00", "Gratis parkeren"]}
+ ],
+ "refs": {"ads": ["P13", "P10", "P05", "P17", "P09", "P01"], "mails": ["M11", "M05"]},
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-25"
+}
